@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!text) return;
       var orig = btn.textContent;
       var done = function () {
-        btn.textContent = 'Kopyalandı ✓';
+        btn.textContent = btn.getAttribute('data-copied') || 'Kopyalandı ✓';
         btn.classList.add('is-copied');
         setTimeout(function () {
           btn.textContent = orig;
@@ -138,5 +138,31 @@ document.addEventListener('DOMContentLoaded', function () {
     };
     window.addEventListener('scroll', updateBar, { passive: true });
     updateBar();
+  }
+  // 8. Writings Language Filter (homepage)
+  var langBtns = document.querySelectorAll('[data-lang-filter]');
+  if (langBtns.length) {
+    langBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-lang-filter');
+        langBtns.forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        document.querySelectorAll('[data-writing-panel]').forEach(function (panel) {
+          var visibleInPanel = 0;
+          panel.querySelectorAll('.article-link[data-lang]').forEach(function (link) {
+            var match = target === 'all' || link.getAttribute('data-lang') === target;
+            link.hidden = !match;
+            if (match) visibleInPanel++;
+          });
+          panel.querySelectorAll('.panel-group').forEach(function (group) {
+            var shown = group.querySelectorAll('.article-link:not([hidden])').length;
+            group.hidden = target !== 'all' && shown === 0;
+          });
+          var empty = panel.querySelector('[data-filter-empty]');
+          if (empty) empty.hidden = target === 'all' || visibleInPanel > 0;
+        });
+      });
+    });
   }
 });

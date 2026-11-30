@@ -8,11 +8,16 @@
 <meta property="og:title" content="Tümerkan Çimen — Arap dili, belâgat ve tercüme">
 <meta property="og:description" content="Arap dili ve belâgatı, tercüme ve Arapça çalışanlar için yapay zekâ araçları. aibic'in kurucusu.">
 <meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
+<meta property="og:url" content="https://tumerkancimen.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0C0906">
+<link rel="canonical" href="https://tumerkancimen.com/">
+<link rel="alternate" hreflang="tr" href="https://tumerkancimen.com/">
+<link rel="alternate" hreflang="ar" href="https://tumerkancimen.com/ar/">
+<link rel="alternate" hreflang="en" href="https://tumerkancimen.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://tumerkancimen.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&amp;family=Hanken+Grotesk:wght@300;400;500;600&amp;family=Amiri:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -29,6 +34,11 @@
       <a href="#calismalar">Çalışmalar</a>
       <a href="#yazilar">Yazılar</a>
       <a href="araclar.html">Araçlar</a>
+      <span class="lang-switch" aria-label="Dil">
+        <a href="/" lang="tr" aria-current="page">TR</a>
+        <a href="/ar/" lang="ar" hreflang="ar">ع</a>
+        <a href="/en/" lang="en" hreflang="en">EN</a>
+      </span>
       <a class="nav-cta" href="#iletisim">İletişim</a>
     </div>
     <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menüyü aç veya kapat">
@@ -45,12 +55,13 @@
     <a href="#yazilar"><span>Yazılar</span><span aria-hidden="true">→</span></a>
     <a href="araclar.html"><span>Önerdiğim Araçlar</span><span aria-hidden="true">→</span></a>
     <a class="nav-cta" href="#iletisim"><span>İletişim</span><span aria-hidden="true">→</span></a>
+    <div class="drawer-langs"><a href="/" lang="tr" aria-current="page">Türkçe</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/en/" lang="en" hreflang="en">English</a></div>
   </div>
 </nav>
 
 <!-- AÇILIŞ -->
 <header class="hero on-ph">
-  <img class="hero-bg ph" src="img/col.jpg" alt="Gün batımında sisli çöl ve kaya kuleleri">
+  <img class="hero-bg ph" src="img/col.webp" alt="Gün batımında sisli çöl ve kaya kuleleri">
   <div class="hero-scrim" aria-hidden="true"></div>
 
   <div class="container">
@@ -96,7 +107,7 @@
       <div class="spread-grid">
         <aside id="hakkimda" class="bio-column" data-reveal>
           <div class="arch-frame">
-            <img class="ph" src="img/fanar.jpg" alt="Gece ışıklandırılmış spiral minare" width="1600" height="2000" loading="lazy" decoding="async">
+            <img class="ph" src="img/fanar.webp" alt="Gece ışıklandırılmış spiral minare" width="800" height="1000" loading="lazy" decoding="async">
           </div>
 
           <div>
@@ -222,7 +233,7 @@
   <!-- YAZILAR (GERÇEK CAM PANELLER + HAT ARKA PLANI) -->
   <section id="yazilar" class="writings-section">
     <div class="writings-backdrop" aria-hidden="true">
-      <img src="img/hat.jpg" alt="" width="1333" height="2000" loading="lazy" decoding="async">
+      <img src="img/hat.webp" alt="" width="1333" height="2000" loading="lazy" decoding="async">
     </div>
 
     <div class="container">
@@ -230,17 +241,24 @@
         <span class="writings-watermark" aria-hidden="true" lang="ar" dir="rtl">الكتابات</span>
         <p class="eyebrow">Yazılar</p>
         <h2 class="section-heading" style="margin-bottom: 0">Akademik <em>&amp; Edebî</em></h2>
-        <p class="writings-lead">Makaleler, tercümeler, denemeler ve şiirler.</p>
+        <p class="writings-lead">Makaleler ve tercümeler; deneme, öykü, şiir ve seyahat yazıları.</p>
+      </div>
+
+      <div class="filter-bar writings-filter" role="group" aria-label="Yazı dili">
+        <button type="button" class="filter-btn" data-lang-filter="all" aria-pressed="true">Tümü</button>
+        <button type="button" class="filter-btn" data-lang-filter="tr" aria-pressed="false">Türkçe</button>
+        <button type="button" class="filter-btn" data-lang-filter="ar" aria-pressed="false" lang="ar" dir="rtl">العربية</button>
       </div>
 
       <div class="writings-grid" data-reveal>
-        <div class="glass-panel">
+        <div class="glass-panel" data-writing-panel>
           <div class="panel-head">
             <h3 class="panel-title">Akademik</h3>
             <span class="panel-ar" lang="ar" dir="rtl">دراسات</span>
           </div>
+          <p class="panel-empty" data-filter-empty hidden>Bu dilde henüz yazı yok.</p>
 
-          <a class="article-link" href="https://www.academia.edu/180811606/el_Mi_v%C3%A2n_daki_Ses_Adlar%C4%B1n%C4%B1n_T%C3%BCrk%C3%A7e_Kar%C5%9F%C4%B1l%C4%B1klar%C4%B1_ve_Tasr%C3%AEf_Cetveli" target="_blank" rel="noopener noreferrer">
+          <a class="article-link" data-lang="tr" href="https://www.academia.edu/180811606/el_Mi_v%C3%A2n_daki_Ses_Adlar%C4%B1n%C4%B1n_T%C3%BCrk%C3%A7e_Kar%C5%9F%C4%B1l%C4%B1klar%C4%B1_ve_Tasr%C3%AEf_Cetveli" target="_blank" rel="noopener noreferrer">
             <span class="article-link-text">
               <span class="article-link-title">el-Mi'vân'daki Ses Adlarının Türkçe Karşılıkları ve Tasrîf Cetveli</span>
               <span class="article-link-meta">Tercüme · Academia.edu</span>
@@ -251,7 +269,7 @@
             </span>
           </a>
 
-          <a class="article-link" href="yazilar/ashabul-karye.html">
+          <a class="article-link" data-lang="ar" href="yazilar/ashabul-karye.html">
             <span class="article-link-text">
               <span class="article-link-title">Yâsîn Sûresinde Ashâbu’l-Karye Kıssası: Tefsir ve Tarih Rivayetleri ile Belâgî İncelikleri</span>
               <span class="article-link-meta">Makale · Tefsir ve Belâgat</span>
@@ -262,7 +280,7 @@
             </span>
           </a>
 
-          <a class="article-link" href="yazilar/sefaat.html">
+          <a class="article-link" data-lang="ar" href="yazilar/sefaat.html">
             <span class="article-link-text">
               <span class="article-link-title is-ar" lang="ar" dir="rtl">الشفاعة: مفهومها وأدلتها وأقسامها وأنواعها في ضوء الكتاب والسنة</span>
               <span class="article-link-meta">Makale · Akaid</span>
@@ -273,7 +291,7 @@
             </span>
           </a>
 
-          <a class="article-link" href="yazilar/tekit-edatlari.html">
+          <a class="article-link" data-lang="tr" href="yazilar/tekit-edatlari.html">
             <span class="article-link-text">
               <span class="article-link-title">Kur’ân Meâllerinde Yâsîn Sûresi’ndeki Tekit Edatlarının Türkçeye Aktarımı</span>
               <span class="article-link-meta">Makale · Belâgat ve Tercüme</span>
@@ -285,16 +303,19 @@
           </a>
         </div>
 
-        <div class="glass-panel">
+        <div class="glass-panel" data-writing-panel>
           <div class="panel-head">
             <h3 class="panel-title">Edebî</h3>
             <span class="panel-ar" lang="ar" dir="rtl">أدب</span>
           </div>
+          <p class="panel-empty" data-filter-empty hidden>Bu dilde henüz yazı yok.</p>
 
-          <a class="article-link" href="yazilar/falafel.html">
+          <div class="panel-group">
+            <p class="panel-group-label">Deneme</p>
+          <a class="article-link" data-lang="tr" href="yazilar/falafel.html">
             <span class="article-link-text">
               <span class="article-link-title">Falafel ve Yeme Tekniği</span>
-              <span class="article-link-meta">Deneme</span>
+              <span class="article-link-meta">~2 dk okuma</span>
             </span>
             <span class="article-link-right">
               <span class="lang-pill">TR</span>
@@ -302,18 +323,26 @@
             </span>
           </a>
 
-          <a class="article-link" href="yazilar/musveddeler.html">
+          <a class="article-link" data-lang="tr" href="yazilar/musveddeler.html">
             <span class="article-link-text">
               <span class="article-link-title">Müsveddeler Hakkında</span>
-              <span class="article-link-meta">Deneme</span>
+              <span class="article-link-meta">~2 dk okuma</span>
             </span>
             <span class="article-link-right">
               <span class="lang-pill">TR</span>
               <span class="article-arrow" aria-hidden="true">→</span>
             </span>
           </a>
+          </div>
 
-          <a class="article-link" href="yazilar/siirler.html">
+          <div class="panel-group">
+            <p class="panel-group-label">Öykü ve Hikâye</p>
+            <p class="panel-empty">Hazırlanıyor.</p>
+          </div>
+
+          <div class="panel-group">
+            <p class="panel-group-label">Şiir</p>
+          <a class="article-link" data-lang="tr" href="yazilar/siirler.html">
             <span class="article-link-text">
               <span class="article-link-title">Şiirler</span>
               <span class="article-link-meta">8 Şiir · Seçki</span>
@@ -323,6 +352,12 @@
               <span class="article-arrow" aria-hidden="true">→</span>
             </span>
           </a>
+          </div>
+
+          <div class="panel-group">
+            <p class="panel-group-label">Seyahat</p>
+            <p class="panel-empty">Hazırlanıyor.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -345,7 +380,7 @@
 
   <!-- İLETİŞİM + KAPANIŞ -->
   <section id="iletisim" class="contact-section on-ph">
-    <img class="contact-bg ph" src="img/kumul.jpg" alt="Yıldızlı gökyüzü altında kum tepesi" width="2200" height="1461" loading="lazy" decoding="async">
+    <img class="contact-bg ph" src="img/kumul.webp" alt="Yıldızlı gökyüzü altında kum tepesi" width="2200" height="1461" loading="lazy" decoding="async">
     <div class="contact-scrim" aria-hidden="true"></div>
 
     <div class="container contact-inner" data-reveal>
@@ -357,7 +392,7 @@
 
       <div class="email-strip">
         <a class="email-address" href="mailto:tcimen.jo@gmail.com">tcimen.jo@gmail.com</a>
-        <button type="button" class="copy-btn" data-copy-text="tcimen.jo@gmail.com">Kopyala</button>
+        <button type="button" class="copy-btn" data-copy-text="tcimen.jo@gmail.com" data-copied="Kopyalandı ✓">Kopyala</button>
       </div>
 
       <div class="social-grid">
