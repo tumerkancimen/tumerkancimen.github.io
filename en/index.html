@@ -60,6 +60,7 @@
 </nav>
 
 <!-- AÇILIŞ -->
+<div class="scene scene-hero" data-scene>
 <header class="hero on-ph">
   <img class="hero-bg ph" src="../img/col.webp" alt="Misty desert and rock towers at sunset">
   <div class="hero-scrim" aria-hidden="true"></div>
@@ -99,15 +100,29 @@
 
   <a class="hero-scroll" href="#hakkimda" aria-label="Scroll down">Explore</a>
 </header>
+</div>
 
 <main>
-  <!-- HAKKIMDA | ÇALIŞMALAR -->
+  <!-- SÖZ: KAYDIRDIKÇA KELİME KELİME AYDINLANIR -->
+  <section class="scene scene-soz" data-scene aria-label="Motto">
+    <div class="scene-stage">
+      <img class="soz-bg" src="../img/kumul.webp" alt="" width="2200" height="1461" loading="lazy" decoding="async">
+      <canvas class="soz-stars" aria-hidden="true"></canvas>
+      <div class="soz-scrim" aria-hidden="true"></div>
+      <div class="container soz-inner">
+        <p class="soz-ar" lang="ar" dir="rtl"><span class="w">الْكَلِمَةُ</span> <span class="w">أَثَرٌ،</span> <span class="w">وَالْبَيَانُ</span> <span class="w">رُوحُهَا</span></p>
+        <p class="motto-tr">The word is a trace, and eloquence is its soul.</p>
+      </div>
+    </div>
+  </section>
+  <!-- HAKKIMDA -->
   <section class="spread-section">
     <div class="container">
-      <div class="spread-grid">
-        <aside id="hakkimda" class="bio-column" data-reveal>
+      <div class="spread-grid is-solo">
+        <aside id="hakkimda" class="bio-column" data-reveal data-progress>
           <div class="arch-frame">
             <img class="ph" src="../img/fanar.webp" alt="Spiral minaret lit up at night" width="800" height="1000" loading="lazy" decoding="async">
+            <svg class="arch-draw" viewBox="0 0 300 400" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 399 V150 A149 149 0 0 1 299 150 V399 Z"/></svg>
           </div>
 
           <div>
@@ -144,83 +159,94 @@
           </div>
         </aside>
 
-        <div id="calismalar" data-reveal>
-          <p class="eyebrow">Work</p>
-          <h2 class="section-heading">Engines, libraries<br><em>and skills</em></h2>
+      </div>
+    </div>
+  </section>
 
-          <div class="works-list">
-            <a class="work-row is-external" href="https://tumerkancimen.github.io/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">
-              <span class="work-index">01</span>
-              <span class="work-body">
-                <span class="work-top">
-                  <span class="work-title">YDS Arabic Study Library</span>
-                  <span class="work-badge">Library</span>
-                </span>
-                <span class="work-desc">Resources, vocabulary practice and a study plan for the YDS and YÖKDİL Arabic exams, Turkey's national foreign-language tests.</span>
-              </span>
-              <span class="work-arrow" aria-hidden="true">↗</span>
-            </a>
+  <!-- ÇALIŞMALAR: SAHNE SABİT KALIR, KAYDIRDIKÇA ÖNE ÇIKAN İŞ DEĞİŞİR -->
+  <section class="scene scene-works" data-scene data-works>
+    <div class="scene-stage">
+      <div class="container">
+        <div class="works-grid">
+            <div id="calismalar" data-reveal>
+              <p class="eyebrow">Work</p>
+              <h2 class="section-heading">Engines, libraries<br><em>and skills</em></h2>
 
-            <a class="work-row is-external" href="https://tumerkancimen.github.io/irab-motoru/" target="_blank" rel="noopener noreferrer">
-              <span class="work-index">02</span>
-              <span class="work-body">
-                <span class="work-top">
-                  <span class="work-title">Iʿrāb Engine</span>
-                  <span class="work-badge">Web app</span>
-                </span>
-                <span class="work-desc">A tool that analyses Arabic words and sentences for morphology, syntax, meaning and rhetoric.</span>
-              </span>
-              <span class="work-arrow" aria-hidden="true">↗</span>
-            </a>
+              <div class="works-list">
+                <a class="work-row is-external" href="https://tumerkancimen.github.io/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">
+                  <span class="work-index">01</span>
+                  <span class="work-body">
+                    <span class="work-top">
+                      <span class="work-title">YDS Arabic Study Library</span>
+                      <span class="work-badge">Library</span>
+                    </span>
+                    <span class="work-desc">Resources, vocabulary practice and a study plan for the YDS and YÖKDİL Arabic exams, Turkey's national foreign-language tests.</span>
+                  </span>
+                  <span class="work-arrow" aria-hidden="true">↗</span>
+                </a>
 
-            <a class="work-row" href="../yazilar/el-mivan.html">
-              <span class="work-index">03</span>
-              <span class="work-body">
-                <span class="work-top">
-                  <span class="work-title">al-Miʿwān Translation</span>
-                  <span class="work-badge">Translation · Table</span>
-                </span>
-                <span class="work-desc">Turkish equivalents and a conjugation table for the sound names in Walīd b. Bulayhish al-ʿUmarī's work.</span>
-              </span>
-              <span class="work-arrow" aria-hidden="true">→</span>
-            </a>
+                <a class="work-row is-external" href="https://tumerkancimen.github.io/irab-motoru/" target="_blank" rel="noopener noreferrer">
+                  <span class="work-index">02</span>
+                  <span class="work-body">
+                    <span class="work-top">
+                      <span class="work-title">Iʿrāb Engine</span>
+                      <span class="work-badge">Web app</span>
+                    </span>
+                    <span class="work-desc">A tool that analyses Arabic words and sentences for morphology, syntax, meaning and rhetoric.</span>
+                  </span>
+                  <span class="work-arrow" aria-hidden="true">↗</span>
+                </a>
 
-            <a class="work-row is-external" href="https://github.com/tumerkancimen/akademik-arastirma-asistani" target="_blank" rel="noopener noreferrer">
-              <span class="work-index">04</span>
-              <span class="work-body">
-                <span class="work-top">
-                  <span class="work-title">Academic Research Assistant</span>
-                  <span class="work-badge">Claude skill</span>
-                </span>
-                <span class="work-desc">Literature review, source evaluation and academic writing support in the İSNAD 2 citation style.</span>
-              </span>
-              <span class="work-arrow" aria-hidden="true">↗</span>
-            </a>
+                <a class="work-row" href="../yazilar/el-mivan.html">
+                  <span class="work-index">03</span>
+                  <span class="work-body">
+                    <span class="work-top">
+                      <span class="work-title">al-Miʿwān Translation</span>
+                      <span class="work-badge">Translation · Table</span>
+                    </span>
+                    <span class="work-desc">Turkish equivalents and a conjugation table for the sound names in Walīd b. Bulayhish al-ʿUmarī's work.</span>
+                  </span>
+                  <span class="work-arrow" aria-hidden="true">→</span>
+                </a>
 
-            <a class="work-row is-external" href="https://github.com/tumerkancimen/yds-arapca-calisma-asistani" target="_blank" rel="noopener noreferrer">
-              <span class="work-index">05</span>
-              <span class="work-body">
-                <span class="work-top">
-                  <span class="work-title">YDS-YÖKDİL Study Assistant</span>
-                  <span class="work-badge">Claude skill</span>
-                </span>
-                <span class="work-desc">An assistant for question analysis, context and vocabulary practice for the Arabic YDS and YÖKDİL exams.</span>
-              </span>
-              <span class="work-arrow" aria-hidden="true">↗</span>
-            </a>
+                <a class="work-row is-external" href="https://github.com/tumerkancimen/akademik-arastirma-asistani" target="_blank" rel="noopener noreferrer">
+                  <span class="work-index">04</span>
+                  <span class="work-body">
+                    <span class="work-top">
+                      <span class="work-title">Academic Research Assistant</span>
+                      <span class="work-badge">Claude skill</span>
+                    </span>
+                    <span class="work-desc">Literature review, source evaluation and academic writing support in the İSNAD 2 citation style.</span>
+                  </span>
+                  <span class="work-arrow" aria-hidden="true">↗</span>
+                </a>
 
-            <a class="work-row is-external" href="https://github.com/tumerkancimen/question-bank" target="_blank" rel="noopener noreferrer">
-              <span class="work-index">06</span>
-              <span class="work-body">
-                <span class="work-top">
-                  <span class="work-title">Question Bank Builder</span>
-                  <span class="work-badge">Claude skill</span>
-                </span>
-                <span class="work-desc">A skill for building organised, scalable question banks from course texts and sources.</span>
-              </span>
-              <span class="work-arrow" aria-hidden="true">↗</span>
-            </a>
-          </div>
+                <a class="work-row is-external" href="https://github.com/tumerkancimen/yds-arapca-calisma-asistani" target="_blank" rel="noopener noreferrer">
+                  <span class="work-index">05</span>
+                  <span class="work-body">
+                    <span class="work-top">
+                      <span class="work-title">YDS-YÖKDİL Study Assistant</span>
+                      <span class="work-badge">Claude skill</span>
+                    </span>
+                    <span class="work-desc">An assistant for question analysis, context and vocabulary practice for the Arabic YDS and YÖKDİL exams.</span>
+                  </span>
+                  <span class="work-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a class="work-row is-external" href="https://github.com/tumerkancimen/question-bank" target="_blank" rel="noopener noreferrer">
+                  <span class="work-index">06</span>
+                  <span class="work-body">
+                    <span class="work-top">
+                      <span class="work-title">Question Bank Builder</span>
+                      <span class="work-badge">Claude skill</span>
+                    </span>
+                    <span class="work-desc">A skill for building organised, scalable question banks from course texts and sources.</span>
+                  </span>
+                  <span class="work-arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          <div class="work-feature" aria-hidden="true"></div>
         </div>
       </div>
     </div>
@@ -231,7 +257,7 @@
   </div>
 
   <!-- YAZILAR (GERÇEK CAM PANELLER + HAT ARKA PLANI) -->
-  <section id="yazilar" class="writings-section">
+  <section id="yazilar" class="writings-section" data-progress="pass">
     <div class="writings-backdrop" aria-hidden="true">
       <img src="../img/hat.webp" alt="" width="1333" height="2000" loading="lazy" decoding="async">
     </div>
@@ -364,7 +390,7 @@
   </section>
 
   <!-- ÖNERDİĞİM ARAÇLAR (AYRI SAYFA) -->
-  <section id="araclar" class="tools-teaser">
+  <section id="araclar" class="tools-teaser" data-progress>
     <div class="container">
       <a class="tools-teaser-link" href="../araclar.html">
         <div>

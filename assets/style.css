@@ -2351,3 +2351,312 @@ html[dir="rtl"] .email-strip {
     transition: none;
   }
 }
+
+/* ==========================================================================
+   Kaydırmalı sahneler (scroll-driven scenes)
+   JS, hareket azaltma tercihi yoksa <html>'e .scroll-fx ekler; o olmadan
+   her bölüm sade, durağan haliyle okunur.
+   ========================================================================== */
+.scene { position: relative; }
+
+/* Söz sahnesi: durağan hali */
+.scene-soz .scene-stage {
+  position: relative;
+  min-height: 78svh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.soz-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 60%;
+  opacity: 0.55;
+}
+.soz-stars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.8;
+}
+.soz-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 45% at 50% 45%, rgba(227, 161, 91, 0.10), transparent 72%),
+    linear-gradient(180deg, var(--bg) 0%, rgba(12, 9, 6, 0.25) 26%, rgba(12, 9, 6, 0.4) 74%, var(--bg) 100%);
+}
+.soz-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 22px;
+  text-align: center;
+}
+.soz-ar {
+  margin: 0;
+  font-family: var(--font-ar);
+  font-size: clamp(40px, 7vw, 92px);
+  line-height: var(--leading-ar-display);
+  color: var(--ink);
+}
+.soz-ar .w { transition: color 0.6s var(--ease), text-shadow 0.6s var(--ease); }
+.motto-tr {
+  margin: 0;
+  font-family: var(--font-text);
+  font-style: italic;
+  font-size: clamp(20px, 2.4vw, 28px);
+  color: var(--ink-soft);
+}
+
+/* Hakkımda tek başına: kemer solda, metin sağda */
+.spread-grid.is-solo { grid-template-columns: minmax(0, 1fr); }
+.spread-grid.is-solo .bio-column {
+  position: static;
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);
+  column-gap: 72px;
+  row-gap: 28px;
+  align-items: start;
+}
+.spread-grid.is-solo .arch-frame { grid-row: 1 / span 4; }
+@media (max-width: 980px) {
+  .spread-grid.is-solo .bio-column { grid-template-columns: minmax(0, 1fr); }
+  .spread-grid.is-solo .arch-frame { grid-row: auto; }
+}
+.arch-draw {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+.arch-draw path {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  opacity: 0;
+}
+
+/* Çalışmalar: durağan hali eski liste */
+.scene-works { padding: 12px 0 84px; }
+.work-feature { display: none; }
+
+/* Bölüm rayı */
+.scroll-rail {
+  position: fixed;
+  inset-inline-end: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.scroll-rail a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: transparent;
+  text-decoration: none;
+  transition: color 0.3s var(--ease);
+}
+.scroll-rail a::after {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid var(--ink-muted);
+  transition: all 0.3s var(--ease);
+}
+.scroll-rail a:hover,
+.scroll-rail a.is-on { color: var(--ink-soft); }
+.scroll-rail a.is-on::after {
+  background: var(--gold);
+  border-color: var(--gold);
+  transform: scale(1.4);
+}
+@media (max-width: 760px) { .scroll-rail { display: none; } }
+
+/* ---- Hareketli haller ---- */
+
+/* Açılış: sahne sabitlenir, fotoğraf yaklaşır ve kararır, yazı yukarı süzülür */
+.hero-fx .scene-hero { height: 160svh; }
+.hero-fx .scene-hero > .hero {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 0;
+}
+.hero-fx .hero-bg {
+  animation: none;
+  transform: scale(calc(1.08 - var(--p, 0) * 0.08));
+  filter: brightness(calc(1 - var(--p, 0) * 0.6));
+}
+.hero-fx .hero .container {
+  opacity: calc(1 - var(--p, 0) * 1.4);
+  transform: translateY(calc(var(--p, 0) * -56px));
+}
+.hero-fx .hero-scroll { opacity: calc(1 - var(--p, 0) * 4); }
+
+/* Söz: gökyüzü kararır, yıldızlar çıkar, kelimeler sırayla aydınlanır */
+.scroll-fx .scene-soz { height: 260svh; }
+.scroll-fx .scene-soz .scene-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 0;
+}
+.scroll-fx .soz-bg {
+  opacity: calc(0.2 + var(--p, 0) * 0.6);
+  transform: scale(calc(1.1 - var(--p, 0) * 0.1));
+}
+.scroll-fx .soz-stars { opacity: var(--p, 0); }
+.scroll-fx .soz-ar .w { color: rgba(243, 233, 219, 0.16); }
+.scroll-fx .soz-ar .w.lit {
+  color: var(--ink);
+  text-shadow: 0 0 28px rgba(227, 161, 91, 0.35);
+}
+.scroll-fx .motto-tr { opacity: clamp(0, calc(var(--p, 0) * 3 - 2), 1); }
+
+/* Hakkımda: kemer çizgisi kendini çizer, fotoğraf belirir */
+.scroll-fx .arch-draw path {
+  opacity: 0.9;
+  stroke-dashoffset: calc(1 - min(1, var(--p, 0) * 1.5));
+}
+.scroll-fx .bio-column .arch-frame img {
+  opacity: calc(0.2 + min(1, var(--p, 0) * 1.5) * 0.8);
+}
+
+/* Çalışmalar: sahne sabit, öne çıkan iş değişir */
+.works-fx .scene-works {
+  height: calc(var(--n, 6) * 55vh + 100vh);
+  padding: 0;
+}
+.works-fx .scene-works .scene-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+.works-fx .scene-works .scene-stage > .container { width: 100%; }
+.works-fx .works-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  gap: 64px;
+  align-items: center;
+  padding-top: 64px;
+}
+.works-fx .scene-works .section-heading { margin-bottom: 24px; }
+.works-fx .scene-works .work-desc { display: none; }
+.works-fx .scene-works .work-row {
+  padding: 13px 16px;
+  opacity: 0.5;
+  transition: opacity 0.4s var(--ease), background 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.works-fx .scene-works .work-row:hover,
+.works-fx .scene-works .work-row:focus-visible { opacity: 0.85; }
+.works-fx .scene-works .work-row.is-current {
+  opacity: 1;
+  background: linear-gradient(90deg, rgba(227, 161, 91, 0.10), rgba(243, 233, 219, 0.02));
+  box-shadow: inset 2px 0 0 var(--gold);
+}
+html[dir="rtl"].works-fx .scene-works .work-row.is-current {
+  background: linear-gradient(270deg, rgba(227, 161, 91, 0.10), rgba(243, 233, 219, 0.02));
+  box-shadow: inset -2px 0 0 var(--gold);
+}
+.works-fx .work-feature {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 360px;
+  padding: clamp(28px, 3vw, 44px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--panel-bg);
+  box-shadow: var(--shadow-glass);
+  overflow: hidden;
+}
+.work-feature-in { animation: featureRise 0.6s var(--ease); }
+@keyframes featureRise {
+  from { opacity: 0; transform: translateY(18px); }
+}
+.work-feature-num {
+  position: absolute;
+  top: 8px;
+  inset-inline-end: 26px;
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(110px, 14vw, 190px);
+  line-height: 1;
+  color: rgba(227, 161, 91, 0.13);
+}
+.work-feature-title {
+  position: relative;
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+}
+.work-feature-desc {
+  position: relative;
+  margin: 0 0 18px;
+  color: var(--ink-soft);
+}
+.work-feature-tag {
+  position: relative;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--gold);
+}
+
+/* Yazılar: hat fotoğrafı ağır ağır kayar, üzerinden ışık geçer */
+.scroll-fx .writings-backdrop img {
+  transform: translateY(calc((var(--p, 0) - 0.5) * -8%)) scale(1.1);
+}
+.scroll-fx .writings-backdrop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(100deg,
+    transparent calc(var(--p, 0) * 160% - 40%),
+    rgba(227, 161, 91, 0.10) calc(var(--p, 0) * 160% - 22%),
+    transparent calc(var(--p, 0) * 160% - 4%));
+}
+
+/* Araçlar: çizgiler ortadan açılır, ok yerine kayar */
+.tools-teaser-link { position: relative; }
+.scroll-fx .tools-teaser-link { border-color: transparent; }
+.scroll-fx .tools-teaser-link::before,
+.scroll-fx .tools-teaser-link::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--border-strong), var(--border-gold), var(--border-strong));
+  transform: scaleX(min(1, calc(var(--p, 0) * 1.4)));
+}
+.scroll-fx .tools-teaser-link::before { top: -1px; }
+.scroll-fx .tools-teaser-link::after { bottom: -1px; }
+.scroll-fx .tools-teaser-title {
+  opacity: calc(0.3 + min(1, var(--p, 0) * 1.4) * 0.7);
+}
