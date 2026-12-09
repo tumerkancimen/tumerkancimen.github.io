@@ -1018,6 +1018,15 @@ button:focus-visible {
   color: var(--ink-muted);
 }
 
+.tools-note {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tools-note a {
+  color: var(--gold);
+}
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
