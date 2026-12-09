@@ -795,6 +795,8 @@ button:focus-visible {
   height: 100%;
   object-fit: cover;
   object-position: 50% 35%;
+  /* Fotoğrafı sitenin kum-altın paletine uydurur: doygunluğu ve parlaklığı kısar */
+  filter: saturate(0.72) sepia(0.12) brightness(0.86) contrast(1.04);
   transition: transform 0.9s var(--ease);
 }
 
@@ -1424,13 +1426,16 @@ button:focus-visible {
 }
 
 .social-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
   max-width: 1040px;
   width: 100%;
   margin: 0 auto;
 }
+.social-grid > .social-tile { flex: 0 1 248px; }
+@media (max-width: 560px) { .social-grid > .social-tile { flex-basis: 100%; } }
 
 .social-tile {
   display: flex;
@@ -1479,10 +1484,8 @@ button:focus-visible {
 
 .social-handle {
   font-size: 12.5px;
+  line-height: 1.4;
   color: var(--ink-muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .social-arr {
@@ -1549,8 +1552,8 @@ button:focus-visible {
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg,
-    rgba(12, 9, 6, 0.62) 0%,
-    rgba(12, 9, 6, 0.42) 48%,
+    rgba(12, 9, 6, 0.66) 0%,
+    rgba(12, 9, 6, 0.52) 48%,
     var(--bg) 100%);
 }
 
@@ -2040,6 +2043,8 @@ html[lang="ar"] .tools-teaser-title,
 html[lang="ar"] .bio-name {
   line-height: var(--leading-ar-display);
 }
+/* Arapça başlıktaki üst harekeler (ör. نصٌّ) üstteki küçük etikete değmesin */
+html[lang="ar"] .contact-head .eyebrow { margin-bottom: 34px; }
 
 html[lang="ar"] .hero-ar {
   text-align: right;
