@@ -2503,7 +2503,7 @@ html[dir="rtl"] .email-strip {
 /* ---- Hareketli haller ---- */
 
 /* Açılış: sahne sabitlenir, fotoğraf yaklaşır ve kararır, yazı yukarı süzülür */
-.hero-fx .scene-hero { height: 160svh; }
+.hero-fx .scene-hero { height: 125svh; }
 .hero-fx .scene-hero > .hero {
   position: sticky;
   top: 0;
@@ -2516,13 +2516,14 @@ html[dir="rtl"] .email-strip {
   filter: brightness(calc(1 - var(--p, 0) * 0.6));
 }
 .hero-fx .hero .container {
-  opacity: calc(1 - var(--p, 0) * 1.4);
+  opacity: calc(1 - var(--p, 0) * 1.1);
   transform: translateY(calc(var(--p, 0) * -56px));
 }
 .hero-fx .hero-scroll { opacity: calc(1 - var(--p, 0) * 4); }
 
 /* Söz: gökyüzü kararır, yıldızlar çıkar, kelimeler sırayla aydınlanır */
-.scroll-fx .scene-soz { height: 260svh; }
+.scroll-fx .scene-soz { height: 180svh; }
+@media (max-width: 760px) { .scroll-fx .scene-soz { height: 150svh; } }
 .scroll-fx .scene-soz .scene-stage {
   position: sticky;
   top: 0;
@@ -2530,11 +2531,11 @@ html[dir="rtl"] .email-strip {
   min-height: 0;
 }
 .scroll-fx .soz-bg {
-  opacity: calc(0.2 + var(--p, 0) * 0.6);
+  opacity: calc(0.4 + var(--p, 0) * 0.4);
   transform: scale(calc(1.1 - var(--p, 0) * 0.1));
 }
-.scroll-fx .soz-stars { opacity: var(--p, 0); }
-.scroll-fx .soz-ar .w { color: rgba(243, 233, 219, 0.16); }
+.scroll-fx .soz-stars { opacity: calc(0.35 + var(--p, 0) * 0.65); }
+.scroll-fx .soz-ar .w { color: rgba(243, 233, 219, 0.3); }
 .scroll-fx .soz-ar .w.lit {
   color: var(--ink);
   text-shadow: 0 0 28px rgba(227, 161, 91, 0.35);
@@ -2552,7 +2553,7 @@ html[dir="rtl"] .email-strip {
 
 /* Çalışmalar: sahne sabit, öne çıkan iş değişir */
 .works-fx .scene-works {
-  height: calc(var(--n, 6) * 55vh + 100vh);
+  height: calc(var(--n, 6) * 40vh + 100vh);
   padding: 0;
 }
 .works-fx .scene-works .scene-stage {
@@ -2574,7 +2575,7 @@ html[dir="rtl"] .email-strip {
 .works-fx .scene-works .work-desc { display: none; }
 .works-fx .scene-works .work-row {
   padding: 13px 16px;
-  opacity: 0.5;
+  opacity: 0.72;
   transition: opacity 0.4s var(--ease), background 0.4s var(--ease), box-shadow 0.4s var(--ease);
 }
 .works-fx .scene-works .work-row:hover,
