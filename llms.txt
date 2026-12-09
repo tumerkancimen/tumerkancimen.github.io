@@ -1,0 +1,41 @@
+# Tümerkan Çimen
+
+> Personal site of Cevdet Tümerkan Çimen (Arabic: جودت تمركان جمن): MA student in Arabic Language and Rhetoric at Düzce University (Türkiye), BA from the University of Jordan (Faculty of Sharia). Arabic–Turkish translator and editor, Arabic tutor (Classical Arabic, Modern Standard Arabic, Jordanian Arabic), and builder of AI tools for Arabic learners and academics. Founder of aibic. The site is available in Turkish, Arabic and English.
+
+Services offered: Arabic–Turkish translation and editing (academic and general texts); Arabic tutoring; academic collaboration in Arabic language, rhetoric (balāgha), poetry and dialectology. Open to freelance and remote projects. Contact: tcimen.jo@gmail.com
+
+## Main pages
+
+- [Home (Turkish)](https://tumerkancimen.com/): About, services, projects, writings and contact
+- [Home (Arabic)](https://tumerkancimen.com/ar/): Arabic version of the home page
+- [Home (English)](https://tumerkancimen.com/en/): English version of the home page
+- [Recommended tools (Turkish)](https://tumerkancimen.com/araclar.html): Curated list of Claude skills, MCP servers for Islamic and classical Arabic sources, and other tools
+- [Recommended tools (Arabic)](https://tumerkancimen.com/ar/araclar.html): Arabic version of the tools list
+- [Recommended tools (English)](https://tumerkancimen.com/en/araclar.html): English version of the tools list
+
+## Academic writing
+
+- [Qissat Ashab al-Qarya in Surat Ya-Sin](https://tumerkancimen.com/yazilar/ashabul-karye.html): Arabic article on the story of the people of the town in Surat Ya-Sin, its exegetical and historical reports and its rhetorical subtleties
+- [Al-Shafa'a (Intercession)](https://tumerkancimen.com/yazilar/sefaat.html): Arabic article on intercession in the Qur'an and Sunna: concept, evidence, divisions and types
+- [Emphatic particles of Surat Ya-Sin in Turkish Qur'an translations](https://tumerkancimen.com/yazilar/tekit-edatlari.html): Turkish article with English abstract comparing how inna, qad and lam al-tawkid are rendered in the Diyanet, Elmalılı and Bilmen translations
+- [Sound names in al-Mi'wan: Turkish equivalents and conjugation table](https://tumerkancimen.com/yazilar/el-mivan.html): Turkish translation and table based on al-Mi'wan by Walid b. Bulayhish al-Umari; DOI 10.5281/zenodo.24166025
+
+## Projects
+
+- İ'râb Motoru: web app that analyzes Arabic words and sentences for morphology (sarf), syntax (nahw), meaning and rhetoric (https://tumerkancimen.github.io/irab-motoru/)
+- YDS Arabic study library: resources and vocabulary work for the Turkish YDS and YÖKDİL Arabic exams (https://tumerkancimen.github.io/yds-yokdil-arapca/)
+- Claude skills: [academic research assistant](https://github.com/tumerkancimen/akademik-arastirma-asistani) (İSNAD 2 citation style), [YDS–YÖKDİL study assistant](https://github.com/tumerkancimen/yds-arapca-calisma-asistani), [question bank generator](https://github.com/tumerkancimen/question-bank)
+
+## Literary writing (Turkish)
+
+- [Falafel ve Yeme Tekniği](https://tumerkancimen.com/yazilar/falafel.html): Essay ("Falafel and How to Eat It")
+- [Müsveddeler Hakkında](https://tumerkancimen.com/yazilar/musveddeler.html): Essay ("On Drafts")
+- [Şiirler](https://tumerkancimen.com/yazilar/siirler.html): Selection of eight poems
+
+## Profiles
+
+- Academia.edu: https://ju-jo.academia.edu/T%C3%BCmerkan%C3%87imen
+- LinkedIn: https://www.linkedin.com/in/cevdet-t%C3%BCmerkan-%C3%A7imen-194a101a2/
+- GitHub: https://github.com/tumerkancimen
+- Instagram: https://www.instagram.com/tmrkncmn/ and aibic: https://www.instagram.com/aibic.tr/
+- X: https://x.com/Tmrkncmn
