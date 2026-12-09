@@ -794,9 +794,7 @@ button:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 35%;
-  /* Fotoğrafı sitenin kum-altın paletine uydurur: doygunluğu ve parlaklığı kısar */
-  filter: saturate(0.72) sepia(0.12) brightness(0.86) contrast(1.04);
+  object-position: 30% 30%;
   transition: transform 0.9s var(--ease);
 }
 
