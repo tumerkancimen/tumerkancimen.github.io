@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitap Çevirisi skill'i — Tümerkan Çimen</title>
+<meta name="description" content="Kitap ve uzun metinleri sıfır kayıpla Türkçeye çevirip gerçek Word dipnotları, dinamik İçindekiler ve başlık stilleriyle tek bir .docx dosyası üreten Claude skill'i.">
+<meta property="og:title" content="Kitap Çevirisi skill'i — Tümerkan Çimen">
+<meta property="og:description" content="Kitap ve uzun metinleri sıfır kayıpla Türkçeye çevirip gerçek Word dipnotları ve dinamik İçindekiler ile .docx üreten Claude skill'i.">
+<meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
+<link rel="canonical" href="https://tumerkancimen.com/araclar/kitap-ceviri/">
+<meta property="og:url" content="https://tumerkancimen.com/araclar/kitap-ceviri/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C0906">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .kc-list { margin: 0 0 22px; padding-left: 22px; color: var(--ink-soft); line-height: 1.7; }
+  .kc-list li { margin-bottom: 8px; }
+  .kc-list strong { color: var(--ink); }
+  .kc-steps { counter-reset: s; list-style: none; padding: 0; margin: 0 0 22px; }
+  .kc-steps li { counter-increment: s; position: relative; padding: 0 0 14px 44px; color: var(--ink-soft); line-height: 1.7; }
+  .kc-steps li::before { content: counter(s); position: absolute; left: 0; top: 2px; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--border-gold); color: var(--gold-bright); display: grid; place-items: center; font-size: 14px; }
+  .kc-h { margin: 44px 0 16px; font-size: 28px; }
+  .kc-note { color: var(--ink-muted); font-size: 15px; line-height: 1.6; }
+  .kc-note code, .kc-list code { color: var(--gold-bright); }
+</style>
+</head>
+<body>
+
+<header class="subpage-header" style="padding-bottom: 8px">
+  <div class="container-article subpage-hero-content">
+    <div class="subpage-topbar" style="margin-bottom: 40px">
+      <a class="back-pill" href="../../araclar.html">← Araç seçkisi</a>
+      <span class="subpage-meta-chip">Claude Skill · TR</span>
+    </div>
+    <p class="eyebrow">Claude Skill · Çeviri</p>
+    <h1 class="display" style="margin: 0 0 14px; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.1">Kitap <em>Çevirisi</em></h1>
+    <p style="margin: 0 0 10px; font-size: 19px; line-height: 1.55; color: var(--ink-soft); max-width: 720px">Akademik, teknik, dinî ve edebî kitapları sıfır kayıpla Türkçeye çevirir; sonucu gerçek Word dipnotları, otomatik İçindekiler ve başlık stilleriyle tek bir <code>.docx</code> dosyası olarak teslim eder.</p>
+    <p style="margin: 0; font-size: 15px; color: var(--ink-muted)">Tümerkan Çimen</p>
+  </div>
+</header>
+
+<main class="container-article">
+  <section style="max-width: var(--container-prose)">
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 8px">
+      <a class="btn-primary" href="kitap-ceviri.skill" download>Skill'i indir (.skill) ↓</a>
+      <a class="btn-ghost" href="ornek-cikti.docx" download>Örnek çıktı (.docx)</a>
+      <a class="btn-ghost" href="SKILL.md">SKILL.md</a>
+      <a class="btn-ghost" href="build_docx.py">build_docx.py</a>
+    </div>
+
+    <h2 class="display kc-h">Ne yapar?</h2>
+    <ul class="kc-list">
+      <li><strong>Sıfır kayıp:</strong> Başlık, tablo ve en küçük dipnot dahil metnin tamamı çevrilir; özet ya da atlama yoktur.</li>
+      <li><strong>Gerçek Word dipnotları:</strong> Dipnotlar metne düz yazı olarak değil, Word'ün kendi dipnot sistemiyle eklenir; numaralandırmayı Word yapar.</li>
+      <li><strong>Otomatik İçindekiler:</strong> Eserde fihrist varsa statik liste yerine Word'ün güncellenebilir İçindekiler alanı kurulur; başlıklar Başlık 1–3 stillerini kullanır.</li>
+      <li><strong>Âyet, hadis ve kaynaklar:</strong> Âyet, hadis, sahâbe ve âlim sözleri çift tırnağa alınır; <code>[Bakara: 153]</code>, <code>(Buhârî, 12)</code>, <code>[8/454]</code> gibi kaynak gösterimlerine dokunulmaz.</li>
+      <li><strong>Akış ve terminoloji:</strong> Sayfa sonlarında bölünmüş paragraflar birleştirilir; metnin alanına ait yerleşik Türkçe terimler tutarlı biçimde kullanılır.</li>
+      <li><strong>Uzun kitaplar:</strong> Çeviri bölüm bölüm JSON parçalarına kaydedilir, betik bunları tek belgede birleştirir. Açıklaması eksik ya da hiç çağrılmamış dipnot varsa uyarır.</li>
+    </ul>
+
+    <h2 class="display kc-h">Nasıl kurulur?</h2>
+    <ol class="kc-steps">
+      <li><code>kitap-ceviri.skill</code> dosyasını indirin.</li>
+      <li>Dosyayı Claude'a skill olarak ekleyin. Claude Code kullanıyorsanız arşivi <code>~/.claude/skills/</code> klasörüne açın.</li>
+      <li>Çevrilecek kitabı ya da PDF'i yükleyip "bu kitabı dipnotlu Word olarak çevir" deyin.</li>
+    </ol>
+    <p class="kc-note">Betik <code>python-docx</code> kullanır. İçindekiler tablosu dosya ilk açıldığında boş görünür; Word alanları güncellemeyi sorduğunda "Evet" demeniz yeterlidir.</p>
+  </section>
+
+  <footer class="subpage-footer" style="margin-top: 64px">
+    <a href="../../araclar.html">← Araç seçkisi</a>
+    <a href="../../index.html" style="color: var(--gold)">Ana sayfa →</a>
+  </footer>
+</main>
+
+<script src="../../assets/site.js"></script>
+<script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
