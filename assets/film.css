@@ -1,0 +1,47 @@
+/* Resimli sahne filmi: açılışta altı tablo, aralarında kaydırmaya bağlı geçiş videoları */
+.film{position:relative;background:#0C0906;color:var(--ink,#F3E9DB)}
+.film-stage{position:relative;height:100vh;height:100svh;overflow:hidden;background:#0C0906}
+.film-layer{position:absolute;inset:0;opacity:0;visibility:hidden}
+.film-layer:first-child{opacity:1;visibility:visible}
+.film-layer img,.film-layer video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film-layer::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,9,6,.82) 0%,rgba(12,9,6,.35) 45%,rgba(12,9,6,.05) 75%),linear-gradient(0deg,rgba(12,9,6,.72),transparent 55%)}
+.film-vid{z-index:2}
+.film-copy{position:absolute;z-index:5;left:0;right:0;bottom:0;padding:0 0 clamp(70px,11vh,120px);pointer-events:none;visibility:hidden}
+.film-copy.on{visibility:visible}
+.film-copy>*,.film-copy .container>*{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.film-copy.on>*,.film-copy.on .container>*{opacity:1;transform:none;pointer-events:auto}
+.film-copy .container{width:100%}
+.film-copy .film-text{max-width:min(600px,100%)}
+.film-ar{font:400 clamp(22px,2.6vw,30px)/1.5 "Amiri",serif;color:var(--gold,#E3A15B);margin:0 0 10px}
+.film-h{font-family:var(--font-display);font-weight:400;font-size:clamp(40px,6.4vw,92px);line-height:1;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.film-h em{font-style:italic;color:var(--gold,#E3A15B)}
+.film-p{margin:18px 0 0;max-width:46ch;font-size:clamp(17px,1.6vw,20px);color:rgba(243,233,219,.8)}
+.film-text .btn-primary{margin-top:24px}
+.film-soz{font:400 clamp(34px,5.6vw,80px)/1.5 "Amiri",serif;margin:0}
+.film-bar{position:absolute;z-index:6;left:0;right:0;bottom:clamp(18px,3vh,32px);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 max(5vw,20px);font:500 13px/1 "Hanken Grotesk",system-ui,sans-serif;color:rgba(243,233,219,.55)}
+.film-bar a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(243,233,219,.3);padding:6px 2px}
+.film-bar a:hover,.film-bar a:focus-visible{color:#E3A15B;border-color:#E3A15B;outline:none}
+.film-count b{color:#E3A15B;font-weight:500}
+.film-cue{position:absolute;z-index:6;left:50%;bottom:16px;transform:translateX(-50%);font:500 12px "Hanken Grotesk",system-ui,sans-serif;color:rgba(243,233,219,.5);transition:opacity .4s;pointer-events:none}
+@media(max-width:760px){.film-cue{display:none}.film-copy{padding-bottom:84px}.film-p{font-size:17px}}
+/* çalışırken kutu yüksekliğini JS verir; JS ya da hareket yoksa yalnız ilk sahne durur */
+.film:not(.film-on) .film-layer:not(:first-child),.film:not(.film-on) .film-copy:not(:first-of-type){display:none}
+.film:not(.film-on) .film-copy:first-of-type{visibility:visible}
+.film:not(.film-on) .film-copy:first-of-type>*,.film:not(.film-on) .film-copy:first-of-type .hero-grid{opacity:1;transform:none}
+.film:not(.film-on) .film-stage{position:relative}
+.film-on .film-stage{position:sticky;top:0}
+html[dir="rtl"] .film-layer::after{background:linear-gradient(270deg,rgba(12,9,6,.82) 0%,rgba(12,9,6,.35) 45%,rgba(12,9,6,.05) 75%),linear-gradient(0deg,rgba(12,9,6,.72),transparent 55%)}
+@media(prefers-reduced-motion:reduce){.film-copy>*{transition:none}}
+/* açılış sahnesindeki yan metin okunur kalsın */
+.film-copy .hero-side{background:linear-gradient(180deg,rgba(12,9,6,.62),rgba(12,9,6,.72));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:22px;border-radius:18px;border:1px solid rgba(243,233,219,.1)}
+@media(max-width:760px){
+  .film-copy{padding-bottom:58px}
+  .film-copy .hero-grid{gap:14px}
+  .film-copy .hero-title{font-size:clamp(44px,13vw,56px)}
+  .film-copy .hero-meta{margin-top:10px}
+  .film-copy .hero-side{padding:14px;gap:10px}
+  .film-copy .hero-lead{font-size:15px;line-height:1.5;margin:0}
+  .film-copy .hero-actions{margin-top:12px;gap:8px}
+  .film-copy .aibic-card{padding:10px 12px;margin-top:10px}
+}
+.film-count{direction:ltr;unicode-bidi:isolate}
