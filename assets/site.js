@@ -127,6 +127,46 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  // 6b. E-posta bağlantıları: cihazda posta uygulaması yoksa mailto hiçbir şey yapmaz.
+  // Tıklanınca adres panoya kopyalanır ve Gmail'de yazma seçeneği sunan kısa bir bildirim çıkar.
+  var mailLinks = document.querySelectorAll('a[href^="mailto:"]');
+  if (mailLinks.length) {
+    var lang = (document.documentElement.lang || 'tr').slice(0, 2);
+    var msgs = {
+      tr: { copied: 'Adres kopyalandı.', hint: 'Posta uygulaması açılmadıysa:', gmail: "Gmail'de yaz" },
+      en: { copied: 'Address copied.', hint: "If your mail app didn't open:", gmail: 'Write in Gmail' },
+      ar: { copied: 'نُسخ العنوان.', hint: 'إن لم يُفتح تطبيق البريد:', gmail: 'اكتب في Gmail' }
+    };
+    var m = msgs[lang] || msgs.tr;
+    var toast = document.createElement('div');
+    toast.className = 'mail-toast';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+    var hideTimer;
+    mailLinks.forEach(function (a) {
+      a.addEventListener('click', function () {
+        var addr = a.getAttribute('href').replace(/^mailto:/, '').split('?')[0];
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(addr).catch(function () {});
+        }
+        toast.innerHTML = '';
+        var t1 = document.createElement('span');
+        t1.textContent = m.copied + ' ' + m.hint + ' ';
+        var g = document.createElement('a');
+        g.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(addr);
+        g.target = '_blank';
+        g.rel = 'noopener noreferrer';
+        g.textContent = m.gmail + ' ↗';
+        toast.appendChild(t1);
+        toast.appendChild(g);
+        toast.classList.add('is-visible');
+        clearTimeout(hideTimer);
+        hideTimer = setTimeout(function () { toast.classList.remove('is-visible'); }, 7000);
+      });
+    });
+  }
+
   // 7. Reading Progress Bar (Subpages)
   var bar = document.querySelector('.read-progress');
   if (bar) {
