@@ -2681,6 +2681,8 @@ html[dir="rtl"].works-fx .scene-works .work-row.is-current {
   bottom: 24px;
   transform: translate(-50%, 16px);
   z-index: 1000;
+  box-sizing: border-box;
+  width: max-content;
   max-width: min(92vw, 520px);
   padding: 12px 18px;
   border-radius: 14px;
