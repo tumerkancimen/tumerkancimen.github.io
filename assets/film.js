@@ -41,7 +41,7 @@
     var tr = clamp((f - 0.55) / 0.45);
     var ease = tr * tr * (3 - 2 * tr);
     warm(i);
-    var V = vids[i], useV = useVideo && V && V.dataset.ok === '1';
+    var V = vids[i], useV = useVideo && V && V.dataset.ok === '1' && V.readyState >= 2;
     vls.forEach(function (L, j) {
       var on = useV && j === i && tr > 0;
       L.style.opacity = on ? 1 : 0;
@@ -70,8 +70,25 @@
     }
     if (cue) cue.style.opacity = pos < 0.15 ? 1 : 0;
   };
+  // Geçişin ortasında durulursa (özellikle telefonda) en yakın sahneye otur
+  var touching = false, settleT = 0;
+  var settle = function () {
+    var rect = film.getBoundingClientRect();
+    if (rect.top > 0 || rect.bottom < window.innerHeight) return;
+    var span = film.offsetHeight - window.innerHeight;
+    var pos = clamp(-rect.top / span) * (N - 1);
+    var i = Math.min(Math.floor(pos), N - 1), f = pos - i;
+    if (i >= N - 1 || f <= 0.55) return;
+    var to = (f - 0.55) / 0.45 >= 0.5 ? i + 1 : i + 0.5;
+    var top = window.scrollY + rect.top + (to / (N - 1)) * span;
+    window.scrollTo({ top: top, behavior: 'smooth' });
+  };
+  var later = function () { clearTimeout(settleT); if (!touching) settleT = setTimeout(settle, 140); };
+  window.addEventListener('touchstart', function () { touching = true; clearTimeout(settleT); }, { passive: true });
+  window.addEventListener('touchend', function () { touching = false; later(); }, { passive: true });
+  window.addEventListener('touchcancel', function () { touching = false; later(); }, { passive: true });
   var req = function () { if (!ticking) { ticking = true; requestAnimationFrame(draw); } };
-  window.addEventListener('scroll', req, { passive: true });
+  window.addEventListener('scroll', function () { req(); later(); }, { passive: true });
   window.addEventListener('resize', req);
   draw();
 })();
