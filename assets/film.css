@@ -45,3 +45,4 @@ html[dir="rtl"] .film-layer::after{background:linear-gradient(270deg,rgba(12,9,6
   .film-copy .aibic-card{padding:10px 12px;margin-top:10px}
 }
 .film-count{direction:ltr;unicode-bidi:isolate}
+.film-copy .hero-grid{grid-template-columns:1fr}
