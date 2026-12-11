@@ -46,3 +46,5 @@ html[dir="rtl"] .film-layer::after{background:linear-gradient(270deg,rgba(12,9,6
 }
 .film-count{direction:ltr;unicode-bidi:isolate}
 .film-copy .hero-grid{grid-template-columns:1fr}
+/* katmanlar ayrı birleştirme katmanında: saydamlık ve ölçek değişimi her karede yeniden boyamaz */
+.film-on .film-layer{will-change:opacity,transform;backface-visibility:hidden}
