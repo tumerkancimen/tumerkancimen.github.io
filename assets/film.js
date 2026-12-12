@@ -6,6 +6,36 @@
   var film = document.querySelector('[data-film]');
   if (!film) return;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Ağır varlıklar ilk boyamadan sonra gelir (hareket azaltma açıkken de): Arapça yazı tipi (Amiri)
+  // ve açılış tablosunun tam boyu. İlk anda küçük önizleme ve sistem yazı tipi görünür.
+  var late = function () {
+    var css = document.querySelector('link[rel="stylesheet"][href*="assets/style.css"]');
+    if (css && !document.querySelector('link[href*="assets/amiri.css"]')) {
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = css.getAttribute('href').replace(/style\.css/, 'amiri.css');
+      document.head.appendChild(l);
+    }
+    var first = film.querySelector('img[data-full]');
+    if (first) {
+      var full = first.getAttribute('data-full');
+      var big = new Image();
+      big.onload = function () {
+        var done = function () { first.src = full; first.removeAttribute('data-full'); };
+        if (big.decode) big.decode().then(done, done); else done();
+      };
+      big.src = full;
+    }
+  };
+  var lateDone = false;
+  var lateOnce = function () { if (lateDone) return; lateDone = true; late(); };
+  ['scroll', 'wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (ev) {
+    window.addEventListener(ev, lateOnce, { passive: true, once: true });
+  });
+  if (document.readyState === 'complete') setTimeout(lateOnce, 1500);
+  else window.addEventListener('load', function () { setTimeout(lateOnce, 1500); });
+
   if (reduce.matches) return;
   var layers = [].slice.call(film.querySelectorAll('.film-still'));
   var vls = [].slice.call(film.querySelectorAll('.film-vid'));
@@ -55,9 +85,10 @@
   // ilk kaydırma/dokunuşta ya da sayfa yüklendikten 1,5 sn sonra. Böylece açılış hızlı gelir.
   var warmOK = false;
   var loadStills = function () {
-    layers.forEach(function (L) {
+    // tek seferde değil, aralıklı: ana iş parçacığı (main thread) uzun süre kilitlenmesin
+    layers.forEach(function (L, n) {
       var im = L.querySelector('img[data-src]');
-      if (im) { im.src = im.getAttribute('data-src'); im.removeAttribute('data-src'); }
+      if (im) setTimeout(function () { im.src = im.getAttribute('data-src'); im.removeAttribute('data-src'); }, n * 120);
     });
   };
   var allow = function () {
@@ -72,15 +103,18 @@
   window.addEventListener('load', function () { setTimeout(allow, 1500); });
   var warm = function (i) {
     if (!useVideo || !warmOK) return;
-    [i, i + 1, i + 2].forEach(function (k) {
+    [i, i + 1, i + 2].forEach(function (k, n) {
       var v = vids[k];
-      if (!v || v.getAttribute('src')) return;
-      v.preload = 'auto';
-      v.src = v.dataset.src;
-      v.load();
-      // iOS Safari oynatılmamış videonun karesini çoğu zaman yüklemez: bir an oynatıp durdur
-      var p = v.play && v.play();
-      if (p && p.then) p.then(function () { v.pause(); }, function () {});
+      if (!v || v.getAttribute('src') || v._warming) return;
+      v._warming = true;
+      setTimeout(function () {
+        v.preload = 'auto';
+        v.src = v.dataset.src;
+        v.load();
+        // iOS Safari oynatılmamış videonun karesini çoğu zaman yüklemez: bir an oynatıp durdur
+        var p = v.play && v.play();
+        if (p && p.then) p.then(function () { v.pause(); }, function () {});
+      }, n * 400);
     });
   };
   var seek = function (v, t) {
@@ -141,6 +175,7 @@
       var o = j === cur && on;
       if (c._on !== o) { c._on = o; c.classList.toggle('on', o); }
     });
+    if (!film._ready) { film._ready = true; film.classList.add('film-ready'); }
     if (cur !== last) {
       last = cur;
       if (cur$) cur$.innerHTML = '<b>' + String(cur + 1).padStart(2, '0') + '</b> / ' + String(N).padStart(2, '0');

@@ -25,9 +25,10 @@
 .film-cue{position:absolute;z-index:6;left:50%;bottom:16px;transform:translateX(-50%);font:500 12px "Hanken Grotesk",system-ui,sans-serif;color:rgba(243,233,219,.5);transition:opacity .4s;pointer-events:none}
 @media(max-width:760px){.film-cue{display:none}.film-copy{padding-bottom:84px}.film-p{font-size:17px}}
 /* çalışırken kutu yüksekliğini JS verir; JS ya da hareket yoksa yalnız ilk sahne durur */
-.film:not(.film-on) .film-layer:not(:first-child),.film:not(.film-on) .film-copy:not(:first-of-type){display:none}
-.film:not(.film-on) .film-copy:first-of-type{visibility:visible}
-.film:not(.film-on) .film-copy:first-of-type>*,.film:not(.film-on) .film-copy:first-of-type .hero-grid{opacity:1;transform:none}
+.film:not(.film-on) .film-layer:not(:first-child),.film:not(.film-on) .film-vid+.film-copy~.film-copy{display:none}
+/* ilk sahnenin yazısı JS beklemeden, geçişsiz görünür (ilk boyama hızlı olsun); JS hazır olunca .on devralır */
+.film:not(.film-ready) .film-vid+.film-copy{visibility:visible}
+.film:not(.film-ready) .film-vid+.film-copy>*,.film:not(.film-ready) .film-vid+.film-copy .container>*{opacity:1;transform:none;transition:none}
 .film:not(.film-on) .film-stage{position:relative}
 .film-on .film-stage{position:sticky;top:0}
 html[dir="rtl"] .film-layer::after{background:linear-gradient(270deg,rgba(12,9,6,.82) 0%,rgba(12,9,6,.35) 45%,rgba(12,9,6,.05) 75%),linear-gradient(0deg,rgba(12,9,6,.72),transparent 55%)}
