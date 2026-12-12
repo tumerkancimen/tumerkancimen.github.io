@@ -51,8 +51,27 @@
       if (v._want != null && Math.abs(v.currentTime - v._want) > 0.034) v.currentTime = v._want;
     });
   });
+  // Ağır dosyalar (ilk sahne dışındaki tablolar ve geçiş videoları) ilk boyamadan sonra istenir:
+  // ilk kaydırma/dokunuşta ya da sayfa yüklendikten 1,5 sn sonra. Böylece açılış hızlı gelir.
+  var warmOK = false;
+  var loadStills = function () {
+    layers.forEach(function (L) {
+      var im = L.querySelector('img[data-src]');
+      if (im) { im.src = im.getAttribute('data-src'); im.removeAttribute('data-src'); }
+    });
+  };
+  var allow = function () {
+    if (warmOK) return;
+    warmOK = true;
+    loadStills();
+    warm(Math.max(0, Math.min(Math.floor(pos < 0 ? 0 : pos), N - 1)));
+  };
+  ['scroll', 'wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (ev) {
+    window.addEventListener(ev, allow, { passive: true, once: true });
+  });
+  window.addEventListener('load', function () { setTimeout(allow, 1500); });
   var warm = function (i) {
-    if (!useVideo) return;
+    if (!useVideo || !warmOK) return;
     [i, i + 1, i + 2].forEach(function (k) {
       var v = vids[k];
       if (!v || v.getAttribute('src')) return;
