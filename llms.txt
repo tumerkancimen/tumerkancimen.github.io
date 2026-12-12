@@ -23,7 +23,7 @@ Services offered: Arabic–Turkish translation and editing (academic and general
 ## Projects
 
 - İ'râb Motoru: web app that analyzes Arabic words and sentences for morphology (sarf), syntax (nahw), meaning and rhetoric (https://tumerkancimen.github.io/irab-motoru/)
-- YDS Arabic study library: resources and vocabulary work for the Turkish YDS and YÖKDİL Arabic exams (https://tumerkancimen.github.io/yds-yokdil-arapca/)
+- Aibic YDS Arapça (YDS Arabic study library): resources and vocabulary work for the Turkish YDS and YÖKDİL Arabic exams (https://tumerkancimen.github.io/yds-yokdil-arapca/)
 - Claude skills: [academic research assistant](https://github.com/tumerkancimen/akademik-arastirma-asistani) (İSNAD 2 citation style), [YDS–YÖKDİL study assistant](https://github.com/tumerkancimen/yds-arapca-calisma-asistani), [question bank generator](https://github.com/tumerkancimen/question-bank)
 
 ## Literary writing (Turkish)
