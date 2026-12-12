@@ -166,7 +166,8 @@
   // telefonda adres çubuğu yalnız yüksekliği oynatır; her boyut değişiminde ölçüyü tazele
   window.addEventListener('resize', function () { measure(); kick(); });
   window.addEventListener('load', function () { measure(); kick(); });
-  measure();
+  // ilk ölçüm bir sonraki karede yapılır: ayrıştırma sırasında zorunlu düzen (reflow) tetiklenmesin
+  requestAnimationFrame(function () { measure(); kick(); });
   pos = target();
   draw(pos);
 })();

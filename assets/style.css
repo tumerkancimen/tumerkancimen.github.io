@@ -2671,7 +2671,7 @@ html[dir="rtl"].works-fx .scene-works .work-row.is-current {
 .scroll-fx .tools-teaser-link::before { top: -1px; }
 .scroll-fx .tools-teaser-link::after { bottom: -1px; }
 .scroll-fx .tools-teaser-title {
-  opacity: calc(0.3 + min(1, var(--p, 0) * 1.4) * 0.7);
+  opacity: calc(0.78 + min(1, var(--p, 0) * 1.4) * 0.22);
 }
 
 /* E-posta bildirimi (mailto yedeği) */
