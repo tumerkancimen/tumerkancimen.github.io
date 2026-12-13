@@ -365,12 +365,12 @@ button:focus-visible {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 2px;
-  font-size: 13.5px;
+  gap: 1px;
+  font-size: 13px;
 }
 
 .nav-links a {
-  padding: 9px 11px;
+  padding: 8px 9px;
   border-radius: var(--radius-pill);
   color: var(--ink-soft);
   white-space: nowrap;
@@ -384,10 +384,14 @@ button:focus-visible {
 
 .nav-links a.nav-cta {
   margin-left: 6px;
-  padding: 10px 20px;
+  padding: 8px 16px;
   background: var(--ink);
   color: var(--bg);
   font-weight: 500;
+}
+@media (max-width: 1140px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: inline-flex; }
 }
 
 .nav-links a.nav-cta:hover {
