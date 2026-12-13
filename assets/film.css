@@ -13,16 +13,16 @@
 .film-copy .container{width:100%}
 .film-copy .film-text{max-width:min(600px,100%)}
 .film-ar{font-family:var(--font-ar);font-size:clamp(22px,2.6vw,30px);line-height:var(--leading-ar-display);color:var(--gold,#E3A15B);margin:0 0 10px}
-.film-h{font-family:var(--font-display);font-weight:400;font-size:clamp(40px,6.4vw,92px);line-height:1;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.film-h{font-family:var(--font-display);font-weight:500;font-size:clamp(40px,6.4vw,92px);line-height:1.02;margin:0;letter-spacing:-.01em;text-wrap:balance}
 .film-h em{font-style:italic;color:var(--gold,#E3A15B)}
-.film-p{margin:18px 0 0;max-width:46ch;font-size:clamp(17px,1.6vw,20px);color:rgba(243,233,219,.8)}
+.film-p{margin:18px 0 0;max-width:46ch;font-size:clamp(17px,1.6vw,20px);color:rgba(248,242,232,.92)}
 .film-text .btn-primary{margin-top:24px}
 .film-soz{font-family:var(--font-ar);font-size:clamp(34px,5.2vw,76px);line-height:2.1;margin:0}
 .film-bar{position:absolute;z-index:6;left:0;right:0;bottom:clamp(18px,3vh,32px);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 max(5vw,20px);font:500 13px/1 "Hanken Grotesk",system-ui,sans-serif;color:rgba(243,233,219,.72)}
 .film-bar a{display:inline-flex;align-items:center;min-height:38px;color:#F3E9DB;text-decoration:none;border:1px solid rgba(227,161,91,.48);background:rgba(12,9,6,.56);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:6px 14px;font-weight:600}
 .film-bar a:hover,.film-bar a:focus-visible{color:#0C0906;background:#E3A15B;border-color:#E3A15B;outline:none}
 .film-count b{color:#E3A15B;font-weight:500}
-.film-cue{position:absolute;z-index:6;left:50%;bottom:16px;transform:translateX(-50%);font:500 12px "Hanken Grotesk",system-ui,sans-serif;color:rgba(243,233,219,.5);transition:opacity .4s;pointer-events:none}
+.film-cue{position:absolute;z-index:6;left:50%;bottom:16px;transform:translateX(-50%);font:500 12px "Hanken Grotesk",system-ui,sans-serif;color:rgba(248,242,232,.72);transition:opacity .4s;pointer-events:none}
 @media(max-width:760px){.film-cue{display:none}.film-copy{padding-bottom:84px}.film-p{font-size:17px}}
 /* çalışırken kutu yüksekliğini JS verir; JS ya da hareket yoksa yalnız ilk sahne durur */
 .film:not(.film-on) .film-layer:not(:first-child),.film:not(.film-on) .film-vid+.film-copy~.film-copy{display:none}
