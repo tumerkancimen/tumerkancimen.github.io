@@ -1,0 +1,378 @@
+[
+  {
+    "tarih": "2026-12-13",
+    "tur": "Reels",
+    "kategori": "arac",
+    "baslik": "Gemini'de beceri kur: Gem'lerin yerine gelen özellik",
+    "aciklama": "Gem'ler 17 Aralık'ta kalkıyor, yerine beceriler geldi. Gemini'ye bir kez öğrettiğin kalıcı talimatı adım adım kurmak: Customize, Skills, Create, sonra ad, açıklama ve talimat.",
+    "instagram": "https://www.instagram.com/reel/Dg4S5Fbhr9c/"
+  },
+  {
+    "tarih": "2026-12-12",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Türkçe Humanizer: yapay zekâ izlerini temizle",
+    "aciklama": "Büşra Begçecanlı'nın açık kaynak skill'i, yapay zekâyla yazılmış Türkçedeki izleri bulup temizliyor; metnin türüne göre çalışıyor ve neyi neden değiştirdiğini rapor ediyor. MIT lisanslı ve ücretsiz.",
+    "baglantilar": [
+      {
+        "ad": "Türkçe Humanizer",
+        "url": "https://github.com/bushrabeg/turkce-humanizer"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/Dg1uTtLDSEC/"
+  },
+  {
+    "tarih": "2026-12-10",
+    "tur": "Reels",
+    "kategori": "edebiyat",
+    "baslik": "Regâib Kandili: üç ayların kapısı",
+    "aciklama": "\"Regâib\" ne demek, bu gece neden önemli? Ramazan'a hazırlık için kısa bir hatırlatma ve <span class=\"ar\" lang=\"ar\" dir=\"rtl\">اللَّهُمَّ بَلِّغْنَا رَمَضَانَ</span> duası.",
+    "instagram": "https://www.instagram.com/reel/DgxNzFqxG1K/"
+  },
+  {
+    "tarih": "2026-12-10",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Dijital Çanta: 202 araçlık Arapça rehberi",
+    "aciklama": "Ebû Osmân er-Râzihî'nin derlediği rehber: kütüphaneler, Kur'an ve hadis kaynakları, OCR, PDF, hareke araçları bir arada. Bağımsız bir derleme; yayımlanmamış metinlerini yükleme.",
+    "baglantilar": [
+      {
+        "ad": "Dijital Çanta",
+        "url": "https://steady-dieffenbachia-3edd37.netlify.app/#tg"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/Dgwkon0DY_W/"
+  },
+  {
+    "tarih": "2026-12-09",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "Rubâiyyât No. 08 · <span class=\"ar\" lang=\"ar\" dir=\"rtl\">حَتَّى</span>",
+    "aciklama": "Bazen \"için\", bazen \"-e kadar\": YDS'de şıkları en çok karıştırtan edatlardan biri.",
+    "instagram": "https://www.instagram.com/p/Dgu3iKgjguI/"
+  },
+  {
+    "tarih": "2026-12-09",
+    "tur": "Reels",
+    "kategori": "edebiyat",
+    "baslik": "Lâmiyyetü İbni'l-Verdî: mini belgesel",
+    "aciklama": "Yüzyıllardır ezberlenen nasihat şiiri: şair kime, neden yazdı, şiir bugüne nasıl ulaştı?",
+    "instagram": "https://www.instagram.com/reel/DguHKEGhuNq/"
+  },
+  {
+    "tarih": "2026-12-08",
+    "tur": "Karusel",
+    "kategori": "edebiyat",
+    "baslik": "Arapçada seslerin bile adı var: el-Mi'vân cetveli",
+    "aciklama": "el-Mi'vân'daki ses adları için Türkçe karşılık ve tasrîf cetveli. Ücretsiz.",
+    "baglantilar": [
+      {
+        "ad": "Cetvel (Zenodo)",
+        "url": "https://doi.org/10.5281/zenodo.24166025"
+      },
+      {
+        "ad": "Yazıyı oku",
+        "url": "../yazilar/el-mivan.html"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DgrbBMdEVoJ/"
+  },
+  {
+    "tarih": "2026-12-07",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "Rubâiyyât No. 07 · <span class=\"ar\" lang=\"ar\" dir=\"rtl\">مِنْ أَجْلِ</span>",
+    "aciklama": "Haber Arapçasında \"yakalandı\" demek için fiili edilgen yapmazlar. Peki ne derler?",
+    "instagram": "https://www.instagram.com/p/Dgp1d--iKR9/"
+  },
+  {
+    "tarih": "2026-12-07",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "İ'râb bulmacası: Lâmiyye'den bir beyit",
+    "aciklama": "Beyitteki altın kelimenin i'râbı ne? YDS ve YÖKDİL'deki i'râb tuzaklarına bir örnek.",
+    "instagram": "https://www.instagram.com/p/DgpSNmDCJ6Q/"
+  },
+  {
+    "tarih": "2026-12-06",
+    "tur": "Reels",
+    "kategori": "arac",
+    "baslik": "MCP nedir, Claude'a nasıl bağlanır? (Sıfırdan Başla 02)",
+    "aciklama": "Örnek olarak Şâmile'yi bağlıyoruz. Bağlayıcı adresi: mcp.shamela.ws. Adresi her zaman servisin kendi sayfasından al.",
+    "baglantilar": [
+      {
+        "ad": "Şâmile MCP rehberi",
+        "url": "https://shamela.ws/mcp-guide/"
+      }
+    ],
+    "instagram": "https://www.instagram.com/reel/DgnJC-dBwRx/"
+  },
+  {
+    "tarih": "2026-12-06",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Çalışma kâğıdını etkileşimli kitaba çevir",
+    "aciklama": "Sharief Abdelmonem'in Claude skill'i: PDF ya da sayfa fotoğrafından çevrimdışı çalışan tek dosyalık HTML kitap.",
+    "baglantilar": [
+      {
+        "ad": "interactive-book-builder",
+        "url": "https://github.com/shariefabdelmonem/interactive-book-builder"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DgmRfGRCHps/"
+  },
+  {
+    "tarih": "2026-12-05",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "Rubâiyyât No. 06 · <span class=\"ar\" lang=\"ar\" dir=\"rtl\">حَيْثُ إِنَّ</span>",
+    "aciklama": "\"Bir eli yağda bir eli balda\" Arapçada nasıl denir? Bir de YDS'nin sevdiği حَيْثُ إِنَّ.",
+    "instagram": "https://www.instagram.com/p/DgkjiHTjbu8/"
+  },
+  {
+    "tarih": "2026-12-05",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "İ'râb Motoru: Elfiyye'nin ilk beyti",
+    "aciklama": "Yazdığın Arapça kelime ya da cümleyi i'râb, morfoloji, semantik ve belâgat katmanlarında çözümler. Ücretsiz, tarayıcıdan çalışır.",
+    "baglantilar": [
+      {
+        "ad": "İ'râb Motoru",
+        "url": "https://tumerkancimen.github.io/irab-motoru/"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/Dgjx3k5iLXa/"
+  },
+  {
+    "tarih": "2026-12-04",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "Rubâiyyât No. 05 · <span class=\"ar\" lang=\"ar\" dir=\"rtl\">لِأَنَّهُ</span>",
+    "aciklama": "\"Çünkü\" demenin YDS'deki en sık yolu ve \"aç karnına\"nın Arapçası.",
+    "instagram": "https://www.instagram.com/p/DgiAvFgiG_X/"
+  },
+  {
+    "tarih": "2026-12-04",
+    "tur": "Reels",
+    "kategori": "edebiyat",
+    "baslik": "Yâsîn'deki adam kim? Ashâbü'l-karye kıssası",
+    "aciklama": "Kıssanın Taberî, Kurtubî ve İbn Kesîr'deki ayrıntılarını derlediğim makalenin tamamı.",
+    "baglantilar": [
+      {
+        "ad": "Makaleyi oku",
+        "url": "../yazilar/ashabul-karye.html"
+      }
+    ],
+    "instagram": "https://www.instagram.com/reel/DghMZRuu1HV/"
+  },
+  {
+    "tarih": "2026-12-03",
+    "tur": "Reels",
+    "kategori": "arac",
+    "baslik": "Skill nedir, Claude'a nasıl kurulur?",
+    "aciklama": "YDS Arapça Çalışma Asistanı'nı adım adım kuruyoruz. Diğer skill'ler de aynı yolla kurulur.",
+    "baglantilar": [
+      {
+        "ad": "Videodaki skill",
+        "url": "https://github.com/tumerkancimen/yds-arapca-calisma-asistani"
+      },
+      {
+        "ad": "Bütün skill'ler",
+        "url": "https://github.com/tumerkancimen"
+      }
+    ],
+    "instagram": "https://www.instagram.com/reel/DgfgBr2u3ZF/"
+  },
+  {
+    "tarih": "2026-12-03",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "Rubâiyyât No. 04 · <span class=\"ar\" lang=\"ar\" dir=\"rtl\">لِ</span>",
+    "aciklama": "Sebep ve amaç bildiren لِ, سُلْطَة, اِسْتَأْثَرَ ve \"kara kaşı kara gözü için\" deyimi.",
+    "instagram": "https://www.instagram.com/p/DgfAHrjCIg9/"
+  },
+  {
+    "tarih": "2026-12-03",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "YDS/YÖKDİL Arapça Çalışma Asistanı",
+    "aciklama": "Kelime, çeviri, soru çözümü, gramer ve paragraf için Claude skill'i. ChatGPT ve Gemini'de de kullanılabilir.",
+    "baglantilar": [
+      {
+        "ad": "GitHub",
+        "url": "https://github.com/tumerkancimen/yds-arapca-calisma-asistani"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DgejUYHiBf2/"
+  },
+  {
+    "tarih": "2026-12-02",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "Rubâiyyât No. 03 · <span class=\"ar\" lang=\"ar\" dir=\"rtl\">بِمَا أَنَّ</span>",
+    "aciklama": "Türkçedeki \"-den\" yanıltmasın: \"etkilenmek\" مِنْ ile değil بِـ ile kurulur.",
+    "instagram": "https://www.instagram.com/p/DgcVPtWiGD0/"
+  },
+  {
+    "tarih": "2026-12-01",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "Rubâiyyât No. 02 · <span class=\"ar\" lang=\"ar\" dir=\"rtl\">فَقَدْ</span>",
+    "aciklama": "\"Çünkü\" anlamına da gelen فَقَدْ ve uçuş metinlerinin favorisi مَطَبٌّ هَوَائِيٌّ.",
+    "instagram": "https://www.instagram.com/p/DgadDiFiF90/"
+  },
+  {
+    "tarih": "2026-12-01",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Claude'u Turath'a bağla",
+    "aciklama": "Turath kütüphanesini Claude'a bağlayınca cevap doğrudan kitaptan gelir. Bağlantı adresi: mcp.turath.io/mcp/",
+    "baglantilar": [
+      {
+        "ad": "turath.io",
+        "url": "https://turath.io/"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DgZlcqcCOZL/"
+  },
+  {
+    "tarih": "2026-11-30",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "Rubâiyyât No. 01 · <span class=\"ar\" lang=\"ar\" dir=\"rtl\">فَـ</span>",
+    "aciklama": "Serinin ilk kartı: tek harfle cümlenin yönünü değiştiren فَـ ve günün dört parçası.",
+    "instagram": "https://www.instagram.com/p/DgXp3TIiNkO/"
+  },
+  {
+    "tarih": "2026-11-29",
+    "tur": "Reels",
+    "kategori": "edebiyat",
+    "baslik": "Kendi ölüm fermanını satın alan vezir",
+    "aciklama": "Mu'tasım'ın sarayında bir kıskançlık tuzağı. Kaynak: el-İbşîhî, el-Müstatraf.",
+    "instagram": "https://www.instagram.com/reel/DgVOZpwhr_P/"
+  },
+  {
+    "tarih": "2026-11-29",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Ders notunu Arapça soru bankasına çevir",
+    "aciklama": "Sağdan sola düzenlenmiş, etkileşimli soru bankası sitesi üreten Claude skill'i. Orijinal prompt Haitham Alshareif'e aittir.",
+    "baglantilar": [
+      {
+        "ad": "GitHub",
+        "url": "https://github.com/tumerkancimen/question-bank"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DgUP2SlCE5k/"
+  },
+  {
+    "tarih": "2026-11-28",
+    "tur": "Reels",
+    "kategori": "edebiyat",
+    "baslik": "Nâbiga ve Nu'mân",
+    "aciklama": "Bir şair, tek bir beyitle idam fermanını geri aldırdı.",
+    "instagram": "https://www.instagram.com/reel/DgSktf3hJe1/"
+  },
+  {
+    "tarih": "2026-11-28",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Claude'u Zotero'ya bağla",
+    "aciklama": "Okuma listesini temalara ayırmak ve etiketlemek yarım saate iniyor. Zotero'nun açık olması şart.",
+    "baglantilar": [
+      {
+        "ad": "Zotero MCP eklentisi",
+        "url": "https://github.com/cookjohn/zotero-mcp"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DgRrLxviDi8/"
+  },
+  {
+    "tarih": "2026-11-27",
+    "tur": "Reels",
+    "kategori": "edebiyat",
+    "baslik": "Mahmûd Derviş: \"Kimlik Kartı\"",
+    "aciklama": "Şiirin ilk iki bölümü, Derviş'in kendi okuyuşundan.",
+    "instagram": "https://www.instagram.com/reel/DgQKqcxPQEl/"
+  },
+  {
+    "tarih": "2026-11-26",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Akademik Araştırma Asistanı",
+    "aciklama": "Önce sana soru sorup sonra çıktı üreten Claude skill'i: literatür, araştırma boşluğu, yöntem, yazım, dergi seçimi.",
+    "baglantilar": [
+      {
+        "ad": "GitHub",
+        "url": "https://github.com/tumerkancimen/akademik-arastirma-asistani"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DgMorCTit2N/"
+  },
+  {
+    "tarih": "2026-11-25",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Claude'u Şâmile'ye bağla: 7 adım",
+    "aciklama": "Tahmin etmek yerine kitabı açıp oradan okusun. Kurmadan önce 6. slayta mutlaka bak.",
+    "baglantilar": [
+      {
+        "ad": "Şâmile MCP rehberi",
+        "url": "https://shamela.ws/mcp-guide/"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DgJ80JmiBTE/"
+  },
+  {
+    "tarih": "2026-11-23",
+    "tur": "Reels",
+    "kategori": "arac",
+    "baslik": "Bu hesapta ne var?",
+    "aciklama": "YDS Arapça Kütüphanesi, İ'râb Motoru ve Claude skill'lerim: hepsi herkese açık.",
+    "baglantilar": [
+      {
+        "ad": "Aibic YDS Arapça",
+        "url": "https://tumerkancimen.github.io/yds-yokdil-arapca/"
+      },
+      {
+        "ad": "İ'râb Motoru",
+        "url": "https://tumerkancimen.github.io/irab-motoru/"
+      },
+      {
+        "ad": "Skill'ler",
+        "url": "https://github.com/tumerkancimen"
+      }
+    ],
+    "instagram": "https://www.instagram.com/reel/DgFkMVMu7jS/"
+  },
+  {
+    "tarih": "2026-11-21",
+    "tur": "Karusel",
+    "kategori": "yds",
+    "baslik": "YDS'den önce son tekrar: 5 kart",
+    "aciklama": "Olumsuzlama, fiil + harf-i cer ikilileri, paragraf bağlaçları, إِنَّ ve kardeşleri, sınav günü zamanı.",
+    "instagram": "https://www.instagram.com/p/Df_-WlJCGSd/"
+  },
+  {
+    "tarih": "2026-11-20",
+    "tur": "Reels",
+    "kategori": "yds",
+    "baslik": "Sınav sabahı için 5 kısa kural",
+    "aciklama": "Akılsız çoğul, harf-i cer, بِسَبَبِ, لَمْ ve لَنْ farkı, كُلَّمَا ve لَوْ … لَـ kalıpları.",
+    "instagram": "https://www.instagram.com/reel/Df-BqlQBODZ/"
+  },
+  {
+    "tarih": "2026-11-19",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "YDS Arapça Çalışma Kütüphanesi",
+    "aciklama": "Deneme sınavı, kelime ve kalıp kartları, dil bilgisi, Kalıp Avcısı, yanlış defteri, plan ve takip. Hesap açmak gerekmez.",
+    "baglantilar": [
+      {
+        "ad": "Kütüphaneyi aç",
+        "url": "https://tumerkancimen.github.io/yds-yokdil-arapca/"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/Df6gBHQDbLk/"
+  }
+]
