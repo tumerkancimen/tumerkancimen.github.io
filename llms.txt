@@ -9,6 +9,7 @@ Services offered: Arabic–Turkish translation and editing (academic and general
 - [Home (Turkish)](https://tumerkancimen.com/): About, services, projects, writings and contact
 - [Home (Arabic)](https://tumerkancimen.com/ar/): Arabic version of the home page
 - [Home (English)](https://tumerkancimen.com/en/): English version of the home page
+- [Academic CV](https://tumerkancimen.com/cv.html): Printable academic curriculum vitae (education, publications, languages, open-source tools)
 - [Recommended tools (Turkish)](https://tumerkancimen.com/araclar.html): Curated list of Claude skills, MCP servers for Islamic and classical Arabic sources, and other tools
 - [Recommended tools (Arabic)](https://tumerkancimen.com/ar/araclar.html): Arabic version of the tools list
 - [Recommended tools (English)](https://tumerkancimen.com/en/araclar.html): English version of the tools list

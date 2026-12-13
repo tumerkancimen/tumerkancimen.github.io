@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akademik Özgeçmiş (CV) — Cevdet Tümerkan Çimen</title>
+<meta name="description" content="Cevdet Tümerkan Çimen akademik özgeçmişi: eğitim (Ürdün Üniversitesi, Düzce Üniversitesi), Arap dili ve belâgatı çalışmaları, tercümeler ve açık kaynak Aibic araçları.">
+<meta property="og:title" content="Akademik Özgeçmiş (CV) — Cevdet Tümerkan Çimen">
+<meta property="og:description" content="Eğitim, yayınlar, diller ve Arapça çalışanlar için geliştirilen açık kaynak dijital araçlar.">
+<meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
+<meta property="og:url" content="https://tumerkancimen.com/cv.html">
+<meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C0906">
+<link rel="canonical" href="https://tumerkancimen.com/cv.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=20261215">
+<style>
+.cv-shell{max-width:860px;margin:0 auto;padding:28px 20px 72px}
+.cv-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:24px}
+.cv-card{background:rgba(16,13,10,.72);border:1px solid var(--border);border-radius:18px;padding:34px 36px;backdrop-filter:blur(12px)}
+.cv-head{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-end;padding-bottom:22px;border-bottom:1px solid var(--border)}
+.cv-name{margin:0;font-size:clamp(28px,3.8vw,42px);line-height:1.1}
+.cv-ar{margin:6px 0 0;color:var(--gold-bright);font-size:22px}
+.cv-role{margin:10px 0 0;color:var(--ink-soft);font-size:15.5px;max-width:52ch}
+.cv-meta{display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--ink-muted);text-align:right}
+.cv-meta a{color:var(--ink-soft);text-decoration:none}
+.cv-meta a:hover{color:var(--gold-bright);text-decoration:underline}
+.cv-sec{margin-top:26px;padding-top:20px;border-top:1px solid var(--border)}
+.cv-sec:first-of-type{border-top:0;padding-top:0}
+.cv-sec h2{margin:0 0 14px;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.cv-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.cv-item{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:baseline}
+.cv-when{font-size:13px;color:var(--ink-muted)}
+.cv-body h3{margin:0 0 4px;font-size:16.5px;font-weight:600;color:var(--ink)}
+.cv-body p{margin:0;font-size:14.5px;color:var(--ink-soft);line-height:1.58}
+.cv-body a{color:var(--gold-bright);text-decoration:none}
+.cv-body a:hover{text-decoration:underline}
+.cv-tags{display:flex;flex-wrap:wrap;gap:8px}
+.cv-tag{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--border);color:var(--ink-soft);background:rgba(255,255,255,.03)}
+.cv-grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cv-lang{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--border);font-size:14.5px}
+.cv-lang:last-child{border-bottom:0}
+.cv-lang span:last-child{color:var(--ink-muted)}
+.cv-print-note{margin-top:18px;font-size:12.5px;color:var(--ink-muted);text-align:center}
+
+@media (max-width:680px){
+  .cv-card{padding:24px 20px}
+  .cv-meta{text-align:left}
+  .cv-item{grid-template-columns:1fr;gap:4px}
+  .cv-grid2{grid-template-columns:1fr}
+}
+
+@media print{
+  @page{size:A4;margin:13mm 14mm}
+  body{background:#fff !important;color:#111 !important;font-size:10.2pt;line-height:1.42}
+  .subpage-header,.cv-actions,.cv-print-note,.no-print{display:none !important}
+  .cv-shell{max-width:none;padding:0;margin:0}
+  .cv-card{background:#fff !important;border:0 !important;padding:0 !important;box-shadow:none !important;backdrop-filter:none !important}
+  .cv-head{border-bottom:1.5px solid #1b3a2e !important;padding-bottom:10pt}
+  .cv-name{font-size:21pt !important;color:#0e2820 !important}
+  .cv-ar{color:#6d5119 !important;font-size:14pt !important}
+  .cv-role,.cv-body p,.cv-meta,.cv-when,.cv-lang span:last-child{color:#333 !important}
+  .cv-body h3,.cv-lang{color:#111 !important}
+  .cv-sec{margin-top:12pt;padding-top:10pt;border-top:.75pt solid #d8d3c8 !important;break-inside:avoid}
+  .cv-sec h2{color:#0e2820 !important;margin-bottom:7pt;font-size:9.5pt}
+  .cv-list{gap:7pt}
+  .cv-item{grid-template-columns:110pt 1fr;gap:10pt}
+  .cv-body h3{font-size:10.5pt}
+  .cv-body p{font-size:9.6pt}
+  .cv-body a,.cv-meta a{color:#0e2820 !important;text-decoration:none}
+  .cv-tag{background:#f5f2eb !important;border-color:#d8d3c8 !important;color:#222 !important;font-size:8.8pt;padding:2pt 7pt}
+  .cv-lang{border-bottom-color:#e4dfd5 !important;padding:4pt 0;font-size:9.6pt}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://tumerkancimen.com/cv.html",
+  "name": "Akademik Özgeçmiş (CV) — Cevdet Tümerkan Çimen",
+  "inLanguage": "tr",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://tumerkancimen.com/#person",
+    "name": "Cevdet Tümerkan Çimen",
+    "url": "https://tumerkancimen.com/",
+    "email": "mailto:iletisim@tumerkancimen.com"
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="subpage-header on-ph">
+  <img class="subpage-header-bg" src="img/kumul.webp" alt="Yıldızlı gökyüzü altında kum tepesi" style="object-position: 50% 45%">
+  <div class="subpage-header-scrim" aria-hidden="true"></div>
+  <div class="container-article subpage-hero-content">
+    <div class="subpage-topbar">
+      <a class="back-pill" href="index.html">← Tümerkan Çimen</a>
+      <span class="subpage-meta-chip">Akademik Özgeçmiş · CV</span>
+    </div>
+    <p class="eyebrow">Özgeçmiş</p>
+    <h1 class="display" style="margin: 0 0 12px; font-size: clamp(32px, 4.2vw, 50px); line-height: 1.1">Cevdet Tümerkan <em>Çimen</em></h1>
+    <p style="margin: 0; font-size: 16px; color: var(--ink-soft)">Arap Dili ve Belâgatı · Arapça–Türkçe Tercüme · Aibic Dijital Araçlar</p>
+  </div>
+</header>
+
+<main class="cv-shell">
+  <div class="cv-actions no-print">
+    <a class="btn-ghost" href="index.html">← Ana sayfaya dön</a>
+    <button type="button" class="btn-primary" id="cvPrintBtn">PDF indir / Yazdır ↗</button>
+  </div>
+
+  <article class="cv-card" aria-label="Akademik Özgeçmiş">
+    <div class="cv-head">
+      <div>
+        <h1 class="display cv-name">Cevdet Tümerkan Çimen</h1>
+        <p class="ar cv-ar" lang="ar" dir="rtl">جودت تمركان تشيمن</p>
+        <p class="cv-role">Arap Dili ve Belâgatı yüksek lisans öğrencisi, Arapça–Türkçe mütercim ve editör; Arapça öğrenenler ve akademisyenler için açık yapay zekâ araçları (aibic) geliştiricisi.</p>
+      </div>
+      <div class="cv-meta">
+        <a href="mailto:iletisim@tumerkancimen.com">iletisim@tumerkancimen.com</a>
+        <a href="https://tumerkancimen.com/">tumerkancimen.com</a>
+        <a href="https://ju-jo.academia.edu/T%C3%BCmerkan%C3%87imen" target="_blank" rel="noopener noreferrer">Academia.edu ↗</a>
+        <a href="https://www.linkedin.com/in/cevdet-t%C3%BCmerkan-%C3%A7imen-194a101a2/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">github.com/tumerkancimen ↗</a>
+      </div>
+    </div>
+
+    <section class="cv-sec">
+      <h2>Eğitim</h2>
+      <ul class="cv-list">
+        <li class="cv-item">
+          <div class="cv-when">Devam ediyor</div>
+          <div class="cv-body">
+            <h3>Düzce Üniversitesi — Yüksek Lisans</h3>
+            <p>İlahiyat Fakültesi, Arap Dili ve Belâgatı Anabilim Dalı.</p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <div class="cv-when">Lisans · GNO 3.45/4.00</div>
+          <div class="cv-body">
+            <h3>Ürdün Üniversitesi (الجامعة الأردنية) — Şeriat / İlahiyat Fakültesi</h3>
+            <p>Amman, Ürdün. Beş yıllık Ürdün ikameti ve Türkiye–Ürdün hattında toplam on yıllık klasik Arapça eğitimi.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-sec">
+      <h2>Akademik Çalışmalar ve Yayınlar</h2>
+      <ul class="cv-list">
+        <li class="cv-item">
+          <div class="cv-when">2026 · DOI</div>
+          <div class="cv-body">
+            <h3>el-Mi'vân'daki Ses Adlarının Türkçe Karşılıkları ve Tasrîf Cetveli</h3>
+            <p>Velîd b. Büleyhiş el-Umerî'nin <em>el-Mi'vân</em> adlı eseri üzerine yazar izniyle hazırlanan Arapça–İngilizce–Türkçe karşılık ve tasrîf cetveli. Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.24166025" target="_blank" rel="noopener noreferrer">10.5281/zenodo.24166025</a> · <a href="yazilar/el-mivan.html">Çalışma sayfası →</a></p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <div class="cv-when">Makale · TR / EN</div>
+          <div class="cv-body">
+            <h3>Kur'ân Çevirilerinde Belâgî Tekit Hiyerarşisinin Aktarım Sorunu: Yâsîn Sûresi Örneği</h3>
+            <p>İnne, kad ve lâm-ı te'kîd unsurlarının Diyanet, Elmalılı ve Ömer Nasuhi Bilmen meallerindeki aktarımının karşılaştırmalı analizi. <a href="yazilar/tekit-edatlari.html">Oku →</a></p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <div class="cv-when">Makale · AR</div>
+          <div class="cv-body">
+            <h3>Kıssatu Ashâbi'l-Karye fî Sûreti Yâsîn (<span lang="ar" dir="rtl">قصة أصحاب القرية في سورة يس</span>)</h3>
+            <p>Yâsîn Sûresi'ndeki Ashâbu'l-Karye kıssasının tefsir rivayetleri ve belâgî incelikleri üzerine Arapça inceleme. <a href="yazilar/ashabul-karye.html">Oku →</a></p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <div class="cv-when">Makale · AR</div>
+          <div class="cv-body">
+            <h3>eş-Şefâa fi'l-Kur'ân ve's-Sünne (<span lang="ar" dir="rtl">الشفاعة في القرآن والسنة</span>)</h3>
+            <p>Kur'ân ve sünnette şefaat kavramı, delilleri ve kısımları üzerine Arapça çalışma. <a href="yazilar/sefaat.html">Oku →</a></p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-sec">
+      <h2>Açık Kaynak Dijital Araçlar (aibic)</h2>
+      <ul class="cv-list">
+        <li class="cv-item">
+          <div class="cv-when">Web / PWA / APK</div>
+          <div class="cv-body">
+            <h3>Aibic YDS Arapça Çalışma Kütüphanesi</h3>
+            <p>YDS ve YÖKDİL Arapça hazırlığı için A1–C1 1.100+ seviyeli soru, 80 soruluk süreli deneme, tıkla-çevir okuma parçaları, 1.000+ SRS kelime/kalıp havuzu ve bulut eşleşme. <a href="https://tumerkancimen.com/yds-yokdil-arapca/">tumerkancimen.com/yds-yokdil-arapca/</a></p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <div class="cv-when">Web Uygulaması</div>
+          <div class="cv-body">
+            <h3>Aibic İ'râb Motoru</h3>
+            <p>Arapça kelime ve cümleleri sarf, nahiv, semantik ve belâgat yönünden çözümleyen; klasik Arapça ve sade Türkçe görünümlü açık web aracı. <a href="https://tumerkancimen.com/irab-motoru/">tumerkancimen.com/irab-motoru/</a></p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <div class="cv-when">Açık Kaynak</div>
+          <div class="cv-body">
+            <h3>Arapça ve Akademi İçin Claude Skill'leri</h3>
+            <p>Akademik Araştırma Asistanı (İSNAD 2 uyumlu), YDS–YÖKDİL Çalışma Asistanı ve Soru Bankası Üretici. <a href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">github.com/tumerkancimen</a></p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-sec">
+      <div class="cv-grid2">
+        <div>
+          <h2>Diller</h2>
+          <div class="cv-lang"><span>Türkçe</span><span>Anadil</span></div>
+          <div class="cv-lang"><span>Klasik ve Modern Standart Arapça</span><span>İleri / Akademik</span></div>
+          <div class="cv-lang"><span>Ürdün Arapçası</span><span>Akıcı</span></div>
+          <div class="cv-lang"><span>Mısır Arapçası</span><span>Orta</span></div>
+        </div>
+        <div>
+          <h2>Uzmanlık ve İş Birliği Alanları</h2>
+          <div class="cv-tags">
+            <span class="cv-tag">Arap Dili ve Belâgatı</span>
+            <span class="cv-tag">Arapça–Türkçe Tercüme</span>
+            <span class="cv-tag">Akademik Editörlük</span>
+            <span class="cv-tag">Klasik Arap Şiiri</span>
+            <span class="cv-tag">Arapça Diyalektoloji</span>
+            <span class="cv-tag">YDS / YÖKDİL Eğitmenliği</span>
+            <span class="cv-tag">Arapça Yapay Zekâ Araçları</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <p class="cv-print-note no-print">“PDF indir / Yazdır” düğmesine bastığında tarayıcının yazdır penceresinde hedefi <b>PDF olarak kaydet</b> seçerek tek sayfalık temiz akademik özgeçmiş elde edebilirsin.</p>
+</main>
+
+<script>
+document.getElementById('cvPrintBtn').addEventListener('click',function(){window.print();});
+</script>
+<script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
