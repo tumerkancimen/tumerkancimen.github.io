@@ -1,5 +1,5 @@
 /* Klasik Arap Şiiri & Belâgat Coğrafyası — Zenginleştirilmiş Veri Seti (TR / AR / EN)
- * 44 tarihî şehir · 67 şahsiyet · 4 kuramsal silsile · 115 akademik çalışma
+ * 46 tarihî şehir · 74 şahsiyet · 5 silsile rotası · 115 akademik çalışma
  */
 window.HARITA_DATA = {
   "eras": [
@@ -360,6 +360,20 @@ window.HARITA_DATA = {
       "tr": "Belh",
       "ar": "بلخ",
       "en": "Balkh"
+    },
+    "bahreyn": {
+      "lat": 25.38,
+      "lon": 49.59,
+      "tr": "Bahreyn (Hecer)",
+      "ar": "البحرين (هجر)",
+      "en": "Al-Bahrayn (Hajar)"
+    },
+    "yemame": {
+      "lat": 24.15,
+      "lon": 47.3,
+      "tr": "Yemâme",
+      "ar": "اليمامة",
+      "en": "Al-Yamamah"
     }
   },
   "figures": [
@@ -407,6 +421,180 @@ window.HARITA_DATA = {
       "papers": []
     },
     {
+      "id": "abid-ebras",
+      "type": "poet",
+      "era": "cahiliye",
+      "year": 555,
+      "hijri": {
+        "tr": "ö. ~555 m.",
+        "ar": "ت. نحو 555م",
+        "en": "d. c. 555 CE"
+      },
+      "name": {
+        "tr": "Abîd b. el-Ebras",
+        "ar": "عبيد بن الأبرص",
+        "en": "Abid ibn al-Abras"
+      },
+      "epithet": {
+        "tr": "Muallakât-ı Aşr şairi · Benî Esed’in ulu şairi",
+        "ar": "من أصحاب المعلّقات العشر · شاعر بني أسد",
+        "en": "Pre-Islamic poet of the Ten Mu‘allaqat"
+      },
+      "cities": [
+        "necid",
+        "hire"
+      ],
+      "works": {
+        "tr": "Muallaka (Ekfere min ehlihî Malhûb) · Dîvân",
+        "ar": "المعلّقة (أَقْفَرَ مِنْ أَهْلِهِ مَلْحُوبُ) · الديوان",
+        "en": "The Mu‘allaqah · Diwan"
+      },
+      "quote": {
+        "ar": "أَقْفَرَ مِنْ أَهْلِهِ مَلْحُوبُ  *  فَالْقُطَبِيَّاتُ فَالذَّنُوبُ",
+        "tr": "Ehlinden ıssız kaldı Malhûb yurdu; ardından Kutabiyyât ve Zenûb diyarları da.",
+        "en": "Malhub has been left desolate of its people, and so have al-Qutabiyyat and al-Dhanub."
+      },
+      "links": [
+        "imruulkays",
+        "nabiga"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "tarafe",
+      "type": "poet",
+      "era": "cahiliye",
+      "year": 564,
+      "hijri": {
+        "tr": "ö. ~564 m.",
+        "ar": "ت. نحو 564م",
+        "en": "d. c. 564 CE"
+      },
+      "name": {
+        "tr": "Tarafe b. el-Abd",
+        "ar": "طرفة بن العبد",
+        "en": "Tarafah ibn al-Abd"
+      },
+      "epithet": {
+        "tr": "Muallaka şairi · Genç yaşta öldürülen hikmet şairi",
+        "ar": "صاحب المعلّقة · الغلام القتيل",
+        "en": "Mu‘allaqah poet of Bakr ibn Wa’il"
+      },
+      "cities": [
+        "bahreyn",
+        "hire"
+      ],
+      "works": {
+        "tr": "Muallaka (Li-Havlete atlâlun) · Dîvân",
+        "ar": "المعلّقة (لِخَوْلَةَ أَطْلَالٌ) · الديوان",
+        "en": "The Mu‘allaqah · Diwan"
+      },
+      "quote": {
+        "ar": "لِخَوْلَةَ أَطْلَالٌ بِبُرْقَةِ ثَهْمَدِ  *  تَلُوحُ كَبَاقِي الْوَشْمِ فِي ظَاهِرِ الْيَدِ",
+        "tr": "Havle’nin Sehmed taşlığında kalan yurt izleri, elin üstünde solmaya yüz tutmuş dövme kalıntısı gibi parıldar.",
+        "en": "For Khawlah there are traces of encampments on the stony plain of Thahmad, gleaming like the remnants of a tattoo on the back of a hand."
+      },
+      "links": [
+        "imruulkays",
+        "amr-kulsum",
+        "haris-hillize"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "haris-hillize",
+      "type": "poet",
+      "era": "cahiliye",
+      "year": 570,
+      "hijri": {
+        "tr": "ö. ~570 m.",
+        "ar": "ت. نحو 570م",
+        "en": "d. c. 570 CE"
+      },
+      "name": {
+        "tr": "el-Hâris b. Hillize",
+        "ar": "الحارث بن حلّزة",
+        "en": "Al-Harith ibn Hillizah"
+      },
+      "epithet": {
+        "tr": "Muallaka şairi · Bekr kabilesinin irticalî hatibi",
+        "ar": "صاحب المعلّقة · شاعر بكر بن وائل المرتجل",
+        "en": "Mu‘allaqah poet of Bakr ibn Wa’il"
+      },
+      "cities": [
+        "hire",
+        "bahreyn"
+      ],
+      "works": {
+        "tr": "Muallaka (Âzenetnâ bi-beynihâ Esmâu) · Dîvân",
+        "ar": "المعلّقة (آذَنَتْنَا بِبَيْنِهَا أَسْمَاءُ) · الديوان",
+        "en": "The Mu‘allaqah · Diwan"
+      },
+      "quote": {
+        "ar": "آذَنَتْنَا بِبَيْنِهَا أَسْمَاءُ  *  رُبَّ ثَاوٍ يُمَلُّ مِنْهُ الثَّوَاءُ",
+        "tr": "Esmâ ayrılacağını bize bildirdi; nice konuk vardır ki kalışı uzadıkça kendisinden usanılır.",
+        "en": "Asma has announced her departure to us; many a sojourner stays until his presence grows wearisome."
+      },
+      "links": [
+        "amr-kulsum",
+        "tarafe"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "amr-kulsum",
+      "type": "poet",
+      "era": "cahiliye",
+      "year": 584,
+      "hijri": {
+        "tr": "ö. ~584 m.",
+        "ar": "ت. نحو 584م",
+        "en": "d. c. 584 CE"
+      },
+      "name": {
+        "tr": "Amr b. Külsûm",
+        "ar": "عمرو بن كلثوم",
+        "en": "Amr ibn Kulthum"
+      },
+      "epithet": {
+        "tr": "Muallaka şairi · Tağlib kabilesinin reisi ve fahr ustası",
+        "ar": "صاحب المعلّقة · سيّد تغلب وفارسها",
+        "en": "Mu‘allaqah poet and chief of Taghlib"
+      },
+      "cities": [
+        "cizre",
+        "hire",
+        "sam"
+      ],
+      "works": {
+        "tr": "Muallaka (Elâ hubbî bi-sahniki) · Dîvân",
+        "ar": "المعلّقة (أَلَا هُبِّي بِصَحْنِكِ) · الديوان",
+        "en": "The Mu‘allaqah · Diwan"
+      },
+      "quote": {
+        "ar": "أَلَا هُبِّي بِصَحْنِكِ فَاصْبَحِينَا  *  وَلَا تُبْقِي خُمُورَ الْأَنْدَرِينَا",
+        "tr": "Haydi uyan da büyük kadehinle sabah içkimizi sun; Enderîn şaraplarından geriye bir damla bırakma.",
+        "en": "Up now with your bowl and pour us our morning draught, and spare none of the wines of al-Andarin."
+      },
+      "links": [
+        "haris-hillize",
+        "tarafe"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
       "id": "nabiga",
       "type": "poet",
       "era": "cahiliye",
@@ -442,7 +630,9 @@ window.HARITA_DATA = {
         "en": "For you are a sun and other kings are stars; when the sun rises, not a single star remains visible."
       },
       "links": [
-        "hassan"
+        "hassan",
+        "zuheyr",
+        "asa"
       ],
       "tags": [
         "siir",
@@ -493,6 +683,139 @@ window.HARITA_DATA = {
       "papers": []
     },
     {
+      "id": "zuheyr",
+      "type": "poet",
+      "era": "cahiliye",
+      "year": 609,
+      "hijri": {
+        "tr": "ö. ~609 m.",
+        "ar": "ت. نحو 609م",
+        "en": "d. c. 609 CE"
+      },
+      "name": {
+        "tr": "Züheyr b. Ebî Sülmâ",
+        "ar": "زهير بن أبي سلمى",
+        "en": "Zuhayr ibn Abi Sulma"
+      },
+      "epithet": {
+        "tr": "Muallaka şairi · Havliyyât ve barış-hikmet ustası",
+        "ar": "صاحب المعلّقة · شاعر الحوليات والحكمة",
+        "en": "Mu‘allaqah poet of wisdom and peace"
+      },
+      "cities": [
+        "necid",
+        "medine"
+      ],
+      "works": {
+        "tr": "Muallaka (E-min Ümmi Evfâ dimnetün) · Havliyyât",
+        "ar": "المعلّقة (أَمِنْ أُمِّ أَوْفَى دِمْنَةٌ) · الحوليات",
+        "en": "The Mu‘allaqah · Hawliyyat"
+      },
+      "quote": {
+        "ar": "أَمِنْ أُمِّ أَوْفَى دِمْنَةٌ لَمْ تَكَلَّمِ  *  بِحَوْمَانَةِ الدَّرَّاجِ فَالْمُتَثَلَّمِ",
+        "tr": "Derrâc ve Mütesellem düzlüklerinde suskun duran şu yurt izi, Ümmü Evfâ’nın yurdundan mı kalma?",
+        "en": "Are these mute traces of an encampment on the stony plains of al-Darraj and al-Mutathallam what remains of Umm Awfa?"
+      },
+      "links": [
+        "nabiga",
+        "hutaya"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "asa",
+      "type": "poet",
+      "era": "cahiliye",
+      "year": 629,
+      "hijri": {
+        "tr": "ö. ~629 m.",
+        "ar": "ت. نحو 629م",
+        "en": "d. c. 629 CE"
+      },
+      "name": {
+        "tr": "el-A‘şâ (Meymûn b. Kays)",
+        "ar": "الأعشى (ميمون بن قيس)",
+        "en": "Al-A‘sha (Maymun ibn Qays)"
+      },
+      "epithet": {
+        "tr": "Muallakât-ı Aşr şairi · Sannâcetü’l-Arab",
+        "ar": "من أصحاب المعلّقات العشر · صنّاجة العرب",
+        "en": "Poet of the Ten Mu‘allaqat · Cymbal of the Arabs"
+      },
+      "cities": [
+        "yemame",
+        "hire",
+        "mekke",
+        "sana"
+      ],
+      "works": {
+        "tr": "Muallaka (Veddi‘ Hureyre) · Dîvân",
+        "ar": "المعلّقة (وَدِّعْ هُرَيْرَةَ) · الديوان",
+        "en": "The Mu‘allaqah · Diwan"
+      },
+      "quote": {
+        "ar": "وَدِّعْ هُرَيْرَةَ إِنَّ الرَّكْبَ مُرْتَحِلُ  *  وَهَلْ تُطِيقُ وَدَاعًا أَيُّهَا الرَّجُلُ",
+        "tr": "Hüreyre’ye veda et, çünkü kervan yola çıkmak üzere; peki ey adam, bu vedaya dayanabilecek misin?",
+        "en": "Bid farewell to Hurayrah, for the caravan is about to depart; yet can you truly bear a farewell, O man?"
+      },
+      "links": [
+        "nabiga",
+        "imruulkays"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "lebid",
+      "type": "poet",
+      "era": "emevi",
+      "year": 661,
+      "hijri": {
+        "tr": "ö. 41/661",
+        "ar": "ت. 41هـ / 661م",
+        "en": "d. 41/661"
+      },
+      "name": {
+        "tr": "Lebîd b. Rebîa",
+        "ar": "لبيد بن ربيعة",
+        "en": "Labid ibn Rabi‘ah"
+      },
+      "epithet": {
+        "tr": "Muallaka şairi · Muhadram sahâbî şair",
+        "ar": "صاحب المعلّقة · الشاعر المخضرم الصحابي",
+        "en": "Mu‘allaqah poet and Companion (Mukhadram)"
+      },
+      "cities": [
+        "necid",
+        "medine",
+        "kufe"
+      ],
+      "works": {
+        "tr": "Muallaka (Afeti’d-diyâru) · Dîvân",
+        "ar": "المعلّقة (عَفَتِ الدِّيَارُ) · الديوان",
+        "en": "The Mu‘allaqah · Diwan"
+      },
+      "quote": {
+        "ar": "عَفَتِ الدِّيَارُ مَحَلُّهَا فَمُقَامُهَا  *  بِمِنًى تَأَبَّدَ غَوْلُهَا فَرِجَامُهَا",
+        "tr": "Konak yerleri de uzun süre kalınan yurtları da silinip gitti; Minâ’daki Gavl ve Ricâm sırtları artık yabanileşti.",
+        "en": "Effaced are the abodes, both brief encampments and long-settled stations; in Mina, both Ghawl and Rijam have grown wild."
+      },
+      "links": [
+        "imruulkays",
+        "zuheyr",
+        "hassan"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
       "id": "hutaya",
       "type": "poet",
       "era": "emevi",
@@ -527,7 +850,8 @@ window.HARITA_DATA = {
         "en": "Whoever does good shall never lack its reward; kindness is never lost between God and humanity."
       },
       "links": [
-        "hassan"
+        "hassan",
+        "zuheyr"
       ],
       "tags": [
         "siir"
@@ -4171,6 +4495,29 @@ window.HARITA_DATA = {
     }
   },
   "trails": [
+    {
+      "id": "muallakat",
+      "tr": "Muallakât-ı Aşr (10 Muallaka)",
+      "ar": "مسار المعلّقات العشر",
+      "en": "The Ten Mu‘allaqat",
+      "desc": {
+        "tr": "Câhiliye şiirinin kurucu zirvesi olan yedi büyük Muallaka şairi ve klasik eklemelerle (Nâbiga, A‘şâ, Abîd) tamamlanan on büyük kasidenin coğrafyası: Necid, Hîre, Bahreyn, Yemâme ve Hicâz.",
+        "ar": "خريطة شعراء المعلّقات السبع وثلاثة الشعراء الملحقين بها (النابغة والأعشى وعبيد بن الأبرص) بين نجد والحيرة والبحرين واليمامة والحجاز.",
+        "en": "The geography of the Seven Mu‘allaqat poets plus the three classical additions (al-Nabighah, al-A‘sha, and Abid ibn al-Abras) across Najd, al-Hirah, al-Bahrayn, al-Yamamah, and the Hijaz."
+      },
+      "ids": [
+        "imruulkays",
+        "abid-ebras",
+        "tarafe",
+        "haris-hillize",
+        "amr-kulsum",
+        "nabiga",
+        "antere",
+        "zuheyr",
+        "asa",
+        "lebid"
+      ]
+    },
     {
       "id": "icaz-nazm",
       "tr": "İ‘câz & Nazım Silsilesi",
