@@ -366,13 +366,14 @@ button:focus-visible {
   display: flex;
   align-items: center;
   gap: 2px;
-  font-size: 14px;
+  font-size: 13.5px;
 }
 
 .nav-links a {
-  padding: 10px 15px;
+  padding: 9px 11px;
   border-radius: var(--radius-pill);
   color: var(--ink-soft);
+  white-space: nowrap;
   transition: color 0.25s var(--ease), background 0.25s var(--ease);
 }
 
@@ -2541,7 +2542,7 @@ html[dir="rtl"] .email-strip {
 .works-fx .scene-works .section-heading { margin-bottom: 24px; }
 .works-fx .scene-works .work-desc { display: none; }
 .works-fx .scene-works .work-row {
-  padding: 13px 16px;
+  padding: 9px 14px;
   opacity: 0.72;
   transition: opacity 0.4s var(--ease), background 0.4s var(--ease), box-shadow 0.4s var(--ease);
 }
