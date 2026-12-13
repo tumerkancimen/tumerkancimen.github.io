@@ -1,5 +1,5 @@
 /* Klasik Arap Şiiri & Belâgat Coğrafyası — Zenginleştirilmiş Veri Seti (TR / AR / EN)
- * 46 tarihî şehir · 74 şahsiyet · 5 silsile rotası · 115 akademik çalışma
+ * 52 tarihî şehir · 101 şahsiyet · 6 silsile rotası · 115 akademik çalışma
  */
 window.HARITA_DATA = {
   "eras": [
@@ -374,6 +374,48 @@ window.HARITA_DATA = {
       "tr": "Yemâme",
       "ar": "اليمامة",
       "en": "Al-Yamamah"
+    },
+    "kudus": {
+      "lat": 31.77,
+      "lon": 35.21,
+      "tr": "Kudüs",
+      "ar": "القدس",
+      "en": "Jerusalem"
+    },
+    "amman": {
+      "lat": 31.95,
+      "lon": 35.93,
+      "tr": "Ammân",
+      "ar": "عمّان",
+      "en": "Amman"
+    },
+    "asvan": {
+      "lat": 24.09,
+      "lon": 32.9,
+      "tr": "Asvân",
+      "ar": "أسوان",
+      "en": "Aswan"
+    },
+    "iskenderiye": {
+      "lat": 31.2,
+      "lon": 29.92,
+      "tr": "İskenderiye",
+      "ar": "الإسكندرية",
+      "en": "Alexandria"
+    },
+    "tuzer": {
+      "lat": 33.92,
+      "lon": 8.13,
+      "tr": "Tûzer",
+      "ar": "توزر",
+      "en": "Tozeur"
+    },
+    "hartum": {
+      "lat": 15.5,
+      "lon": 32.56,
+      "tr": "Hartum",
+      "ar": "الخرطوم",
+      "en": "Khartoum"
     }
   },
   "figures": [
@@ -3938,6 +3980,135 @@ window.HARITA_DATA = {
       ]
     },
     {
+      "id": "barudi",
+      "type": "poet",
+      "era": "modern",
+      "year": 1904,
+      "hijri": {
+        "tr": "ö. 1904",
+        "ar": "ت. 1904م",
+        "en": "d. 1904"
+      },
+      "name": {
+        "tr": "Mahmûd Sâmî el-Bârûdî",
+        "ar": "محمود سامي البارودي",
+        "en": "Mahmud Sami al-Barudi"
+      },
+      "epithet": {
+        "tr": "Modern Arap şiirinde İhyâ (Ba‘s) ekolünün kurucusu",
+        "ar": "رائد مدرسة الإحياء والبعث · ربّ السيف والقلم",
+        "en": "Founder of the Neo-Classical Revival (Ihya)"
+      },
+      "cities": [
+        "kahire"
+      ],
+      "works": {
+        "tr": "Dîvânü’l-Bârûdî · Muhtârâtü’l-Bârûdî",
+        "ar": "ديوان البارودي · مختارات البارودي",
+        "en": "Diwan al-Barudi · Mukhtarat"
+      },
+      "quote": {
+        "ar": "إِذَا الْمَرْءُ لَمْ يَدْفَعْ يَدَ الْجَوْرِ إِنْ سَطَتْ  *  عَلَيْهِ فَلَا يَأْسَفْ إِذَا ضَاعَ مَجْدُهُ",
+        "tr": "Kişi kendisine saldıran zulmün elini defetmezse, şerefi elden gittiğinde hiç hayıflanmasın.",
+        "en": "If a person does not push back the hand of tyranny when it strikes, let them not grieve when their dignity is lost."
+      },
+      "links": [
+        "sevki",
+        "hafiz-ibrahim"
+      ],
+      "tags": [
+        "siir",
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "menfeluti",
+      "type": "scholar",
+      "era": "modern",
+      "year": 1924,
+      "hijri": {
+        "tr": "ö. 1924",
+        "ar": "ت. 1924م",
+        "en": "d. 1924"
+      },
+      "name": {
+        "tr": "Mustafâ Lutfî el-Menfelûtî",
+        "ar": "مصطفى لطفي المنفلوطي",
+        "en": "Mustafa Lutfi al-Manfaluti"
+      },
+      "epithet": {
+        "tr": "Nahda nesrinin ve üslup zarafetinin ustası",
+        "ar": "أديب النهضة · صاحب النظرات والعبرات",
+        "en": "Master of Nahda prose style"
+      },
+      "cities": [
+        "kahire"
+      ],
+      "works": {
+        "tr": "en-Nazarât · el-Aberât · Mâcdûlîn",
+        "ar": "النظرات · العبرات · ماجدولين",
+        "en": "Al-Nazarat · Al-Abarat"
+      },
+      "quote": {
+        "ar": "الشَّرَفُ الْحَقِيقِيُّ هُوَ الَّذِي يَنَالُهُ الْإِنْسَانُ بِبَذْلِ حَيَاتِهِ فِي سَبِيلِ خِدْمَةِ الْمُجْتَمَعِ الْبَشَرِيِّ.",
+        "tr": "Gerçek şeref, insanın ömrünü insanlık toplumuna hizmet uğrunda harcayarak kazandığı şereftir.",
+        "en": "True honour is earned by devoting one’s life to the service of human society."
+      },
+      "links": [
+        "rafii",
+        "taha-huseyin"
+      ],
+      "tags": [
+        "belagat",
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "cibran",
+      "type": "poet",
+      "era": "modern",
+      "year": 1931,
+      "hijri": {
+        "tr": "ö. 1931",
+        "ar": "ت. 1931م",
+        "en": "d. 1931"
+      },
+      "name": {
+        "tr": "Cibrân Halîl Cibrân",
+        "ar": "جبران خليل جبران",
+        "en": "Kahlil Gibran"
+      },
+      "epithet": {
+        "tr": "er-Râbıtatü’l-Kalemiyye başkanı · Mehcer edebiyatının öncüsü",
+        "ar": "عميد الرابطة القلمية · رائد أدب المهجر",
+        "en": "Leader of the Pen League (Mahjar literature)"
+      },
+      "cities": [
+        "beyrut"
+      ],
+      "works": {
+        "tr": "en-Nebî (Ermiş) · el-Mevâkib · el-Ecnihatü’l-Mütekessire",
+        "ar": "النبي · المواكب · الأجنحة المتكسّرة",
+        "en": "The Prophet · Al-Mawakib · Broken Wings"
+      },
+      "quote": {
+        "ar": "أَعْطِنِي النَّايَ وَغَنِّ  *  فَالْغِنَا سِرُّ الْوُجُودِ",
+        "tr": "Ver bana neyi ve söyle; çünkü ezgi varoluşun sırrıdır.",
+        "en": "Give me the reed flute and sing, for song is the secret of existence."
+      },
+      "links": [
+        "nuayme",
+        "ebu-madi",
+        "mutran"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
       "id": "sevki",
       "type": "poet",
       "era": "modern",
@@ -3973,11 +4144,191 @@ window.HARITA_DATA = {
         "en": "Rise for the teacher and render full reverence; the teacher is almost a messenger."
       },
       "links": [
-        "mutenebbi"
+        "mutenebbi",
+        "barudi",
+        "hafiz-ibrahim",
+        "mutran"
       ],
       "tags": [
         "siir",
         "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "hafiz-ibrahim",
+      "type": "poet",
+      "era": "modern",
+      "year": 1932,
+      "hijri": {
+        "tr": "ö. 1932",
+        "ar": "ت. 1932م",
+        "en": "d. 1932"
+      },
+      "name": {
+        "tr": "Hâfız İbrâhim",
+        "ar": "حافظ إبراهيم",
+        "en": "Hafiz Ibrahim"
+      },
+      "epithet": {
+        "tr": "Şâirü’n-Nîl (Nil Şairi) · Toplumsal kaside ustası",
+        "ar": "شاعر النيل · شاعر الشعب",
+        "en": "Poet of the Nile"
+      },
+      "cities": [
+        "kahire"
+      ],
+      "works": {
+        "tr": "Dîvânü Hâfız İbrâhim · el-Lüğatü’l-Arabiyye Kasidesi",
+        "ar": "ديوان حافظ إبراهيم · قصيدة اللغة العربية",
+        "en": "Diwan · Ode on the Arabic Language"
+      },
+      "quote": {
+        "ar": "أَنَا الْبَحْرُ فِي أَحْشَائِهِ الدُّرُّ كَامِنٌ  *  فَهَلْ سَاءَلُوا الْغَوَّاصَ عَنْ صَدَفَاتِي",
+        "tr": "Ben derinliklerinde inciler saklı bir denizim; peki dalgıca sedeflerimi sordular mı?",
+        "en": "I am the sea in whose depths pearls lie hidden; have they asked the diver about my shells?"
+      },
+      "links": [
+        "sevki",
+        "barudi",
+        "mutran"
+      ],
+      "tags": [
+        "siir",
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "sabbi",
+      "type": "poet",
+      "era": "modern",
+      "year": 1934,
+      "hijri": {
+        "tr": "ö. 1934",
+        "ar": "ت. 1934م",
+        "en": "d. 1934"
+      },
+      "name": {
+        "tr": "Ebü’l-Kâsım eş-Şâbbî",
+        "ar": "أبو القاسم الشابّي",
+        "en": "Abu al-Qasim al-Shabbi"
+      },
+      "epithet": {
+        "tr": "Tunuslu romantik şair · İrâdetü’l-Hayât kasidesinin sahibi",
+        "ar": "شاعر الخضراء · صاحب إرادة الحياة",
+        "en": "Tunisian Romantic poet"
+      },
+      "cities": [
+        "tuzer",
+        "tunus"
+      ],
+      "works": {
+        "tr": "Egânî’l-Hayât · el-Hayâlü’ş-Şi‘rî inde’l-Arab",
+        "ar": "أغاني الحياة · الخيال الشعري عند العرب",
+        "en": "Songs of Life · Poetic Imagination among the Arabs"
+      },
+      "quote": {
+        "ar": "إِذَا الشَّعْبُ يَوْمًا أَرَادَ الْحَيَاةَ  *  فَلَا بُدَّ أَنْ يَسْتَجِيبَ الْقَدَرُ",
+        "tr": "Bir halk gün gelir yaşamayı isterse, kaderin ona boyun eğmesi kaçınılmazdır.",
+        "en": "If the people one day will to live, then destiny must surely respond."
+      },
+      "links": [
+        "cibran",
+        "mutran"
+      ],
+      "tags": [
+        "siir",
+        "endulus"
+      ],
+      "papers": []
+    },
+    {
+      "id": "rafii",
+      "type": "scholar",
+      "era": "modern",
+      "year": 1937,
+      "hijri": {
+        "tr": "ö. 1937",
+        "ar": "ت. 1937م",
+        "en": "d. 1937"
+      },
+      "name": {
+        "tr": "Mustafâ Sâdık er-Râfiî",
+        "ar": "مصطفى صادق الرافعي",
+        "en": "Mustafa Sadiq al-Rafi‘i"
+      },
+      "epithet": {
+        "tr": "Modern edebî tenkit, belâgat ve üslup ustası",
+        "ar": "إمام البيان الحديث · صاحب وحي القلم وإعجاز القرآن",
+        "en": "Master of modern Arabic rhetoric & prose"
+      },
+      "cities": [
+        "kahire"
+      ],
+      "works": {
+        "tr": "Vahyü’l-Kalem · İ‘câzü’l-Kur’ân ve’l-Belâgatü’n-Nebeviyye · Târîhu Âdâbi’l-Arab",
+        "ar": "وحي القلم · إعجاز القرآن والبلاغة النبوية · تاريخ آداب العرب",
+        "en": "Wahy al-Qalam · I‘jaz al-Qur’an"
+      },
+      "quote": {
+        "ar": "مَا ذَلَّتْ لُغَةُ شَعْبٍ إِلَّا ذَلَّ، وَلَا انْحَطَّتْ إِلَّا كَانَ أَمْرُهُ فِي ذَهَابٍ وَإِدْبَارٍ.",
+        "tr": "Bir milletin dili alçaldı mı kendisi de alçalır; dili geriledi mi işi de çöküşe ve gerilemeye yüz tutar.",
+        "en": "Never is a people’s language humbled without the people themselves being humbled, nor does it decline without their fortunes receding."
+      },
+      "links": [
+        "akkad",
+        "taha-huseyin",
+        "menfeluti"
+      ],
+      "tags": [
+        "belagat",
+        "icaz",
+        "nakd",
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "ibrahim-tukan",
+      "type": "poet",
+      "era": "modern",
+      "year": 1941,
+      "hijri": {
+        "tr": "ö. 1941",
+        "ar": "ت. 1941م",
+        "en": "d. 1941"
+      },
+      "name": {
+        "tr": "İbrâhim Tûkân",
+        "ar": "إبراهيم طوقان",
+        "en": "Ibrahim Tuqan"
+      },
+      "epithet": {
+        "tr": "Filistin direniş şiirinin öncüsü · Mevtınî şairi",
+        "ar": "شاعر فلسطين · صاحب نشيد موطني",
+        "en": "Pioneer of Palestinian resistance poetry"
+      },
+      "cities": [
+        "kudus",
+        "beyrut"
+      ],
+      "works": {
+        "tr": "Dîvânü İbrâhim Tûkân · Mevtınî · es-Sülâsâü’l-Hamrâ",
+        "ar": "ديوان إبراهيم طوقان · موطني · الثلاثاء الحمراء",
+        "en": "Diwan · Mawtini"
+      },
+      "quote": {
+        "ar": "مَوْطِنِي مَوْطِنِي  *  الْجَلَالُ وَالْجَمَالُ وَالسَّنَاءُ وَالْبَهَاءُ فِي رُبَاكْ",
+        "tr": "Vatanım, vatanım! Yücelik, güzellik, ışıltı ve görkem senin tepelerindedir.",
+        "en": "My homeland, my homeland! Majesty, beauty, splendour, and radiance dwell in your hills."
+      },
+      "links": [
+        "fedva-tukan",
+        "mahmud-dervis"
+      ],
+      "tags": [
+        "siir"
       ],
       "papers": []
     },
@@ -4034,6 +4385,50 @@ window.HARITA_DATA = {
       "papers": []
     },
     {
+      "id": "rusafi",
+      "type": "poet",
+      "era": "modern",
+      "year": 1945,
+      "hijri": {
+        "tr": "ö. 1945",
+        "ar": "ت. 1945م",
+        "en": "d. 1945"
+      },
+      "name": {
+        "tr": "Ma‘rûf er-Rusâfî",
+        "ar": "معروف الرصافي",
+        "en": "Ma‘ruf al-Rusafi"
+      },
+      "epithet": {
+        "tr": "Irak Nahda şiirinin toplumsal ve hiciv ustası",
+        "ar": "شاعر العراق والنهضة · صاحب الديوان",
+        "en": "Iraqi Nahda poet of social critique"
+      },
+      "cities": [
+        "bagdat",
+        "istanbul",
+        "kudus"
+      ],
+      "works": {
+        "tr": "Dîvânü’r-Rusâfî · Def‘u’l-Hücne · Ârâü Ebi’l-Alâ",
+        "ar": "ديوان الرصافي · دفع الهجنة · آراء أبي العلاء",
+        "en": "Diwan al-Rusafi · Daf‘ al-Hujnah"
+      },
+      "quote": {
+        "ar": "يَا قَوْمُ لَا تَتَكَلَّمُوا  *  إِنَّ الْكَلَامَ مُحَرَّمُ",
+        "tr": "Ey ahali, sakın konuşmayın; zira söz söylemek yasaktır!",
+        "en": "O people, do not speak—for speech itself is forbidden!"
+      },
+      "links": [
+        "cevahiri",
+        "hafiz-ibrahim"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
       "id": "carim-emin",
       "type": "scholar",
       "era": "modern",
@@ -4081,6 +4476,96 @@ window.HARITA_DATA = {
       "links": [
         "hasimi",
         "meragi"
+      ],
+      "papers": []
+    },
+    {
+      "id": "mutran",
+      "type": "poet",
+      "era": "modern",
+      "year": 1949,
+      "hijri": {
+        "tr": "ö. 1949",
+        "ar": "ت. 1949م",
+        "en": "d. 1949"
+      },
+      "name": {
+        "tr": "Halîl Mutrân",
+        "ar": "خليل مطران",
+        "en": "Khalil Mutran"
+      },
+      "epithet": {
+        "tr": "Şâirü’l-Kutreyn · Romantik ve yenilikçi Arap şiirinin öncüsü",
+        "ar": "شاعر القطرين · رائد الاتجاه الوجداني في الشعر العربي",
+        "en": "Poet of the Two Lands · Pioneer of Arabic Romanticism"
+      },
+      "cities": [
+        "beyrut",
+        "kahire",
+        "iskenderiye"
+      ],
+      "works": {
+        "tr": "Dîvânü’l-Halîl · el-Mesâ’ Kasidesi",
+        "ar": "ديوان الخليل · قصيدة المساء",
+        "en": "Diwan al-Khalil · Al-Masa’ (Evening)"
+      },
+      "quote": {
+        "ar": "دَاءٌ أَلَمَّ فَخِلْتُ فِيهِ شِفَائِي  *  مِنْ صَبْوَتِي فَتَضَاعَفَتْ بُرَحَائِي",
+        "tr": "Bir dert gelip çattı da aşkımdan kurtulup şifa bulurum sandım; oysa ıstırabım ikiye katlandı.",
+        "en": "An ailment struck and I imagined it would cure my longing, yet my torment only doubled."
+      },
+      "links": [
+        "sevki",
+        "hafiz-ibrahim",
+        "sabbi",
+        "akkad"
+      ],
+      "tags": [
+        "siir",
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "arar",
+      "type": "poet",
+      "era": "modern",
+      "year": 1949,
+      "hijri": {
+        "tr": "ö. 1949",
+        "ar": "ت. 1949م",
+        "en": "d. 1949"
+      },
+      "name": {
+        "tr": "Mustafâ Vehbî et-Tell (Arâr)",
+        "ar": "مصطفى وهبي التل (عرار)",
+        "en": "Mustafa Wahbi al-Tall (Arar)"
+      },
+      "epithet": {
+        "tr": "Ürdün’ün millî şairi · Aşiyyâtü Vâdî’l-Yâbis’in yazarı",
+        "ar": "شاعر الأردن · صاحب عشيات وادي اليابس",
+        "en": "National poet of Jordan"
+      },
+      "cities": [
+        "amman",
+        "sam"
+      ],
+      "works": {
+        "tr": "Aşiyyâtü Vâdî’l-Yâbis",
+        "ar": "عشيات وادي اليابس",
+        "en": "Ashiyyat Wadi al-Yabis"
+      },
+      "quote": {
+        "ar": "بَيْنَ الْخَرَابِيشِ لَا عَبْدٌ وَلَا أَمَةٌ  *  وَلَا أَرِقَّاءُ فِي أَزْيَاءِ أَحْرَارِ",
+        "tr": "Çadırların arasında ne köle vardır ne cariye; ne de hür kılığına bürünmüş esirler.",
+        "en": "Among the nomad tents there is neither slave nor bondwoman, nor thralls dressed in the garb of the free."
+      },
+      "links": [
+        "ebu-rise",
+        "mahmud-dervis"
+      ],
+      "tags": [
+        "siir"
       ],
       "papers": []
     },
@@ -4141,6 +4626,140 @@ window.HARITA_DATA = {
       ]
     },
     {
+      "id": "ebu-madi",
+      "type": "poet",
+      "era": "modern",
+      "year": 1957,
+      "hijri": {
+        "tr": "ö. 1957",
+        "ar": "ت. 1957م",
+        "en": "d. 1957"
+      },
+      "name": {
+        "tr": "Îliyyâ Ebû Mâdî",
+        "ar": "إيليا أبو ماضي",
+        "en": "Elia Abu Madi"
+      },
+      "epithet": {
+        "tr": "Mehcer şiirinin filozof ve iyimser şairi",
+        "ar": "شاعر المهجر والتفاؤل · صاحب الطلاسم",
+        "en": "Mahjar poet of contemplation & optimism"
+      },
+      "cities": [
+        "beyrut",
+        "iskenderiye"
+      ],
+      "works": {
+        "tr": "el-Cedâvil · el-Hamâil · et-Talâsim",
+        "ar": "الجداول · الخمائل · الطلاسم",
+        "en": "Al-Jadawil · Al-Khama’il · The Talismans"
+      },
+      "quote": {
+        "ar": "جِئْتُ لَا أَعْلَمُ مِنْ أَيْنَ وَلَكِنِّي أَتَيْتُ  *  وَلَقَدْ أَبْصَرْتُ قُدَّامِي طَرِيقًا فَمَشَيْتُ",
+        "tr": "Nereden geldiğimi bilmeden geldim ama işte buradayım; önümde bir yol gördüm ve yürüdüm.",
+        "en": "I came knowing not whence, yet I came; and seeing a road before me, I walked on."
+      },
+      "links": [
+        "cibran",
+        "nuayme"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "akkad",
+      "type": "scholar",
+      "era": "modern",
+      "year": 1964,
+      "hijri": {
+        "tr": "ö. 1964",
+        "ar": "ت. 1964م",
+        "en": "d. 1964"
+      },
+      "name": {
+        "tr": "Abbâs Mahmûd el-Akkâd",
+        "ar": "عباس محمود العقّاد",
+        "en": "Abbas Mahmud al-Aqqad"
+      },
+      "epithet": {
+        "tr": "ed-Dîvân ekolünün öncüsü · Şair, münekkit ve mütefekkir",
+        "ar": "رائد مدرسة الديوان · الناقد والمفكر الموسوعي",
+        "en": "Co-founder of the Diwan School · Critic & thinker"
+      },
+      "cities": [
+        "asvan",
+        "kahire"
+      ],
+      "works": {
+        "tr": "ed-Dîvân fi’l-Edeb ve’n-Nakd · el-Abkariyyât · İbnü’r-Rûmî",
+        "ar": "الديوان في الأدب والنقد · العبقريات · ابن الرومي",
+        "en": "Al-Diwan · Al-Abqariyyat"
+      },
+      "isSummary": true,
+      "quote": {
+        "ar": "دَعَا إِلَى الْوَحْدَةِ الْعُضْوِيَّةِ فِي الْقَصِيدَةِ، وَعَدَّ الشِّعْرَ تَعْبِيرًا صَادِقًا عَنِ الذَّاتِ وَالْوُجْدَانِ لَا صِنَاعَةَ مُنَاسَبَاتٍ.",
+        "tr": "Kasidede organik bütünlüğü savundu; şiiri merasim sanatı değil, insan benliğinin ve vicdanının sahici ifadesi olarak temellendirdi.",
+        "en": "Championed organic unity in the Arabic poem, defining poetry as authentic self-expression rather than occasional craft."
+      },
+      "links": [
+        "taha-huseyin",
+        "rafii",
+        "mutran"
+      ],
+      "tags": [
+        "nakd",
+        "siir",
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "seyyab",
+      "type": "poet",
+      "era": "modern",
+      "year": 1964,
+      "hijri": {
+        "tr": "ö. 1964",
+        "ar": "ت. 1964م",
+        "en": "d. 1964"
+      },
+      "name": {
+        "tr": "Bedr Şâkir es-Seyyâb",
+        "ar": "بدر شاكر السيّاب",
+        "en": "Badr Shakir al-Sayyab"
+      },
+      "epithet": {
+        "tr": "Serbest (tef‘île) Arap şiirinin öncüsü · Ünşûdetü’l-Matar şairi",
+        "ar": "رائد الشعر الحرّ · صاحب أنشودة المطر",
+        "en": "Pioneer of modern Arabic free verse"
+      },
+      "cities": [
+        "basra",
+        "bagdat"
+      ],
+      "works": {
+        "tr": "Ünşûdetü’l-Matar · Ezhar Zâbile · Şenâşîl İbneti’l-Çelebî",
+        "ar": "أنشودة المطر · أزهار ذابلة · شناشيل ابنة الجلبي",
+        "en": "Rain Song (Unshudat al-Matar)"
+      },
+      "quote": {
+        "ar": "عَيْنَاكِ غَابَتَا نَخِيلٍ سَاعَةَ السَّحَرْ  *  أَوْ شُرْفَتَانِ رَاحَ يَنْأَى عَنْهُمَا الْقَمَرْ",
+        "tr": "Gözlerin seher vaktinde iki hurma ormanıdır; yahut ayın kendilerinden usulca uzaklaştığı iki balkon.",
+        "en": "Your eyes are two palm-groves at the hour of dawn, or two balconies from which the moon begins to recede."
+      },
+      "links": [
+        "nazik-melaike",
+        "beyati",
+        "mahmud-dervis"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
       "id": "emin-huli",
       "type": "scholar",
       "era": "modern",
@@ -4197,6 +4816,365 @@ window.HARITA_DATA = {
       ]
     },
     {
+      "id": "taha-huseyin",
+      "type": "scholar",
+      "era": "modern",
+      "year": 1973,
+      "hijri": {
+        "tr": "ö. 1973",
+        "ar": "ت. 1973م",
+        "en": "d. 1973"
+      },
+      "name": {
+        "tr": "Tâhâ Hüseyin",
+        "ar": "طه حسين",
+        "en": "Taha Husayn"
+      },
+      "epithet": {
+        "tr": "Amîdü’l-Edebi’l-Arabî · Modern edebiyat tarihi ve tenkidinin öncüsü",
+        "ar": "عميد الأدب العربي · صاحب الأيام وحديث الأربعاء",
+        "en": "Dean of Arabic Literature"
+      },
+      "cities": [
+        "kahire",
+        "iskenderiye"
+      ],
+      "works": {
+        "tr": "el-Eyyâm · Hadîsü’l-Erbi‘â · Fi’ş-Şi‘ri’l-Câhilî",
+        "ar": "الأيام · حديث الأربعاء · في الشعر الجاهلي",
+        "en": "The Days (al-Ayyam) · Wednesday Talks"
+      },
+      "quote": {
+        "ar": "لَا يَذْكُرُ لِهَذَا الْيَوْمِ اسْمًا، وَلَا يَسْتَطِيعُ أَنْ يَضَعَهُ حَيْثُ وَضَعَهُ اللهُ مِنَ الشَّهْرِ وَالسَّنَةِ.",
+        "tr": "Bu günün adını hatırlamıyor; onu Allah’ın ay ve yıl içinde yerleştirdiği yere de koyamıyor.",
+        "en": "He cannot remember the name of that day, nor place it where God set it within the month and year."
+      },
+      "links": [
+        "akkad",
+        "sevki-dayf",
+        "rafii"
+      ],
+      "tags": [
+        "nakd",
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "emel-dunkul",
+      "type": "poet",
+      "era": "modern",
+      "year": 1983,
+      "hijri": {
+        "tr": "ö. 1983",
+        "ar": "ت. 1983م",
+        "en": "d. 1983"
+      },
+      "name": {
+        "tr": "Emel Dunkul",
+        "ar": "أمل دنقل",
+        "en": "Amal Dunqul"
+      },
+      "epithet": {
+        "tr": "Mısır modern şiirinin muhalif ve trajik sesi",
+        "ar": "أمير شعراء الرفض · صاحب لا تصالح",
+        "en": "Iconic voice of Egyptian modernist poetry"
+      },
+      "cities": [
+        "asvan",
+        "kahire",
+        "iskenderiye"
+      ],
+      "works": {
+        "tr": "el-Bükâ beyne Yedey Zerkâi’l-Yemâme · Evrâku’l-Gurfe 8 · Lâ Tüsâlih",
+        "ar": "البكاء بين يدي زرقاء اليمامة · أوراق الغرفة 8 · لا تصالح",
+        "en": "Papers of Room 8 · Do Not Reconcile"
+      },
+      "quote": {
+        "ar": "لَا تُصَالِحْ! وَلَوْ مَنَحُوكَ الذَّهَبْ  *  أَتَرَى حِينَ أَفْقَأُ عَيْنَيْكَ ثُمَّ أُثَبِّتُ جَوْهَرَتَيْنِ مَكَانَهُمَا، هَلْ تَرَى؟",
+        "tr": "Uzlaşma! Sana altınlar verseler bile! Gözlerini oyup yerlerine iki mücevher taksam görebilir misin?",
+        "en": "Do not reconcile, even if they grant you gold! If I gouge out your eyes and set two jewels in their place, will you see?"
+      },
+      "links": [
+        "mahmud-dervis",
+        "seyyab"
+      ],
+      "tags": [
+        "siir",
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "nuayme",
+      "type": "scholar",
+      "era": "modern",
+      "year": 1988,
+      "hijri": {
+        "tr": "ö. 1988",
+        "ar": "ت. 1988م",
+        "en": "d. 1988"
+      },
+      "name": {
+        "tr": "Mîhâîl Nuayme",
+        "ar": "ميخائيل نعيمة",
+        "en": "Mikhail Naimy"
+      },
+      "epithet": {
+        "tr": "Mehcer edebî tenkidinin kuramcısı · el-Girbâl’in yazarı",
+        "ar": "منظّر النقد المهجري · صاحب الغربال ومرداد",
+        "en": "Theorist of Mahjar literary criticism"
+      },
+      "cities": [
+        "beyrut"
+      ],
+      "works": {
+        "tr": "el-Girbâl · Kitâbü Mirdâd · Seb‘ûn",
+        "ar": "الغربال · كتاب مرداد · سبعون",
+        "en": "The Sieve (al-Ghirbal) · The Book of Mirdad"
+      },
+      "isSummary": true,
+      "quote": {
+        "ar": "جَعَلَ النَّقْدَ غَرْبَلَةً لِلْآثَارِ الْأَدَبِيَّةِ لِتَمْيِيزِ الْإِبْدَاعِ الْحَيِّ الصَّادِقِ مِنَ التَّقْلِيدِ الشَّكْلِيِّ الْجَامِدِ.",
+        "tr": "Tenkidi, edebî eserleri eleyip sahici ve canlı yaratımı donuk biçimsel taklitten ayıran bir kalbur (girbâl) olarak tanımladı.",
+        "en": "Defined literary criticism as a sieve separating living, authentic art from rigid formal imitation."
+      },
+      "links": [
+        "cibran",
+        "ebu-madi"
+      ],
+      "tags": [
+        "nakd",
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "ebu-rise",
+      "type": "poet",
+      "era": "modern",
+      "year": 1990,
+      "hijri": {
+        "tr": "ö. 1990",
+        "ar": "ت. 1990م",
+        "en": "d. 1990"
+      },
+      "name": {
+        "tr": "Ömer Ebû Rîşe",
+        "ar": "عمر أبو ريشة",
+        "en": "Umar Abu Rishah"
+      },
+      "epithet": {
+        "tr": "Suriye modern klasik şiirinin ve hamâsetinin usta ismi",
+        "ar": "شاعر الشام والملحمة · صاحب ديوان عمر أبو ريشة",
+        "en": "Syrian neo-classical & epic poet"
+      },
+      "cities": [
+        "halep",
+        "sam",
+        "beyrut"
+      ],
+      "works": {
+        "tr": "Dîvânü Ömer Ebî Rîşe · Ba‘de’n-Nekbe",
+        "ar": "ديوان عمر أبو ريشة · بعد النكبة",
+        "en": "Diwan · After the Nakba"
+      },
+      "quote": {
+        "ar": "أُمَّتِي هَلْ لَكِ بَيْنَ الْأُمَمِ  *  مِنْبَرٌ لِلسَّيْفِ أَوْ لِلْقَلَمِ",
+        "tr": "Ey ümmetim, uluslar arasında kılıç yahut kalem için kurulu bir kürsün var mı hâlâ?",
+        "en": "O my nation, do you still have among the nations a pulpit for the sword or for the pen?"
+      },
+      "links": [
+        "nizar-kabbani",
+        "suleyman-isa",
+        "cevahiri"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "cevahiri",
+      "type": "poet",
+      "era": "modern",
+      "year": 1997,
+      "hijri": {
+        "tr": "ö. 1997",
+        "ar": "ت. 1997م",
+        "en": "d. 1997"
+      },
+      "name": {
+        "tr": "Muhammed Mehdî el-Cevâhirî",
+        "ar": "محمد مهدي الجواهري",
+        "en": "Muhammad Mahdi al-Jawahiri"
+      },
+      "epithet": {
+        "tr": "Şâirü’l-Arabi’l-Ekber · XX. yüzyılın Mütenebbî’si",
+        "ar": "شاعر العرب الأكبر · متنبي العصر الحديث",
+        "en": "Greatest Classical Arab Poet of the 20th Century"
+      },
+      "cities": [
+        "kufe",
+        "bagdat",
+        "sam"
+      ],
+      "works": {
+        "tr": "Dîvânü’l-Cevâhirî · Yâ Diclete’l-Hayr · Zikreyâtî",
+        "ar": "ديوان الجواهري · يا دجلة الخير · ذكرياتي",
+        "en": "Diwan · O Tigris of Bounty"
+      },
+      "quote": {
+        "ar": "حَيَّيْتُ سَفْحَكِ عَنْ بُعْدٍ فَحَيِّينِي  *  يَا دِجْلَةَ الْخَيْرِ يَا أُمَّ الْبَسَاتِينِ",
+        "tr": "Uzaklardan kıyılarını selamladım, sen de beni selamla; ey bereketli Dicle, ey bahçelerin anası!",
+        "en": "From afar I have greeted your banks—greet me in return, O Tigris of bounty, O mother of gardens!"
+      },
+      "links": [
+        "rusafi",
+        "seyyab",
+        "mutenebbi"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "nizar-kabbani",
+      "type": "poet",
+      "era": "modern",
+      "year": 1998,
+      "hijri": {
+        "tr": "ö. 1998",
+        "ar": "ت. 1998م",
+        "en": "d. 1998"
+      },
+      "name": {
+        "tr": "Nizâr Kabbânî",
+        "ar": "نزار قبّاني",
+        "en": "Nizar Qabbani"
+      },
+      "epithet": {
+        "tr": "Dımaşk’ın ve modern Arap şiirinin en geniş yankılı sesi",
+        "ar": "شاعر دمشق والحب والسياسة",
+        "en": "Syria’s celebrated poet of love, Damascus & politics"
+      },
+      "cities": [
+        "sam",
+        "beyrut",
+        "kahire"
+      ],
+      "works": {
+        "tr": "Kâlet li’s-Semrâ · el-Kasîdetü’d-Dımaşkiyye · Hevâmiş alâ Defteri’n-Nekse",
+        "ar": "قالت لي السمراء · القصيدة الدمشقية · هوامش على دفتر النكسة",
+        "en": "Damascene Poem · Marginal Notes on the Book of Defeat"
+      },
+      "quote": {
+        "ar": "هَذِي دِمَشْقُ وَهَذِي الْكَأْسُ وَالرَّاحُ  *  إِنِّي أُحِبُّ وَبَعْضُ الْحُبِّ ذَبَّاحُ",
+        "tr": "İşte Dımaşk, işte kadeh ve işte şarap; seviyorum, oysa kimi aşklar can yakıcıdır.",
+        "en": "Here is Damascus, here are the cup and wine; I am in love, and some loves cut to the bone."
+      },
+      "links": [
+        "mahmud-dervis",
+        "adonis",
+        "ebu-rise"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "beyati",
+      "type": "poet",
+      "era": "modern",
+      "year": 1999,
+      "hijri": {
+        "tr": "ö. 1999",
+        "ar": "ت. 1999م",
+        "en": "d. 1999"
+      },
+      "name": {
+        "tr": "Abdülvehhâb el-Beyâtî",
+        "ar": "عبد الوهاب البياتي",
+        "en": "Abd al-Wahhab al-Bayati"
+      },
+      "epithet": {
+        "tr": "Irak serbest şiirinin dört öncüsünden · Sürgün ve tasavvuf şairi",
+        "ar": "أحد روّاد الشعر الحرّ · شاعر المنفى والتصوّف",
+        "en": "Pioneer of Iraqi free verse & exile poetry"
+      },
+      "cities": [
+        "bagdat",
+        "kahire",
+        "amman",
+        "sam"
+      ],
+      "works": {
+        "tr": "Ebârîk Müheşşeme · Kelimât lâ Temût · el-Kitâbe alâ’t-Tîn",
+        "ar": "أباريق مهشّمة · كلمات لا تموت · الكتابة على الطين",
+        "en": "Broken Pitchers · Words That Do Not Die"
+      },
+      "quote": {
+        "ar": "الشَّمْسُ وَالْحُمُرُ الْهَزِيلَةُ وَالذُّبَابْ  *  وَحِذَاءُ جُنْدِيٍّ قَدِيمٍ يَتَدَاوَلُ الْأَيْدِي",
+        "tr": "Güneş, cılız sıpalar ve sinekler; bir de elden ele dolaşan eski bir asker postalı.",
+        "en": "The sun, the scrawny donkeys, and the flies—and an old soldier’s boot passing from hand to hand."
+      },
+      "links": [
+        "seyyab",
+        "nazik-melaike",
+        "adonis"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "fedva-tukan",
+      "type": "poet",
+      "era": "modern",
+      "year": 2003,
+      "hijri": {
+        "tr": "ö. 2003",
+        "ar": "ت. 2003م",
+        "en": "d. 2003"
+      },
+      "name": {
+        "tr": "Fedvâ Tûkân",
+        "ar": "فدوى طوقان",
+        "en": "Fadwa Tuqan"
+      },
+      "epithet": {
+        "tr": "Filistin’in öncü kadın şairi · Rıhle Sa‘be’nin yazarı",
+        "ar": "شاعرة فلسطين · صاحبة رحلة صعبة رحلة جبلية",
+        "en": "Leading Palestinian woman poet"
+      },
+      "cities": [
+        "kudus",
+        "amman"
+      ],
+      "works": {
+        "tr": "Vahdî ma‘a’l-Eyyâm · Emâme’l-Bâbi’l-Muğlak · Rıhle Sa‘be",
+        "ar": "وحدي مع الأيام · أمام الباب المغلق · رحلة جبلية رحلة صعبة",
+        "en": "Alone with the Days · A Mountainous Journey"
+      },
+      "quote": {
+        "ar": "كَفَانِي أَظَلُّ بِحِضْنِ بِلَادِي  *  تُرَابًا وَعُشْبًا وَزَهْرَةْ",
+        "tr": "Yeter bana ülkemin koynunda kalmak; toprak, ot ve bir çiçek olarak.",
+        "en": "It is enough for me to remain in the embrace of my homeland—as soil, grass, and a single flower."
+      },
+      "links": [
+        "ibrahim-tukan",
+        "mahmud-dervis",
+        "nazik-melaike"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
       "id": "sevki-dayf",
       "type": "scholar",
       "era": "modern",
@@ -4251,6 +5229,230 @@ window.HARITA_DATA = {
       "papers": []
     },
     {
+      "id": "necib-mahfuz",
+      "type": "scholar",
+      "era": "modern",
+      "year": 2006,
+      "hijri": {
+        "tr": "ö. 2006",
+        "ar": "ت. 2006م",
+        "en": "d. 2006"
+      },
+      "name": {
+        "tr": "Necîb Mahfûz",
+        "ar": "نجيب محفوظ",
+        "en": "Naguib Mahfouz"
+      },
+      "epithet": {
+        "tr": "Nobel Edebiyat Ödüllü (1988) romancı · Kahire Üçlemesi’nin yazarı",
+        "ar": "الروائي الحائز على نوبل (1988) · صاحب الثلاثية",
+        "en": "Nobel Laureate (1988) · Author of the Cairo Trilogy"
+      },
+      "cities": [
+        "kahire",
+        "iskenderiye"
+      ],
+      "works": {
+        "tr": "Kahire Üçlemesi (Beyne’l-Kasreyn) · Evlâdü Hâretinâ · Zukâku’l-Midakk",
+        "ar": "الثلاثية (بين القصرين) · أولاد حارتنا · زقاق المدق",
+        "en": "The Cairo Trilogy · Children of Gebelawi · Midaq Alley"
+      },
+      "isSummary": true,
+      "quote": {
+        "ar": "حَوَّلَ الْحَارَةَ الْقَاهِرِيَّةَ فِي رِوَايَاتِهِ إِلَى مِرْآةٍ كَوْنِيَّةٍ لِلْإِنْسَانِ وَالزَّمَنِ وَالتَّحَوُّلِ الِاجْتِمَاعِيِّ.",
+        "tr": "Romanlarında Kahire mahallesini insanın, zamanın ve toplumsal dönüşümün evrensel bir aynasına dönüştürdü.",
+        "en": "Transformed the Cairo alleyway into a universal mirror of humanity, time, and social change."
+      },
+      "links": [
+        "taha-huseyin",
+        "tayyib-salih"
+      ],
+      "tags": [
+        "misir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "magut",
+      "type": "poet",
+      "era": "modern",
+      "year": 2006,
+      "hijri": {
+        "tr": "ö. 2006",
+        "ar": "ت. 2006م",
+        "en": "d. 2006"
+      },
+      "name": {
+        "tr": "Muhammed el-Mâgût",
+        "ar": "محمد الماغوط",
+        "en": "Muhammad al-Maghut"
+      },
+      "epithet": {
+        "tr": "Arap mensur şiirinin (kasîdetü’n-nesr) öncüsü",
+        "ar": "رائد قصيدة النثر العربية · شاعر السخرية والمنفى",
+        "en": "Pioneer of the Arabic prose poem"
+      },
+      "cities": [
+        "sam",
+        "beyrut"
+      ],
+      "works": {
+        "tr": "Hüzn fî Dav’i’l-Kamer · Gurfe bi-Melâyîni’l-Cüdrân · el-Ferahu Leyse Mihnetî",
+        "ar": "حزن في ضوء القمر · غرفة بملايين الجدران · الفرح ليس مهنتي",
+        "en": "Sorrow in Moonlight · Joy Is Not My Profession"
+      },
+      "isSummary": true,
+      "quote": {
+        "ar": "أَسَّسَ قَصِيدَةَ النَّثْرِ الْعَرَبِيَّةَ الْحَدِيثَةَ بِلُغَةٍ يَوْمِيَّةٍ لَاذِعَةٍ تَمْزُجُ السُّخْرِيَةَ السَّوْدَاءَ بِالْحُزْنِ الْإِنْسَانِيِّ.",
+        "tr": "Kara mizahı insani hüzünle birleştiren keskin ve gündelik bir dille modern Arap mensur şiirine yön verdi.",
+        "en": "Shaped the modern Arabic prose poem through sharp everyday language blending dark irony with deep human sorrow."
+      },
+      "links": [
+        "adonis",
+        "nizar-kabbani"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "nazik-melaike",
+      "type": "poet",
+      "era": "modern",
+      "year": 2007,
+      "hijri": {
+        "tr": "ö. 2007",
+        "ar": "ت. 2007م",
+        "en": "d. 2007"
+      },
+      "name": {
+        "tr": "Nâzik el-Melâike",
+        "ar": "نازك الملائكة",
+        "en": "Nazik al-Mala’ikah"
+      },
+      "epithet": {
+        "tr": "Serbest (tef‘île) Arap şiirinin öncü kadın şairi ve kuramcısı",
+        "ar": "رائدة الشعر الحرّ ومنظّرته · صاحبة الكوليرا",
+        "en": "Pioneer and theorist of Arabic free verse"
+      },
+      "cities": [
+        "bagdat",
+        "beyrut",
+        "kahire"
+      ],
+      "works": {
+        "tr": "Âşıkatü’l-Leyl · Şezâyâ ve Remâd · Kadâyâ’ş-Şi‘ri’l-Mu‘âsır",
+        "ar": "عاشقة الليل · شظايا ورماد · قضايا الشعر المعاصر",
+        "en": "Lover of the Night · Issues of Contemporary Poetry"
+      },
+      "quote": {
+        "ar": "سَكَنَ اللَّيْلُ  *  أَصْغِ إِلَى وَقْعِ صَدَى الْأَنَّاتْ  *  فِي عُمْقِ الظُّلْمَةِ، تَحْتَ الصَّمْتِ، عَلَى الْأَمْوَاتْ",
+        "tr": "Gece sustu; iniltilerin yankısına kulak ver—karanlığın derinliğinde, sessizliğin altında, ölülerin üstünde.",
+        "en": "Night has fallen silent; listen to the echo of groans—in the depths of darkness, beneath silence, over the dead."
+      },
+      "links": [
+        "seyyab",
+        "beyati",
+        "fedva-tukan"
+      ],
+      "tags": [
+        "siir",
+        "nakd"
+      ],
+      "papers": []
+    },
+    {
+      "id": "mahmud-dervis",
+      "type": "poet",
+      "era": "modern",
+      "year": 2008,
+      "hijri": {
+        "tr": "ö. 2008",
+        "ar": "ت. 2008م",
+        "en": "d. 2008"
+      },
+      "name": {
+        "tr": "Mahmûd Dervîş",
+        "ar": "محمود درويش",
+        "en": "Mahmoud Darwish"
+      },
+      "epithet": {
+        "tr": "Filistin ve çağdaş Arap şiirinin dünya çapındaki simge ismi",
+        "ar": "شاعر فلسطين والعربية المعاصر · صاحب الجدارية",
+        "en": "Palestine’s national poet & modern Arabic icon"
+      },
+      "cities": [
+        "kudus",
+        "beyrut",
+        "kahire",
+        "amman"
+      ],
+      "works": {
+        "tr": "Evrâku’z-Zeytûn · Medîhu’z-Zılli’l-Âlî · Cidâriyye",
+        "ar": "أوراق الزيتون · مديح الظل العالي · جدارية",
+        "en": "Leaves of Olives · Mural (Jidariyyah)"
+      },
+      "quote": {
+        "ar": "عَلَى هَذِهِ الْأَرْضِ مَا يَسْتَحِقُّ الْحَيَاةَ  *  تَرَدُّدُ إِبْرِيلَ، رَائِحَةُ الْخُبْزِ فِي الْفَجْرِ",
+        "tr": "Bu yeryüzünde yaşamaya değer şeyler var: Nisan’ın tereddüdü, şafak vakti ekmeğin kokusu.",
+        "en": "On this earth there is what makes life worth living: April’s hesitation, the aroma of bread at dawn."
+      },
+      "links": [
+        "semih-kasim",
+        "fedva-tukan",
+        "nizar-kabbani",
+        "adonis"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
+      "id": "tayyib-salih",
+      "type": "scholar",
+      "era": "modern",
+      "year": 2009,
+      "hijri": {
+        "tr": "ö. 2009",
+        "ar": "ت. 2009م",
+        "en": "d. 2009"
+      },
+      "name": {
+        "tr": "et-Tayyib Sâlih",
+        "ar": "الطيّب صالح",
+        "en": "Tayeb Salih"
+      },
+      "epithet": {
+        "tr": "Sudanlı büyük romancı · Kuzeye Göç Mevsimi’nin yazarı",
+        "ar": "عبقري الرواية العربية · صاحب موسم الهجرة إلى الشمال",
+        "en": "Sudanese novelist · Author of Season of Migration to the North"
+      },
+      "cities": [
+        "hartum",
+        "beyrut"
+      ],
+      "works": {
+        "tr": "Mevsimü’l-Hicre ile’ş-Şemâl · Ursü’z-Zeyn · Benderşâh",
+        "ar": "موسم الهجرة إلى الشمال · عرس الزين · بندرشاه",
+        "en": "Season of Migration to the North · The Wedding of Zein"
+      },
+      "isSummary": true,
+      "quote": {
+        "ar": "تُعَدُّ «مَوْسِمُ الْهِجْرَةِ إِلَى الشَّمَالِ» مِنْ أَبْرَزِ رِوَايَاتِ الْقَرْنِ الْعِشْرِينَ فِي مُسَاءَلَةِ الشَّرْقِ وَالْغَرْبِ وَالْهُوِيَّةِ.",
+        "tr": "«Kuzeye Göç Mevsimi», Doğu–Batı karşılaşmasını ve kimlik çatışmasını irdeleyen XX. yüzyılın en güçlü Arap romanlarından biridir.",
+        "en": "Season of Migration to the North stands among the landmark twentieth-century novels interrogating East–West encounter and identity."
+      },
+      "links": [
+        "necib-mahfuz"
+      ],
+      "tags": [
+        "misir"
+      ],
+      "papers": []
+    },
+    {
       "id": "suleyman-isa",
       "type": "poet",
       "era": "modern",
@@ -4295,6 +5497,49 @@ window.HARITA_DATA = {
       "papers": []
     },
     {
+      "id": "semih-kasim",
+      "type": "poet",
+      "era": "modern",
+      "year": 2014,
+      "hijri": {
+        "tr": "ö. 2014",
+        "ar": "ت. 2014م",
+        "en": "d. 2014"
+      },
+      "name": {
+        "tr": "Semîh el-Kâsım",
+        "ar": "سميح القاسم",
+        "en": "Samih al-Qasim"
+      },
+      "epithet": {
+        "tr": "Filistin direniş şiirinin güçlü sesi · Müntesıbe’l-Kâme şairi",
+        "ar": "شاعر المقاومة الفلسطينية · صاحب منتصب القامة أمشي",
+        "en": "Palestinian resistance poet"
+      },
+      "cities": [
+        "kudus",
+        "amman"
+      ],
+      "works": {
+        "tr": "Egânî’d-Durûb · Demî alâ Keffî · Müntesıbe’l-Kâme Emşî",
+        "ar": "أغاني الدروب · دمي على كفّي · منتصب القامة أمشي",
+        "en": "Songs of the Alleys · Upright I Walk"
+      },
+      "quote": {
+        "ar": "مُنْتَصِبَ الْقَامَةِ أَمْشِي  *  مَرْفُوعَ الْهَامَةِ أَمْشِي  *  فِي كَفِّي قَصْفَةُ زَيْتُونٍ  *  وَعَلَى كَتِفِي نَعْشِي",
+        "tr": "Dimdik yürürüm, başım yüksekte yürürüm; avucumda bir zeytin dalı, omzumda tabutumla.",
+        "en": "Upright I walk, head held high I walk; in my palm an olive branch, and on my shoulder my bier."
+      },
+      "links": [
+        "mahmud-dervis",
+        "fedva-tukan"
+      ],
+      "tags": [
+        "siir"
+      ],
+      "papers": []
+    },
+    {
       "id": "adonis",
       "type": "poet",
       "era": "modern",
@@ -4332,7 +5577,10 @@ window.HARITA_DATA = {
       "isSummary": true,
       "links": [
         "suleyman-isa",
-        "maarri"
+        "maarri",
+        "mahmud-dervis",
+        "nizar-kabbani",
+        "magut"
       ],
       "tags": [
         "siir",
@@ -4604,6 +5852,31 @@ window.HARITA_DATA = {
         "kadi-curcani",
         "ibn-resik",
         "kartacenni"
+      ]
+    },
+    {
+      "id": "nahda-modern",
+      "tr": "Nahda & Modern Şiir Hattı",
+      "ar": "مسار النهضة والشعر الحديث",
+      "en": "Nahda & Modern Poetry",
+      "desc": {
+        "tr": "Bârûdî ve Şevkî’nin İhyâ hamlesinden Mutrân ve Şâbbî’nin romantizmine, Cibrân’ın Mehcer halkasından Seyyâb ve Nâzik’in serbest şiir devrimine, Nizâr Kabbânî, Mahmûd Dervîş ve Adonis’e uzanan modern Arap şiiri coğrafyası.",
+        "ar": "من إحياء البارودي وشوقي ووجدان مطران والشابّي، إلى المهجر مع جبران، وثورة الشعر الحرّ عند السيّاب ونازك، وصولًا إلى الجواهري ونزار ودرويش وأدونيس.",
+        "en": "From al-Barudi and Shawqi’s revival and Mutran & al-Shabbi’s Romanticism through Gibran’s Mahjar and al-Sayyab & al-Mala’ikah’s free verse revolution to al-Jawahiri, Qabbani, Darwish, and Adonis."
+      },
+      "ids": [
+        "barudi",
+        "sevki",
+        "hafiz-ibrahim",
+        "mutran",
+        "cibran",
+        "sabbi",
+        "seyyab",
+        "nazik-melaike",
+        "cevahiri",
+        "nizar-kabbani",
+        "mahmud-dervis",
+        "adonis"
       ]
     }
   ]
