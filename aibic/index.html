@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>aibic bağlantıları — Tümerkan Çimen</title>
-<meta name="description" content="aibic.tr Instagram gönderilerinde geçen bütün bağlantılar: Claude skill'leri, MCP rehberleri, YDS Arapça Kütüphanesi, İ'râb Motoru ve yazılar. En yeni gönderi en üstte.">
-<meta property="og:title" content="aibic bağlantıları — Tümerkan Çimen">
-<meta property="og:description" content="aibic.tr gönderilerinde geçen bütün bağlantılar, en yenisi en üstte.">
+<title>aibic — uygulamalar, araçlar ve gönderi bağlantıları · Tümerkan Çimen</title>
+<meta name="description" content="aibic'in tek merkezi: YDS Arapça uygulaması, İ'râb Motoru, Claude skill'leri, araç seçkisi ve @aibic.tr Instagram gönderilerinin bütün bağlantıları. En yeni gönderi en üstte.">
+<meta property="og:title" content="aibic — her şey tek yerde">
+<meta property="og:description" content="Uygulamalar, araçlar ve aibic.tr gönderilerinin bütün bağlantıları, en yenisi en üstte.">
 <meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
 <link rel="canonical" href="https://tumerkancimen.com/aibic/">
 <meta property="og:url" content="https://tumerkancimen.com/aibic/">
@@ -16,19 +16,52 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css?v=20261217">
 <link rel="stylesheet" href="../assets/amiri.css?v=20261217">
+<!--
+  BU SAYFAYI ELLE DÜZENLEME: gönderi listesi, "son gönderi" ve bütün sayaçlar
+  aibic/gonderiler.json'dan üretilir. Yeni gönderi için:
+    1) gonderiler.json dizisinin en üstüne kaydı ekle
+    2) depo kökünde: python3 aibic/uret.py
+  İşaretli bölgelerin (<!- - …:BASLA - -> / BITIR) dışındaki her şey elle düzenlenebilir.
+-->
 <style>
-  .ab-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
-  .ab-head img { width: 44px; height: 44px; }
-  .ab-quick { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 28px 0 44px; }
-  .ab-quick .tool-card { padding: 16px 18px; }
-  .ab-label { margin: 0 0 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-muted); }
-  .ab-list { list-style: none; margin: 22px 0 0; padding: 0; border-top: 1px solid var(--border); }
+  html { scroll-behavior: smooth; }
+  .ab-hero { display: grid; grid-template-columns: auto 1fr; gap: 22px 28px; align-items: center; }
+  .ab-hero-emblem { width: 92px; height: 92px; padding: 16px; border-radius: 26px; border: 1px solid var(--border-gold); background: var(--panel-bg); box-shadow: var(--shadow-glass); }
+  .ab-hero-emblem img { width: 100%; height: 100%; display: block; }
+  .ab-hero h1 { margin: 6px 0 0; }
+  .ab-hero .tools-intro { grid-column: 1 / -1; margin: 0; max-width: 660px; }
+  .ab-cta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px; }
+  .ab-jump { position: sticky; top: 0; z-index: 20; margin: 34px -20px 0; padding: 10px 20px; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; background: rgba(12, 9, 6, 0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+  .ab-jump::-webkit-scrollbar { display: none; }
+  .ab-jump a { flex: 0 0 auto; padding: 7px 14px; border-radius: var(--radius-pill); border: 1px solid var(--border); font-size: 13.5px; color: var(--ink-soft); white-space: nowrap; transition: all 0.25s var(--ease); }
+  .ab-jump a:hover, .ab-jump a.is-active { border-color: var(--border-gold); color: var(--gold-bright); background: var(--gold-soft); }
+  .ab-sec { padding-top: 56px; scroll-margin-top: 64px; }
+  .ab-sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; margin-bottom: 18px; }
+  .ab-sec-head h2 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(26px, 4vw, 34px); line-height: 1.15; color: var(--ink); }
+  .ab-sec-head h2 em { color: var(--gold); }
+  .ab-sec-head .ab-sec-note { font-size: 13px; letter-spacing: 0.06em; color: var(--ink-muted); }
+  .ab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .ab-grid .tool-card { padding: 18px 20px; justify-content: flex-start; gap: 0; }
+  .ab-grid .ab-card-tag, .ab-grid .ab-langs { margin-top: auto; padding-top: 12px; }
+  .ab-grid .tool-desc { margin: 6px 0 0; }
+  .ab-card-tag { display: inline-block; font-size: 12.5px; letter-spacing: 0.04em; color: var(--gold); }
+  .ab-langs { display: flex; gap: 6px; }
+  .ab-langs a { padding: 4px 10px; border-radius: var(--radius-pill); border: 1px solid var(--border); font-size: 12px; color: var(--ink-soft); }
+  .ab-langs a:hover { border-color: var(--border-gold); color: var(--gold-bright); }
+  .ab-latest { list-style: none; margin: 0; padding: 0 22px; border: 1px solid var(--border-gold); border-radius: var(--radius-md); background: var(--panel-bg); box-shadow: var(--shadow-glass); }
+  .ab-latest .ab-post:last-child { border-bottom: 0; }
+  .ab-tools-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 4px; }
+  .ab-search { flex: 1 1 260px; min-height: 44px; padding: 10px 16px; border-radius: var(--radius-pill); border: 1px solid var(--border-strong); background: rgba(243, 233, 219, 0.04); color: var(--ink); font: inherit; font-size: 15px; }
+  .ab-search::placeholder { color: var(--ink-muted); }
+  .ab-search:focus { outline: none; border-color: var(--border-gold); }
+  .ab-empty { margin: 22px 0 0; color: var(--ink-muted); font-size: 15px; }
+  .ab-list { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--border); }
   .ab-post { padding: 20px 0 22px; border-bottom: 1px solid var(--border); }
   .ab-post[hidden] { display: none; }
   .ab-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-bottom: 6px; font-size: 12.5px; letter-spacing: 0.06em; color: var(--ink-muted); }
   .ab-meta .tool-cat { font-size: 11px; }
-  .ab-title { margin: 0; font-size: 19px; line-height: 1.35; font-weight: 500; color: var(--ink); }
-  .ab-title .ar { font-size: 1.25em; color: var(--gold-bright); font-weight: 400; }
+  .ab-title { margin: 0; font-family: inherit; font-size: 19px; line-height: 1.35; font-weight: 500; color: var(--ink); }
+  .ab-title .ar, .ab-desc .ar { font-family: var(--font-ar); font-size: 1.25em; color: var(--gold-bright); font-weight: 400; }
   .ab-desc { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink-soft); max-width: 680px; }
   .ab-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
   .ab-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 16px; border-radius: var(--radius-pill); font-size: 14px; line-height: 1.2; transition: all 0.25s var(--ease); }
@@ -36,13 +69,22 @@
   .ab-btn-main:hover { background: var(--gold-bright); border-color: var(--gold-bright); }
   .ab-btn-ig { border: 1px solid var(--border-strong); color: var(--ink-soft); }
   .ab-btn-ig:hover { border-color: var(--border-gold); color: var(--ink); }
-  .ab-note { margin-top: 32px; font-size: 14px; line-height: 1.6; color: var(--ink-muted); }
+  .ab-writings { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
+  .ab-writings a { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); color: var(--ink-soft); font-size: 16px; }
+  .ab-writings a:hover { color: var(--gold-bright); }
+  .ab-writings span:last-child { color: var(--ink-muted); font-size: 13px; white-space: nowrap; }
+  .ab-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 14px; }
+  .ab-mail a { font-family: var(--font-display); font-size: clamp(20px, 3.4vw, 26px); color: var(--gold-bright); word-break: break-all; }
   @media (max-width: 560px) {
-    .ab-quick { grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 32px; }
-    .ab-quick .tool-card { padding: 14px; }
-    .ab-quick .tool-desc { display: none; }
+    .ab-hero { gap: 18px 16px; }
+    .ab-hero-emblem { width: 64px; height: 64px; padding: 11px; border-radius: 18px; }
+    .ab-hero h1 { font-size: 36px; }
+    .ab-cta .ab-btn { flex: 0 1 auto; }
+    .ab-sec { padding-top: 44px; }
+    .ab-grid { grid-template-columns: 1fr; gap: 10px; }
     .ab-title { font-size: 17.5px; }
     .ab-btn { flex: 1 1 auto; justify-content: center; }
+    .ab-latest { padding: 0 16px; }
   }
 </style>
 </head>
@@ -52,80 +94,134 @@
   <div class="container subpage-hero-content">
     <div class="subpage-topbar" style="margin-bottom: 40px">
       <a class="back-pill" href="../">← Tümerkan Çimen</a>
-      <span class="subpage-meta-chip">30 gönderi</span>
+      <span class="subpage-meta-chip"><span data-sayac="toplam">33</span> gönderi</span>
     </div>
   </div>
 </header>
 
 <main class="tools-section" style="padding-top: 0">
   <div class="container">
-    <div class="ab-head">
-      <img src="../img/aibic-emblem.svg" alt="" aria-hidden="true">
-      <p class="eyebrow" style="margin: 0">aibic · Instagram</p>
-    </div>
-    <h1 class="section-heading" style="margin-bottom: 0">Gönderilerin <em>bağlantıları</em></h1>
-    <p class="tools-intro" style="max-width: 640px">Instagram'da "bağlantı biyografide" dediğim her şey burada. En yeni gönderi en üstte; aradığın gönderinin altındaki altın düğmeye dokun.</p>
 
-    <p class="ab-label" style="margin-top: 36px">En çok istenenler</p>
-    <div class="ab-quick">
-      <a class="tool-card" href="https://tumerkancimen.github.io/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">
-        <div class="tool-head"><span class="tool-name">Aibic YDS Arapça</span><span class="tool-ext" aria-hidden="true">↗</span></div>
-        <p class="tool-desc" style="margin: 0">Deneme, kelime kartları, dil bilgisi, yanlış defteri</p>
-      </a>
-      <a class="tool-card" href="https://github.com/tumerkancimen/yds-yokdil-arapca/releases/latest/download/aibic-yds-arapca.apk" rel="noopener noreferrer">
-        <div class="tool-head"><span class="tool-name">Aibic YDS Arapça · Android (APK)</span><span class="tool-ext" aria-hidden="true">↓</span></div>
-        <p class="tool-desc" style="margin: 0">Çevrimdışı çalışan Android uygulaması; iPhone'da siteyi "Ana Ekrana Ekle" ile kur</p>
-      </a>
-      <a class="tool-card" href="https://tumerkancimen.github.io/irab-motoru/" target="_blank" rel="noopener noreferrer">
-        <div class="tool-head"><span class="tool-name">İ'râb Motoru</span><span class="tool-ext" aria-hidden="true">↗</span></div>
-        <p class="tool-desc" style="margin: 0">Arapça kelime ve cümleyi dört katmanda çözümler</p>
-      </a>
-      <a class="tool-card" href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">
-        <div class="tool-head"><span class="tool-name">Claude skill'lerim</span><span class="tool-ext" aria-hidden="true">↗</span></div>
-        <p class="tool-desc" style="margin: 0">Hepsi GitHub'da, herkese açık ve MIT lisanslı</p>
-      </a>
-      <a class="tool-card" href="../araclar.html">
-        <div class="tool-head"><span class="tool-name">Araç seçkisi</span><span class="tool-ext" aria-hidden="true">→</span></div>
-        <p class="tool-desc" style="margin: 0">Tanıttığım MCP'ler ve başkalarının skill'leri</p>
-      </a>
+    <div class="ab-hero">
+      <div class="ab-hero-emblem"><img src="../img/aibic-emblem.svg" alt="aibic amblemi"></div>
+      <div>
+        <p class="eyebrow" style="margin: 0" lang="en">aibic · @aibic.tr</p>
+        <h1 class="section-heading" style="margin-bottom: 0">Her şey <em>tek yerde</em></h1>
+      </div>
+      <p class="tools-intro">Arapça öğrenenlere, akademide çalışanlara yapay zekâ araçları. Uygulamalar, araçlar ve Instagram'da "bağlantı biyografide" dediğim her şey burada.</p>
+      <div class="ab-cta">
+        <a class="ab-btn ab-btn-main" href="#gonderiler">Gönderi bağlantıları ↓</a>
+        <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener noreferrer">Instagram'da takip et ↗</a>
+      </div>
     </div>
 
-    <div class="filter-bar" role="group" aria-label="Gönderi türleri">
-      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tümü <span class="filter-count">33</span></button>
-      <button type="button" class="filter-btn" data-filter="arac" aria-pressed="false">Araçlar ve yapay zekâ <span class="filter-count">15</span></button>
-      <button type="button" class="filter-btn" data-filter="yds" aria-pressed="false">YDS · Rubâiyyât <span class="filter-count">11</span></button>
-      <button type="button" class="filter-btn" data-filter="edebiyat" aria-pressed="false">Kıssa, şiir, yazı <span class="filter-count">7</span></button>
-    </div>
+    <nav class="ab-jump" aria-label="Sayfa bölümleri">
+      <a href="#son">Son gönderi</a>
+      <a href="#uygulamalar">Uygulamalar</a>
+      <a href="#araclar">Araçlar</a>
+      <a href="#gonderiler">Bütün gönderiler</a>
+      <a href="#yazilar">Yazılar</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
 
-    <!--
-      YENİ GÖNDERİ EKLEMEK İÇİN: Aşağıdaki kalıbı kopyala, listenin EN ÜSTÜNE yapıştır.
-      data-tool-cat: arac | yds | edebiyat
-      Bağlantı yoksa <a class="ab-btn ab-btn-main"> satırını sil. Üstteki iki sayacı (33) da bir artır.
-
-      <li class="ab-post" data-tool-cat="arac">
-        <div class="ab-meta"><time datetime="2026-12-10">10 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Başlık</h2>
-        <p class="ab-desc">Bir cümlelik açıklama.</p>
+    <section id="son" class="ab-sec">
+      <div class="ab-sec-head">
+        <h2>Son <em>gönderi</em></h2>
+        <span class="ab-sec-note" data-sayac="son-tarih">13 Aralık 2026</span>
+      </div>
+      <ul class="ab-latest">
+      <!-- SON:BASLA -->
+      <li class="ab-post" data-ab-cat="arac">
+        <div class="ab-meta"><time datetime="2026-12-13">13 Aralık</time><span class="tool-cat">Reels</span></div>
+        <h3 class="ab-title">Gemini'de beceri kur: Gem'lerin yerine gelen özellik</h3>
+        <p class="ab-desc">Gem'ler 17 Aralık'ta kalkıyor, yerine beceriler geldi. Gemini'ye bir kez öğrettiğin kalıcı talimatı adım adım kurmak: Customize, Skills, Create, sonra ad, açıklama ve talimat.</p>
         <div class="ab-links">
-          <a class="ab-btn ab-btn-main" href="https://..." target="_blank" rel="noopener noreferrer">Bağlantı adı ↗</a>
-          <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/KOD/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
+          <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Dg4S5Fbhr9c/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
-    -->
-    <ol class="ab-list" reversed>
+      <!-- SON:BITIR -->
+      </ul>
+    </section>
 
-      <li class="ab-post" data-tool-cat="arac">
+    <section id="uygulamalar" class="ab-sec">
+      <div class="ab-sec-head">
+        <h2>Uygulamalar</h2>
+        <span class="ab-sec-note">web · Android</span>
+      </div>
+      <div class="ab-grid">
+        <a class="tool-card" href="https://tumerkancimen.github.io/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">
+          <div class="tool-head"><span class="tool-name">Aibic YDS Arapça</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+          <p class="tool-desc">YDS ve YÖKDİL Arapça için 1.000'i aşkın soru, süreli deneme, kelime kartları, okuma parçaları ve yanlış defteri.</p>
+          <span class="ab-card-tag">Web · iPhone'da "Ana Ekrana Ekle"</span>
+        </a>
+        <a class="tool-card" href="https://github.com/tumerkancimen/yds-yokdil-arapca/releases/latest/download/aibic-yds-arapca.apk" rel="noopener noreferrer">
+          <div class="tool-head"><span class="tool-name">Aibic YDS Arapça · Android</span><span class="tool-ext" aria-hidden="true">↓</span></div>
+          <p class="tool-desc">Aynı uygulamanın çevrimdışı çalışan Android sürümü. APK dosyası olarak iner.</p>
+          <span class="ab-card-tag">Android · APK</span>
+        </a>
+        <a class="tool-card" href="https://tumerkancimen.github.io/irab-motoru/" target="_blank" rel="noopener noreferrer">
+          <div class="tool-head"><span class="tool-name">İ'râb Motoru</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+          <p class="tool-desc">Arapça kelime ve cümleyi sarf, nahiv, anlam ve belâgat katmanlarında çözümler.</p>
+          <span class="ab-card-tag">Web</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="araclar" class="ab-sec">
+      <div class="ab-sec-head">
+        <h2>Araçlar ve <em>skill'ler</em></h2>
+      </div>
+      <div class="ab-grid">
+        <a class="tool-card" href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">
+          <div class="tool-head"><span class="tool-name">Claude skill'lerim</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+          <p class="tool-desc">Akademik araştırma asistanı, YDS çalışma asistanı, soru bankası ve diğerleri. Hepsi GitHub'da, herkese açık ve MIT lisanslı.</p>
+        </a>
+        <a class="tool-card" href="../araclar/kitap-ceviri/">
+          <div class="tool-head"><span class="tool-name">Kitap Çevirisi skill'i</span><span class="tool-ext" aria-hidden="true">→</span></div>
+          <p class="tool-desc">Uzun metni dipnotları ve içindekiler tablosuyla eksiksiz bir Word dosyasına çevirir.</p>
+        </a>
+        <div class="tool-card">
+          <a href="../araclar.html" style="display: block">
+            <div class="tool-head"><span class="tool-name">Araç seçkisi</span><span class="tool-ext" aria-hidden="true">→</span></div>
+            <p class="tool-desc">Kullandığım ve tanıttığım <span data-sayac="araclar">32</span> araç: başkalarının skill'leri, İslami ilim MCP'leri, akademik araçlar.</p>
+          </a>
+          <div class="ab-langs" aria-label="Araç seçkisinin dilleri">
+            <a href="../araclar.html" hreflang="tr">Türkçe</a>
+            <a href="../en/araclar.html" hreflang="en">English</a>
+            <a href="../ar/araclar.html" hreflang="ar" lang="ar">العربية</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gonderiler" class="ab-sec">
+      <div class="ab-sec-head">
+        <h2>Bütün <em>gönderiler</em></h2>
+        <span class="ab-sec-note">en yeni en üstte</span>
+      </div>
+      <div class="ab-tools-row">
+        <input class="ab-search" type="search" placeholder="Gönderilerde ara: Rubâiyyât, MCP, kıssa…" aria-label="Gönderilerde ara" data-ab-search>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Gönderi türleri">
+        <button type="button" class="filter-btn" data-ab-filter="all" aria-pressed="true">Tümü <span class="filter-count" data-sayac="toplam">33</span></button>
+        <button type="button" class="filter-btn" data-ab-filter="arac" aria-pressed="false">Araçlar ve yapay zekâ <span class="filter-count" data-sayac="arac">15</span></button>
+        <button type="button" class="filter-btn" data-ab-filter="yds" aria-pressed="false">YDS · Rubâiyyât <span class="filter-count" data-sayac="yds">11</span></button>
+        <button type="button" class="filter-btn" data-ab-filter="edebiyat" aria-pressed="false">Kıssa, şiir, yazı <span class="filter-count" data-sayac="edebiyat">7</span></button>
+      </div>
+      <ol class="ab-list" reversed data-ab-list>
+      <!-- GONDERILER:BASLA -->
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-13">13 Aralık</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Gemini'de beceri kur: Gem'lerin yerine gelen özellik</h2>
+        <h3 class="ab-title">Gemini'de beceri kur: Gem'lerin yerine gelen özellik</h3>
         <p class="ab-desc">Gem'ler 17 Aralık'ta kalkıyor, yerine beceriler geldi. Gemini'ye bir kez öğrettiğin kalıcı talimatı adım adım kurmak: Customize, Skills, Create, sonra ad, açıklama ve talimat.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Dg4S5Fbhr9c/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-12">12 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Türkçe Humanizer: yapay zekâ izlerini temizle</h2>
+        <h3 class="ab-title">Türkçe Humanizer: yapay zekâ izlerini temizle</h3>
         <p class="ab-desc">Büşra Begçecanlı'nın açık kaynak skill'i, yapay zekâyla yazılmış Türkçedeki izleri bulup temizliyor; metnin türüne göre çalışıyor ve neyi neden değiştirdiğini rapor ediyor. MIT lisanslı ve ücretsiz.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://github.com/bushrabeg/turkce-humanizer" target="_blank" rel="noopener noreferrer">Türkçe Humanizer ↗</a>
@@ -133,18 +229,18 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="edebiyat">
+      <li class="ab-post" data-ab-cat="edebiyat">
         <div class="ab-meta"><time datetime="2026-12-10">10 Aralık</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Regâib Kandili: üç ayların kapısı</h2>
+        <h3 class="ab-title">Regâib Kandili: üç ayların kapısı</h3>
         <p class="ab-desc">"Regâib" ne demek, bu gece neden önemli? Ramazan'a hazırlık için kısa bir hatırlatma ve <span class="ar" lang="ar" dir="rtl">اللَّهُمَّ بَلِّغْنَا رَمَضَانَ</span> duası.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgxNzFqxG1K/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-10">10 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Dijital Çanta: 202 araçlık Arapça rehberi</h2>
+        <h3 class="ab-title">Dijital Çanta: 202 araçlık Arapça rehberi</h3>
         <p class="ab-desc">Ebû Osmân er-Râzihî'nin derlediği rehber: kütüphaneler, Kur'an ve hadis kaynakları, OCR, PDF, hareke araçları bir arada. Bağımsız bir derleme; yayımlanmamış metinlerini yükleme.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://steady-dieffenbachia-3edd37.netlify.app/#tg" target="_blank" rel="noopener noreferrer">Dijital Çanta ↗</a>
@@ -152,27 +248,27 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-12-09">9 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Rubâiyyât No. 08 · <span class="ar" lang="ar" dir="rtl">حَتَّى</span></h2>
+        <h3 class="ab-title">Rubâiyyât No. 08 · <span class="ar" lang="ar" dir="rtl">حَتَّى</span></h3>
         <p class="ab-desc">Bazen "için", bazen "-e kadar": YDS'de şıkları en çok karıştırtan edatlardan biri.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/Dgu3iKgjguI/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="edebiyat">
+      <li class="ab-post" data-ab-cat="edebiyat">
         <div class="ab-meta"><time datetime="2026-12-09">9 Aralık</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Lâmiyyetü İbni'l-Verdî: mini belgesel</h2>
+        <h3 class="ab-title">Lâmiyyetü İbni'l-Verdî: mini belgesel</h3>
         <p class="ab-desc">Yüzyıllardır ezberlenen nasihat şiiri: şair kime, neden yazdı, şiir bugüne nasıl ulaştı?</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DguHKEGhuNq/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="edebiyat">
+      <li class="ab-post" data-ab-cat="edebiyat">
         <div class="ab-meta"><time datetime="2026-12-08">8 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Arapçada seslerin bile adı var: el-Mi'vân cetveli</h2>
+        <h3 class="ab-title">Arapçada seslerin bile adı var: el-Mi'vân cetveli</h3>
         <p class="ab-desc">el-Mi'vân'daki ses adları için Türkçe karşılık ve tasrîf cetveli. Ücretsiz.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://doi.org/10.5281/zenodo.24166025" target="_blank" rel="noopener noreferrer">Cetvel (Zenodo) ↗</a>
@@ -181,27 +277,27 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-12-07">7 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Rubâiyyât No. 07 · <span class="ar" lang="ar" dir="rtl">مِنْ أَجْلِ</span></h2>
+        <h3 class="ab-title">Rubâiyyât No. 07 · <span class="ar" lang="ar" dir="rtl">مِنْ أَجْلِ</span></h3>
         <p class="ab-desc">Haber Arapçasında "yakalandı" demek için fiili edilgen yapmazlar. Peki ne derler?</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/Dgp1d--iKR9/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-12-07">7 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">İ'râb bulmacası: Lâmiyye'den bir beyit</h2>
+        <h3 class="ab-title">İ'râb bulmacası: Lâmiyye'den bir beyit</h3>
         <p class="ab-desc">Beyitteki altın kelimenin i'râbı ne? YDS ve YÖKDİL'deki i'râb tuzaklarına bir örnek.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/DgpSNmDCJ6Q/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-06">6 Aralık</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">MCP nedir, Claude'a nasıl bağlanır? (Sıfırdan Başla 02)</h2>
+        <h3 class="ab-title">MCP nedir, Claude'a nasıl bağlanır? (Sıfırdan Başla 02)</h3>
         <p class="ab-desc">Örnek olarak Şâmile'yi bağlıyoruz. Bağlayıcı adresi: mcp.shamela.ws. Adresi her zaman servisin kendi sayfasından al.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://shamela.ws/mcp-guide/" target="_blank" rel="noopener noreferrer">Şâmile MCP rehberi ↗</a>
@@ -209,9 +305,9 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-06">6 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Çalışma kâğıdını etkileşimli kitaba çevir</h2>
+        <h3 class="ab-title">Çalışma kâğıdını etkileşimli kitaba çevir</h3>
         <p class="ab-desc">Sharief Abdelmonem'in Claude skill'i: PDF ya da sayfa fotoğrafından çevrimdışı çalışan tek dosyalık HTML kitap.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://github.com/shariefabdelmonem/interactive-book-builder" target="_blank" rel="noopener noreferrer">interactive-book-builder ↗</a>
@@ -219,18 +315,18 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-12-05">5 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Rubâiyyât No. 06 · <span class="ar" lang="ar" dir="rtl">حَيْثُ إِنَّ</span></h2>
+        <h3 class="ab-title">Rubâiyyât No. 06 · <span class="ar" lang="ar" dir="rtl">حَيْثُ إِنَّ</span></h3>
         <p class="ab-desc">"Bir eli yağda bir eli balda" Arapçada nasıl denir? Bir de YDS'nin sevdiği حَيْثُ إِنَّ.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/DgkjiHTjbu8/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-05">5 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">İ'râb Motoru: Elfiyye'nin ilk beyti</h2>
+        <h3 class="ab-title">İ'râb Motoru: Elfiyye'nin ilk beyti</h3>
         <p class="ab-desc">Yazdığın Arapça kelime ya da cümleyi i'râb, morfoloji, semantik ve belâgat katmanlarında çözümler. Ücretsiz, tarayıcıdan çalışır.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://tumerkancimen.github.io/irab-motoru/" target="_blank" rel="noopener noreferrer">İ'râb Motoru ↗</a>
@@ -238,18 +334,18 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-12-04">4 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Rubâiyyât No. 05 · <span class="ar" lang="ar" dir="rtl">لِأَنَّهُ</span></h2>
+        <h3 class="ab-title">Rubâiyyât No. 05 · <span class="ar" lang="ar" dir="rtl">لِأَنَّهُ</span></h3>
         <p class="ab-desc">"Çünkü" demenin YDS'deki en sık yolu ve "aç karnına"nın Arapçası.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/DgiAvFgiG_X/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="edebiyat">
+      <li class="ab-post" data-ab-cat="edebiyat">
         <div class="ab-meta"><time datetime="2026-12-04">4 Aralık</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Yâsîn'deki adam kim? Ashâbü'l-karye kıssası</h2>
+        <h3 class="ab-title">Yâsîn'deki adam kim? Ashâbü'l-karye kıssası</h3>
         <p class="ab-desc">Kıssanın Taberî, Kurtubî ve İbn Kesîr'deki ayrıntılarını derlediğim makalenin tamamı.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="../yazilar/ashabul-karye.html">Makaleyi oku →</a>
@@ -257,9 +353,9 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-03">3 Aralık</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Skill nedir, Claude'a nasıl kurulur?</h2>
+        <h3 class="ab-title">Skill nedir, Claude'a nasıl kurulur?</h3>
         <p class="ab-desc">YDS Arapça Çalışma Asistanı'nı adım adım kuruyoruz. Diğer skill'ler de aynı yolla kurulur.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://github.com/tumerkancimen/yds-arapca-calisma-asistani" target="_blank" rel="noopener noreferrer">Videodaki skill ↗</a>
@@ -268,18 +364,18 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-12-03">3 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Rubâiyyât No. 04 · <span class="ar" lang="ar" dir="rtl">لِ</span></h2>
+        <h3 class="ab-title">Rubâiyyât No. 04 · <span class="ar" lang="ar" dir="rtl">لِ</span></h3>
         <p class="ab-desc">Sebep ve amaç bildiren لِ, سُلْطَة, اِسْتَأْثَرَ ve "kara kaşı kara gözü için" deyimi.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/DgfAHrjCIg9/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-03">3 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">YDS/YÖKDİL Arapça Çalışma Asistanı</h2>
+        <h3 class="ab-title">YDS/YÖKDİL Arapça Çalışma Asistanı</h3>
         <p class="ab-desc">Kelime, çeviri, soru çözümü, gramer ve paragraf için Claude skill'i. ChatGPT ve Gemini'de de kullanılabilir.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://github.com/tumerkancimen/yds-arapca-calisma-asistani" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -287,27 +383,27 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-12-02">2 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Rubâiyyât No. 03 · <span class="ar" lang="ar" dir="rtl">بِمَا أَنَّ</span></h2>
+        <h3 class="ab-title">Rubâiyyât No. 03 · <span class="ar" lang="ar" dir="rtl">بِمَا أَنَّ</span></h3>
         <p class="ab-desc">Türkçedeki "-den" yanıltmasın: "etkilenmek" مِنْ ile değil بِـ ile kurulur.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/DgcVPtWiGD0/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-12-01">1 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Rubâiyyât No. 02 · <span class="ar" lang="ar" dir="rtl">فَقَدْ</span></h2>
+        <h3 class="ab-title">Rubâiyyât No. 02 · <span class="ar" lang="ar" dir="rtl">فَقَدْ</span></h3>
         <p class="ab-desc">"Çünkü" anlamına da gelen فَقَدْ ve uçuş metinlerinin favorisi مَطَبٌّ هَوَائِيٌّ.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/DgadDiFiF90/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-01">1 Aralık</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Claude'u Turath'a bağla</h2>
+        <h3 class="ab-title">Claude'u Turath'a bağla</h3>
         <p class="ab-desc">Turath kütüphanesini Claude'a bağlayınca cevap doğrudan kitaptan gelir. Bağlantı adresi: mcp.turath.io/mcp/</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://turath.io/" target="_blank" rel="noopener noreferrer">turath.io ↗</a>
@@ -315,27 +411,27 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-11-30">30 Kasım</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Rubâiyyât No. 01 · <span class="ar" lang="ar" dir="rtl">فَـ</span></h2>
+        <h3 class="ab-title">Rubâiyyât No. 01 · <span class="ar" lang="ar" dir="rtl">فَـ</span></h3>
         <p class="ab-desc">Serinin ilk kartı: tek harfle cümlenin yönünü değiştiren فَـ ve günün dört parçası.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/DgXp3TIiNkO/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="edebiyat">
+      <li class="ab-post" data-ab-cat="edebiyat">
         <div class="ab-meta"><time datetime="2026-11-29">29 Kasım</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Kendi ölüm fermanını satın alan vezir</h2>
+        <h3 class="ab-title">Kendi ölüm fermanını satın alan vezir</h3>
         <p class="ab-desc">Mu'tasım'ın sarayında bir kıskançlık tuzağı. Kaynak: el-İbşîhî, el-Müstatraf.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgVOZpwhr_P/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-11-29">29 Kasım</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Ders notunu Arapça soru bankasına çevir</h2>
+        <h3 class="ab-title">Ders notunu Arapça soru bankasına çevir</h3>
         <p class="ab-desc">Sağdan sola düzenlenmiş, etkileşimli soru bankası sitesi üreten Claude skill'i. Orijinal prompt Haitham Alshareif'e aittir.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://github.com/tumerkancimen/question-bank" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -343,18 +439,18 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="edebiyat">
+      <li class="ab-post" data-ab-cat="edebiyat">
         <div class="ab-meta"><time datetime="2026-11-28">28 Kasım</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Nâbiga ve Nu'mân</h2>
+        <h3 class="ab-title">Nâbiga ve Nu'mân</h3>
         <p class="ab-desc">Bir şair, tek bir beyitle idam fermanını geri aldırdı.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgSktf3hJe1/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-11-28">28 Kasım</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Claude'u Zotero'ya bağla</h2>
+        <h3 class="ab-title">Claude'u Zotero'ya bağla</h3>
         <p class="ab-desc">Okuma listesini temalara ayırmak ve etiketlemek yarım saate iniyor. Zotero'nun açık olması şart.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://github.com/cookjohn/zotero-mcp" target="_blank" rel="noopener noreferrer">Zotero MCP eklentisi ↗</a>
@@ -362,18 +458,18 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="edebiyat">
+      <li class="ab-post" data-ab-cat="edebiyat">
         <div class="ab-meta"><time datetime="2026-11-27">27 Kasım</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Mahmûd Derviş: "Kimlik Kartı"</h2>
+        <h3 class="ab-title">Mahmûd Derviş: "Kimlik Kartı"</h3>
         <p class="ab-desc">Şiirin ilk iki bölümü, Derviş'in kendi okuyuşundan.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgQKqcxPQEl/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-11-26">26 Kasım</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Akademik Araştırma Asistanı</h2>
+        <h3 class="ab-title">Akademik Araştırma Asistanı</h3>
         <p class="ab-desc">Önce sana soru sorup sonra çıktı üreten Claude skill'i: literatür, araştırma boşluğu, yöntem, yazım, dergi seçimi.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://github.com/tumerkancimen/akademik-arastirma-asistani" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -381,9 +477,9 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-11-25">25 Kasım</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">Claude'u Şâmile'ye bağla: 7 adım</h2>
+        <h3 class="ab-title">Claude'u Şâmile'ye bağla: 7 adım</h3>
         <p class="ab-desc">Tahmin etmek yerine kitabı açıp oradan okusun. Kurmadan önce 6. slayta mutlaka bak.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://shamela.ws/mcp-guide/" target="_blank" rel="noopener noreferrer">Şâmile MCP rehberi ↗</a>
@@ -391,9 +487,9 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-11-23">23 Kasım</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Bu hesapta ne var?</h2>
+        <h3 class="ab-title">Bu hesapta ne var?</h3>
         <p class="ab-desc">YDS Arapça Kütüphanesi, İ'râb Motoru ve Claude skill'lerim: hepsi herkese açık.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://tumerkancimen.github.io/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">Aibic YDS Arapça ↗</a>
@@ -403,45 +499,118 @@
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-11-21">21 Kasım</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">YDS'den önce son tekrar: 5 kart</h2>
+        <h3 class="ab-title">YDS'den önce son tekrar: 5 kart</h3>
         <p class="ab-desc">Olumsuzlama, fiil + harf-i cer ikilileri, paragraf bağlaçları, إِنَّ ve kardeşleri, sınav günü zamanı.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/Df_-WlJCGSd/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="yds">
+      <li class="ab-post" data-ab-cat="yds">
         <div class="ab-meta"><time datetime="2026-11-20">20 Kasım</time><span class="tool-cat">Reels</span></div>
-        <h2 class="ab-title">Sınav sabahı için 5 kısa kural</h2>
+        <h3 class="ab-title">Sınav sabahı için 5 kısa kural</h3>
         <p class="ab-desc">Akılsız çoğul, harf-i cer, بِسَبَبِ, لَمْ ve لَنْ farkı, كُلَّمَا ve لَوْ … لَـ kalıpları.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Df-BqlQBODZ/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
 
-      <li class="ab-post" data-tool-cat="arac">
+      <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-11-19">19 Kasım</time><span class="tool-cat">Karusel</span></div>
-        <h2 class="ab-title">YDS Arapça Çalışma Kütüphanesi</h2>
+        <h3 class="ab-title">YDS Arapça Çalışma Kütüphanesi</h3>
         <p class="ab-desc">Deneme sınavı, kelime ve kalıp kartları, dil bilgisi, Kalıp Avcısı, yanlış defteri, plan ve takip. Hesap açmak gerekmez.</p>
         <div class="ab-links">
           <a class="ab-btn ab-btn-main" href="https://tumerkancimen.github.io/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">Kütüphaneyi aç ↗</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/Df6gBHQDbLk/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
+      <!-- GONDERILER:BITIR -->
+      </ol>
+      <p class="ab-empty" data-ab-empty hidden>Bu aramaya uyan gönderi yok. Başka bir kelime dene ya da bana yaz.</p>
+    </section>
 
-    </ol>
+    <section id="yazilar" class="ab-sec">
+      <div class="ab-sec-head">
+        <h2>Yazılar</h2>
+        <a class="ab-sec-note" href="../#yazilar" style="color: var(--gold)">Hepsi ana sayfada →</a>
+      </div>
+      <ul class="ab-writings">
+        <li><a href="../yazilar/ashabul-karye.html"><span>Yâsîn Sûresinde Ashâbu'l-Karye Kıssası</span><span>makale · Arapça</span></a></li>
+        <li><a href="../yazilar/tekit-edatlari.html"><span>Kur'ân Meâllerinde Yâsîn Sûresi'ndeki Tekit Edatları</span><span>makale</span></a></li>
+        <li><a href="../yazilar/el-mivan.html"><span>el-Mi'vân: seslerin adları ve cetvel</span><span>tercüme</span></a></li>
+        <li><a href="../yazilar/siirler.html"><span>Şiirler</span><span>edebî</span></a></li>
+      </ul>
+    </section>
 
-    <p class="ab-note">Bir bağlantı çalışmıyorsa ya da aradığın gönderi burada yoksa <a href="mailto:aibic@aibic.tr" style="color: var(--gold)">aibic@aibic.tr</a> adresine yaz ya da Instagram'dan <a href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener noreferrer" style="color: var(--gold)">@aibic.tr</a>'ye mesaj at.</p>
+    <section id="iletisim" class="ab-sec">
+      <div class="ab-sec-head">
+        <h2>İletişim</h2>
+      </div>
+      <p class="tools-intro" style="margin-top: 0">Bir bağlantı çalışmıyorsa, aradığın gönderi burada yoksa ya da bir sorun varsa yaz.</p>
+      <div class="ab-mail">
+        <a href="mailto:aibic@aibic.tr">aibic@aibic.tr</a>
+        <button type="button" class="copy-btn" data-copy-text="aibic@aibic.tr" data-copied="Kopyalandı ✓">Kopyala</button>
+      </div>
+      <div class="ab-links">
+        <a class="ab-btn ab-btn-ig" href="https://ig.me/m/aibic.tr" target="_blank" rel="noopener noreferrer">Instagram'dan mesaj ↗</a>
+        <a class="ab-btn ab-btn-ig" href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="ab-btn ab-btn-ig" href="../#iletisim">Tümerkan Çimen · ana site →</a>
+      </div>
+    </section>
 
-    <footer class="subpage-footer" style="margin-top: 48px">
+    <footer class="subpage-footer" style="margin-top: 64px">
       <a href="../">← Ana sayfa</a>
       <a href="../araclar.html" style="color: var(--gold)">Araç seçkisi →</a>
     </footer>
   </div>
 </main>
 
+<script>
+(function () {
+  var list = document.querySelector('[data-ab-list]');
+  if (!list) return;
+  var posts = Array.prototype.slice.call(list.querySelectorAll('.ab-post'));
+  var btns = document.querySelectorAll('[data-ab-filter]');
+  var search = document.querySelector('[data-ab-search]');
+  var empty = document.querySelector('[data-ab-empty]');
+  var cat = 'all';
+  var fold = function (s) {
+    return s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ًͯ-ْٰ]/g, '').replace(/ı/g, 'i');
+  };
+  posts.forEach(function (p) { p._text = fold(p.textContent); });
+  var apply = function () {
+    var q = search ? fold(search.value.trim()) : '';
+    var shown = 0;
+    posts.forEach(function (p) {
+      var ok = (cat === 'all' || p.getAttribute('data-ab-cat') === cat) && (!q || p._text.indexOf(q) !== -1);
+      p.hidden = !ok;
+      if (ok) shown++;
+    });
+    if (empty) empty.hidden = shown !== 0;
+  };
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      cat = btn.getAttribute('data-ab-filter');
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      apply();
+    });
+  });
+  if (search) search.addEventListener('input', apply);
+  if ('IntersectionObserver' in window) {
+    var links = {};
+    document.querySelectorAll('.ab-jump a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting || !links[e.target.id]) return;
+        Object.keys(links).forEach(function (k) { links[k].classList.toggle('is-active', k === e.target.id); });
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    document.querySelectorAll('.ab-sec').forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
 <script src="../assets/site.js?v=20261211"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

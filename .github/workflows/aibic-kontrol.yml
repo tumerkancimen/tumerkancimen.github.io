@@ -1,0 +1,24 @@
+name: aibic sayfası denetimi
+on:
+  pull_request:
+    paths:
+      - "aibic/**"
+      - "araclar.html"
+      - "en/araclar.html"
+      - "ar/araclar.html"
+  push:
+    branches: [main]
+    paths:
+      - "aibic/**"
+permissions:
+  contents: read
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: gonderiler.json ile index.html uyuşuyor mu?
+        run: python3 aibic/uret.py --kontrol
