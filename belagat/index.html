@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belâgat &amp; Edebiyat Atölyesi — Tümerkan Çimen</title>
+<meta name="description" content="Arap dili, belâgatı ve edebiyatı için 104 kavramlık sözlük, 2.140 akademik makale ve tez kaynakçası, 4 aşamalı okuma yolu, 26 tez önerisi ve 281 temel eser rehberi.">
+<meta property="og:title" content="Belâgat &amp; Edebiyat Atölyesi — Tümerkan Çimen">
+<meta property="og:description" content="104 belâgat kavramı, 2.140 akademik kaynakça kaydı, 4 aşamalı okuma yolu ve 281 temel eser tek açık araştırma merkezinde.">
+<meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
+<link rel="canonical" href="https://tumerkancimen.com/belagat/">
+<meta property="og:url" content="https://tumerkancimen.com/belagat/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C0906">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css?v=20261220">
+<link rel="stylesheet" href="../assets/amiri.css?v=20261217">
+<style>
+  :root {
+    --emerald: #5CC4A1;
+    --emerald-soft: rgba(92, 196, 161, 0.12);
+    --bad: #E06C65;
+  }
+  body { background: var(--bg); min-height: 100vh; }
+
+  .hub-top {
+    padding: 22px 0 18px;
+    border-bottom: 1px solid var(--border);
+    background: radial-gradient(circle at 82% 10%, rgba(227, 161, 91, 0.08), transparent 45%),
+                linear-gradient(180deg, rgba(20, 14, 10, 0.94), rgba(12, 9, 6, 0.72));
+  }
+  .hub-topbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .hub-links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .hub-chip-link {
+    font-size: 0.82rem; padding: 6px 13px; border-radius: var(--radius-pill);
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink-soft);
+    transition: all 0.2s var(--ease);
+  }
+  .hub-chip-link:hover { border-color: var(--border-gold); color: var(--gold-bright); }
+
+  .hub-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .hub-title {
+    margin: 0; font-family: var(--font-display); font-weight: 400;
+    font-size: clamp(1.85rem, 3.6vw, 2.75rem); line-height: 1.1;
+  }
+  .hub-title em { color: var(--gold-bright); font-style: italic; }
+  .hub-lead { margin: 10px 0 0; color: var(--ink-muted); font-size: 0.95rem; max-width: 66ch; }
+
+  .hub-stats { display: flex; gap: 10px; flex-wrap: wrap; }
+  .hub-stat {
+    padding: 8px 14px; border-radius: var(--radius-sm);
+    border: 1px solid var(--border); background: var(--surface); min-width: 92px;
+  }
+  .hub-stat b { display: block; font-family: var(--font-display); font-size: 1.35rem; font-weight: 500; color: var(--gold-bright); line-height: 1.1; }
+  .hub-stat span { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); }
+
+  .hub-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px; }
+  .hub-tab {
+    cursor: pointer; padding: 10px 17px; border-radius: var(--radius-pill);
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink-soft);
+    font-size: 0.88rem; font-weight: 500; display: inline-flex; align-items: center; gap: 8px;
+    transition: all 0.2s var(--ease);
+  }
+  .hub-tab:hover { border-color: var(--border-strong); color: var(--ink); }
+  .hub-tab[aria-selected="true"] { border-color: var(--border-gold); background: var(--gold-soft); color: var(--gold-bright); }
+  .hub-tab .cnt { font-size: 0.72rem; padding: 1px 7px; border-radius: 99px; background: rgba(243, 233, 219, 0.08); }
+
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 18px 0 12px; }
+  .row-g { display: flex; gap: 7px; flex-wrap: wrap; align-items: center; }
+  .pill-btn {
+    cursor: pointer; padding: 6px 12px; border-radius: var(--radius-pill);
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink-soft);
+    font-size: 0.82rem; transition: all 0.2s ease;
+  }
+  .pill-btn:hover { border-color: var(--border-strong); color: var(--ink); }
+  .pill-btn[aria-pressed="true"] { border-color: var(--border-gold); background: var(--gold-soft); color: var(--gold-bright); }
+  .pill-btn.is-accent { border-color: var(--border-gold); background: rgba(227, 161, 91, 0.14); color: var(--gold-bright); }
+  .pill-btn.is-emerald { border-color: rgba(92, 196, 161, 0.45); background: var(--emerald-soft); color: var(--emerald); }
+
+  .inp {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-pill);
+    padding: 8px 15px; color: var(--ink); font: inherit; font-size: 0.87rem; min-width: 240px; outline: none;
+  }
+  .inp:focus { border-color: var(--gold); }
+  .inp::placeholder { color: var(--ink-muted); }
+  select.inp { min-width: 150px; cursor: pointer; }
+
+  /* Cards grid */
+  .g-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding-bottom: 36px; }
+  @media (max-width: 820px) { .g-grid { grid-template-columns: 1fr; } }
+
+  .g-card {
+    padding: 18px 20px; border-radius: var(--radius-sm);
+    border: 1px solid var(--border); background: var(--panel-bg);
+    display: flex; flex-direction: column; gap: 8px;
+    transition: border-color 0.2s ease;
+  }
+  .g-card:hover { border-color: var(--border-gold); }
+  .g-card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .g-term-tr { font-family: var(--font-display); font-size: 1.25rem; color: var(--ink); margin: 0; font-weight: 400; }
+  .g-term-ar { font-family: var(--font-ar); font-size: 1.32rem; color: var(--gold-bright); direction: rtl; }
+  .g-term-en { font-size: 0.78rem; color: var(--ink-muted); font-style: italic; }
+  .g-desc { margin: 0; font-size: 0.9rem; color: var(--ink-soft); line-height: 1.62; }
+  .g-ex {
+    padding: 8px 12px; border-radius: 10px;
+    border: 1px solid rgba(227, 161, 91, 0.22); background: rgba(227, 161, 91, 0.05);
+    font-size: 0.88rem; color: var(--ink);
+  }
+  .g-cat-tag {
+    font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--emerald); padding: 2px 8px; border-radius: 99px;
+    border: 1px solid rgba(92, 196, 161, 0.35); width: fit-content;
+  }
+
+  /* Catalog list */
+  .cat-list { display: flex; flex-direction: column; gap: 9px; padding-bottom: 24px; }
+  .cat-row {
+    padding: 14px 18px; border-radius: var(--radius-sm);
+    border: 1px solid var(--border); background: var(--panel-bg);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .cat-row:hover { border-color: var(--border-gold); }
+  .cat-cite { font-size: 0.92rem; color: var(--ink); line-height: 1.6; }
+  .cat-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .mini-tag {
+    font-size: 0.72rem; padding: 2px 8px; border-radius: 99px;
+    border: 1px solid var(--border); color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.06em;
+  }
+  .mini-tag.is-gold { border-color: rgba(227, 161, 91, 0.36); color: var(--gold-bright); }
+
+  /* Reading path */
+  .prog-bar-wrap {
+    padding: 16px 20px; border-radius: var(--radius-md);
+    border: 1px solid var(--border-gold); background: rgba(227, 161, 91, 0.07);
+    margin: 16px 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .prog-track { width: 220px; height: 8px; border-radius: 99px; background: rgba(243, 233, 219, 0.1); overflow: hidden; }
+  .prog-fill { height: 100%; background: linear-gradient(90deg, var(--gold), var(--emerald)); transition: width 0.3s ease; }
+
+  .mod-heading {
+    margin: 26px 0 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+  }
+  .mod-heading h2 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 1.45rem; }
+  .mod-heading span { font-size: 0.86rem; color: var(--ink-muted); }
+
+  details.read-card {
+    border: 1px solid var(--border); border-radius: var(--radius-sm);
+    background: var(--panel-bg); margin-bottom: 10px; overflow: hidden;
+  }
+  details.read-card[open] { border-color: var(--border-gold); }
+  details.read-card.is-done { border-color: rgba(92, 196, 161, 0.45); }
+  details.read-card summary {
+    list-style: none; cursor: pointer; padding: 15px 18px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  }
+  details.read-card summary::-webkit-details-marker { display: none; }
+  .read-body { padding: 0 18px 18px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--ink-soft); line-height: 1.68; }
+  .read-sub { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 14px 0 5px; }
+  .thesis-box {
+    margin-top: 12px; padding: 14px 16px; border-radius: 12px;
+    border: 1px solid rgba(92, 196, 161, 0.36); background: rgba(92, 196, 161, 0.06);
+  }
+
+  /* Miftah tree */
+  .miftah-stack { display: flex; flex-direction: column; gap: 10px; margin: 14px 0 28px; }
+  .miftah-step {
+    padding: 16px 20px; border-radius: var(--radius-sm);
+    border: 1px solid var(--border); background: var(--panel-bg);
+    border-inline-start: 3px solid var(--gold);
+  }
+  .miftah-step h3 { margin: 4px 0; font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; }
+
+  /* Glossary quiz box */
+  .quiz-box {
+    margin: 12px 0 20px; padding: 20px 22px; border-radius: var(--radius-md);
+    border: 1px solid var(--border-gold); background: var(--panel-bg);
+  }
+  .q-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  @media (max-width: 640px) { .q-opts { grid-template-columns: 1fr; } }
+  .q-opt {
+    cursor: pointer; text-align: start; padding: 11px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: rgba(243, 233, 219, 0.03); color: var(--ink);
+  }
+  .q-opt:hover:not(:disabled) { border-color: var(--border-gold); }
+  .q-opt.ok { border-color: var(--emerald); background: rgba(92, 196, 161, 0.16); }
+  .q-opt.bad { border-color: var(--bad); background: rgba(224, 108, 101, 0.16); }
+
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="hub-top">
+  <div class="container">
+    <div class="hub-topbar">
+      <a class="back-pill" href="../index.html">← Tümerkan Çimen</a>
+      <div class="hub-links">
+        <a class="hub-chip-link" href="../harita/">Harita &amp; Silsileler →</a>
+        <a class="hub-chip-link" href="../lehce/">Ürdün Lehçesi Sözlüğü →</a>
+      </div>
+    </div>
+
+    <div class="hub-hero">
+      <div>
+        <p class="eyebrow">Açık Araştırma Merkezi</p>
+        <h1 class="hub-title">Belâgat &amp; Edebiyat <em>Atölyesi</em></h1>
+        <p class="hub-lead">Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, tez önerileri ve 281 klasik–modern eser rehberi.</p>
+      </div>
+      <div class="hub-stats">
+        <div class="hub-stat"><b>104</b><span>Kavram</span></div>
+        <div class="hub-stat"><b>2.140</b><span>Kaynak</span></div>
+        <div class="hub-stat"><b>26</b><span>Okuma &amp; Tez</span></div>
+        <div class="hub-stat"><b>281</b><span>Temel Kitap</span></div>
+      </div>
+    </div>
+
+    <div class="hub-tabs" role="tablist" aria-label="Atölye bölümleri">
+      <button type="button" class="hub-tab" role="tab" data-tab="sozluk" aria-selected="true">Kavram Sözlüğü <span class="cnt">104</span></button>
+      <button type="button" class="hub-tab" role="tab" data-tab="kaynakca" aria-selected="false">Akademik Kaynakça <span class="cnt">2.140</span></button>
+      <button type="button" class="hub-tab" role="tab" data-tab="okuma" aria-selected="false">Okuma Yolu &amp; Tez <span class="cnt">26</span></button>
+      <button type="button" class="hub-tab" role="tab" data-tab="kitaplar" aria-selected="false">Temel Kitaplar &amp; Miftâh <span class="cnt">281</span></button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section id="secSozluk"></section>
+  <section id="secKaynakca" hidden></section>
+  <section id="secOkuma" hidden></section>
+  <section id="secKitaplar" hidden></section>
+
+  <footer class="site-footer" style="margin: 36px 0 40px">
+    <span>© 2026 Tümerkan Çimen · Belâgat &amp; Edebiyat Atölyesi</span>
+    <div class="footer-right">
+      <a href="../index.html">Ana sayfa</a>
+      <a href="../harita/">Harita</a>
+      <a href="../lehce/">Lehçe</a>
+      <a href="../yenilikler.html">Yenilikler</a>
+    </div>
+  </footer>
+</main>
+
+<script src="data-core.js"></script>
+<script src="app.js"></script>
+<script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -26,6 +26,8 @@ Services offered: Arabic–Turkish translation and editing (academic and general
 ## Projects
 
 - Geography of Arabic Poetry & Rhetoric: interactive historical atlas of 67 Arabic poets and rhetoricians across 44 cities, 4 lineages, 115 papers, and an author-work game (https://tumerkancimen.com/harita/)
+- Balāgha & Literature Workshop: 104 rhetoric terms with quiz, 2,140 searchable academic references, a 4-stage reading path with 26 thesis proposals, and 281 core books (https://tumerkancimen.com/belagat/)
+- Jordanian & Levantine Arabic Dictionary: 800 everyday Arabic words and expressions from field notes in Jordan with audio, flashcards, and a daily 6-pair match game (https://tumerkancimen.com/lehce/)
 - Aibic İ'râb Motoru: web app that analyzes Arabic words and sentences for morphology (sarf), syntax (nahw), semantics and rhetoric (https://tumerkancimen.com/irab-motoru/)
 - Aibic YDS Arapça: offline-capable PWA and Android app with 1,000+ leveled questions (A1–C1), timed 180-min mock exams, click-to-translate Arabic readings, SRS vocabulary and cloud sync for YDS and YÖKDİL Arabic (https://tumerkancimen.com/yds-yokdil-arapca/)
 - Claude skills: [academic research assistant](https://github.com/tumerkancimen/akademik-arastirma-asistani) (İSNAD 2 citation style), [YDS–YÖKDİL study assistant](https://github.com/tumerkancimen/yds-arapca-calisma-asistani), [question bank generator](https://github.com/tumerkancimen/question-bank)

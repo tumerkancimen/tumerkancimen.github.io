@@ -39,7 +39,7 @@
         { x: 752, y: 312, t: 'BASRA KÖRFEZİ' },
         { x: 760, y: 112, t: 'HAZAR' }
       ],
-      note: '<strong>Kaynak Notu:</strong> Şahsiyet özetleri ve 115 tez/makale bağlantısı <em>Arap Dili, Belâgatı ve Edebiyatı Kütüphanesi</em> derlemesinden aktarılmıştır. Akademik atıflarda her karttaki TDV İslâm Ansiklopedisi ve Şâmile bağlantılarından birincil kaynakları esas alınız.',
+      note: '<strong>Kaynak Notu:</strong> Şahsiyet özetleri ve 115 tez/makale bağlantısı <em>Belâgat &amp; Edebiyat Atölyesi</em> derlemesiyle eşleştirilmiştir. Akademik atıflarda her karttaki TDV İslâm Ansiklopedisi ve Şâmile bağlantılarından birincil kaynakları esas alınız.',
       footHome: 'Ana sayfa', footUpdates: 'Yenilikler', updatesHref: '../yenilikler.html',
       quizDaily: 'Günün 10 Sorusu', quizFree: 'Serbest Alıştırma', quizPrompt: 'Bu eser kime aittir?',
       quizRight: 'Doğru!', quizWrong: 'Yanlış — Doğru cevap:', quizNext: 'Sonraki soru →', quizFinish: 'Sonucu gör',
