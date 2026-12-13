@@ -10,6 +10,8 @@ Services offered: Arabic–Turkish translation and editing (academic and general
 - [Home (Arabic)](https://tumerkancimen.com/ar/): Arabic version of the home page
 - [Home (English)](https://tumerkancimen.com/en/): English version of the home page
 - [Academic CV](https://tumerkancimen.com/cv.html): Printable academic curriculum vitae (education, publications, languages, open-source tools)
+- [Updates & Changelog](https://tumerkancimen.com/yenilikler.html): Chronological changelog of projects, tools, and academic releases (also in [Arabic](https://tumerkancimen.com/ar/yenilikler.html) and [English](https://tumerkancimen.com/en/yenilikler.html))
+- [Geography of Arabic Poetry & Rhetoric](https://tumerkancimen.com/harita/): Interactive historical map of 34 classical Arabic poets and rhetoricians with a century timeline, migration routes, and vocalised sample verses (TR/AR/EN)
 - [Recommended tools (Turkish)](https://tumerkancimen.com/araclar.html): Curated list of Claude skills, MCP servers for Islamic and classical Arabic sources, and other tools
 - [Recommended tools (Arabic)](https://tumerkancimen.com/ar/araclar.html): Arabic version of the tools list
 - [Recommended tools (English)](https://tumerkancimen.com/en/araclar.html): English version of the tools list
@@ -23,6 +25,7 @@ Services offered: Arabic–Turkish translation and editing (academic and general
 
 ## Projects
 
+- Geography of Arabic Poetry & Rhetoric: interactive historical map of 34 Arabic poets and rhetoricians across 28 cities and 15 centuries (https://tumerkancimen.com/harita/)
 - Aibic İ'râb Motoru: web app that analyzes Arabic words and sentences for morphology (sarf), syntax (nahw), semantics and rhetoric (https://tumerkancimen.com/irab-motoru/)
 - Aibic YDS Arapça: offline-capable PWA and Android app with 1,000+ leveled questions (A1–C1), timed 180-min mock exams, click-to-translate Arabic readings, SRS vocabulary and cloud sync for YDS and YÖKDİL Arabic (https://tumerkancimen.com/yds-yokdil-arapca/)
 - Claude skills: [academic research assistant](https://github.com/tumerkancimen/akademik-arastirma-asistani) (İSNAD 2 citation style), [YDS–YÖKDİL study assistant](https://github.com/tumerkancimen/yds-arapca-calisma-asistani), [question bank generator](https://github.com/tumerkancimen/question-bank)

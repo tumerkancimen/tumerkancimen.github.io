@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arap Şiiri &amp; Belâgat Coğrafyası — Tümerkan Çimen</title>
+<meta name="description" content="Câhiliye'den modern döneme 34 Arap şairi ve belâgat âliminin şehirleri, ilim yolculukları, zaman çubuğu ve harekeli seçme beyitleriyle etkileşimli tarihî harita.">
+<meta property="og:title" content="Arap Şiiri &amp; Belâgat Coğrafyası — Tümerkan Çimen">
+<meta property="og:description" content="34 Arap şairi ve belâgat âliminin şehirlerini, göç rotalarını ve asırlara göre dağılımını keşfedin.">
+<meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
+<link rel="canonical" href="https://tumerkancimen.com/harita/">
+<meta property="og:url" content="https://tumerkancimen.com/harita/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C0906">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css?v=20261220">
+<link rel="stylesheet" href="../assets/amiri.css?v=20261217">
+<style>
+  :root {
+    --poet: #E3A15B;
+    --poet-glow: rgba(227, 161, 91, 0.32);
+    --scholar: #5CC4A1;
+    --scholar-glow: rgba(92, 196, 161, 0.30);
+    --sea: #0A0D0E;
+    --land: #1A140F;
+    --land-stroke: rgba(243, 233, 219, 0.16);
+  }
+  body { background: var(--bg); min-height: 100vh; }
+
+  .map-top {
+    padding: 24px 0 12px;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(180deg, rgba(20, 14, 10, 0.92), rgba(12, 9, 6, 0.65));
+  }
+  .map-topbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .map-hero-row {
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+  }
+  .map-title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+    line-height: 1.12;
+  }
+  .map-title em { color: var(--gold-bright); font-style: italic; }
+  .map-lead {
+    margin: 8px 0 0;
+    color: var(--ink-muted);
+    font-size: 0.94rem;
+    max-width: 68ch;
+  }
+  .map-stats {
+    display: flex; gap: 18px; flex-wrap: wrap;
+  }
+  .map-stat {
+    display: flex; flex-direction: column;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    min-width: 88px;
+  }
+  .map-stat b {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: var(--gold-bright);
+    line-height: 1.1;
+  }
+  .map-stat span {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+
+  /* Controls */
+  .map-controls {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    padding: 14px 0;
+  }
+  .ctrl-group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .m-pill {
+    cursor: pointer;
+    padding: 7px 13px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink-soft);
+    font-size: 0.84rem;
+    display: inline-flex; align-items: center; gap: 7px;
+    transition: all 0.2s var(--ease);
+  }
+  .m-pill:hover { border-color: var(--border-strong); color: var(--ink); }
+  .m-pill[aria-pressed="true"] {
+    border-color: var(--border-gold);
+    background: var(--gold-soft);
+    color: var(--gold-bright);
+  }
+  .m-pill.is-scholar[aria-pressed="true"] {
+    border-color: rgba(92, 196, 161, 0.55);
+    background: rgba(92, 196, 161, 0.14);
+    color: var(--scholar);
+  }
+  .dot-poet, .dot-scholar {
+    width: 8px; height: 8px; border-radius: 50%; display: inline-block;
+  }
+  .dot-poet { background: var(--poet); box-shadow: 0 0 8px var(--poet-glow); }
+  .dot-scholar { background: var(--scholar); box-shadow: 0 0 8px var(--scholar-glow); }
+
+  .map-search {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-pill);
+    padding: 7px 14px;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.86rem;
+    min-width: 220px;
+    outline: none;
+    transition: border-color 0.2s var(--ease);
+  }
+  .map-search:focus { border-color: var(--gold); }
+  .map-search::placeholder { color: var(--ink-muted); }
+
+  /* Main layout */
+  .map-workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(310px, 0.85fr);
+    gap: 18px;
+    align-items: start;
+    padding-bottom: 36px;
+  }
+  @media (max-width: 1020px) {
+    .map-workspace { grid-template-columns: 1fr; }
+  }
+
+  /* Map stage */
+  .map-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--sea);
+    overflow: hidden;
+    box-shadow: var(--shadow-glass);
+    position: relative;
+  }
+  .map-viewport {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1040 / 520;
+    min-height: 340px;
+    overflow: hidden;
+    cursor: grab;
+    background: radial-gradient(circle at 52% 46%, #14191B 0%, #090C0D 75%, #070809 100%);
+    touch-action: none;
+  }
+  .map-viewport.is-panning { cursor: grabbing; }
+  .map-svg {
+    width: 100%; height: 100%; display: block;
+    user-select: none;
+  }
+  .land-poly {
+    fill: var(--land);
+    stroke: var(--land-stroke);
+    stroke-width: 0.7;
+    vector-effect: non-scaling-stroke;
+  }
+  .river-path {
+    fill: none;
+    stroke: rgba(92, 196, 161, 0.20);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+  .graticule {
+    stroke: rgba(243, 233, 219, 0.045);
+    stroke-width: 0.6;
+    vector-effect: non-scaling-stroke;
+  }
+  .sea-label {
+    fill: rgba(243, 233, 219, 0.18);
+    font-size: 9px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    pointer-events: none;
+  }
+  .route-arc {
+    fill: none;
+    stroke: var(--gold-bright);
+    stroke-width: 2;
+    stroke-dasharray: 5 4;
+    stroke-linecap: round;
+    opacity: 0.9;
+    vector-effect: non-scaling-stroke;
+    animation: routeFlow 14s linear infinite;
+  }
+  .route-arc.is-scholar { stroke: var(--scholar); }
+  @keyframes routeFlow {
+    to { stroke-dashoffset: -120; }
+  }
+  .city-node { cursor: pointer; transition: opacity 0.25s ease; }
+  .city-node.is-dim { opacity: 0.22; }
+  .city-halo { opacity: 0.28; transition: r 0.25s ease, opacity 0.25s ease; }
+  .city-node:hover .city-halo, .city-node.is-selected .city-halo { opacity: 0.58; }
+  .city-core { stroke: #0C0906; stroke-width: 1.3; vector-effect: non-scaling-stroke; }
+  .city-label {
+    fill: var(--ink-soft);
+    font-size: 9.5px;
+    font-weight: 500;
+    paint-order: stroke;
+    stroke: rgba(9, 12, 13, 0.92);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+    pointer-events: none;
+  }
+  .city-node.is-selected .city-label { fill: var(--gold-bright); font-weight: 700; }
+
+  .map-tools-float {
+    position: absolute;
+    top: 12px;
+    inset-inline-end: 12px;
+    display: flex; flex-direction: column; gap: 6px;
+    z-index: 4;
+  }
+  .map-tool-btn {
+    width: 34px; height: 34px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(12, 9, 6, 0.84);
+    backdrop-filter: blur(8px);
+    color: var(--ink);
+    cursor: pointer;
+    display: grid; place-items: center;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+  .map-tool-btn:hover { border-color: var(--border-gold); color: var(--gold-bright); }
+
+  .map-legend {
+    position: absolute;
+    bottom: 12px;
+    inset-inline-start: 12px;
+    display: flex; gap: 14px; flex-wrap: wrap;
+    padding: 7px 12px;
+    border-radius: var(--radius-pill);
+    background: rgba(12, 9, 6, 0.82);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+    font-size: 0.76rem;
+    color: var(--ink-soft);
+    pointer-events: none;
+  }
+  .map-legend span { display: inline-flex; align-items: center; gap: 6px; }
+
+  /* Timeline bar */
+  .timeline-box {
+    padding: 14px 18px 16px;
+    border-top: 1px solid var(--border);
+    background: linear-gradient(180deg, rgba(20, 14, 10, 0.92), rgba(14, 10, 7, 0.98));
+  }
+  .timeline-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .play-btn {
+    cursor: pointer;
+    padding: 7px 15px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-gold);
+    background: var(--gold-soft);
+    color: var(--gold-bright);
+    font-size: 0.84rem;
+    font-weight: 500;
+    display: inline-flex; align-items: center; gap: 7px;
+  }
+  .play-btn:hover { background: rgba(227, 161, 91, 0.24); }
+  .year-readout {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: var(--ink);
+  }
+  .year-readout em { color: var(--gold-bright); font-style: normal; }
+  .timeline-slider {
+    width: 100%;
+    accent-color: var(--gold);
+    cursor: pointer;
+    margin: 2px 0 12px;
+  }
+  .era-chart {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+  }
+  @media (max-width: 640px) {
+    .era-chart { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .era-bar-btn {
+    cursor: pointer;
+    text-align: start;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(243, 233, 219, 0.025);
+    transition: all 0.2s ease;
+    display: flex; flex-direction: column; gap: 5px;
+  }
+  .era-bar-btn:hover { border-color: var(--border-strong); background: rgba(243, 233, 219, 0.05); }
+  .era-bar-btn.is-active { border-color: var(--border-gold); background: var(--gold-soft); }
+  .era-bar-name { font-size: 0.75rem; color: var(--ink-soft); line-height: 1.25; }
+  .era-bar-track {
+    height: 6px; border-radius: 99px; background: rgba(243, 233, 219, 0.08);
+    overflow: hidden; display: flex; gap: 1px;
+  }
+  .era-seg-p { background: var(--poet); height: 100%; }
+  .era-seg-s { background: var(--scholar); height: 100%; }
+  .era-bar-meta { font-size: 0.7rem; color: var(--ink-muted); }
+
+  /* Side panel */
+  .side-panel {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--panel-bg);
+    box-shadow: var(--shadow-glass);
+    padding: 20px;
+    max-height: 760px;
+    overflow-y: auto;
+  }
+  .side-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding-bottom: 12px; margin-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .side-title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.3rem; font-weight: 400;
+  }
+  .side-back {
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 5px 11px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--ink-soft);
+  }
+  .side-back:hover { border-color: var(--border-gold); color: var(--gold-bright); }
+
+  .fig-list { display: flex; flex-direction: column; gap: 8px; }
+  .fig-item {
+    cursor: pointer;
+    text-align: start;
+    width: 100%;
+    padding: 11px 13px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: rgba(243, 233, 219, 0.02);
+    transition: all 0.2s ease;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .fig-item:hover { border-color: var(--border-gold); background: var(--surface-hover); }
+  .fig-item-name { font-size: 0.96rem; color: var(--ink); font-weight: 500; }
+  .fig-item-ar { font-family: var(--font-ar); font-size: 1rem; color: var(--gold-bright); }
+  .fig-item-sub { font-size: 0.78rem; color: var(--ink-muted); margin-top: 2px; }
+
+  /* Detail card */
+  .detail-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 3px 10px; border-radius: var(--radius-pill);
+    border: 1px solid rgba(227, 161, 91, 0.38);
+    color: var(--gold-bright); background: rgba(227, 161, 91, 0.1);
+  }
+  .detail-badge.is-scholar {
+    border-color: rgba(92, 196, 161, 0.45);
+    color: var(--scholar); background: rgba(92, 196, 161, 0.1);
+  }
+  .detail-ar-name {
+    font-family: var(--font-ar);
+    font-size: 1.55rem;
+    color: var(--gold-bright);
+    margin: 10px 0 2px;
+    line-height: 1.5;
+  }
+  .detail-name {
+    font-family: var(--font-display);
+    font-size: 1.55rem;
+    font-weight: 400;
+    margin: 0 0 4px;
+    line-height: 1.18;
+  }
+  .detail-epithet { color: var(--ink-muted); font-size: 0.9rem; margin: 0 0 14px; }
+  .detail-block { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .detail-label {
+    font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold); margin: 0 0 7px;
+  }
+  .route-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .route-chip {
+    cursor: pointer;
+    padding: 4px 10px; border-radius: var(--radius-pill);
+    border: 1px solid var(--border); background: rgba(243, 233, 219, 0.04);
+    font-size: 0.82rem; color: var(--ink-soft);
+  }
+  .route-chip:hover { border-color: var(--border-gold); color: var(--gold-bright); }
+  .quote-box {
+    padding: 14px 15px;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(227, 161, 91, 0.25);
+    background: rgba(227, 161, 91, 0.06);
+  }
+  .quote-ar {
+    font-family: var(--font-ar);
+    font-size: 1.2rem;
+    line-height: 2;
+    color: var(--ink);
+    direction: rtl;
+    text-align: right;
+    margin: 0 0 8px;
+  }
+  .quote-tr {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+  .method-note {
+    margin-top: 8px;
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    font-size: 0.86rem;
+    color: var(--ink-muted);
+    line-height: 1.65;
+  }
+</style>
+</head>
+<body>
+
+<header class="map-top">
+  <div class="container">
+    <div class="map-topbar">
+      <a class="back-pill" id="backHome" href="../index.html">← Tümerkan Çimen</a>
+      <span class="lang-switch" aria-label="Dil">
+        <button type="button" class="m-pill" data-lang-btn="tr" aria-pressed="true" style="padding:4px 10px;border:none;background:transparent">TR</button>
+        <button type="button" class="m-pill" data-lang-btn="ar" aria-pressed="false" style="padding:4px 10px;border:none;background:transparent">ع</button>
+        <button type="button" class="m-pill" data-lang-btn="en" aria-pressed="false" style="padding:4px 10px;border:none;background:transparent">EN</button>
+      </span>
+    </div>
+
+    <div class="map-hero-row">
+      <div>
+        <p class="eyebrow" id="uiEyebrow">Etkileşimli Tarihî Harita</p>
+        <h1 class="map-title" id="uiTitle">Arap Şiiri <em>&amp; Belâgat Coğrafyası</em></h1>
+        <p class="map-lead" id="uiLead">Câhiliye’den modern döneme Arap şiirinin ve belâgat geleneğinin başkentleri, şair ve âlimlerin ilim yolculukları ile seçme beyitler.</p>
+      </div>
+      <div class="map-stats">
+        <div class="map-stat"><b id="statFigures">34</b><span id="lblFigures">Şahsiyet</span></div>
+        <div class="map-stat"><b id="statCities">28</b><span id="lblCities">Şehir</span></div>
+        <div class="map-stat"><b id="statSpan">15 Asır</b><span id="lblSpan">Zaman Aralığı</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="map-controls">
+    <div class="ctrl-group" role="group" aria-label="Tür filtresi">
+      <button type="button" class="m-pill" data-type="all" aria-pressed="true" id="btnTypeAll">Tümü</button>
+      <button type="button" class="m-pill" data-type="poet" aria-pressed="false" id="btnTypePoet"><span class="dot-poet"></span> <span id="lblTypePoet">Şairler</span></button>
+      <button type="button" class="m-pill is-scholar" data-type="scholar" aria-pressed="false" id="btnTypeScholar"><span class="dot-scholar"></span> <span id="lblTypeScholar">Belâgat &amp; Dil Âlimleri</span></button>
+    </div>
+    <div class="ctrl-group">
+      <input type="search" class="map-search" id="searchInput" placeholder="Şair, âlim, şehir veya eser ara..." aria-label="Ara">
+    </div>
+  </div>
+
+  <section class="map-workspace">
+    <div class="map-card" id="mapCard">
+      <div class="map-viewport" id="mapViewport">
+        <svg class="map-svg" id="mapSvg" viewBox="0 0 1040 504" role="img" aria-label="Arap Şiiri ve Belâgat Coğrafyası Haritası"></svg>
+
+        <div class="map-tools-float">
+          <button type="button" class="map-tool-btn" id="zoomIn" title="Yakınlaştır" aria-label="Yakınlaştır">+</button>
+          <button type="button" class="map-tool-btn" id="zoomOut" title="Uzaklaştır" aria-label="Uzaklaştır">−</button>
+          <button type="button" class="map-tool-btn" id="zoomReset" title="Sıfırla" aria-label="Sıfırla">↺</button>
+        </div>
+
+        <div class="map-legend">
+          <span><i class="dot-poet"></i> <em id="legPoet" style="font-style:normal">Şair</em></span>
+          <span><i class="dot-scholar"></i> <em id="legScholar" style="font-style:normal">Belâgat &amp; Dil Âlimi</em></span>
+          <span id="legRoute">┅ İlim / Göç Rotası</span>
+        </div>
+      </div>
+
+      <div class="timeline-box">
+        <div class="timeline-top">
+          <button type="button" class="play-btn" id="playBtn">▶ <span id="playLbl">Asırları Oynat</span></button>
+          <div class="year-readout" id="yearReadout">M. 500 — <em>2025</em></div>
+          <button type="button" class="side-back" id="eraAllBtn">Tüm Dönemler</button>
+        </div>
+        <input type="range" class="timeline-slider" id="yearSlider" min="540" max="2025" value="2025" step="5" aria-label="Zaman çubuğu">
+        <div class="era-chart" id="eraChart"></div>
+      </div>
+    </div>
+
+    <aside class="side-panel" id="sidePanel" aria-live="polite"></aside>
+  </section>
+
+  <section class="method-note" id="methodNote">
+    <strong>Not:</strong> Şehir koordinatları tarihî merkezlere göre yerleştirilmiş, vefat yılları klasik tabakât ve edebiyat tarihi kaynaklarından derlenmiştir. Çalışma yeni şair, belâgat âlimi ve şiir mektepleriyle büyütülmeye devam edecektir.
+  </section>
+
+  <footer class="site-footer" style="margin: 36px 0 40px">
+    <span>© 2026 Tümerkan Çimen</span>
+    <div class="footer-right">
+      <a href="../index.html" id="footHome">Ana sayfa</a>
+      <a href="../yenilikler.html" id="footUpdates">Yenilikler</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </footer>
+</main>
+
+<script src="geo.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

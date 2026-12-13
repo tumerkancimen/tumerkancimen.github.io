@@ -26,6 +26,31 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://tumerkancimen.com/harita/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tumerkancimen.com/yenilikler.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tumerkancimen.com/yenilikler.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tumerkancimen.com/ar/yenilikler.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tumerkancimen.com/en/yenilikler.html"/>
+  </url>
+  <url>
+    <loc>https://tumerkancimen.com/ar/yenilikler.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tumerkancimen.com/yenilikler.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tumerkancimen.com/ar/yenilikler.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tumerkancimen.com/en/yenilikler.html"/>
+  </url>
+  <url>
+    <loc>https://tumerkancimen.com/en/yenilikler.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tumerkancimen.com/yenilikler.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tumerkancimen.com/ar/yenilikler.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tumerkancimen.com/en/yenilikler.html"/>
+  </url>
+  <url>
     <loc>https://tumerkancimen.com/aibic/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
