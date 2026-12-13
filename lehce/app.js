@@ -40,12 +40,32 @@
   let activeTab = new URLSearchParams(location.search).get('tab') || 'sozluk';
   if (!['sozluk', 'kart', 'oyun'].includes(activeTab)) activeTab = 'sozluk';
 
+  const SPK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9 9 0 0 1 0 14"/></svg>';
+
+  // Interleave categories for a rich, varied default view instead of grouped synonym runs
+  const INTERLEAVED = (() => {
+    const order = ['ifade', 'mutfak', 'fiil', 'ev', 'sehir', 'duygu'];
+    const buckets = order.map((c) => DATA.filter((w) => w.c === c));
+    const out = [];
+    let added = true;
+    let idx = 0;
+    while (added) {
+      added = false;
+      for (const b of buckets) {
+        if (idx < b.length) { out.push(b[idx]); added = true; }
+      }
+      idx++;
+    }
+    return out;
+  })();
+
   /* =================== 1. SÖZLÜK =================== */
   let dCat = 'all', dQuery = '', dPage = 1;
   function renderDict() {
     const host = $('#lSozluk');
     const q = dQuery.trim().toLowerCase();
-    const list = DATA.filter((w) => {
+    const base = (dCat === 'all' && !q) ? INTERLEAVED : DATA;
+    const list = base.filter((w) => {
       if (dCat !== 'all' && w.c !== dCat) return false;
       if (q && !`${w.ar} ${w.tr} ${w.p}`.toLowerCase().includes(q)) return false;
       return true;
@@ -74,7 +94,7 @@
           <div class="w-foot">
             <span class="w-pron">${w.p ? esc(w.p) : esc(CATS[w.c] || '')}</span>
             <div class="row-g" style="gap:4px">
-              <button type="button" class="w-mini-btn" data-spk="${i}" title="Dinle">🔊</button>
+              <button type="button" class="w-mini-btn" data-spk="${i}" title="Dinle" aria-label="Dinle">${SPK_SVG}</button>
               <button type="button" class="w-mini-btn" data-cp="${i}" title="Kopyala">Kopyala</button>
               <button type="button" class="w-mini-btn" data-kn="${esc(w.ar)}" style="${known.has(w.ar) ? 'border-color:var(--emerald);color:var(--emerald)' : ''}">${known.has(w.ar) ? '✓' : '+'}</button>
             </div>
@@ -148,7 +168,7 @@
             : `<div style="font-size:0.86rem;color:var(--ink-muted);margin-top:10px">Türkçe anlamını görmek için karta dokun</div>`}
         </div>
         <div class="row-g" style="justify-content:center;margin-top:14px;gap:10px">
-          <button type="button" class="pill-btn" id="fcSpk">🔊 Dinle</button>
+          <button type="button" class="pill-btn" id="fcSpk" style="display:inline-flex;align-items:center;gap:6px">${SPK_SVG} Dinle</button>
           <button type="button" class="pill-btn is-emerald" id="fcKnow">${isKnown ? 'Öğrenildi ✓' : 'Öğrendim ✓'}</button>
           <button type="button" class="pill-btn is-accent" id="fcNext">Sonraki kart →</button>
         </div>

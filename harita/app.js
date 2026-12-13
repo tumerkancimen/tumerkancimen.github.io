@@ -320,6 +320,97 @@
 
   function updateViewBox() {
     svg.setAttribute('viewBox', `${vb.x.toFixed(1)} ${vb.y.toFixed(1)} ${vb.w.toFixed(1)} ${vb.h.toFixed(1)}`);
+    layoutCityLabels();
+  }
+
+  function layoutCityLabels() {
+    const labels = [...svg.querySelectorAll('.city-label')];
+    if (!labels.length) return;
+    const scale = Math.max(0.38, Math.min(1, vb.w / GEO.w));
+    const fs = 9.2 * scale;
+    const lh = 13 * scale;
+    const pad = 4 * scale;
+    const placed = [];
+
+    // Also avoid placing labels right on top of major city circles
+    const dotBoxes = [...svg.querySelectorAll('.city-node')].map((g) => {
+      const c = g.querySelector('.city-core');
+      if (!c) return null;
+      const x = Number(c.getAttribute('cx')), y = Number(c.getAttribute('cy')), r = Number(c.getAttribute('r')) + 1.5 * scale;
+      return { cid: g.dataset.city, x1: x - r, x2: x + r, y1: y - r, y2: y + r };
+    }).filter(Boolean);
+
+    // Sort priority: selected first, then higher count
+    labels.sort((a, b) => {
+      const sa = a.dataset.sel === '1' ? 1 : 0;
+      const sb = b.dataset.sel === '1' ? 1 : 0;
+      if (sa !== sb) return sb - sa;
+      return Number(b.dataset.cnt || 0) - Number(a.dataset.cnt || 0);
+    });
+
+    const overlaps = (box, ownCid) =>
+      placed.some((p) => !(box.x2 < p.x1 || box.x1 > p.x2 || box.y2 < p.y1 || box.y1 > p.y2)) ||
+      dotBoxes.some((d) => d.cid !== ownCid && !(box.x2 < d.x1 || box.x1 > d.x2 || box.y2 < d.y1 || box.y1 > d.y2));
+
+    labels.forEach((el) => {
+      const cid = el.dataset.city;
+      const cx = Number(el.dataset.cx);
+      const cy = Number(el.dataset.cy);
+      const rc = Number(el.dataset.rc);
+      const mustShow = el.dataset.sel === '1';
+      const allowDefault = el.dataset.show === '1' || scale < 0.72;
+      const textLen = (el.textContent || '').length;
+      const lw = Math.max(26, textLen * 5.6 + 8) * scale;
+
+      el.style.fontSize = `${fs.toFixed(2)}px`;
+      el.style.strokeWidth = `${(3.4 * scale).toFixed(2)}px`;
+
+      if (!mustShow && !allowDefault) {
+        el.setAttribute('x', cx.toFixed(1));
+        el.setAttribute('y', (cy - rc - 4 * scale).toFixed(1));
+        el.setAttribute('text-anchor', 'middle');
+        el.classList.add('is-collided');
+        return;
+      }
+
+      const gap = (rc + 5 * scale);
+      const candidates = [
+        // Top centered
+        { x: cx, y: cy - gap, anchor: 'middle', box: { x1: cx - lw / 2 - pad, x2: cx + lw / 2 + pad, y1: cy - gap - lh, y2: cy - gap + 2 } },
+        // Right
+        { x: cx + gap, y: cy + fs * 0.34, anchor: 'start', box: { x1: cx + gap - 2, x2: cx + gap + lw + pad, y1: cy - lh / 2, y2: cy + lh / 2 } },
+        // Left
+        { x: cx - gap, y: cy + fs * 0.34, anchor: 'end', box: { x1: cx - gap - lw - pad, x2: cx - gap + 2, y1: cy - lh / 2, y2: cy + lh / 2 } },
+        // Bottom centered
+        { x: cx, y: cy + gap + fs * 0.88, anchor: 'middle', box: { x1: cx - lw / 2 - pad, x2: cx + lw / 2 + pad, y1: cy + gap - 2, y2: cy + gap + lh } }
+      ];
+
+      let chosen = null;
+      for (const c of candidates) {
+        if (!overlaps(c.box, cid)) { chosen = c; break; }
+      }
+
+      if (chosen) {
+        el.setAttribute('x', chosen.x.toFixed(1));
+        el.setAttribute('y', chosen.y.toFixed(1));
+        el.setAttribute('text-anchor', chosen.anchor);
+        el.classList.remove('is-collided');
+        placed.push(chosen.box);
+      } else if (mustShow) {
+        const c = candidates[0];
+        el.setAttribute('x', c.x.toFixed(1));
+        el.setAttribute('y', c.y.toFixed(1));
+        el.setAttribute('text-anchor', c.anchor);
+        el.classList.remove('is-collided');
+        placed.push(c.box);
+      } else {
+        const c = candidates[0];
+        el.setAttribute('x', c.x.toFixed(1));
+        el.setAttribute('y', c.y.toFixed(1));
+        el.setAttribute('text-anchor', c.anchor);
+        el.classList.add('is-collided');
+      }
+    });
   }
 
   function focusOnCoords(points) {
@@ -412,7 +503,8 @@
       }
     }
 
-    // City nodes
+    // City nodes (dots first, labels in top layer so dots never cover labels)
+    let labelOut = '<g class="city-labels-layer">';
     Object.entries(DATA.cities).forEach(([cid, c]) => {
       const info = cityCounts[cid];
       const count = info ? info.poets + info.scholars : 0;
@@ -431,17 +523,26 @@
         out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(rCore + 2.1).toFixed(1)}" fill="none" stroke="${isMostlyScholar ? '#E3A15B' : '#5CC4A1'}" stroke-width="1.2" opacity="0.85"/>`;
       }
       out += `<circle class="city-core" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rCore.toFixed(1)}" fill="${count ? color : 'rgba(243,233,219,0.2)'}"/>`;
-      if (isSelected || count >= 2 || (count === 1 && (activeTrailId || filterEra || filterTag || query.trim()))) {
-        out += `<text class="city-label" x="${x.toFixed(1)}" y="${(y - rCore - 4).toFixed(1)}" text-anchor="middle">${esc(c[lang])}${count > 1 ? ' · ' + count : ''}</text>`;
-      }
       out += '</g>';
+
+      const showDef = isSelected || count >= 2 || (count === 1 && (activeTrailId || filterEra || filterTag || query.trim()));
+      if (count > 0 || isSelected) {
+        labelOut += `<text class="city-label${dim ? ' is-dim' : ''}${isSelected ? ' is-sel-lbl' : ''}" data-city="${cid}" data-cx="${x.toFixed(1)}" data-cy="${y.toFixed(1)}" data-rc="${rCore.toFixed(1)}" data-cnt="${count}" data-sel="${isSelected ? '1' : '0'}" data-show="${showDef ? '1' : '0'}" x="${x.toFixed(1)}" y="${(y - rCore - 4).toFixed(1)}" text-anchor="middle">${esc(c[lang])}${count > 1 ? ' · ' + count : ''}</text>`;
+      }
     });
+    labelOut += '</g>';
+    out += labelOut;
 
     svg.innerHTML = out;
     updateViewBox();
 
     svg.querySelectorAll('.city-node').forEach((g) => {
       const openCity = () => { selectedFigureId = null; selectedCity = g.dataset.city; renderAll(); };
+      const lbl = svg.querySelector(`.city-label[data-city="${g.dataset.city}"]`);
+      g.addEventListener('mouseenter', () => { if (lbl) lbl.classList.add('is-hover'); });
+      g.addEventListener('mouseleave', () => { if (lbl) lbl.classList.remove('is-hover'); });
+      g.addEventListener('focus', () => { if (lbl) lbl.classList.add('is-hover'); });
+      g.addEventListener('blur', () => { if (lbl) lbl.classList.remove('is-hover'); });
       g.addEventListener('click', openCity);
       g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCity(); } });
     });

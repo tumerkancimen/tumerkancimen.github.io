@@ -100,9 +100,9 @@
   --surface: rgba(24, 17, 12, 0.72);
   --surface-strong: rgba(20, 14, 10, 0.86);
   --surface-hover: rgba(243, 233, 219, 0.065);
-  --ink: #F3E9DB;
-  --ink-soft: rgba(243, 233, 219, 0.84);
-  --ink-muted: rgba(243, 233, 219, 0.62);
+  --ink: #F5EDE2;
+  --ink-soft: rgba(245, 237, 226, 0.90);
+  --ink-muted: rgba(245, 237, 226, 0.76);
   --gold: #E3A15B;
   --gold-bright: #F2C083;
   --gold-soft: rgba(227, 161, 91, 0.14);
@@ -114,7 +114,7 @@
   --radius-md: 20px;
   --radius-lg: 26px;
   --radius-pill: 999px;
-  --font-display: 'Bodoni Moda', 'EB Garamond', Georgia, serif;
+  --font-display: 'EB Garamond', Georgia, serif;
   --font-sans: 'Hanken Grotesk', system-ui, -apple-system, 'EB Garamond', sans-serif;
   --font-text: 'EB Garamond', Georgia, serif;
   --leading-ar-display: 1.6;
@@ -139,6 +139,7 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
+  font-weight: 450;
   color: var(--ink);
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
@@ -227,8 +228,8 @@ button:focus-visible {
 
 .display {
   font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: -0.025em;
+  font-weight: 500;
+  letter-spacing: -0.015em;
 }
 
 .ar {
@@ -532,7 +533,7 @@ button:focus-visible {
 .hero-title {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(54px, 8vw, 112px);
   line-height: 0.88;
   letter-spacing: -0.035em;
@@ -774,7 +775,7 @@ button:focus-visible {
 .bio-name {
   margin: 0 0 14px;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 500;
   font-size: 36px;
   line-height: 1.08;
 }
@@ -865,7 +866,7 @@ button:focus-visible {
 .section-heading {
   margin: 0 0 36px;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(38px, 4.6vw, 60px);
   line-height: 1.04;
 }
@@ -1192,7 +1193,7 @@ button:focus-visible {
 .panel-title {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 500;
   font-size: 30px;
 }
 
@@ -1329,7 +1330,7 @@ button:focus-visible {
 .contact-title {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(40px, 5.2vw, 68px);
   line-height: 0.96;
   letter-spacing: -0.03em;
@@ -1780,7 +1781,7 @@ button:focus-visible {
 .poem-block h2 {
   margin: 0 0 38px;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(32px, 4.5vw, 42px);
   line-height: 1.15;
 }
@@ -2146,7 +2147,7 @@ html[dir="rtl"] .email-strip {
 .tools-teaser-title {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(28px, 3.4vw, 40px);
   line-height: 1.1;
 }
@@ -2593,7 +2594,7 @@ html[dir="rtl"].works-fx .scene-works .work-row.is-current {
   position: relative;
   margin: 0 0 12px;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(28px, 3vw, 40px);
   line-height: 1.1;
 }
@@ -2755,7 +2756,7 @@ html[dir="rtl"].works-fx .scene-works .work-row.is-current {
 .update-title {
   font-family: var(--font-display);
   font-size: clamp(1.18rem, 1.8vw, 1.4rem);
-  font-weight: 400;
+  font-weight: 500;
   line-height: 1.25;
   color: var(--ink);
   transition: color 0.25s var(--ease);

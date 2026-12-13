@@ -38,7 +38,7 @@
   .l-chip-link:hover { border-color: var(--border-gold); color: var(--gold-bright); }
 
   .l-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-  .l-title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 3.5vw, 2.65rem); line-height: 1.1; }
+  .l-title { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.8rem, 3.5vw, 2.65rem); line-height: 1.1; }
   .l-title em { color: var(--gold-bright); font-style: italic; }
   .l-lead { margin: 10px 0 0; color: var(--ink-muted); font-size: 0.95rem; max-width: 64ch; }
 
@@ -88,10 +88,12 @@
   .w-foot { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: auto; padding-top: 4px; }
   .w-pron { font-size: 0.76rem; color: var(--emerald); font-style: italic; }
   .w-mini-btn {
-    cursor: pointer; border: 1px solid var(--border); background: transparent; color: var(--ink-muted);
-    border-radius: 8px; padding: 3px 8px; font-size: 0.75rem;
+    cursor: pointer; border: 1px solid var(--border-strong); background: rgba(245, 237, 226, 0.05); color: var(--ink-soft);
+    border-radius: 8px; padding: 4px 9px; font-size: 0.78rem; display: inline-flex; align-items: center; gap: 4px;
+    transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
   }
-  .w-mini-btn:hover { border-color: var(--border-gold); color: var(--gold-bright); }
+  .w-mini-btn svg, .pill-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .w-mini-btn:hover { border-color: var(--border-gold); color: var(--gold-bright); background: var(--gold-soft); }
 
   /* Flashcard */
   .fc-wrap { max-width: 580px; margin: 20px auto 40px; text-align: center; }
