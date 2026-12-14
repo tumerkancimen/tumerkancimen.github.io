@@ -19,7 +19,13 @@
     "kategori": "arac",
     "baslik": "Gemini'de beceri kur: Gem'lerin yerine gelen özellik",
     "aciklama": "Gem'ler 17 Aralık'ta kalkıyor, yerine beceriler geldi. Gemini'ye bir kez öğrettiğin kalıcı talimatı adım adım kurmak: Customize, Skills, Create, sonra ad, açıklama ve talimat.",
-    "instagram": "https://www.instagram.com/reel/Dg4S5Fbhr9c/"
+    "instagram": "https://www.instagram.com/reel/Dg4S5Fbhr9c/",
+    "baglantilar": [
+      {
+        "ad": "Üç becerinin talimatları",
+        "url": "../araclar/gemini-beceriler/"
+      }
+    ]
   },
   {
     "tarih": "2026-12-12",
