@@ -209,6 +209,19 @@
       CORE.mountPicker(switches[i], { defaultLang: defaultLang, onSelect: onSelect });
     }
 
+    // Mobile header picker right next to hamburger button (.nav-toggle) so languages are ALWAYS 1-tap visible on phones
+    var navShell = document.querySelector('.nav-shell');
+    var navToggle = navShell && navShell.querySelector('.nav-toggle');
+    if (navShell && navToggle && !navShell.querySelector('.nav-mobile-right')) {
+      var mobRight = document.createElement('div');
+      mobRight.className = 'nav-mobile-right';
+      var mobSlot = document.createElement('span');
+      mobRight.appendChild(mobSlot);
+      navShell.insertBefore(mobRight, navToggle);
+      mobRight.appendChild(navToggle);
+      CORE.mountPicker(mobSlot, { defaultLang: defaultLang, onSelect: onSelect });
+    }
+
     // Mobile drawer .drawer-langs
     var drawers = document.querySelectorAll('.drawer-langs');
     for (var d = 0; d < drawers.length; d++) {
