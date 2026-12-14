@@ -132,8 +132,68 @@
     }
   };
 
+  const I18N = window.AIBIC_I18N;
+  const loadHaritaPack = I18N ? I18N.createLoader('i18n', '20261226') : () => Promise.resolve(null);
   const qs = new URLSearchParams(location.search);
-  let lang = ['tr', 'ar', 'en'].includes(qs.get('lang')) ? qs.get('lang') : 'tr';
+  let lang = I18N ? I18N.getLang('tr') : (['tr', 'ar', 'en'].includes(qs.get('lang')) ? qs.get('lang') : 'tr');
+
+  const NAV_EXTRA = {
+    tr: { navBelagat: 'Belâgat Atölyesi', navLehce: 'Lehçe Sözlüğü', navYds: 'YDS Arapça ↗', navIrab: "İ'râb Motoru ↗" },
+    ar: { navBelagat: 'مختبر البلاغة', navLehce: 'معجم اللهجة', navYds: 'مكتبة YDS ↗', navIrab: 'محرّك الإعراب ↗' },
+    en: { navBelagat: 'Rhetoric Workshop', navLehce: 'Dialect Dictionary', navYds: 'YDS Arabic ↗', navIrab: "I'rab Engine ↗" }
+  };
+
+  async function ensureLangLoaded(code) {
+    if (UI[code]) return true;
+    const pack = await loadHaritaPack(code);
+    if (!pack) return false;
+    const baseUi = UI.en;
+    const u = Object.assign({}, baseUi, pack.ui || {});
+    u.backHref = '../index.html';
+    u.updatesHref = '../yenilikler.html';
+    if (pack.ui && Array.isArray(pack.ui.seas) && pack.ui.seas.length === 4) {
+      u.seas = baseUi.seas.map((s, idx) => ({ x: s.x, y: s.y, t: pack.ui.seas[idx] || s.t }));
+    }
+    UI[code] = u;
+    if (pack.ui) {
+      NAV_EXTRA[code] = {
+        navBelagat: pack.ui.navBelagat || NAV_EXTRA.en.navBelagat,
+        navLehce: pack.ui.navLehce || NAV_EXTRA.en.navLehce,
+        navYds: pack.ui.navYds || NAV_EXTRA.en.navYds,
+        navIrab: pack.ui.navIrab || NAV_EXTRA.en.navIrab
+      };
+    }
+    if (pack.eras) {
+      DATA.eras.forEach((e) => { if (pack.eras[e.id]) e[code] = pack.eras[e.id]; });
+    }
+    if (pack.cities) {
+      Object.keys(DATA.cities).forEach((cid) => { if (pack.cities[cid]) DATA.cities[cid][code] = pack.cities[cid]; });
+    }
+    if (pack.tagMeta && DATA.tagMeta) {
+      Object.keys(DATA.tagMeta).forEach((tid) => { if (pack.tagMeta[tid]) DATA.tagMeta[tid][code] = pack.tagMeta[tid]; });
+    }
+    if (pack.trails && DATA.trails) {
+      DATA.trails.forEach((tr) => {
+        const pt = pack.trails[tr.id];
+        if (pt) {
+          if (pt.title) tr[code] = pt.title;
+          if (pt.desc && tr.desc) tr.desc[code] = pt.desc;
+        }
+      });
+    }
+    if (pack.figures) {
+      DATA.figures.forEach((f) => {
+        const pf = pack.figures[f.id];
+        if (!pf) return;
+        if (pf.hijri && f.hijri) f.hijri[code] = pf.hijri;
+        if (pf.name && f.name) f.name[code] = pf.name;
+        if (pf.epithet && f.epithet) f.epithet[code] = pf.epithet;
+        if (pf.works && f.works) f.works[code] = pf.works;
+        if (pf.quote && f.quote) f.quote[code] = pf.quote;
+      });
+    }
+    return true;
+  }
   let activeMode = ['map', 'quiz', 'lit'].includes(qs.get('tab')) ? qs.get('tab') : 'map';
   let filterType = 'all';
   let filterEra = null;
@@ -207,11 +267,11 @@
       if (f.year > maxYear) return false;
       if (q) {
         const hay = [
-          f.name.tr, f.name.ar, f.name.en,
-          f.works.tr, f.works.ar, f.works.en,
-          f.epithet.tr, f.epithet.ar, f.epithet.en,
+          f.name.tr, f.name.ar, f.name.en, f.name[lang] || '',
+          f.works.tr, f.works.ar, f.works.en, f.works[lang] || '',
+          f.epithet.tr, f.epithet.ar, f.epithet.en, f.epithet[lang] || '',
           f.bio || '', f.keyNote || '',
-          ...f.cities.map((cid) => { const c = DATA.cities[cid]; return c ? `${c.tr} ${c.ar} ${c.en}` : ''; })
+          ...f.cities.map((cid) => { const c = DATA.cities[cid]; return c ? `${c.tr} ${c.ar} ${c.en} ${c[lang] || ''}` : ''; })
         ].join(' ').toLowerCase();
         if (!hay.includes(q)) return false;
       }
@@ -220,9 +280,18 @@
   }
 
   function applyLangChrome() {
-    const t = UI[lang];
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    const t = UI[lang] || UI.tr;
+    if (I18N) I18N.applyHtmlAttrs(lang);
+    else {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    }
+    const navEx = NAV_EXTRA[lang] || NAV_EXTRA.en;
+    if ($('#navBelagat')) $('#navBelagat').textContent = navEx.navBelagat;
+    if ($('#navLehce')) $('#navLehce').textContent = navEx.navLehce;
+    if ($('#navYds')) $('#navYds').textContent = navEx.navYds;
+    if ($('#navIrab')) $('#navIrab').textContent = navEx.navIrab;
+    if (t._title) document.title = t._title;
     $('#backHome').textContent = t.back;
     $('#backHome').href = t.backHref;
     $('#uiEyebrow').textContent = t.eyebrow;
@@ -677,7 +746,7 @@
     const list = selectedCity ? figs.filter((f) => f.cities.includes(selectedCity)) : figs;
     const cityObj = selectedCity ? DATA.cities[selectedCity] : null;
     const heading = cityObj
-      ? (lang === 'ar' ? `${t.cityFigures} ${cityObj.ar}` : lang === 'en' ? `${t.cityFigures} ${cityObj.en}` : `${cityObj.tr} ${t.cityFigures}`)
+      ? (lang === 'ar' ? `${t.cityFigures} ${cityObj.ar}` : lang === 'tr' ? `${cityObj.tr} ${t.cityFigures}` : `${cityObj[lang] || cityObj.en || cityObj.tr} — ${t.cityFigures}`)
       : `${t.listTitle} (${list.length})`;
 
     sidePanel.innerHTML = `
@@ -922,11 +991,18 @@
     renderSidePanel();
   }
 
+  async function activateLang(newLang) {
+    const ok = await ensureLangLoaded(newLang);
+    lang = ok ? newLang : 'tr';
+    switchMode(activeMode);
+  }
+
   // Bindings
   document.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => switchMode(b.dataset.mode)));
-  document.querySelectorAll('[data-lang-btn]').forEach((b) => {
-    b.addEventListener('click', () => { lang = b.dataset.langBtn; switchMode(activeMode); });
-  });
+  if (I18N && $('#langSlot')) {
+    I18N.mountPicker($('#langSlot'));
+    I18N.onChange(activateLang);
+  }
   document.querySelectorAll('[data-type]').forEach((b) => {
     b.addEventListener('click', () => {
       activeTrailId = null;
@@ -1008,5 +1084,5 @@
     zoom(e.deltaY > 0 ? 1.18 : 0.85);
   }, { passive: false });
 
-  switchMode(activeMode);
+  activateLang(lang);
 })();

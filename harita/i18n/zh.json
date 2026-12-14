@@ -1,0 +1,885 @@
+{
+  "ui": {
+    "_title": "阿拉伯诗歌与修辞地理图谱 — Tümerkan Çimen",
+    "back": "← Tümerkan Çimen",
+    "navBelagat": "修辞工坊",
+    "navLehce": "方言词典",
+    "navYds": "YDS 阿拉伯语 ↗",
+    "navIrab": "语法分析引擎 ↗",
+    "eyebrow": "交互式历史地图与修辞学图谱",
+    "title": "阿拉伯诗歌 <em>与修辞地理图谱</em>",
+    "lead": "涵盖蒙昧时期至现代的 101 位诗人与修辞学者及其活动城市（含十首悬诗及复兴与现代派先驱）、6 条传承路线、115 篇学术论文索引及“这部作品属于谁？”游戏。",
+    "figures": "人物",
+    "cities": "城市",
+    "papers": "论文与专著",
+    "tabMap": "地图与传承谱系",
+    "tabQuiz": "这部作品属于谁？",
+    "tabQuizBadge": "游戏",
+    "tabLit": "文献索引",
+    "all": "全部",
+    "poets": "诗人",
+    "scholars": "修辞与语言学者",
+    "poetOne": "诗人",
+    "scholarOne": "修辞与语言学者",
+    "trailsLbl": "传承路线：",
+    "tagsLbl": "细分领域：",
+    "clearTrail": "关闭路线",
+    "routeLeg": "┅ 路线 / 传承谱系",
+    "searchPh": "搜索诗人、学者、城市或著作...",
+    "play": "按世纪播放",
+    "pause": "暂停",
+    "allEras": "全部时期",
+    "until": "公元 500 年 — ",
+    "listTitle": "人物列表",
+    "showAll": "← 查看全部列表",
+    "cityFigures": "该城相关人物",
+    "bioLabel": "生平简介",
+    "routeLabel": "游学城市与学术路线",
+    "worksLabel": "代表著作",
+    "quoteLabel": "精选诗句 / 名言",
+    "summaryLabel": "文学与学术贡献",
+    "papersLabel": "馆藏相关学位论文与期刊论文",
+    "refsLabel": "原始文献",
+    "tdv": "TDV 伊斯兰百科全书 ↗",
+    "shamela": "在 Şâmile 中检索 ↗",
+    "arWiki": "阿拉伯语维基百科 ↗",
+    "linksLabel": "传承脉络与互动",
+    "noMatch": "当前筛选条件下未找到匹配人物。",
+    "seas": [
+      "地中海",
+      "红海",
+      "波斯湾",
+      "里海"
+    ],
+    "note": "<strong>资料说明：</strong>人物简介及 115 篇学位论文/期刊论文链接均与<em>修辞与文学工坊</em>文献库同步对应。撰写学术引文时，请以每张卡片中的 TDV 伊斯兰百科全书与 Şâmile 原始典籍链接为准。",
+    "footHome": "首页",
+    "footUpdates": "动态",
+    "quizDaily": "每日 10 题",
+    "quizFree": "自由练习",
+    "quizPrompt": "这部作品出自哪位名家？",
+    "quizRight": "回答正确！",
+    "quizWrong": "回答错误 — 正确答案：",
+    "quizNext": "下一题 →",
+    "quizFinish": "查看结果",
+    "quizDoneTitle": "本轮完成！",
+    "quizShare": "分享成绩",
+    "quizCopied": "成绩已复制到剪贴板！",
+    "quizAgain": "开始新一轮自由练习",
+    "quizSeeMap": "在地图中查看 →",
+    "litSearchPh": "按论文、著作或学者姓名搜索...",
+    "litAll": "全部",
+    "litTez": "学位论文",
+    "litMakale": "期刊论文",
+    "litKitap": "专著",
+    "litOpen": "查看文献 ↗",
+    "litEmpty": "未找到匹配的文献。"
+  },
+  "eras": {
+    "cahiliye": "蒙昧时期",
+    "emevi": "伊斯兰初期与倭马亚王朝",
+    "abbasi": "阿拔斯黄金时代",
+    "endulus": "安达卢斯与修辞学高峰",
+    "memluk": "马穆鲁克与注疏时代",
+    "modern": "复兴运动（Nahda）与现代"
+  },
+  "cities": {
+    "kurtuba": "科尔多瓦",
+    "isbiliye": "塞维利亚",
+    "kayrevan": "凯鲁万",
+    "kahire": "开罗",
+    "mekke": "麦加",
+    "medine": "麦地那",
+    "necid": "内志",
+    "sam": "大马士革",
+    "halep": "阿勒颇",
+    "maarra": "马阿拉特努曼",
+    "beyrut": "贝鲁特",
+    "lazkiye": "拉塔基亚",
+    "ankara": "安卡拉",
+    "istanbul": "伊斯坦布尔",
+    "cizre": "吉兹雷（伊本·欧麦尔岛）",
+    "musul": "摩苏尔",
+    "hire": "希拉",
+    "kufe": "库法",
+    "bagdat": "巴格达",
+    "samerra": "萨迈拉",
+    "basra": "巴士拉",
+    "ahvaz": "阿瓦士",
+    "siraz": "设拉子",
+    "kazvin": "加兹温",
+    "curcan": "朱尔詹",
+    "nisabur": "内沙布尔",
+    "harizm": "花剌子模",
+    "semerkant": "撒马尔罕",
+    "kartaca": "卡塔赫纳",
+    "tunus": "突尼斯",
+    "lofca": "洛维奇",
+    "edirne": "埃迪尔内",
+    "bursa": "布尔萨",
+    "desuk": "德苏格",
+    "dimyat": "达米埃塔",
+    "tokat": "托卡特",
+    "sivas": "锡瓦斯",
+    "sana": "萨那",
+    "rey": "雷伊",
+    "isferayin": "伊斯法拉因",
+    "umman": "阿曼",
+    "herat": "赫拉特",
+    "bust": "布斯特",
+    "belh": "巴尔赫",
+    "bahreyn": "巴林（哈贾尔）",
+    "yemame": "叶玛迈",
+    "kudus": "耶路撒冷",
+    "amman": "安曼",
+    "asvan": "阿斯旺",
+    "iskenderiye": "亚历山大",
+    "tuzer": "托泽尔",
+    "hartum": "喀土穆"
+  },
+  "tagMeta": {
+    "siir": "诗歌",
+    "nahiv": "语法",
+    "belagat": "词义与喻义",
+    "bedi": "藻饰学",
+    "icaz": "《古兰经》不可模仿性",
+    "nakd": "诗歌批评",
+    "osmanli": "奥斯曼与注疏传统",
+    "misir": "爱资哈尔与埃及",
+    "endulus": "安达卢斯与马格里布"
+  },
+  "trails": {
+    "muallakat": {
+      "title": "十首悬诗（Mu‘allaqat）",
+      "desc": "七首经典悬诗诗人及后世增补的三位名家（纳比加、阿沙、阿比德·本·阿布拉斯）在内志、希拉、巴林、叶玛迈与汉志间的地理足迹。"
+    },
+    "icaz-nazm": {
+      "title": "不可模仿性与词句编排传承",
+      "desc": "从贾希兹到朱尔贾尼、扎马赫沙里与拉齐，八位奠基思想家借由“词句编排（Nazm）”探寻《古兰经》不可模仿性的思想脉络。"
+    },
+    "telhis-osmanli": {
+      "title": "《节本》与奥斯曼修辞传统",
+      "desc": "萨卡基与卡兹维尼的三分修辞体系如何从花剌子模与大马士革流传至撒马尔罕、布尔萨、伊斯坦布尔与爱资哈尔。"
+    },
+    "fesahat-tenafur": {
+      "title": "音韵流畅与拗口论争",
+      "desc": "何以成就言语的流畅悦耳？从哈利勒的语音学、哈法吉的八项条件，到听觉审辨与纯正语感（dhawq）。"
+    },
+    "siir-tenkidi": {
+      "title": "古典诗歌批评谱系",
+      "desc": "横跨巴格达、阿勒颇、凯鲁万与安达卢斯的新旧诗风之争、比较评诗（muvazanah）与诗意想象论（takhyil）。"
+    },
+    "nahda-modern": {
+      "title": "复兴运动与现代诗歌",
+      "desc": "从巴鲁迪与邵基的古典复兴、穆特兰与沙比的浪漫主义、纪伯伦的旅美文学、赛亚卜与马拉伊凯的自由诗革命，直至贾瓦希里、卡巴尼、达尔维什与阿多尼斯。"
+    }
+  },
+  "figures": {
+    "imruulkays": {
+      "hijri": "约卒于公元 540 年",
+      "name": "伊姆鲁·盖斯（Imru’ al-Qays）",
+      "epithet": "蒙昧时期悬诗之首",
+      "works": "《悬诗》· 诗集",
+      "quote": "二位停步吧，让我们追忆爱人与故居而哭泣，在那达胡勒与豪迈勒之间曲折沙丘的边缘。"
+    },
+    "abid-ebras": {
+      "hijri": "约卒于公元 555 年",
+      "name": "阿比德·本·阿布拉斯（Abid ibn al-Abras）",
+      "epithet": "蒙昧时期十首悬诗诗人",
+      "works": "《悬诗》· 诗集",
+      "quote": "迈勒胡卜已人去楼空，古塔比耶与扎努卜亦然荒凉。"
+    },
+    "tarafe": {
+      "hijri": "约卒于公元 564 年",
+      "name": "塔拉法·本·阿卜德（Tarafah ibn al-Abd）",
+      "epithet": "伯克尔部落悬诗诗人",
+      "works": "《悬诗》· 诗集",
+      "quote": "豪莱的营地遗迹留在萨赫迈德碎石坡上，隐隐闪现宛如手背残存的刺青。"
+    },
+    "haris-hillize": {
+      "hijri": "约卒于公元 570 年",
+      "name": "哈里斯·本·希利扎（Al-Harith ibn Hillizah）",
+      "epithet": "伯克尔部落悬诗诗人",
+      "works": "《悬诗》· 诗集",
+      "quote": "艾斯玛向我们宣告离别；多少久居的过客，终因滞留过久而令人生厌。"
+    },
+    "amr-kulsum": {
+      "hijri": "约卒于公元 584 年",
+      "name": "阿姆尔·本·库勒苏姆（Amr ibn Kulthum）",
+      "epithet": "泰格利卜部落酋长与悬诗诗人",
+      "works": "《悬诗》· 诗集",
+      "quote": "快举起大爵为我们斟上晨酒，切莫吝惜安达林的佳酿！"
+    },
+    "nabiga": {
+      "hijri": "约卒于公元 604 年",
+      "name": "纳比加·祖卜亚尼（Al-Nabighah al-Dhubyani）",
+      "epithet": "欧卡兹诗会评判宗师",
+      "works": "诗集 · 致歉诗篇（I‘tizariyyat）",
+      "quote": "你如旭日，诸王如繁星；朝阳一出，群星无一可见。"
+    },
+    "antere": {
+      "hijri": "约卒于公元 608 年",
+      "name": "安塔拉·本·舍达德（Antarah ibn Shaddad）",
+      "epithet": "悬诗骑士诗人",
+      "works": "《悬诗》· 诗集",
+      "quote": "历代诗人可曾留下未曾补缀的诗境？抑或你在反复思量后终于认出了故居？"
+    },
+    "zuheyr": {
+      "hijri": "约卒于公元 609 年",
+      "name": "祖海尔·本·艾比·苏勒玛（Zuhayr ibn Abi Sulma）",
+      "epithet": "哲理与和平的悬诗诗人",
+      "works": "《悬诗》· 岁炼诗（Hawliyyat）",
+      "quote": "那达拉吉与穆泰萨勒姆碎石地上沉默的残迹，可是乌姆·奥法的旧居？"
+    },
+    "asa": {
+      "hijri": "约卒于公元 629 年",
+      "name": "阿沙（Al-A‘sha）",
+      "epithet": "十首悬诗诗人 · “阿拉伯人之铜钹”",
+      "works": "《悬诗》· 诗集",
+      "quote": "向胡莱拉道别吧，驼队即将启程；可你这男子汉，真能承受离别吗？"
+    },
+    "lebid": {
+      "hijri": "卒于伊斯兰历 41 年 / 公元 661 年",
+      "name": "莱比德·本·拉比阿（Labid ibn Rabi‘ah）",
+      "epithet": "悬诗诗人兼圣门弟子（跨时代诗人）",
+      "works": "《悬诗》· 诗集",
+      "quote": "昔日故居皆已湮灭，无论暂栖还是久驻；米纳之地的高勒与里贾姆皆成荒野。"
+    },
+    "hutaya": {
+      "hijri": "约卒于伊斯兰历 45 年 / 公元 665 年",
+      "name": "胡泰阿（Al-Hutay’ah）",
+      "epithet": "跨时代讽刺诗大师",
+      "works": "《胡泰阿诗集》",
+      "quote": "行善者永不失其回报；善举在真主与世人之间绝不会落空。"
+    },
+    "hassan": {
+      "hijri": "卒于伊斯兰历 54 年 / 公元 674 年",
+      "name": "哈桑·本·萨比特（Hassan ibn Thabit）",
+      "epithet": "先知的御用诗人",
+      "works": "《哈桑·本·萨比特诗集》",
+      "quote": "我双眼从未见过比你更俊美者，世间女子也未曾生育过比你更高贵之人。"
+    },
+    "cerir": {
+      "hijri": "卒于伊斯兰历 110 年 / 公元 728 年",
+      "name": "杰里尔·本·阿蒂亚（Jarir ibn Atiyyah）",
+      "epithet": "倭马亚时期论战诗与情诗大师",
+      "works": "诗集 · 《论战诗集》（Naqa’id）",
+      "quote": "那双黑白分明的明眸射杀了我们，却从未让倒下的人复生。"
+    },
+    "ferezdak": {
+      "hijri": "卒于伊斯兰历 114 年 / 公元 732 年",
+      "name": "法拉兹达格（Al-Farazdaq）",
+      "epithet": "倭马亚时期自矜诗与讽刺论战诗人",
+      "works": "诗集 · 《赞宰因·阿比丁颂》",
+      "quote": "麦加山谷认得他的足迹，禁寺内外皆知他的尊名。"
+    },
+    "halil": {
+      "hijri": "卒于伊斯兰历 175 年 / 公元 791 年",
+      "name": "哈利勒·本·艾哈迈德（Al-Khalil ibn Ahmad）",
+      "epithet": "阿拉伯格律学与词典学奠基人",
+      "works": "《艾因词典》· 诗歌格律圆环体系",
+      "quote": "世人分四种：知晓且知自己知晓者，乃学者也，当追随之。"
+    },
+    "sibeveyhi": {
+      "hijri": "卒于伊斯兰历 180 年 / 公元 796 年",
+      "name": "西伯韦（Sibawayh）",
+      "epithet": "阿拉伯语法学宗师",
+      "works": "《语法书》（Al-Kitab）",
+      "quote": "此章论阿拉伯语之词类：词分名词、动词与表意虚词。"
+    },
+    "ebu-nuvas": {
+      "hijri": "卒于伊斯兰历 198 年 / 公元 813 年",
+      "name": "艾布·努瓦斯（Abu Nuwas）",
+      "epithet": "阿拔斯新潮诗派先驱",
+      "works": "诗集 · 《苦行诗》（Zuhdiyyat）",
+      "quote": "主啊，纵使我罪愆深重，我深知你的宽恕更为浩大。"
+    },
+    "ferra": {
+      "hijri": "卒于伊斯兰历 207 年 / 公元 822 年",
+      "name": "法拉（Al-Farra’）",
+      "epithet": "库法语法学派泰斗",
+      "works": "《古兰经义》（Meâni’l-Kur’ân）",
+      "quote": "库法语法学派柱石，在其《古兰经义》中深入考察了简练、详述、疑问与转义等修辞现象。"
+    },
+    "ebu-ubeyde": {
+      "hijri": "卒于伊斯兰历 210 年 / 公元 825 年",
+      "name": "艾布·欧拜德（Abu Ubaydah）",
+      "epithet": "巴士拉语文学家 · 转义研究先驱",
+      "works": "《古兰经修辞释义》（Mecâzü’l-Kur’ân）",
+      "quote": "以早期阿拉伯语习惯阐释《古兰经》表达方式，是最早运用 majaz 一词解析修辞表达的学者之一。"
+    },
+    "ebul-atahiye": {
+      "hijri": "卒于伊斯兰历 211 年 / 公元 826 年",
+      "name": "艾布·阿塔希亚（Abu al-Atahiyah）",
+      "epithet": "苦行诗与格言诗大师",
+      "works": "诗集 · 《箴言长诗》（Dhat al-Amthal）",
+      "quote": "但愿青春能重返一日，好让我向它诉说白发对我做了些什么。"
+    },
+    "ebu-temmam": {
+      "hijri": "卒于伊斯兰历 231 年 / 公元 846 年",
+      "name": "艾布·泰马姆（Abu Tammam）",
+      "epithet": "藻饰诗风宗师 · 《豪迈诗集》编者",
+      "works": "诗集 · 《豪迈诗集》（Al-Hamasah）",
+      "quote": "利剑传来的消息比占星典籍更为真实，其刃口之上分明划出了认真与戏谑的界限。"
+    },
+    "cahiz": {
+      "hijri": "卒于伊斯兰历 255 年 / 公元 869 年",
+      "name": "贾希兹（Al-Jahiz）",
+      "epithet": "阿拉伯散文宗师与修辞学奠基人",
+      "works": "《修辞与阐明》· 《动物志》",
+      "quote": "意义散落于大道之旁，阿拉伯人与非阿拉伯人皆所共知；高下之分在于选词造句与形式雕琢。"
+    },
+    "ibn-kuteybe": {
+      "hijri": "卒于伊斯兰历 276 年 / 公元 889 年",
+      "name": "伊本·古泰白（Ibn Qutaybah）",
+      "epithet": "巴格达文学、经注与批评大家",
+      "works": "《古兰经疑难疏解》；《诗歌与诗人》；《书吏修养》",
+      "quote": "以修辞转义分析捍卫《古兰经》文辞，并依辞藻与意义提出著名的诗歌四分法。"
+    },
+    "buhturi": {
+      "hijri": "卒于伊斯兰历 284 年 / 公元 897 年",
+      "name": "布赫图里（Al-Buhturi）",
+      "epithet": "自然抒情诗风（诗歌法度）代表",
+      "works": "诗集 · 《辛韵长诗》（Siniyyah）",
+      "quote": "我守护灵魂免遭任何污垢，超然于一切卑微者的施舍之上。"
+    },
+    "muberred": {
+      "hijri": "卒于伊斯兰历 285 年 / 公元 898 年",
+      "name": "穆拜里德（Al-Mubarrad）",
+      "epithet": "巴士拉语法学派最后一位宗师",
+      "works": "《完备书》（el-Kâmil）；《精简语法》（el-Muktedab）",
+      "quote": "其《完备书》被伊本·赫勒敦列为阿拉伯人文四大支柱之一，内含早期明喻与文体专章。"
+    },
+    "ibnul-mutez": {
+      "hijri": "卒于伊斯兰历 296 年 / 公元 908 年",
+      "name": "伊本·穆塔兹（Ibn al-Mu‘tazz）",
+      "epithet": "首部藻饰学专著作者",
+      "works": "《藻饰书》（Kitab al-Badi‘）· 《诗人传略》",
+      "quote": "在《藻饰书》中首次以独立专著形式汇集隐喻、谐音与对偶，并溯源于《古兰经》与古典诗歌。"
+    },
+    "kudame": {
+      "hijri": "卒于伊斯兰历 337 年 / 公元 948 年",
+      "name": "古达迈·本·贾法尔（Qudamah ibn Ja‘far）",
+      "epithet": "系统诗歌批评先驱",
+      "works": "《诗歌批评》（Naqd al-Shi‘r）",
+      "quote": "诗歌是有格律、有韵脚且表达一定意义的言语。"
+    },
+    "mutenebbi": {
+      "hijri": "卒于伊斯兰历 354 年 / 公元 965 年",
+      "name": "穆泰纳比（Al-Mutanabbi）",
+      "epithet": "古典阿拉伯诗歌巅峰",
+      "works": "诗集 · 《赛义夫颂诗集》（Sayfiyyat）",
+      "quote": "宏愿随志士之志而来，盛举因豪杰之德而成。"
+    },
+    "amidi": {
+      "hijri": "卒于伊斯兰历 370 年 / 公元 981 年",
+      "name": "阿米迪（Al-Amidi）",
+      "epithet": "比较诗歌批评（Muwazanah）大师",
+      "works": "《艾布·泰马姆与布赫图里比较评议》",
+      "quote": "撰成古典比较文学批评典范，将艾布·泰马姆的工巧雕琢与布赫图里的自然抒情并置品评。"
+    },
+    "rummani": {
+      "hijri": "卒于伊斯兰历 384 年 / 公元 994 年",
+      "name": "鲁马尼（Al-Rummani）",
+      "epithet": "《古兰经》不可模仿性与音韵和谐理论家",
+      "works": "《古兰经不可模仿性精微论》",
+      "quote": "将修辞分为三个层级与十个类别，突出强调与拗口相对的“音韵和谐（tala’um）”。"
+    },
+    "hattabi": {
+      "hijri": "卒于伊斯兰历 388 年 / 公元 998 年",
+      "name": "哈塔比（Al-Khattabi）",
+      "epithet": "圣训与不可模仿性学者 · 词句编排论先驱",
+      "works": "《古兰经不可模仿性阐微》",
+      "quote": "指出《古兰经》不可模仿性源于辞藻、意义与句法编排（nazm）的统一，为朱尔贾尼奠定先声。"
+    },
+    "kadi-curcani": {
+      "hijri": "卒于伊斯兰历 392 年 / 公元 1002 年",
+      "name": "卡迪·朱尔贾尼（Al-Qadi al-Jurjani）",
+      "epithet": "穆泰纳比诗争的公允仲裁者",
+      "works": "《穆泰纳比及其论敌间的调停》",
+      "quote": "提出公允持平的批评框架，用以评价穆泰纳比并辨析诗意借用（sariqat）。"
+    },
+    "askeri": {
+      "hijri": "约卒于伊斯兰历 400 年 / 公元 1009 年",
+      "name": "艾布·希拉勒·阿斯卡里（Abu Hilal al-Askari）",
+      "epithet": "修辞学与近义词辨析大家",
+      "works": "《双艺书》（Kitab al-Sina‘atayn）· 《语言辨微》",
+      "quote": "在认识真主之后，最值得研习与精通的学问莫过于修辞与雄辩之学。"
+    },
+    "bakillani": {
+      "hijri": "卒于伊斯兰历 403 年 / 公元 1013 年",
+      "name": "巴基拉尼（Al-Baqillani）",
+      "epithet": "艾什尔里派神学家 · 《古兰经的不可模仿性》作者",
+      "works": "《古兰经的不可模仿性》；《引近与指导》",
+      "quote": "论证单靠个别藻饰格无法解释不可模仿性，其根源在于《古兰经》整体文体结构之无可企及。"
+    },
+    "kadi-abdulcebbar": {
+      "hijri": "卒于伊斯兰历 415 年 / 公元 1025 年",
+      "name": "卡迪·阿卜杜勒贾巴尔（Al-Qadi Abd al-Jabbar）",
+      "epithet": "穆尔太齐赖派神学家 · 句法编排论先驱",
+      "works": "《丰足书》（第 16 卷：不可模仿性）",
+      "quote": "将流畅与优美归因于词语按特定句法结构的组合而非孤立单词，直接启发了朱尔贾尼的编排论。"
+    },
+    "sealibi": {
+      "hijri": "卒于伊斯兰历 429 年 / 公元 1038 年",
+      "name": "萨阿利比（Al-Tha‘alibi）",
+      "epithet": "语文学家与文学选家",
+      "works": "《语言学精义》· 《时代之珠》",
+      "quote": "爱真主者必爱其使者，爱使者者必爱经典借以颁降的阿拉伯语。"
+    },
+    "maarri": {
+      "hijri": "卒于伊斯兰历 449 年 / 公元 1057 年",
+      "name": "艾布·阿拉·马阿里（Abu al-Ala’ al-Ma‘arri）",
+      "epithet": "马阿拉的哲理诗人",
+      "works": "《严韵集》（Luzumiyyat）· 《宽恕书》",
+      "quote": "轻步慢行吧，我料这大地的表层，无非由这些逝者的躯体铺就。"
+    },
+    "ibn-resik": {
+      "hijri": "卒于伊斯兰历 456 年 / 公元 1064 年",
+      "name": "伊本·拉希格·凯鲁瓦尼（Ibn Rashiq al-Qayrawani）",
+      "epithet": "马格里布诗学理论家",
+      "works": "《诗学之柱》（Al-Umdah）",
+      "quote": "辞藻是躯体，意义是灵魂；二者之契合犹如灵魂之于躯体。"
+    },
+    "ibn-zeydun": {
+      "hijri": "卒于伊斯兰历 463 年 / 公元 1071 年",
+      "name": "伊本·宰敦（Ibn Zaydun）",
+      "epithet": "安达卢斯《努恩韵长诗》抒情大师",
+      "works": "诗集 · 《努恩韵长诗》（Nuniyyah）",
+      "quote": "别离替代了往日的相近，疏离取代了昔日甘甜的相聚。"
+    },
+    "hafaci": {
+      "hijri": "卒于伊斯兰历 466 年 / 公元 1073 年",
+      "name": "伊本·西南·哈法吉（Ibn Sinan al-Khafaji）",
+      "epithet": "阿勒颇批评家 · 《流畅之秘》作者",
+      "works": "《流畅之秘》（Sirrü’l-fesâha，454/1062）",
+      "quote": "在《流畅之秘》中为单个词语的音韵流畅确立了八项语音与词汇条件。"
+    },
+    "curcani": {
+      "hijri": "卒于伊斯兰历 471 年 / 公元 1078 年",
+      "name": "阿卜杜勒卡希尔·朱尔贾尼（Abd al-Qahir al-Jurjani）",
+      "epithet": "古典阿拉伯修辞学与词句编排论（Nazm）创始人",
+      "works": "《不可模仿性的证据》· 《修辞的奥秘》",
+      "quote": "词句编排（Nazm）无他，唯使言辞依从句法语义关系所要求之次序而已。"
+    },
+    "zemahseri": {
+      "hijri": "卒于伊斯兰历 538 年 / 公元 1144 年",
+      "name": "扎马赫沙里（Al-Zamakhshari）",
+      "epithet": "修辞经注大师与词典学家",
+      "works": "《揭示者经注》（Al-Kashshaf）· 《修辞之基》",
+      "quote": "在《揭示者》中系统运用词义与喻义学解经，并在《修辞之基》中逐词区分本义与转义用法。"
+    },
+    "vatvat": {
+      "hijri": "卒于伊斯兰历 573 年 / 公元 1177 年",
+      "name": "拉希德丁·瓦特瓦特（Rashid al-Din Watwat）",
+      "epithet": "阿拉伯与波斯藻饰学传统的桥梁",
+      "works": "《诗艺魔园》（Hadâiku’s-sihr）",
+      "quote": "在《诗艺魔园》中融汇阿拉伯与波斯修辞格，深远影响了伊朗与突厥语世界的诗学。"
+    },
+    "fahreddin-razi": {
+      "hijri": "卒于伊斯兰历 606 年 / 公元 1210 年",
+      "name": "法赫鲁丁·拉齐（Fakhr al-Din al-Razi）",
+      "epithet": "经注学家 · 连接朱尔贾尼与萨卡基的桥梁",
+      "works": "《简明之极》；《幽玄之钥》（大经注）",
+      "quote": "在《简明之极》中将朱尔贾尼两部名著重整为严密的逻辑分类体系，直接启迪了萨卡基。"
+    },
+    "sekkaki": {
+      "hijri": "卒于伊斯兰历 626 年 / 公元 1229 年",
+      "name": "萨卡基（Al-Sakkaki）",
+      "epithet": "三分修辞学体系集大成者",
+      "works": "《学术之钥》（Miftah al-Ulum）",
+      "quote": "在《学术之钥》中统合词法、句法与修辞学，奠定了历久弥新的词义、喻义、藻饰三分体系。"
+    },
+    "ibnul-esir": {
+      "hijri": "卒于伊斯兰历 637 年 / 公元 1239 年",
+      "name": "迪亚乌丁·伊本·艾西尔（Diya’ al-Din Ibn al-Athir）",
+      "epithet": "散文与诗歌批评大家",
+      "works": "《流传之范》（Al-Mathal al-Sa’ir）",
+      "quote": "修辞学之于散文与诗歌，犹如法理学原理之于伊斯兰教法。"
+    },
+    "ibn-ebil-isba": {
+      "hijri": "卒于伊斯兰历 654 年 / 公元 1256 年",
+      "name": "伊本·艾比·伊斯巴（Ibn Abi al-Isba‘ al-Misri）",
+      "epithet": "埃及藻饰修辞格集大成者",
+      "works": "《辞章校订》；《古兰经之藻饰》",
+      "quote": "以《古兰经》与古典诗歌为证扩充整理藻饰格，为后世“藻饰颂诗”体裁奠定基础。"
+    },
+    "kartacenni": {
+      "hijri": "卒于伊斯兰历 684 年 / 公元 1285 年",
+      "name": "哈齐姆·卡尔塔詹尼（Hazim al-Qartajanni）",
+      "epithet": "安达卢斯诗意想象论（Takhyil）理论家",
+      "works": "《雄辩者之路与文士明灯》",
+      "quote": "在《雄辩者之路》中将古典阿拉伯诗学与法拉比、伊本·西那的想象哲学（takhyil）融为一体。"
+    },
+    "kazvini": {
+      "hijri": "卒于伊斯兰历 739 年 / 公元 1338 年",
+      "name": "哈提布·卡兹维尼（Al-Khatib al-Qazwini）",
+      "epithet": "经典经学院修辞学课程奠基者",
+      "works": "《学术之钥节本》（Talkhis al-Miftah）· 《详释》（Al-Idah）",
+      "quote": "言语之修辞，即在语言流畅的基础上契合语境之要求。"
+    },
+    "yahya-alevi": {
+      "hijri": "卒于伊斯兰历 749 年 / 公元 1348 年",
+      "name": "叶海亚·本·哈姆扎·阿拉维（Yahya ibn Hamzah al-Alawi）",
+      "epithet": "也门百科全书式修辞著作《锦绣》作者",
+      "works": "《修辞奥秘锦绣集》（et-Tırâz）",
+      "quote": "在鸿篇巨制《锦绣集》中融通朱尔贾尼与伊本·艾西尔，确立审美语感（dhawq）为流畅之最终准则。"
+    },
+    "ibnul-verdi": {
+      "hijri": "卒于伊斯兰历 749 年 / 公元 1349 年",
+      "name": "伊本·瓦尔迪（Ibn al-Wardi）",
+      "epithet": "著名教诲诗《拉姆韵长诗》作者",
+      "works": "《伊本·瓦尔迪拉姆韵长诗》· 诗集",
+      "quote": "远离靡靡之音与轻浮艳诗，言必中肯，切忌戏谑轻佻。"
+    },
+    "subki": {
+      "hijri": "卒于伊斯兰历 773 年 / 公元 1372 年",
+      "name": "巴哈乌丁·苏卜基（Baha’ al-Din al-Subki）",
+      "epithet": "《节本》名注《欢喜新娘》作者",
+      "works": "《欢喜新娘：学术之钥节本注》",
+      "quote": "其《欢喜新娘》成为经典《节本诸注合集》中不可或缺的基石注本之一。"
+    },
+    "teftazani": {
+      "hijri": "卒于伊斯兰历 792 年 / 公元 1390 年",
+      "name": "萨阿德丁·塔夫塔扎尼（Sa‘d al-Din al-Taftazani）",
+      "epithet": "卡兹维尼《节本》权威注家",
+      "works": "《详注》（Al-Mutawwal）· 《简注》（Mukhtasar al-Ma‘ani）",
+      "quote": "其所撰《详注》与《简注》数百年来一直是伊斯兰世界各大经学院修辞学的核心教科书。"
+    },
+    "seyyid-serif": {
+      "hijri": "卒于伊斯兰历 816 年 / 公元 1413 年",
+      "name": "赛义德·谢里夫·朱尔贾尼（Al-Sayyid al-Sharif al-Jurjani）",
+      "epithet": "《明灯注》与《定义集》作者 · 塔夫塔扎尼的论敌",
+      "works": "《明灯注》；《详注复注》；《术语定义集》",
+      "quote": "以与塔夫塔扎尼的学术论辩闻名于世；其《详注复注》与《学术之钥注》奠定了奥斯曼经学院的修辞教学基础。"
+    },
+    "molla-husrev": {
+      "hijri": "卒于伊斯兰历 885 年 / 公元 1480 年",
+      "name": "毛拉·胡斯列夫（Molla Khusraw）",
+      "epithet": "奥斯曼谢赫伊斯兰 · 《详注》复注家",
+      "works": "《详注复注》（Hâşiye ‘ale’l-Mutavvel）",
+      "quote": "在撰就教法名著之余，亦是最早为《详注》作复注的奥斯曼学者之一。"
+    },
+    "hasan-celebi": {
+      "hijri": "卒于伊斯兰历 886 年 / 公元 1481 年",
+      "name": "哈桑·切莱比·费纳里（Hasan Çelebi al-Fanari）",
+      "epithet": "毛拉·费纳里之孙 · 奥斯曼著名复注家",
+      "works": "《详注复注》（Hâşiye ‘ale’l-Mutavvel）",
+      "quote": "其《详注复注》是奥斯曼经学院中研习最广的修辞学高级复注之一。"
+    },
+    "semerkandi": {
+      "hijri": "卒于伊斯兰历 888 年 / 公元 1483 年之后",
+      "name": "艾布·卡西姆·撒马尔罕迪（Abu al-Qasim al-Samarqandi）",
+      "epithet": "经典隐喻专论作者",
+      "works": "《撒马尔罕迪隐喻论》（er-Risâletü’s-Semerkandiyye）",
+      "quote": "其精炼的《撒马尔罕迪隐喻论》成为奥斯曼各大经学院独立开设的核心修辞教材。"
+    },
+    "suyuti": {
+      "hijri": "卒于伊斯兰历 911 年 / 公元 1505 年",
+      "name": "贾拉勒丁·苏尤蒂（Jalal al-Din al-Suyuti）",
+      "epithet": "马穆鲁克时期语言与古兰学科百科全书式学者",
+      "works": "《语言学明花》；《古兰学精要》；《珍珠项链》（节本韵文版）",
+      "quote": "将《节本》改写为韵文《珍珠项链》，并在《语言学明花》与《古兰学精要》中保存了数百年语言修辞学遗产。"
+    },
+    "kemalpasazade": {
+      "hijri": "卒于伊斯兰历 940 年 / 公元 1534 年",
+      "name": "凯末尔帕夏扎德（伊本·凯末尔）",
+      "epithet": "奥斯曼博学家与语言学专论作者",
+      "works": "修辞学专论集；《词法注》（Felâh şerhu’l-Merâh）",
+      "quote": "以阿拉伯语、波斯语与土耳其语撰著数百篇专论，深刻塑造了奥斯曼语文学、句法与修辞研究。"
+    },
+    "isferayini": {
+      "hijri": "卒于伊斯兰历 945 年 / 公元 1538 年",
+      "name": "伊萨姆丁·伊斯法拉因尼（Isam al-Din al-Isfarayini）",
+      "epithet": "《极详注》作者 · 《撒马尔罕迪论》注家",
+      "works": "《极详注》（el-Atvel）；《撒马尔罕迪隐喻论注》",
+      "quote": "撰就比《详注》更为详尽的《极详注》，并著有广为传授的《撒马尔罕迪隐喻论注》。"
+    },
+    "desuki": {
+      "hijri": "卒于伊斯兰历 1230 年 / 公元 1815 年",
+      "name": "穆罕默德·德苏基（Muhammad al-Dasuqi）",
+      "epithet": "爱资哈尔学派《简注》复注大师",
+      "works": "《萨阿德简注复注》（Hâşiye ‘alâ Muhtasari’s-Sa‘d）",
+      "quote": "其为塔夫塔扎尼《简注》所作复注成为爱资哈尔大学修辞学教学的支柱。"
+    },
+    "yazici": {
+      "hijri": "1800–1871",
+      "name": "纳西夫·亚齐吉（Nasif al-Yaziji）",
+      "epithet": "复兴运动语法学家与修辞复兴者",
+      "works": "《明断之言》（Fasl al-Khitab）· 《双海汇流》",
+      "quote": "19 世纪在贝鲁特以《明断之言》与《双海汇流》重振古典阿拉伯语法、修辞与玛卡梅（Maqamah）文学传统。"
+    },
+    "sidyak": {
+      "hijri": "1804–1887",
+      "name": "艾哈迈德·法里斯·希迪亚格（Ahmad Faris al-Shidyaq）",
+      "epithet": "复兴运动词典学家、讽刺作家与出版家",
+      "works": "《求知者之富》· 《跷足漫谈》",
+      "quote": "足迹遍及黎巴嫩、开罗与伊斯坦布尔，凭借词典批评、语法名著《求知者之富》及《回响报》塑造了现代阿拉伯散文。"
+    },
+    "cevdet-pasa": {
+      "hijri": "卒于伊斯兰历 1312 年 / 公元 1895 年",
+      "name": "艾哈迈德·杰夫代特帕夏（Ahmed Cevdet Pasha）",
+      "epithet": "《奥斯曼修辞学》作者 · 《麦吉莱》法典委员会主席",
+      "works": "《奥斯曼修辞学》（Belâgat-ı Osmâniyye，1882）",
+      "quote": "在《奥斯曼修辞学》（1882）中以系统例证将古典阿拉伯修辞学成功本土化为奥斯曼土耳其语。"
+    },
+    "barudi": {
+      "hijri": "卒于 1904 年",
+      "name": "马哈茂德·萨米·巴鲁迪（Mahmud Sami al-Barudi）",
+      "epithet": "新古典复兴诗派（Ihya）创始人",
+      "works": "《巴鲁迪诗集》· 《巴鲁迪诗选》",
+      "quote": "若人在暴政之手袭来时不予抗拒，那么尊严丧尽之时便休要悲叹。"
+    },
+    "menfeluti": {
+      "hijri": "卒于 1924 年",
+      "name": "穆斯塔法·卢特菲·曼法卢蒂（Mustafa Lutfi al-Manfaluti）",
+      "epithet": "复兴时期散文文体大师",
+      "works": "《观感集》（Al-Nazarat）· 《泪痕集》（Al-Abarat）",
+      "quote": "真正的荣光，唯有通过毕生服务于人类社会方能赢得。"
+    },
+    "cibran": {
+      "hijri": "卒于 1931 年",
+      "name": "纪伯伦（Kahlil Gibran）",
+      "epithet": "笔会（旅美文学）领袖",
+      "works": "《先知》· 《行列》· 《折断的翅膀》",
+      "quote": "把芦笛递给我，放声歌唱吧，因为歌声正是存在的奥秘。"
+    },
+    "sevki": {
+      "hijri": "1868–1932",
+      "name": "艾哈迈德·邵基（Ahmad Shawqi）",
+      "epithet": "诗王（Amir al-Shu‘ara’）",
+      "works": "《邵基诗集》· 《斗篷颂续篇》",
+      "quote": "向师长起立致以崇高敬意吧，师长几近于先知使者。"
+    },
+    "hafiz-ibrahim": {
+      "hijri": "卒于 1932 年",
+      "name": "哈菲兹·易卜拉欣（Hafiz Ibrahim）",
+      "epithet": "尼罗河诗人",
+      "works": "诗集 · 《阿拉伯语颂》",
+      "quote": "我是深渊藏珍的沧海；他们可曾向采珠人打听过我的贝壳？"
+    },
+    "sabbi": {
+      "hijri": "卒于 1934 年",
+      "name": "艾布·卡西姆·沙比（Abu al-Qasim al-Shabbi）",
+      "epithet": "突尼斯浪漫派诗人",
+      "works": "《生命之歌》· 《阿拉伯人的诗意想象》",
+      "quote": "人民有朝一日若立志生存，命运便必然予以回应。"
+    },
+    "rafii": {
+      "hijri": "卒于 1937 年",
+      "name": "穆斯塔法·萨迪克·拉菲伊（Mustafa Sadiq al-Rafi‘i）",
+      "epithet": "现代阿拉伯修辞与散文大师",
+      "works": "《笔之启示》· 《古兰经的不可模仿性》",
+      "quote": "一个民族的语言若遭贬低，该民族必随之屈辱；语言一旦衰落，民族运势亦必式微。"
+    },
+    "ibrahim-tukan": {
+      "hijri": "卒于 1941 年",
+      "name": "易卜拉欣·图甘（Ibrahim Tuqan）",
+      "epithet": "巴勒斯坦抵抗诗歌先驱",
+      "works": "诗集 · 《我的祖国》（Mawtini）",
+      "quote": "我的祖国，我的祖国！威严、秀美、辉煌与光彩皆栖息于你的山峦之间。"
+    },
+    "hasimi": {
+      "hijri": "卒于伊斯兰历 1362 年 / 公元 1943 年",
+      "name": "艾哈迈德·哈希米（Ahmad al-Hashimi）",
+      "epithet": "畅销教材《修辞瑰宝》作者",
+      "works": "《修辞瑰宝：词义、喻义与藻饰》",
+      "quote": "在《修辞瑰宝》中以通俗晓畅的体例与丰富例证呈现卡兹维尼体系，至今仍通行全球。"
+    },
+    "rusafi": {
+      "hijri": "卒于 1945 年",
+      "name": "马鲁夫·鲁萨菲（Ma‘ruf al-Rusafi）",
+      "epithet": "伊拉克复兴时期社会批判诗人",
+      "works": "《鲁萨菲诗集》· 《辟谬集》",
+      "quote": "乡亲们啊，莫要开口——因为说话本身已被禁止！"
+    },
+    "carim-emin": {
+      "hijri": "卒于伊斯兰历 1368 年 / 公元 1949 年",
+      "name": "阿里·贾里姆与穆斯塔法·阿明",
+      "epithet": "《明晰修辞学》合著者",
+      "works": "《明晰修辞学》（el-Belâgatü’l-vâzıha）",
+      "quote": "以“规则—例证—练习”的清晰教学法编就《明晰修辞学》，广泛行用于埃及与土耳其。"
+    },
+    "mutran": {
+      "hijri": "卒于 1949 年",
+      "name": "哈利勒·穆特兰（Khalil Mutran）",
+      "epithet": "两地诗人 · 阿拉伯浪漫主义先驱",
+      "works": "《哈利勒诗集》· 《黄昏》（Al-Masa’）",
+      "quote": "病痛袭来，我原以为它能治愈我的思念，谁知苦痛反而加倍。"
+    },
+    "arar": {
+      "hijri": "卒于 1949 年",
+      "name": "穆斯塔法·瓦赫比·泰勒（阿拉尔 / Arar）",
+      "epithet": "约旦民族诗人",
+      "works": "《亚比斯谷之暮》",
+      "quote": "在游牧人的帐篷之间，既无奴仆也无婢女，更无身披自由人外衣的奴才。"
+    },
+    "meragi": {
+      "hijri": "卒于伊斯兰历 1371 年 / 公元 1952 年",
+      "name": "艾哈迈德·穆斯塔法·马拉吉（Ahmad Mustafa al-Maraghi）",
+      "epithet": "爱资哈尔经注学家与修辞学史家",
+      "works": "《修辞诸学》；《修辞学史》",
+      "quote": "撰有《修辞诸学》与《修辞学史》，倡导在文体品评中重视纯正语感（dhawq salim）。"
+    },
+    "ebu-madi": {
+      "hijri": "卒于 1957 年",
+      "name": "伊利亚·艾布·马迪（Elia Abu Madi）",
+      "epithet": "旅美哲思与乐观主义诗人",
+      "works": "《溪流》· 《密林》· 《护身符》",
+      "quote": "我来了，不知从何而来，但我终究来了；见眼前有一条道路，我便迈步前行。"
+    },
+    "akkad": {
+      "hijri": "卒于 1964 年",
+      "name": "阿巴斯·马哈茂德·阿卡德（Abbas Mahmud al-Aqqad）",
+      "epithet": "迪万诗派共同创始人 · 批评家与思想家",
+      "works": "《诗集评论》（Al-Diwan）· 《天才传记系列》",
+      "quote": "力主阿拉伯诗歌的有机统一性，将诗歌界定为真挚的自我抒发而非应景雕琢。"
+    },
+    "seyyab": {
+      "hijri": "卒于 1964 年",
+      "name": "巴德尔·沙基尔·赛亚卜（Badr Shakir al-Sayyab）",
+      "epithet": "现代阿拉伯自由诗先驱",
+      "works": "《雨之歌》（Unshudat al-Matar）",
+      "quote": "你的双眸宛如黎明时的两片棕榈林，又似月色渐退的两座阳台。"
+    },
+    "emin-huli": {
+      "hijri": "卒于伊斯兰历 1385 年 / 公元 1966 年",
+      "name": "阿明·胡利（Amin al-Khuli）",
+      "epithet": "文学解经法与修辞学革新先驱",
+      "works": "《语法、修辞、经注与文学革新方法》",
+      "quote": "在《革新方法》中呼吁借助文体学与文学审美敏感度革新传统阿拉伯修辞学。"
+    },
+    "taha-huseyin": {
+      "hijri": "卒于 1973 年",
+      "name": "塔哈·侯赛因（Taha Husayn）",
+      "epithet": "阿拉伯文学泰斗",
+      "works": "《日子》（Al-Ayyam）· 《星期三漫谈》",
+      "quote": "他记不起那一天的名字，也无法将它安放在真主于年月之中为它定下的位置。"
+    },
+    "emel-dunkul": {
+      "hijri": "卒于 1983 年",
+      "name": "阿迈勒·东古勒（Amal Dunqul）",
+      "epithet": "埃及现代派诗歌代表声音",
+      "works": "《8 号病房手记》· 《切勿妥协》",
+      "quote": "切勿妥协，纵使他们赐你黄金！若我剜去你双眼再嵌上两颗宝石，你还能看见吗？"
+    },
+    "nuayme": {
+      "hijri": "卒于 1988 年",
+      "name": "米哈伊勒·努艾曼（Mikhail Naimy）",
+      "epithet": "旅美文学批评理论家",
+      "works": "《筛子》（Al-Ghirbal）· 《米尔达德之书》",
+      "quote": "将文学批评喻作“筛子”，用以筛分鲜活真挚的艺术与僵化刻板的摹仿。"
+    },
+    "ebu-rise": {
+      "hijri": "卒于 1990 年",
+      "name": "奥马尔·艾布·里沙（Umar Abu Rishah）",
+      "epithet": "叙利亚新古典与史诗诗人",
+      "works": "诗集 · 《浩劫之后》",
+      "quote": "我的民族啊，在万邦之中，你可还拥有属于利剑或笔杆的讲坛？"
+    },
+    "cevahiri": {
+      "hijri": "卒于 1997 年",
+      "name": "穆罕默德·迈赫迪·贾瓦希里（Muhammad Mahdi al-Jawahiri）",
+      "epithet": "20 世纪最伟大的古典格律阿拉伯诗人",
+      "works": "诗集 · 《富饶的底格里斯河啊》",
+      "quote": "我从远方向你的两岸致意——请回敬我吧，富饶的底格里斯河啊，花园之母！"
+    },
+    "nizar-kabbani": {
+      "hijri": "卒于 1998 年",
+      "name": "尼扎尔·卡巴尼（Nizar Qabbani）",
+      "epithet": "叙利亚著名爱情、大马士革与政治诗人",
+      "works": "《大马士革诗篇》· 《战败之书边注》",
+      "quote": "这里是大马士革，这里有酒爵与美酒；我坠入爱河，而有些爱刻骨铭心。"
+    },
+    "beyati": {
+      "hijri": "卒于 1999 年",
+      "name": "阿卜杜勒瓦哈卜·巴亚提（Abd al-Wahhab al-Bayati）",
+      "epithet": "伊拉克自由诗与流亡诗歌先驱",
+      "works": "《破碎的水罐》· 《不死之言》",
+      "quote": "烈日、瘦驴与苍蝇——还有一只老兵的旧靴在人们手中辗转传递。"
+    },
+    "fedva-tukan": {
+      "hijri": "卒于 2003 年",
+      "name": "法德娃·图甘（Fadwa Tuqan）",
+      "epithet": "巴勒斯坦杰出女诗人",
+      "works": "《独对流年》· 《崎岖之路》",
+      "quote": "对我而言，能留在祖国的怀抱中——化作一抔泥土、一株青草与一朵花，便已足够。"
+    },
+    "sevki-dayf": {
+      "hijri": "卒于伊斯兰历 1426 年 / 公元 2005 年",
+      "name": "邵基·戴夫（Shawqi Dayf）",
+      "epithet": "现代阿拉伯文学史与修辞学史权威",
+      "works": "《修辞学：演变与历史》（1965）",
+      "quote": "撰就现代标准修辞学史《修辞学：演变与历史》及十卷本《阿拉伯文学史》。"
+    },
+    "necib-mahfuz": {
+      "hijri": "卒于 2006 年",
+      "name": "纳吉布·马哈福兹（Naguib Mahfouz）",
+      "epithet": "诺贝尔文学奖得主（1988）· 《开罗三部曲》作者",
+      "works": "《开罗三部曲》· 《街魂》· 《梅达格胡同》",
+      "quote": "将开罗的深巷化作映照人性、时光与社会变迁的普世明镜。"
+    },
+    "magut": {
+      "hijri": "卒于 2006 年",
+      "name": "穆罕默德·马古特（Muhammad al-Maghut）",
+      "epithet": "阿拉伯散文诗先驱",
+      "works": "《月光下的忧伤》· 《欢乐并非我的职业》",
+      "quote": "以犀利的日常语言融汇黑色反讽与深沉的人间悲怆，塑造了现代阿拉伯散文诗。"
+    },
+    "nazik-melaike": {
+      "hijri": "卒于 2007 年",
+      "name": "纳齐克·马拉伊凯（Nazik al-Mala’ikah）",
+      "epithet": "阿拉伯自由诗先驱与理论家",
+      "works": "《夜之恋人》· 《当代诗歌诸问题》",
+      "quote": "夜色已沉寂；聆听呻吟的回响吧——在黑暗深处、寂静之下、亡灵之上。"
+    },
+    "mahmud-dervis": {
+      "hijri": "卒于 2008 年",
+      "name": "马哈茂德·达尔维什（Mahmoud Darwish）",
+      "epithet": "巴勒斯坦民族诗人 · 现代阿拉伯诗坛象征",
+      "works": "《橄榄叶》· 《壁画》（Jidariyyah）",
+      "quote": "在这片大地上，有着值得活下去的理由：四月的踟蹰，黎明时分面包的清香。"
+    },
+    "tayyib-salih": {
+      "hijri": "卒于 2009 年",
+      "name": "塔伊布·萨利赫（Tayeb Salih）",
+      "epithet": "苏丹小说家 · 《移居北方的季节》作者",
+      "works": "《移居北方的季节》· 《宰因的婚礼》",
+      "quote": "《移居北方的季节》是 20 世纪探讨东西方碰撞与身份认同的里程碑式杰作。"
+    },
+    "suleyman-isa": {
+      "hijri": "1921–2013",
+      "name": "苏莱曼·伊萨（Sulayman al-Isa）",
+      "epithet": "叙利亚诗人 · 阿拉伯儿童诗先驱",
+      "works": "《儿童诗集》（Diwan al-Atfal）",
+      "quote": "现代叙利亚诗坛重要声音，凭借《儿童诗集》奠定了富于韵律美感的阿拉伯儿童诗传统。"
+    },
+    "semih-kasim": {
+      "hijri": "卒于 2014 年",
+      "name": "萨米赫·卡西姆（Samih al-Qasim）",
+      "epithet": "巴勒斯坦抵抗诗人",
+      "works": "《小巷之歌》· 《我昂首前行》",
+      "quote": "我挺直脊梁，昂首前行；掌中紧握橄榄枝，肩上扛着我的棺椁。"
+    },
+    "adonis": {
+      "hijri": "生于 1930 年",
+      "name": "阿多尼斯（Adonis / 阿里·艾哈迈德·赛义德）",
+      "epithet": "现代阿拉伯诗歌与诗学领军人物",
+      "works": "《复数形式的单数》· 《恒常与流变》",
+      "quote": "在《恒常与流变》中重审阿拉伯文学经典，并以《复数形式的单数》等作品开创实验性现代诗学。"
+    },
+    "ebu-dib": {
+      "hijri": "当代",
+      "name": "卡迈勒·阿布-迪卜（Kamal Abu-Deeb）",
+      "epithet": "朱尔贾尼诗意意象理论现代阐释者",
+      "works": "《朱尔贾尼的诗意意象理论》（1979）",
+      "quote": "在其 1979 年里程碑著作（牛津 / SOAS）中将朱尔贾尼的诗意意象理论与现代文学理论深度贯通。"
+    },
+    "ebu-musa": {
+      "hijri": "当代",
+      "name": "穆罕默德·穆罕默德·艾布·穆萨（Muhammad Muhammad Abu Musa）",
+      "epithet": "当代爱资哈尔修辞学泰斗",
+      "works": "《扎马赫沙里经注中的古兰修辞》；《修辞不可模仿性》；《结构之语义》",
+      "quote": "在《结构之语义》与《古兰修辞》中复兴了对朱尔贾尼与扎马赫沙里的深度文本细读。"
+    }
+  }
+}

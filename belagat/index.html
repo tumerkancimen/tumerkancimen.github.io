@@ -198,34 +198,35 @@
 <header class="hub-top">
   <div class="container">
     <div class="hub-topbar">
-      <a class="back-pill" href="../index.html">← Tümerkan Çimen</a>
+      <a class="back-pill" href="../index.html" data-i18n="back">← Tümerkan Çimen</a>
       <div class="hub-links">
-        <a class="hub-chip-link" href="../harita/">Harita &amp; Silsileler</a>
-        <a class="hub-chip-link" href="../lehce/">Lehçe Sözlüğü</a>
-        <a class="hub-chip-link" href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">YDS Arapça ↗</a>
-        <a class="hub-chip-link" href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer">İ'râb Motoru ↗</a>
+        <a class="hub-chip-link" href="../harita/" data-i18n="navHarita">Harita &amp; Silsileler</a>
+        <a class="hub-chip-link" href="../lehce/" data-i18n="navLehce">Lehçe Sözlüğü</a>
+        <a class="hub-chip-link" href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" data-i18n="navYds">YDS Arapça ↗</a>
+        <a class="hub-chip-link" href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" data-i18n="navIrab">İ'râb Motoru ↗</a>
+        <span id="langSlot"></span>
       </div>
     </div>
 
     <div class="hub-hero">
       <div>
-        <p class="eyebrow">Açık Araştırma Merkezi</p>
-        <h1 class="hub-title">Belâgat &amp; Edebiyat <em>Atölyesi</em></h1>
-        <p class="hub-lead">Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, tez önerileri ve 281 klasik–modern eser rehberi.</p>
+        <p class="eyebrow" data-i18n="eyebrow">Açık Araştırma Merkezi</p>
+        <h1 class="hub-title" data-i18n-html="title">Belâgat &amp; Edebiyat <em>Atölyesi</em></h1>
+        <p class="hub-lead" data-i18n="lead">Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, tez önerileri ve 281 klasik–modern eser rehberi.</p>
       </div>
       <div class="hub-stats">
-        <div class="hub-stat"><b>104</b><span>Kavram</span></div>
-        <div class="hub-stat"><b>2.140</b><span>Kaynak</span></div>
-        <div class="hub-stat"><b>26</b><span>Okuma &amp; Tez</span></div>
-        <div class="hub-stat"><b>281</b><span>Temel Kitap</span></div>
+        <div class="hub-stat"><b>104</b><span data-i18n="statConcept">Kavram</span></div>
+        <div class="hub-stat"><b>2.140</b><span data-i18n="statSource">Kaynak</span></div>
+        <div class="hub-stat"><b>26</b><span data-i18n="statReading">Okuma &amp; Tez</span></div>
+        <div class="hub-stat"><b>281</b><span data-i18n="statBooks">Temel Kitap</span></div>
       </div>
     </div>
 
-    <div class="hub-tabs" role="tablist" aria-label="Atölye bölümleri">
-      <button type="button" class="hub-tab" role="tab" data-tab="sozluk" aria-selected="true">Kavram Sözlüğü <span class="cnt">104</span></button>
-      <button type="button" class="hub-tab" role="tab" data-tab="kaynakca" aria-selected="false">Akademik Kaynakça <span class="cnt">2.140</span></button>
-      <button type="button" class="hub-tab" role="tab" data-tab="okuma" aria-selected="false">Okuma Yolu &amp; Tez <span class="cnt">26</span></button>
-      <button type="button" class="hub-tab" role="tab" data-tab="kitaplar" aria-selected="false">Temel Kitaplar &amp; Miftâh <span class="cnt">281</span></button>
+    <div class="hub-tabs" role="tablist" aria-label="Atölye bölümleri" data-i18n-aria="tabsAria">
+      <button type="button" class="hub-tab" role="tab" data-tab="sozluk" aria-selected="true"><span data-i18n="tabGlossary">Kavram Sözlüğü</span> <span class="cnt">104</span></button>
+      <button type="button" class="hub-tab" role="tab" data-tab="kaynakca" aria-selected="false"><span data-i18n="tabBib">Akademik Kaynakça</span> <span class="cnt">2.140</span></button>
+      <button type="button" class="hub-tab" role="tab" data-tab="okuma" aria-selected="false"><span data-i18n="tabReading">Okuma Yolu &amp; Tez</span> <span class="cnt">26</span></button>
+      <button type="button" class="hub-tab" role="tab" data-tab="kitaplar" aria-selected="false"><span data-i18n="tabBooks">Temel Kitaplar &amp; Miftâh</span> <span class="cnt">281</span></button>
     </div>
   </div>
 </header>
@@ -237,20 +238,21 @@
   <section id="secKitaplar" hidden></section>
 
   <footer class="site-footer" style="margin: 36px 0 40px">
-    <span>© 2026 Tümerkan Çimen · Belâgat &amp; Edebiyat Atölyesi</span>
+    <span data-i18n="footCopy">© 2026 Tümerkan Çimen · Belâgat &amp; Edebiyat Atölyesi</span>
     <div class="footer-right">
-      <a href="../index.html">Ana sayfa</a>
-      <a href="../harita/">Harita</a>
-      <a href="../lehce/">Lehçe</a>
-      <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">YDS Arapça ↗</a>
-      <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer">İ'râb Motoru ↗</a>
-      <a href="../yenilikler.html">Yenilikler</a>
+      <a href="../index.html" data-i18n="footHome">Ana sayfa</a>
+      <a href="../harita/" data-i18n="footHarita">Harita</a>
+      <a href="../lehce/" data-i18n="footLehce">Lehçe</a>
+      <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" data-i18n="navYds">YDS Arapça ↗</a>
+      <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" data-i18n="navIrab">İ'râb Motoru ↗</a>
+      <a href="../yenilikler.html" data-i18n="footUpdates">Yenilikler</a>
     </div>
   </footer>
 </main>
 
+<script src="../assets/i18n-core.js?v=20261226"></script>
 <script src="data-core.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=20261226"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

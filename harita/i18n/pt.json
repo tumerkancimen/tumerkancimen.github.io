@@ -1,0 +1,885 @@
+{
+  "ui": {
+    "_title": "Geografia da Poesia & Retórica Árabe — Tümerkan Çimen",
+    "back": "← Tümerkan Çimen",
+    "navBelagat": "Oficina de Retórica",
+    "navLehce": "Dicionário de Dialeto",
+    "navYds": "YDS Árabe ↗",
+    "navIrab": "Motor de Iʿrāb ↗",
+    "eyebrow": "Mapa Histórico Interativo & Atlas de Retórica",
+    "title": "Geografia da Poesia <em>&amp; Retórica Árabe</em>",
+    "lead": "As cidades de 101 poetas e eruditos da retórica da era pré-islâmica à moderna (incluindo os 10 das Muʿallaqāt e pioneiros da Nahda/Modernidade), 6 rotas de linhagem, 115 teses/artigos acadêmicos e o jogo De Quem É Esta Obra.",
+    "figures": "Personalidades",
+    "cities": "Cidades",
+    "papers": "Teses & Artigos",
+    "tabMap": "Mapa & Linhagens",
+    "tabQuiz": "De Quem É Esta Obra?",
+    "tabQuizBadge": "Jogo",
+    "tabLit": "Índice Bibliográfico",
+    "all": "Todos",
+    "poets": "Poetas",
+    "scholars": "Eruditos de Retórica & Língua",
+    "poetOne": "Poeta",
+    "scholarOne": "Erudito de Retórica & Língua",
+    "trailsLbl": "Roteiros de Linhagem:",
+    "tagsLbl": "Subárea:",
+    "clearTrail": "Fechar linhagem",
+    "routeLeg": "┅ Rota / Linhagem",
+    "searchPh": "Buscar poeta, erudito, cidade ou obra...",
+    "play": "Reproduzir Séculos",
+    "pause": "Pausar",
+    "allEras": "Todos os Períodos",
+    "until": "500 d.C. — ",
+    "listTitle": "Personalidades",
+    "showAll": "← Lista completa",
+    "cityFigures": "Personalidades nesta cidade",
+    "bioLabel": "Biografia",
+    "routeLabel": "Cidades e Itinerário Intelectual",
+    "worksLabel": "Obras Fundamentais",
+    "quoteLabel": "Verso / Passagem Selecionada",
+    "summaryLabel": "Contribuição Literária & Científica",
+    "papersLabel": "Teses & Artigos na Biblioteca",
+    "refsLabel": "Fontes Primárias",
+    "tdv": "Enciclopédia Islâmica da TDV ↗",
+    "shamela": "Buscar na Shamela ↗",
+    "arWiki": "Wikipédia em Árabe ↗",
+    "linksLabel": "Linhagem & Influência",
+    "noMatch": "Nenhuma personalidade encontrada neste filtro.",
+    "seas": [
+      "MEDITERRÂNEO",
+      "MAR VERMELHO",
+      "GOLFO PÉRSICO",
+      "MAR CÁSPIO"
+    ],
+    "note": "<strong>Nota de Fonte:</strong> Os resumos biográficos e os 115 vínculos de teses e artigos estão integrados ao acervo da <em>Oficina de Retórica &amp; Literatura</em>. Para citações acadêmicas, utilize como referência primária os links da Enciclopédia Islâmica da TDV e da Shamela presentes em cada cartão.",
+    "footHome": "Início",
+    "footUpdates": "Novidades",
+    "quizDaily": "10 Questões do Dia",
+    "quizFree": "Prática Livre",
+    "quizPrompt": "A quem pertence esta obra?",
+    "quizRight": "Correto!",
+    "quizWrong": "Incorreto — Resposta correta:",
+    "quizNext": "Próxima questão →",
+    "quizFinish": "Ver resultado",
+    "quizDoneTitle": "Rodada Concluída!",
+    "quizShare": "Compartilhar pontuação",
+    "quizCopied": "Pontuação copiada para a área de transferência!",
+    "quizAgain": "Nova rodada livre",
+    "quizSeeMap": "Ver no mapa →",
+    "litSearchPh": "Buscar por tese, artigo ou nome do erudito...",
+    "litAll": "Todos",
+    "litTez": "Tese",
+    "litMakale": "Artigo",
+    "litKitap": "Livro",
+    "litOpen": "Abrir estudo ↗",
+    "litEmpty": "Nenhum estudo correspondente encontrado."
+  },
+  "eras": {
+    "cahiliye": "Pré-Islâmico (Jāhiliyya)",
+    "emevi": "Islã Inicial & Omíada",
+    "abbasi": "Era de Ouro Abássida",
+    "endulus": "Al-Andalus & Apogeu Retórico",
+    "memluk": "Era Mameluca & dos Comentários",
+    "modern": "Nahda & Modernidade"
+  },
+  "cities": {
+    "kurtuba": "Córdoba",
+    "isbiliye": "Sevilha",
+    "kayrevan": "Cairuão",
+    "kahire": "Cairo",
+    "mekke": "Meca",
+    "medine": "Medina",
+    "necid": "Négede",
+    "sam": "Damasco",
+    "halep": "Alepo",
+    "maarra": "Maʿarrat al-Nuʿmān",
+    "beyrut": "Beirute",
+    "lazkiye": "Lataquia",
+    "ankara": "Ancara",
+    "istanbul": "Istambul",
+    "cizre": "Jazīrat Ibn ʿUmar",
+    "musul": "Mossul",
+    "hire": "Al-Ḥīra",
+    "kufe": "Cufa",
+    "bagdat": "Bagdá",
+    "samerra": "Samarra",
+    "basra": "Baçorá",
+    "ahvaz": "Ahvaz",
+    "siraz": "Xiraz",
+    "kazvin": "Qazvin",
+    "curcan": "Jurjān",
+    "nisabur": "Nixapur",
+    "harizm": "Corásmia",
+    "semerkant": "Samarcanda",
+    "kartaca": "Cartagena",
+    "tunus": "Túnis",
+    "lofca": "Lovech",
+    "edirne": "Edirne",
+    "bursa": "Bursa",
+    "desuk": "Desouk",
+    "dimyat": "Damieta",
+    "tokat": "Tokat",
+    "sivas": "Sivas",
+    "sana": "Sanaa",
+    "rey": "Rayy",
+    "isferayin": "Esfarayen",
+    "umman": "Omã",
+    "herat": "Herat",
+    "bust": "Bust",
+    "belh": "Balkh",
+    "bahreyn": "Al-Baḥrayn (Hajar)",
+    "yemame": "Al-Yamāma",
+    "kudus": "Jerusalém",
+    "amman": "Amã",
+    "asvan": "Assuã",
+    "iskenderiye": "Alexandria",
+    "tuzer": "Tozeur",
+    "hartum": "Cartum"
+  },
+  "tagMeta": {
+    "siir": "Poesia",
+    "nahiv": "Gramática",
+    "belagat": "Maʿānī & Bayān",
+    "bedi": "Badīʿ",
+    "icaz": "Iʿjāz Corânico",
+    "nakd": "Crítica Poética",
+    "osmanli": "Otomano & Comentários",
+    "misir": "Al-Azhar & Egito",
+    "endulus": "Al-Andalus & Magrebe"
+  },
+  "trails": {
+    "muallakat": {
+      "title": "As Dez Muʿallaqāt",
+      "desc": "A geografia dos sete poetas das Muʿallaqāt somados aos três acrescidos pela tradição clássica (al-Nābigha, al-Aʿshā e ʿAbīd b. al-Abraṣ) entre Négede, al-Ḥīra, al-Baḥrayn, al-Yamāma e o Hejaz."
+    },
+    "icaz-nazm": {
+      "title": "Linhagem do Iʿjāz & Naẓm",
+      "desc": "Oito pensadores fundadores que traçam a inimitabilidade do Alcorão por meio do naẓm, de al-Jāḥiẓ a al-Jurjānī, al-Zamakhsharī e al-Rāzī."
+    },
+    "telhis-osmanli": {
+      "title": "Talkhīṣ & Retórica Otomana",
+      "desc": "Como a retórica tripartida de al-Sakkākī e al-Qazwīnī viajou da Corásmia e Damasco até Samarcanda, Bursa, Istambul e al-Azhar."
+    },
+    "fesahat-tenafur": {
+      "title": "Debate sobre Eufonia & Faṣāḥa",
+      "desc": "O que torna a fala eufônica? Da fonética de al-Khalīl e dos oito critérios de al-Khafājī ao juízo auditivo e ao gosto refinado (dhawq)."
+    },
+    "siir-tenkidi": {
+      "title": "Crítica Poética Clássica",
+      "desc": "Antigos versus modernos, muwāzana e imaginação poética (takhyīl) entre Bagdá, Alepo, Cairuão e al-Andalus."
+    },
+    "nahda-modern": {
+      "title": "Nahda & Poesia Moderna",
+      "desc": "Do renascimento neoclássico de al-Bārūdī e Shawqī e do Romantismo de Muṭrān e al-Shābbī, passando pelo Mahjar de Gibran e pela revolução do verso livre de al-Sayyāb e al-Malāʾika, até al-Jawāhirī, Qabbānī, Darwish e Adonis."
+    }
+  },
+  "figures": {
+    "imruulkays": {
+      "hijri": "m. c. 540",
+      "name": "Imruʾ al-Qays",
+      "epithet": "Poeta pré-islâmico das Muʿallaqāt",
+      "works": "A Muʿallaqa · Dīwān",
+      "quote": "Parai, ó dois amigos, choremos à lembrança de uma amada e de uma morada, na borda das dunas sinuosas entre al-Dakhūl e Ḥawmal."
+    },
+    "abid-ebras": {
+      "hijri": "m. c. 555",
+      "name": "ʿAbīd b. al-Abraṣ",
+      "epithet": "Poeta pré-islâmico das Dez Muʿallaqāt",
+      "works": "A Muʿallaqa · Dīwān",
+      "quote": "Malḥūb ficou deserta de sua gente, assim como al-Quṭabiyyāt e al-Dhanūb."
+    },
+    "tarafe": {
+      "hijri": "m. c. 564",
+      "name": "Ṭarafa b. al-ʿAbd",
+      "epithet": "Poeta da Muʿallaqa da tribo Bakr b. Wāʾil",
+      "works": "A Muʿallaqa · Dīwān",
+      "quote": "De Khawla restam vestígios de acampamento no planalto pedregoso de Thahmad, cintilando como marcas de tatuagem nas costas de uma mão."
+    },
+    "haris-hillize": {
+      "hijri": "m. c. 570",
+      "name": "Al-Ḥārith b. Ḥilliza",
+      "epithet": "Poeta da Muʿallaqa de Bakr b. Wāʾil",
+      "works": "A Muʿallaqa · Dīwān",
+      "quote": "Asmāʾ anunciou-nos sua partida; quantas vezes um hóspede permanece até que sua estada se torne enfadonha."
+    },
+    "amr-kulsum": {
+      "hijri": "m. c. 584",
+      "name": "ʿAmr b. Kulthūm",
+      "epithet": "Poeta da Muʿallaqa e chefe de Taghlib",
+      "works": "A Muʿallaqa · Dīwān",
+      "quote": "Ergue agora tua taça e serve-nos o gole matinal, sem poupar nenhum dos vinhos de al-Andarīn."
+    },
+    "nabiga": {
+      "hijri": "m. c. 604",
+      "name": "Al-Nābigha al-Dhubyānī",
+      "epithet": "Árbitro da feira poética de ʿUkāẓ",
+      "works": "Dīwān · Odes Apologéticas (Iʿtidhāriyyāt)",
+      "quote": "Pois tu és um sol e os demais reis são estrelas; quando o sol se ergue, nenhuma estrela permanece visível."
+    },
+    "antere": {
+      "hijri": "m. c. 608",
+      "name": "ʿAntara b. Shaddād",
+      "epithet": "Poeta-guerreiro das Muʿallaqāt",
+      "works": "A Muʿallaqa · Dīwān",
+      "quote": "Deixaram os poetas algum remendo por coser? Ou reconheceste o acampamento após tantas dúvidas?"
+    },
+    "zuheyr": {
+      "hijri": "m. c. 609",
+      "name": "Zuhayr b. Abī Sulmā",
+      "epithet": "Poeta da Muʿallaqa da sabedoria e da paz",
+      "works": "A Muʿallaqa · Ḥawliyyāt",
+      "quote": "Serão de Umm Awfā estes vestígios mudos de acampamento nos pedregais de al-Darrāj e al-Mutathallam?"
+    },
+    "asa": {
+      "hijri": "m. c. 629",
+      "name": "Al-Aʿshā (Maymūn b. Qays)",
+      "epithet": "Poeta das Dez Muʿallaqāt · Címbalo dos Árabes",
+      "works": "A Muʿallaqa · Dīwān",
+      "quote": "Despede-te de Hurayra, pois a caravana está prestes a partir; mas serás capaz de suportar a despedida, ó homem?"
+    },
+    "lebid": {
+      "hijri": "m. 41/661",
+      "name": "Labīd b. Rabīʿa",
+      "epithet": "Poeta da Muʿallaqa e Companheiro do Profeta (Mukhaḍram)",
+      "works": "A Muʿallaqa · Dīwān",
+      "quote": "Apagaram-se as moradas, tanto as paradas breves quanto as longas estadas; em Minā, tanto Ghawl quanto Rijām voltaram ao estado selvagem."
+    },
+    "hutaya": {
+      "hijri": "m. c. 45/665",
+      "name": "Al-Ḥuṭayʾa",
+      "epithet": "Mestre mukhaḍram da sátira",
+      "works": "Dīwān al-Ḥuṭayʾa",
+      "quote": "Quem pratica o bem jamais carecerá de recompensa; a bondade nunca se perde entre Deus e os seres humanos."
+    },
+    "hassan": {
+      "hijri": "m. 54/674",
+      "name": "Ḥassān b. Thābit",
+      "epithet": "Poeta do Profeta",
+      "works": "Dīwān Ḥassān b. Thābit",
+      "quote": "Meus olhos jamais contemplaram alguém mais belo do que tu, nem mulher alguma deu à luz alguém mais nobre."
+    },
+    "cerir": {
+      "hijri": "m. 110/728",
+      "name": "Jarīr b. ʿAṭiyya",
+      "epithet": "Mestre omíada das naqāʾiḍ e do ghazal",
+      "works": "Dīwān · As Naqāʾiḍ",
+      "quote": "Aqueles olhos de intenso contraste escuro em seu olhar abateram-nos e jamais devolveram a vida aos seus abatidos."
+    },
+    "ferezdak": {
+      "hijri": "m. 114/732",
+      "name": "Al-Farazdaq",
+      "epithet": "Poeta omíada do fakhr e das polêmicas poéticas",
+      "works": "Dīwān · Ode a Zayn al-ʿĀbidīn",
+      "quote": "Este é aquele cujos passos o vale de Meca conhece, conhecido pela Casa Sagrada, dentro e fora do santuário."
+    },
+    "halil": {
+      "hijri": "m. 175/791",
+      "name": "Al-Khalīl b. Aḥmad",
+      "epithet": "Fundador da prosódia e da lexicografia árabes",
+      "works": "Kitāb al-ʿAyn · Círculos de Prosódia",
+      "quote": "As pessoas são de quatro tipos: aquele que sabe e sabe que sabe é um sábio — segue-o."
+    },
+    "sibeveyhi": {
+      "hijri": "m. 180/796",
+      "name": "Sībawayh",
+      "epithet": "Imã da gramática árabe",
+      "works": "Al-Kitāb (O Livro da Gramática)",
+      "quote": "Este é o capítulo sobre o que são as palavras em árabe: uma palavra é um nome, um verbo ou uma partícula portadora de significado."
+    },
+    "ebu-nuvas": {
+      "hijri": "m. 198/813",
+      "name": "Abū Nuwās",
+      "epithet": "Pioneiro da poesia modernista abássida",
+      "works": "Dīwān · Zuhdiyyāt",
+      "quote": "Ó Senhor, ainda que meus pecados sejam imensos em número, sei bem que Teu perdão é ainda maior."
+    },
+    "ferra": {
+      "hijri": "m. 207/822",
+      "name": "Al-Farrāʾ",
+      "epithet": "Grande mestre da escola gramatical de Cufa",
+      "works": "Maʿānī al-Qurʾān",
+      "quote": "Pilar da gramática cufana; examinou a concisão, a amplificação, a interrogação e a metáfora em seu Maʿānī al-Qurʾān."
+    },
+    "ebu-ubeyde": {
+      "hijri": "m. 210/825",
+      "name": "Abū ʿUbayda Maʿmar b. al-Muthannā",
+      "epithet": "Filólogo de Baçorá & pioneiro do majāz",
+      "works": "Majāz al-Qurʾān",
+      "quote": "Explicou os idiomatismos corânicos a partir do uso árabe antigo; entre os primeiros a empregar o termo majāz para modos expressivos."
+    },
+    "ebul-atahiye": {
+      "hijri": "m. 211/826",
+      "name": "Abū al-ʿAtāhiya",
+      "epithet": "Mestre da poesia ascética e gnômica",
+      "works": "Dīwān · Dhāt al-Amthāl",
+      "quote": "Quem dera a juventude voltasse por um único dia, para que eu lhe contasse o que os cabelos brancos fizeram comigo."
+    },
+    "ebu-temmam": {
+      "hijri": "m. 231/846",
+      "name": "Abū Tammām",
+      "epithet": "Mestre do estilo badīʿ & compilador de al-Ḥamāsa",
+      "works": "Dīwān · Antologia al-Ḥamāsa",
+      "quote": "A espada dá notícias mais verdadeiras que os livros dos astrólogos; em seu fio reside a fronteira entre a seriedade e o jogo."
+    },
+    "cahiz": {
+      "hijri": "m. 255/869",
+      "name": "Al-Jāḥiẓ",
+      "epithet": "Mestre da prosa árabe & fundador da retórica",
+      "works": "Al-Bayān wa-l-tabyīn · Kitāb al-Ḥayawān",
+      "quote": "Os significados jazem espalhados pela estrada, conhecidos por árabes e não árabes; a maestria reside na escolha das palavras e na lavra da forma."
+    },
+    "ibn-kuteybe": {
+      "hijri": "m. 276/889",
+      "name": "Ibn Qutayba",
+      "epithet": "Erudito bagdali de adab, exegese e crítica",
+      "works": "Taʾwīl mushkil al-Qurʾān; al-Shiʿr wa-l-shuʿarāʾ; Adab al-kātib",
+      "quote": "Defendeu a retórica corânica por meio da análise figurativa e propôs uma classificação quádrupla da poesia segundo expressão e sentido."
+    },
+    "buhturi": {
+      "hijri": "m. 284/897",
+      "name": "Al-Buḥturī",
+      "epithet": "Defensor do lirismo natural (ʿamūd al-shiʿr)",
+      "works": "Dīwān · Ode Sīniyya",
+      "quote": "Guardei minha alma de tudo o que a macularia, e elevei-me acima dos favores de todo homem vil."
+    },
+    "muberred": {
+      "hijri": "m. 285/898",
+      "name": "Al-Mubarrad",
+      "epithet": "Último grande mestre da gramática de Baçorá",
+      "works": "al-Kāmil; al-Muqtaḍab",
+      "quote": "Seu al-Kāmil — contado por Ibn Khaldūn entre os quatro pilares do adab — contém capítulos pioneiros sobre símile e estilo."
+    },
+    "ibnul-mutez": {
+      "hijri": "m. 296/908",
+      "name": "Ibn al-Muʿtazz",
+      "epithet": "Autor do primeiro tratado sobre o Badīʿ",
+      "works": "Kitāb al-Badīʿ · Ṭabaqāt al-shuʿarāʾ",
+      "quote": "No Kitāb al-Badīʿ, reuniu pela primeira vez metáfora, paronomásia e antítese em um tratado autônomo fundado no Alcorão e na poesia árabe antiga."
+    },
+    "kudame": {
+      "hijri": "m. 337/948",
+      "name": "Qudāma b. Jaʿfar",
+      "epithet": "Pioneiro da crítica poética sistemática",
+      "works": "Naqd al-shiʿr (Crítica da Poesia)",
+      "quote": "Poesia é discurso metrificado e rimado que indica um significado."
+    },
+    "mutenebbi": {
+      "hijri": "m. 354/965",
+      "name": "Al-Mutanabbī",
+      "epithet": "Cume da poesia árabe clássica",
+      "works": "Dīwān · As Sayfiyyāt",
+      "quote": "As grandes resoluções vêm à medida dos resolutos, e os atos nobres à medida dos nobres."
+    },
+    "amidi": {
+      "hijri": "m. 370/981",
+      "name": "Al-Āmidī",
+      "epithet": "Mestre da crítica poética comparativa (muwāzana)",
+      "works": "al-Muwāzana bayna Abī Tammām wa-l-Buḥturī",
+      "quote": "Autor da clássica crítica comparada opondo o artifício ornamentado de Abū Tammām ao lirismo natural de al-Buḥturī."
+    },
+    "rummani": {
+      "hijri": "m. 384/994",
+      "name": "Al-Rummānī",
+      "epithet": "Teórico do iʿjāz corânico e da harmonia fônica",
+      "works": "al-Nukat fī iʿjāz al-Qurʾān",
+      "quote": "Dividiu a eloquência em três graus e dez categorias, destacando a harmonia fônica (talāʾum) como oposto da dissonância."
+    },
+    "hattabi": {
+      "hijri": "m. 388/998",
+      "name": "Al-Khaṭṭābī",
+      "epithet": "Erudito de hadith e iʿjāz · precursor da teoria do naẓm",
+      "works": "Bayān iʿjāz al-Qurʾān",
+      "quote": "Situou a inimitabilidade corânica na união de expressão, sentido e arranjo sintático (naẓm), abrindo caminho para al-Jurjānī."
+    },
+    "kadi-curcani": {
+      "hijri": "m. 392/1002",
+      "name": "Al-Qāḍī al-Jurjānī",
+      "epithet": "Árbitro equilibrado do debate sobre al-Mutanabbī",
+      "works": "al-Wasāṭa bayna al-Mutanabbī wa-khuṣūmih",
+      "quote": "Ofereceu um enquadramento ponderado e equitativo para avaliar al-Mutanabbī e os empréstimos poéticos (sariqāt)."
+    },
+    "askeri": {
+      "hijri": "m. c. 400/1009",
+      "name": "Abū Hilāl al-ʿAskarī",
+      "epithet": "Mestre da retórica e das distinções semânticas",
+      "works": "Kitāb al-Ṣināʿatayn · al-Furūq al-lughawiyya",
+      "quote": "Depois do conhecimento de Deus, a disciplina mais digna de estudo e domínio é a ciência da eloquência e da retórica."
+    },
+    "bakillani": {
+      "hijri": "m. 403/1013",
+      "name": "Al-Bāqillānī",
+      "epithet": "Teólogo asharita e autor de Iʿjāz al-Qurʾān",
+      "works": "Iʿjāz al-Qurʾān; al-Taqrīb wa-l-irshād",
+      "quote": "Argumentou que os tropos retóricos por si sós não explicam o iʿjāz; este reside antes na totalidade inimitável da composição corânica."
+    },
+    "kadi-abdulcebbar": {
+      "hijri": "m. 415/1025",
+      "name": "Al-Qāḍī ʿAbd al-Jabbār",
+      "epithet": "Teólogo muʿtazilita e precursor do naẓm sintático",
+      "works": "al-Mughnī (vol. XVI: iʿjāz)",
+      "quote": "Vinculou a eloquência não a palavras isoladas, mas à sua articulação sintática padronizada — alicerce direto do naẓm de al-Jurjānī."
+    },
+    "sealibi": {
+      "hijri": "m. 429/1038",
+      "name": "Al-Thaʿālibī",
+      "epithet": "Filólogo e antologista literário",
+      "works": "Fiqh al-lugha · Yatīmat al-dahr",
+      "quote": "Quem ama a Deus ama Seu Mensageiro, e quem ama o Mensageiro ama a língua árabe na qual o Livro foi revelado."
+    },
+    "maarri": {
+      "hijri": "m. 449/1057",
+      "name": "Abū al-ʿAlāʾ al-Maʿarrī",
+      "epithet": "Poeta-filósofo de Maʿarra",
+      "works": "Luzūmiyyāt · Epístola do Perdão (Risālat al-ghufrān)",
+      "quote": "Pisa de leve, pois creio que a própria crosta da terra não é feita senão destes corpos."
+    },
+    "ibn-resik": {
+      "hijri": "m. 456/1064",
+      "name": "Ibn Rashīq al-Qayrawānī",
+      "epithet": "Teórico magrebino da poética",
+      "works": "al-ʿUmda (O Pilar da Poética)",
+      "quote": "A expressão é um corpo e o sentido é o seu espírito; o vínculo entre ambos é como o do espírito com o corpo."
+    },
+    "ibn-zeydun": {
+      "hijri": "m. 463/1071",
+      "name": "Ibn Zaydūn",
+      "epithet": "Mestre lírico andaluz da Nūniyya",
+      "works": "Dīwān · Ode Nūniyya",
+      "quote": "A distância veio substituir a nossa proximidade, e o afastamento ocupa o lugar de nossos doces encontros."
+    },
+    "hafaci": {
+      "hijri": "m. 466/1073",
+      "name": "Ibn Sinān al-Khafājī",
+      "epithet": "Crítico de Alepo e autor de Sirr al-faṣāḥa",
+      "works": "Sirr al-faṣāḥa (454/1062)",
+      "quote": "Estabeleceu oito condições fonéticas e lexicais para a eufonia da palavra isolada em Sirr al-faṣāḥa."
+    },
+    "curcani": {
+      "hijri": "m. 471/1078",
+      "name": "ʿAbd al-Qāhir al-Jurjānī",
+      "epithet": "Fundador da retórica árabe clássica e da teoria do naẓm",
+      "works": "Dalāʾil al-iʿjāz · Asrār al-balāgha",
+      "quote": "A composição literária (naẓm) não é outra coisa senão dispor a fala na ordem exigida pelas relações semânticas da gramática."
+    },
+    "zemahseri": {
+      "hijri": "m. 538/1144",
+      "name": "Al-Zamakhsharī",
+      "epithet": "Exegeta retórico e lexicógrafo",
+      "works": "al-Kashshāf · Asās al-balāgha",
+      "quote": "Aplicou sistematicamente maʿānī e bayān em al-Kashshāf e distinguiu uso literal e figurado ao longo do léxico em Asās al-balāgha."
+    },
+    "vatvat": {
+      "hijri": "m. 573/1177",
+      "name": "Rashīd al-Dīn Waṭwāṭ",
+      "epithet": "Ponte entre as tradições árabes e persas do badīʿ",
+      "works": "Ḥadāʾiq al-siḥr fī daqāʾiq al-shiʿr",
+      "quote": "Sintetizou figuras retóricas árabes e persas em Ḥadāʾiq al-siḥr, moldando a poética no Irã e no mundo turco."
+    },
+    "fahreddin-razi": {
+      "hijri": "m. 606/1210",
+      "name": "Fakhr al-Dīn al-Rāzī",
+      "epithet": "Exegeta e ponte entre al-Jurjānī e al-Sakkākī",
+      "works": "Nihāyat al-ījāz fī dirāyat al-iʿjāz; Mafātīḥ al-ghayb",
+      "quote": "Reorganizou as duas obras-primas de al-Jurjānī em taxonomia lógica em Nihāyat al-ījāz, fazendo a ponte direta para al-Sakkākī."
+    },
+    "sekkaki": {
+      "hijri": "m. 626/1229",
+      "name": "Al-Sakkākī",
+      "epithet": "Sistematizador da retórica tripartida",
+      "works": "Miftāḥ al-ʿulūm (Chave das Ciências)",
+      "quote": "Uniu morfologia, sintaxe e retórica em Miftāḥ al-ʿulūm, consagrando a duradoura divisão tripartida: Maʿānī, Bayān e Badīʿ."
+    },
+    "ibnul-esir": {
+      "hijri": "m. 637/1239",
+      "name": "Ḍiyāʾ al-Dīn Ibn al-Athīr",
+      "epithet": "Crítico literário de prosa e poesia",
+      "works": "al-Mathal al-sāʾir",
+      "quote": "A ciência da eloquência está para a prosa e o verso assim como a teoria jurídica está para a jurisprudência."
+    },
+    "ibn-ebil-isba": {
+      "hijri": "m. 654/1256",
+      "name": "Ibn Abī al-Iṣbaʿ al-Miṣrī",
+      "epithet": "Catalogador egípcio das figuras de badīʿ",
+      "works": "Taḥrīr al-taḥbīr; Badīʿ al-Qurʾān",
+      "quote": "Ampliou e documentou as figuras de badīʿ com provas corânicas e poéticas, lançando as bases do gênero badīʿiyya."
+    },
+    "kartacenni": {
+      "hijri": "m. 684/1285",
+      "name": "Ḥāzim al-Qarṭājannī",
+      "epithet": "Teórico andaluz da imaginação poética (takhyīl)",
+      "works": "Minhāj al-bulaghāʾ wa-sirāj al-udabāʾ",
+      "quote": "Fundiu a poética árabe clássica às teorias avicenianas e farabianas da imaginação (takhyīl) em Minhāj al-bulaghāʾ."
+    },
+    "kazvini": {
+      "hijri": "m. 739/1338",
+      "name": "Al-Khaṭīb al-Qazwīnī",
+      "epithet": "Arquiteto do currículo padrão da retórica",
+      "works": "Talkhīṣ al-Miftāḥ · al-Īḍāḥ",
+      "quote": "A eloquência no discurso consiste em sua conformidade às exigências da situação, aliada à clareza linguística."
+    },
+    "yahya-alevi": {
+      "hijri": "m. 749/1348",
+      "name": "Yaḥyā b. Ḥamza al-ʿAlawī",
+      "epithet": "Autor iemenita do enciclopédico al-Ṭirāz",
+      "works": "al-Ṭirāz al-mutaḍammin li-asrār al-balāgha",
+      "quote": "Combinou al-Jurjānī e Ibn al-Athīr no vasto al-Ṭirāz, elevando o gosto estético (dhawq) a árbitro final da eufonia."
+    },
+    "ibnul-verdi": {
+      "hijri": "m. 749/1349",
+      "name": "Ibn al-Wardī",
+      "epithet": "Poeta da célebre ode didática Lāmiyya",
+      "works": "Lāmiyyat Ibn al-Wardī · Dīwān",
+      "quote": "Afasta-te das canções ociosas e dos versos frívolos; profere o que é decisivo e mantém-te longe da leviandade."
+    },
+    "subki": {
+      "hijri": "m. 773/1372",
+      "name": "Bahāʾ al-Dīn al-Subkī",
+      "epithet": "Autor do grande comentário ao Talkhīṣ, ʿArūs al-afrāḥ",
+      "works": "ʿArūs al-afrāḥ fī sharḥ Talkhīṣ al-Miftāḥ",
+      "quote": "Seu ʿArūs al-afrāḥ tornou-se um dos comentários basilares da clássica coletânea Shurūḥ al-Talkhīṣ."
+    },
+    "teftazani": {
+      "hijri": "m. 792/1390",
+      "name": "Saʿd al-Dīn al-Taftāzānī",
+      "epithet": "Mestre comentador do Talkhīṣ de al-Qazwīnī",
+      "works": "al-Muṭawwal · Mukhtaṣar al-maʿānī",
+      "quote": "Seus dois comentários ao Talkhīṣ de al-Qazwīnī — al-Muṭawwal e Mukhtaṣar al-maʿānī — serviram por séculos como manuais centrais de retórica nas madrasas."
+    },
+    "seyyid-serif": {
+      "hijri": "m. 816/1413",
+      "name": "Al-Sayyid al-Sharīf al-Jurjānī",
+      "epithet": "Autor de al-Miṣbāḥ, al-Taʿrīfāt e rival de al-Taftāzānī",
+      "works": "al-Miṣbāḥ fī sharḥ al-Miftāḥ; Ḥāshiya ʿalā al-Muṭawwal; al-Taʿrīfāt",
+      "quote": "Célebre por seus debates eruditos com al-Taftāzānī; sua glosa ao Muṭawwal e seu comentário ao Miftāḥ ancoraram os currículos otomanos."
+    },
+    "molla-husrev": {
+      "hijri": "m. 885/1480",
+      "name": "Molla Khusraw",
+      "epithet": "Shaykh al-Islām otomano e glosador do Muṭawwal",
+      "works": "Ḥāshiya ʿalā al-Muṭawwal",
+      "quote": "Entre os primeiros eruditos otomanos a compor glosas sobre al-Muṭawwal, ao lado de suas obras monumentais em jurisprudência."
+    },
+    "hasan-celebi": {
+      "hijri": "m. 886/1481",
+      "name": "Ḥasan Çelebi al-Fanārī",
+      "epithet": "Neto de Molla Fanārī e eminente glosador otomano",
+      "works": "Ḥāshiya ʿalā al-Muṭawwal",
+      "quote": "Sua glosa sobre al-Muṭawwal figurou entre os supercomentários de retórica mais estudados nas madrasas otomanas."
+    },
+    "semerkandi": {
+      "hijri": "m. após 888/1483",
+      "name": "Abū al-Qāsim al-Samarqandī",
+      "epithet": "Autor do tratado clássico sobre a metáfora",
+      "works": "al-Risāla al-Samarqandiyya (Risālat al-istiʿārāt)",
+      "quote": "Seu tratado conciso sobre a metáfora (al-Risāla al-Samarqandiyya) tornou-se manual independente nas escolas otomanas."
+    },
+    "suyuti": {
+      "hijri": "m. 911/1505",
+      "name": "Jalāl al-Dīn al-Suyūṭī",
+      "epithet": "Erudito mameluco enciclopédico de língua e ciências corânicas",
+      "works": "al-Muzhir; al-Itqān; Muʿtarak al-aqrān; ʿUqūd al-jumān (versificação do Talkhīṣ)",
+      "quote": "Versificou o Talkhīṣ em ʿUqūd al-jumān e preservou séculos de saber linguístico e retórico em al-Muzhir e al-Itqān."
+    },
+    "kemalpasazade": {
+      "hijri": "m. 940/1534",
+      "name": "Kemalpaşazade (Ibn Kamāl)",
+      "epithet": "Polímata otomano e autor de tratados linguísticos",
+      "works": "Tratados de retórica; al-Falāḥ sharḥ al-Marāḥ (morfologia)",
+      "quote": "Compôs centenas de tratados em árabe, persa e turco, moldando a filologia, a sintaxe e a retórica otomanas."
+    },
+    "isferayini": {
+      "hijri": "m. 945/1538",
+      "name": "ʿIṣām al-Dīn al-Isfarāyīnī",
+      "epithet": "Autor de al-Aṭwal e comentador da Samarqandiyya",
+      "works": "al-Aṭwal (comentário ao Talkhīṣ); Sharḥ al-Risāla al-Samarqandiyya",
+      "quote": "Compôs al-Aṭwal — ainda mais detalhado que al-Muṭawwal — junto de um comentário amplamente ensinado à Samarqandiyya."
+    },
+    "desuki": {
+      "hijri": "m. 1230/1815",
+      "name": "Muḥammad al-Dasūqī",
+      "epithet": "Glosador azharita do Mukhtaṣar de al-Taftāzānī",
+      "works": "Ḥāshiya ʿalā Mukhtaṣar al-Saʿd",
+      "quote": "Sua glosa ao Mukhtaṣar de al-Taftāzānī tornou-se um pilar do ensino de retórica em al-Azhar."
+    },
+    "yazici": {
+      "hijri": "1800–1871",
+      "name": "Nāṣīf al-Yāzijī",
+      "epithet": "Gramático da Nahda e renovador da retórica",
+      "works": "Faṣl al-khiṭāb · Majmaʿ al-baḥrayn",
+      "quote": "Na Beirute do século XIX, seus livros Faṣl al-khiṭāb e Majmaʿ al-baḥrayn revitalizaram a gramática clássica, a retórica e a tradição da maqāma."
+    },
+    "sidyak": {
+      "hijri": "1804–1887",
+      "name": "Aḥmad Fāris al-Shidyāq",
+      "epithet": "Lexicógrafo, satirista e editor da Nahda",
+      "works": "Ghunyat al-ṭālib · Al-Sāq ʿalā al-sāq (Perna sobre Perna)",
+      "quote": "Entre o Líbano, o Cairo e Istambul, moldou a prosa árabe moderna por meio da crítica lexicográfica, da gramática (Ghunyat al-ṭālib) e do jornal al-Jawāʾib."
+    },
+    "cevdet-pasa": {
+      "hijri": "m. 1312/1895",
+      "name": "Ahmed Cevdet Paxá",
+      "epithet": "Autor de Belâgat-ı Osmâniyye e presidente da comissão da Mecelle",
+      "works": "Belâgat-ı Osmâniyye (1299/1882)",
+      "quote": "Adaptou a retórica árabe clássica ao turco otomano com exemplos sistemáticos em Belâgat-ı Osmâniyye (1882)."
+    },
+    "barudi": {
+      "hijri": "m. 1904",
+      "name": "Maḥmūd Sāmī al-Bārūdī",
+      "epithet": "Fundador do Renascimento Neoclássico (Iḥyāʾ)",
+      "works": "Dīwān al-Bārūdī · Mukhtārāt",
+      "quote": "Se uma pessoa não repele a mão da tirania quando esta a golpeia, que não se lamente quando perder sua dignidade."
+    },
+    "menfeluti": {
+      "hijri": "m. 1924",
+      "name": "Muṣṭafā Luṭfī al-Manfalūṭī",
+      "epithet": "Mestre do estilo em prosa da Nahda",
+      "works": "al-Naẓarāt · al-ʿAbarāt",
+      "quote": "A verdadeira honra conquista-se dedicando a vida ao serviço da sociedade humana."
+    },
+    "cibran": {
+      "hijri": "m. 1931",
+      "name": "Gibran Khalil Gibran",
+      "epithet": "Líder da Liga da Pena (literatura do Mahjar)",
+      "works": "O Profeta · al-Mawākib · Asas Partidas",
+      "quote": "Dá-me a flauta de caniço e canta, pois o canto é o segredo da existência."
+    },
+    "sevki": {
+      "hijri": "1868–1932",
+      "name": "Aḥmad Shawqī",
+      "epithet": "Príncipe dos Poetas (Amīr al-Shuʿarāʾ)",
+      "works": "al-Shawqiyyāt · Nahj al-burda",
+      "quote": "Ergue-te diante do mestre e presta-lhe plena reverência; o mestre quase equivale a um mensageiro."
+    },
+    "hafiz-ibrahim": {
+      "hijri": "m. 1932",
+      "name": "Ḥāfiẓ Ibrāhīm",
+      "epithet": "Poeta do Nilo",
+      "works": "Dīwān · Ode à Língua Árabe",
+      "quote": "Sou o mar em cujas profundezas se ocultam pérolas; acaso perguntaram ao mergulhador sobre minhas conchas?"
+    },
+    "sabbi": {
+      "hijri": "m. 1934",
+      "name": "Abū al-Qāsim al-Shābbī",
+      "epithet": "Poeta romântico tunisiano",
+      "works": "Canções da Vida · A Imaginação Poética entre os Árabes",
+      "quote": "Se um dia o povo quiser viver, então o destino há de responder."
+    },
+    "rafii": {
+      "hijri": "m. 1937",
+      "name": "Muṣṭafā Ṣādiq al-Rāfiʿī",
+      "epithet": "Mestre da retórica e da prosa árabe moderna",
+      "works": "Waḥy al-qalam · Iʿjāz al-Qurʾān",
+      "quote": "Jamais a língua de um povo foi humilhada sem que o próprio povo o fosse, nem declinou sem que sua sorte recuasse."
+    },
+    "ibrahim-tukan": {
+      "hijri": "m. 1941",
+      "name": "Ibrāhīm Ṭūqān",
+      "epithet": "Pioneiro da poesia palestina de resistência",
+      "works": "Dīwān · Mawṭinī",
+      "quote": "Minha pátria, minha pátria! A majestade, a beleza, o esplendor e o fulgor habitam tuas colinas."
+    },
+    "hasimi": {
+      "hijri": "m. 1362/1943",
+      "name": "Aḥmad al-Hāshimī",
+      "epithet": "Autor do amplamente difundido Jawāhir al-balāgha",
+      "works": "Jawāhir al-balāgha fī al-maʿānī wa-l-bayān wa-l-badīʿ",
+      "quote": "Apresentou o sistema de al-Qazwīnī de modo acessível e ricamente exemplificado em Jawāhir al-balāgha, ainda ensinado no mundo todo."
+    },
+    "rusafi": {
+      "hijri": "m. 1945",
+      "name": "Maʿrūf al-Ruṣāfī",
+      "epithet": "Poeta iraquiano da Nahda de crítica social",
+      "works": "Dīwān al-Ruṣāfī · Dafʿ al-hujna",
+      "quote": "Ó gente, não faleis — pois a própria fala é proibida!"
+    },
+    "carim-emin": {
+      "hijri": "m. 1368/1949",
+      "name": "ʿAlī al-Jārim & Muṣṭafā Amīn",
+      "epithet": "Autores de al-Balāgha al-wāḍiḥa",
+      "works": "al-Balāgha al-wāḍiḥa",
+      "quote": "Criaram al-Balāgha al-wāḍiḥa com pedagogia clara de regra–exemplo–exercício, largamente adotada no Egito e na Turquia."
+    },
+    "mutran": {
+      "hijri": "m. 1949",
+      "name": "Khalīl Muṭrān",
+      "epithet": "Poeta das Duas Terras · Pioneiro do Romantismo árabe",
+      "works": "Dīwān al-Khalīl · al-Masāʾ (O Entardecer)",
+      "quote": "Um mal atingiu-me e imaginei que curaria meu anseio, porém meu tormento apenas se duplicou."
+    },
+    "arar": {
+      "hijri": "m. 1949",
+      "name": "Muṣṭafā Wahbī al-Tall (ʿArār)",
+      "epithet": "Poeta nacional da Jordânia",
+      "works": "ʿAshiyyāt Wādī al-Yābis",
+      "quote": "Entre as tendas nômades não há escravo nem serva, nem servos vestidos com as vestes dos livres."
+    },
+    "meragi": {
+      "hijri": "m. 1371/1952",
+      "name": "Aḥmad Muṣṭafā al-Marāghī",
+      "epithet": "Exegeta azharita e historiador da retórica árabe",
+      "works": "ʿUlūm al-balāgha; Tārīkh ʿulūm al-balāgha",
+      "quote": "Autor de ʿUlūm al-balāgha e de uma história da retórica, defensor do gosto apurado (dhawq salīm) no juízo estilístico."
+    },
+    "ebu-madi": {
+      "hijri": "m. 1957",
+      "name": "Īliyyā Abū Māḍī",
+      "epithet": "Poeta do Mahjar da contemplação e do otimismo",
+      "works": "al-Jadāwil · al-Khamāʾil · Os Talismãs",
+      "quote": "Vim sem saber de onde, mas vim; e vendo uma estrada diante de mim, pus-me a caminhar."
+    },
+    "akkad": {
+      "hijri": "m. 1964",
+      "name": "ʿAbbās Maḥmūd al-ʿAqqād",
+      "epithet": "Cofundador da Escola do Dīwān · Crítico e pensador",
+      "works": "al-Dīwān · al-ʿAbqariyyāt",
+      "quote": "Defendeu a unidade orgânica do poema árabe, definindo a poesia como expressão autêntica do eu e não como ofício ocasional."
+    },
+    "seyyab": {
+      "hijri": "m. 1964",
+      "name": "Badr Shākir al-Sayyāb",
+      "epithet": "Pioneiro do verso livre árabe moderno",
+      "works": "Canção da Chuva (Unshūdat al-maṭar)",
+      "quote": "Teus olhos são dois palmeirais à hora da alvorada, ou duas varandas de onde a lua começa a recuar."
+    },
+    "emin-huli": {
+      "hijri": "m. 1385/1966",
+      "name": "Amīn al-Khūlī",
+      "epithet": "Pioneiro da exegese literária e da renovação retórica",
+      "works": "Manāhij tajdīd fī al-naḥw wa-l-balāgha wa-l-tafsīr wa-l-adab",
+      "quote": "Propôs renovar a retórica árabe por meio da estilística e da sensibilidade literária em Manāhij tajdīd."
+    },
+    "taha-huseyin": {
+      "hijri": "m. 1973",
+      "name": "Ṭāhā Ḥusayn",
+      "epithet": "Decano da Literatura Árabe",
+      "works": "Os Dias (al-Ayyām) · Palestras de Quarta-Feira",
+      "quote": "Não consegue lembrar o nome daquele dia, nem situá-lo onde Deus o dispôs dentro do mês e do ano."
+    },
+    "emel-dunkul": {
+      "hijri": "m. 1983",
+      "name": "Amal Dunqul",
+      "epithet": "Voz emblemática da poesia modernista egípcia",
+      "works": "Papéis do Quarto 8 · Não Te Reconcilies",
+      "quote": "Não te reconcilies, ainda que te deem ouro! Se eu arrancar teus olhos e puser duas joias no lugar, acaso verás?"
+    },
+    "nuayme": {
+      "hijri": "m. 1988",
+      "name": "Mīkhāʾīl Nuʿayma",
+      "epithet": "Teórico da crítica literária do Mahjar",
+      "works": "A Peneira (al-Ghirbāl) · O Livro de Mirdad",
+      "quote": "Definiu a crítica literária como uma peneira que separa a arte viva e autêntica da imitação formal rígida."
+    },
+    "ebu-rise": {
+      "hijri": "m. 1990",
+      "name": "ʿUmar Abū Rīsha",
+      "epithet": "Poeta sírio neoclássico e épico",
+      "works": "Dīwān · Depois da Nakba",
+      "quote": "Ó minha nação, ainda tens entre as nações um púlpito para a espada ou para a pena?"
+    },
+    "cevahiri": {
+      "hijri": "m. 1997",
+      "name": "Muḥammad Mahdī al-Jawāhirī",
+      "epithet": "Maior poeta clássico árabe do século XX",
+      "works": "Dīwān · Ó Tigre da Abundância",
+      "quote": "De longe saudei tuas margens — saúda-me de volta, ó Tigre da abundância, ó mãe dos jardins!"
+    },
+    "nizar-kabbani": {
+      "hijri": "m. 1998",
+      "name": "Nizār Qabbānī",
+      "epithet": "Célebre poeta sírio do amor, de Damasco e da política",
+      "works": "Poema Damasceno · Notas à Margem do Livro da Derrota",
+      "quote": "Eis Damasco, eis a taça e o vinho; estou apaixonado, e há amores que cortam até o osso."
+    },
+    "beyati": {
+      "hijri": "m. 1999",
+      "name": "ʿAbd al-Wahhāb al-Bayātī",
+      "epithet": "Pioneiro do verso livre iraquiano e da poesia do exílio",
+      "works": "Cântaros Partidos · Palavras Que Não Morrem",
+      "quote": "O sol, os jumentos esquálidos e as moscas — e uma velha bota de soldado passando de mão em mão."
+    },
+    "fedva-tukan": {
+      "hijri": "m. 2003",
+      "name": "Fadwā Ṭūqān",
+      "epithet": "Grande poeta palestina",
+      "works": "A Sós com os Dias · Uma Jornada Montanhosa",
+      "quote": "Basta-me permanecer no abraço da minha pátria — como terra, relva e uma única flor."
+    },
+    "sevki-dayf": {
+      "hijri": "m. 1426/2005",
+      "name": "Shawqī Ḍayf",
+      "epithet": "Eminente historiador moderno da literatura e retórica árabes",
+      "works": "al-Balāgha: taṭawwur wa-tārīkh (1965)",
+      "quote": "Escreveu a história moderna de referência da retórica (al-Balāgha: taṭawwur wa-tārīkh) e uma história da literatura árabe em 10 volumes."
+    },
+    "necib-mahfuz": {
+      "hijri": "m. 2006",
+      "name": "Naguib Mahfouz",
+      "epithet": "Prêmio Nobel de Literatura (1988) · Autor da Trilogia do Cairo",
+      "works": "A Trilogia do Cairo · Os Filhos de Gebelawi · O Beco do Pilão",
+      "quote": "Transformou o beco cairotense em espelho universal da humanidade, do tempo e das transformações sociais."
+    },
+    "magut": {
+      "hijri": "m. 2006",
+      "name": "Muḥammad al-Māghūṭ",
+      "epithet": "Pioneiro do poema em prosa árabe",
+      "works": "Tristeza ao Luar · A Alegria Não É Minha Profissão",
+      "quote": "Moldou o poema em prosa árabe moderno com linguagem cotidiana mordaz, mesclando ironia sombria e profunda dor humana."
+    },
+    "nazik-melaike": {
+      "hijri": "m. 2007",
+      "name": "Nāzik al-Malāʾika",
+      "epithet": "Pioneira e teórica do verso livre árabe",
+      "works": "Amante da Noite · Questões da Poesia Contemporânea",
+      "quote": "A noite silenciou; escuta o eco dos gemidos — nas profundezas da treva, sob o silêncio, sobre os mortos."
+    },
+    "mahmud-dervis": {
+      "hijri": "m. 2008",
+      "name": "Mahmoud Darwish",
+      "epithet": "Poeta nacional da Palestina e ícone da poesia árabe moderna",
+      "works": "Folhas de Oliveira · Mural (Jidāriyya)",
+      "quote": "Nesta terra há aquilo que faz a vida merecer ser vivida: a hesitação de abril, o aroma do pão ao amanhecer."
+    },
+    "tayyib-salih": {
+      "hijri": "m. 2009",
+      "name": "Tayeb Salih",
+      "epithet": "Romancista sudanês · Autor de Tempo de Migrar para o Norte",
+      "works": "Tempo de Migrar para o Norte · O Casamento de Zein",
+      "quote": "Tempo de Migrar para o Norte figura entre os romances marcantes do século XX ao interrogar o encontro Oriente–Ocidente e a identidade."
+    },
+    "suleyman-isa": {
+      "hijri": "1921–2013",
+      "name": "Sulaymān al-ʿĪsā",
+      "epithet": "Poeta sírio e pioneiro da poesia infantil árabe",
+      "works": "Dīwān al-aṭfāl (Dīwān das Crianças)",
+      "quote": "Voz de destaque da poesia síria moderna que ajudou a firmar uma rica e cadenciada tradição de poesia infantil árabe com Dīwān al-aṭfāl."
+    },
+    "semih-kasim": {
+      "hijri": "m. 2014",
+      "name": "Samīḥ al-Qāsim",
+      "epithet": "Poeta palestino de resistência",
+      "works": "Canções dos Becos · De Cabeça Erguida Caminho",
+      "quote": "Erguido caminho, de fronte alta caminho; na palma um ramo de oliveira e sobre o ombro o meu esquife."
+    },
+    "adonis": {
+      "hijri": "n. 1930",
+      "name": "Adonis (ʿAlī Aḥmad Saʿīd)",
+      "epithet": "Grande voz da poesia e da poética árabe moderna",
+      "works": "O Singular na Forma do Plural · O Fixo e o Mutável",
+      "quote": "Releu o cânone literário árabe em O Fixo e o Mutável enquanto desbravava a poética experimental moderna em obras como O Singular na Forma do Plural."
+    },
+    "ebu-dib": {
+      "hijri": "Contemporâneo",
+      "name": "Kamal Abu-Deeb",
+      "epithet": "Teórico moderno da imagem poética em al-Jurjānī",
+      "works": "Al-Jurjānī’s Theory of Poetic Imagery (1979)",
+      "quote": "Aproximou a teoria da imagem poética de al-Jurjānī da teoria literária moderna em seu estudo clássico de 1979 (Oxford / SOAS)."
+    },
+    "ebu-musa": {
+      "hijri": "Contemporâneo",
+      "name": "Muḥammad Muḥammad Abū Mūsā",
+      "epithet": "Eminente mestre azharita contemporâneo da retórica",
+      "works": "al-Balāgha al-Qurʾāniyya fī tafsīr al-Zamakhsharī; al-Iʿjāz al-balāghī; Dalālāt al-tarākīb",
+      "quote": "Revigorou leituras analíticas profundas de al-Jurjānī e al-Zamakhsharī em Dalālāt al-tarākīb e al-Balāgha al-Qurʾāniyya."
+    }
+  }
+}

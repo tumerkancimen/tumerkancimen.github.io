@@ -1,0 +1,696 @@
+{
+  "ui": {
+    "_title": "Retorik- & Litteraturværksted — Begrebsordbog, 2.140 kilder & Læseplan · Tümerkan Çimen",
+    "_desc": "Begrebsordbog med 104 centrale termer i arabisk sprog, retorik og litteratur, akademisk bibliografi med 2.140 artikler og afhandlinger, læseplan i 4 trin, specialeforslag og guide til 281 hovedværker.",
+    "back": "← Tümerkan Çimen",
+    "navHarita": "Kort & Traditionslinjer",
+    "navLehce": "Dialektordbog",
+    "navYds": "YDS Arabisk ↗",
+    "navIrab": "Iʿrāb-motor ↗",
+    "eyebrow": "Åbent Forskningscenter",
+    "title": "Retorik- &amp; Litteratur<em>værksted</em>",
+    "lead": "104 grundbegreber i arabisk sprog, retorik og litteratur, søgbar bibliografi med 2.140 akademiske artikler/afhandlinger, læseplan i 4 trin, specialeforslag og guide til 281 klassiske og moderne værker.",
+    "statConcept": "Begreber",
+    "statSource": "Kilder",
+    "statReading": "Læsning & Specialer",
+    "statBooks": "Hovedværker",
+    "tabsAria": "Værkstedets sektioner",
+    "tabGlossary": "Begrebsordbog",
+    "tabBib": "Akademisk bibliografi",
+    "tabReading": "Læseplan & Specialer",
+    "tabBooks": "Hovedværker & Miftāḥ",
+    "footCopy": "© 2026 Tümerkan Çimen · Retorik- & Litteraturværksted",
+    "footHome": "Forside",
+    "footHarita": "Kort",
+    "footLehce": "Dialekt",
+    "footUpdates": "Opdateringer",
+    "all": "Alle",
+    "quizDoneTitle": "Begrebstest fuldført",
+    "quizCorrect": "rigtige",
+    "tryAgain": "Prøv igen",
+    "close": "Luk",
+    "quizTitle": "Begrebstest",
+    "nextQ": "Næste →",
+    "seeResult": "Se resultat",
+    "glossarySearchPh": "Søg term, arabisk eller definition...",
+    "startQuiz": "✦ Begrebstest",
+    "exampleLbl": "Belæg (shāhid) · ",
+    "loadingBib": "Indlæser bibliografiarkivet…",
+    "bibSearchPh": "Søg forfatter, titel, værk eller tidsskrift (2.140 poster)...",
+    "allTopics": "Alle emner",
+    "allKinds": "Alle typer",
+    "allLangs": "Alle sprog",
+    "onlyLinks": "Kun med link",
+    "recordsFound": "poster fundet",
+    "pageWord": "Side",
+    "copyCite": "Kopiér reference",
+    "copiedCite": "Kopieret ✓",
+    "openSource": "Åbn kilde ↗",
+    "prev": "← Forrige",
+    "next": "Næste →",
+    "loadingReading": "Indlæser læseplanen…",
+    "suggestedThesis": "Foreslået specialeidé",
+    "problemLbl": "Problemstilling:",
+    "questionLbl": "Forskningsspørgsmål:",
+    "corpusLbl": "Undersøgelsesfelt:",
+    "methodLbl": "Metode:",
+    "readingProgress": "Læsefremgang:",
+    "readingHint": "Markér de tekster, du har læst; din fremgang gemmes i denne browser.",
+    "randThesis": "✦ Foreslå tilfældig specialeidé",
+    "readingNum": "Læsning",
+    "doneBadge": "Læst ✓",
+    "markDone": "Markér som læst",
+    "openText": "Åbn tekst ↗",
+    "whyRead": "Hvorfor denne læsning?",
+    "recSection": "Anbefalet læseafsnit",
+    "summaryLbl": "Resumé",
+    "evalLbl": "Vurdering & Begrænsninger",
+    "keyConcepts": "Nøglebegreber",
+    "critQuestions": "Kritiske læsespørgsmål",
+    "thesisFromRead": "Specialeforslag udledt af denne læsning",
+    "shortQ": "Spørgsmål:",
+    "miftahTitle": "Miftāḥ-traditionen: Grundtekst → Talkhīṣ → Kommentar → Glosse",
+    "miftahSub": "Den klassiske madrasa-retoriks overleveringskæde i 5 lag",
+    "layerLbl": "Lag",
+    "booksTitle": "Guide til hovedværker",
+    "booksSub": "Retorik, leksikografi, klassisk poesi/prosa og arabisk romankunst",
+    "allSections": "Alle sektioner",
+    "booksSearchPh": "Søg bog, forfatter eller arabisk titel...",
+    "openAccess": "Open Access ↗",
+    "searchShamela": "Søg i Shamela ↗",
+    "kind_makale": "artikel",
+    "kind_tez": "afhandling",
+    "kind_kitap": "bog",
+    "kind_bolum": "bogkapitel",
+    "kind_birincil": "primærkilde",
+    "topic_tarih": "Retorikkens historie",
+    "topic_fesahat": "Faṣāḥa (veltalenhed)",
+    "topic_meani": "Maʿānī",
+    "topic_beyan": "Bayān",
+    "topic_badi": "Badīʿ",
+    "topic_icaz": "Iʿjāz al-Qurʾān",
+    "topic_osmanli": "Osmannisk & Kommentarer",
+    "topic_nahiv": "Syntaks (naḥw)",
+    "topic_sarf": "Morfologi (ṣarf)",
+    "topic_nakd": "Poesikritik (naqd)",
+    "topic_sahsiyet": "Personligheder",
+    "topic_terim": "Terminologi",
+    "topic_ekol": "Skoler",
+    "topic_modern": "Moderne & Lingvistik",
+    "topic_ogretim": "Didaktik"
+  },
+  "glossaryCats": {
+    "Bedî‘: lafzî sanatlar": "Badīʿ: lydlige og ordlige figurer",
+    "Bedî‘: ma‘nevî sanatlar": "Badīʿ: indholdsmæssige figurer",
+    "Beyân": "Bayān (billedsprog)",
+    "Edebî tenkit ve şiir": "Litteraturkritik og poesi",
+    "Fesâhat ve kusurları": "Faṣāḥa og dens fejl",
+    "Meânî": "Maʿānī (betydningslære)",
+    "Nahiv ve sarf (temel)": "Syntaks og morfologi (grundlæggende)",
+    "Temel kavramlar": "Grundbegreber"
+  },
+  "glossary": [
+    {
+      "term": "balāgha (retorik / veltalenhed)",
+      "desc": "At velformet tale stemmer overens med situationens krav (muqtaḍā al-ḥāl); videnskaben omfattende maʿānī, bayān og badīʿ."
+    },
+    {
+      "term": "faṣāḥa (sproglig renhed)",
+      "desc": "At tale og enkeltord er fri for fejl, klare og flydende; forudsætningen for balāgha."
+    },
+    {
+      "term": "bayān",
+      "desc": "Hos al-Jāḥiẓ enhver form for udtryk og forståelighed; i det senere system disciplinen, der studerer billedsprog, sammenligning og metonymi/allusion."
+    },
+    {
+      "term": "muqtaḍā al-ḥāl",
+      "desc": "Den udtryksform, som situationen og modtagerens tilstand kræver; målestokken for balāgha."
+    },
+    {
+      "term": "maqām (kontekst / situation)",
+      "desc": "Den situation, hvori talen fremføres; “enhver situation har sin rette tale” (لكل مقام مقال)."
+    },
+    {
+      "term": "naẓm (komposition / sammenføjning)",
+      "desc": "Hos al-Jurjānī ordenes sammenbinding efter syntaksens betydningsrelationer; kilden til talens fortrin."
+    },
+    {
+      "term": "maʿānī al-naḥw",
+      "desc": "De betydningsrelationer, som syntaktiske strukturer bærer (fremrykning, udeladelse, bestemthed m.m.)."
+    },
+    {
+      "term": "lafẓ og maʿnā (ordlyd og betydning)",
+      "desc": "Debatten om, hvorvidt talens fortrin ligger i udtrykket (ordlyden) eller i betydningen."
+    },
+    {
+      "term": "iʿjāz (uefterlignelighed)",
+      "desc": "Koranens uefterlignelighed; en af hovedårsagerne til retorikvidenskabens opståen."
+    },
+    {
+      "term": "taḥaddī (udfordring)",
+      "desc": "Koranens udfordring om at frembringe noget tilsvarende (al-Isrāʾ 17:88; Hūd 11:13)."
+    },
+    {
+      "term": "ṣarfa",
+      "desc": "Læren om, at Gud afholdt araberne fra at frembringe noget svarende til Koranen (tilskrevet al-Naẓẓām og også tilsluttet af al-Khafājī)."
+    },
+    {
+      "term": "shāhid (belæg)",
+      "desc": "Koranvers, hadith, digt eller udsagn anført som bevis eller eksempel på en regel."
+    },
+    {
+      "term": "iḥtijāj-perioden",
+      "desc": "Den periode, hvor sprogbrug anerkendes som autoritativt belæg for sprogregler (normalt indtil midten af 2./8. årh.)."
+    },
+    {
+      "term": "dhawq (sprogfølelse / smag)",
+      "desc": "Den sikre sproglige intuition, som regnes for øverste dommer i spørgsmål om faṣāḥa og balāgha."
+    },
+    {
+      "term": "ordets faṣāḥa",
+      "desc": "At et enkeltord er fri for lydlig disharmoni (tanāfur), fremmedartethed (gharāba) og brud på morfologisk analogi (al-Qazwīnī)."
+    },
+    {
+      "term": "tanāfur al-ḥurūf",
+      "desc": "Lydlig disharmoni, hvor sammenstødet af konsonanter gør udtalen tung og besværlig."
+    },
+    {
+      "term": "gharāba",
+      "desc": "Et sjældent, dunkelt ord, hvis betydning ikke er velkendt i almindelig sprogbrug."
+    },
+    {
+      "term": "mukhālafat al-qiyās",
+      "desc": "At et ord strider mod de anerkendte morfologiske regler."
+    },
+    {
+      "term": "karāha fī l-samʿ",
+      "desc": "At et ord skurrer i øret; betragtes som en særskilt fejl hos nogle retorikere, men afvises af al-Qazwīnī."
+    },
+    {
+      "term": "talens faṣāḥa",
+      "desc": "At hele ytringen — ud over rene enkeltord — er fri for svag konstruktion (ḍaʿf al-taʾlīf), orddisharmoni (tanāfur al-kalimāt) og uklarhed (taʿqīd)."
+    },
+    {
+      "term": "ḍaʿf al-taʾlīf",
+      "desc": "At talen sammensættes i strid med de almindeligt anerkendte syntaksregler."
+    },
+    {
+      "term": "tanāfur al-kalimāt",
+      "desc": "At ord, som hver for sig er velklingende, bliver tunge at udtale, når de følger efter hinanden."
+    },
+    {
+      "term": "taʿqīd lafẓī (ordlig uklarhed)",
+      "desc": "At meningen tilsløres på grund af forstyrret ordstilling, ombytning eller adskillelse af samhørige led (al-Farazdaqs berømte vers)."
+    },
+    {
+      "term": "taʿqīd maʿnawī (betydningsmæssig uklarhed)",
+      "desc": "At overgangen til den tilsigtede betydning er uklar på grund af fjerne associationer eller uvante omskrivninger."
+    },
+    {
+      "term": "talerens faṣāḥa",
+      "desc": "Evnen og færdigheden til at udtrykke sit budskab i rent og velformet sprog."
+    },
+    {
+      "term": "talāʾum (lydharmoni)",
+      "desc": "Harmonisk samspil mellem lyde; hos al-Rummānī opdelt i tre grader og modsætningen til tanāfur."
+    },
+    {
+      "term": "makhraj (artikulationssted)",
+      "desc": "Det sted i taleapparatet, hvor en lyd dannes; ifølge al-Khafājī er passende afstand mellem artikulationssteder en betingelse for faṣāḥa."
+    },
+    {
+      "term": "ʿilm al-maʿānī",
+      "desc": "Videnskaben, der undersøger de sproglige forhold, som bringer talen i overensstemmelse med situationens krav."
+    },
+    {
+      "term": "khabar (udsagn)",
+      "desc": "En ytring, der principielt kan vurderes som sand eller falsk."
+    },
+    {
+      "term": "inshāʾ (performativ ytring)",
+      "desc": "En ytring, der ikke kan vurderes som sand eller falsk (bydemåde, forbud, spørgsmål, ønske, udråb m.m.)."
+    },
+    {
+      "term": "fāʾidat al-khabar / lāzim al-fāʾida",
+      "desc": "At meddele modtageren ny viden, eller at vise modtageren, at taleren selv kender den pågældende oplysning."
+    },
+    {
+      "term": "udsagnets grader (aḍrub al-khabar)",
+      "desc": "Ibtidāʾī (uden forstærkning), ṭalabī (med én forstærkning) og inkārī (med flere forstærkninger)."
+    },
+    {
+      "term": "inshāʾ ṭalabī",
+      "desc": "Krævende performativ tale: befaling, forbud, spørgsmål, ønske og påkaldelse."
+    },
+    {
+      "term": "isnād (prædikation)",
+      "desc": "At tilskrive en dom eller handling til et subjekt; kan være bogstavelig (ḥaqīqī) eller overført/rationel (ʿaqlī)."
+    },
+    {
+      "term": "musnad ilayh / musnad",
+      "desc": "Subjektet (hvem der udsiges noget om) og prædikatet (det udsagte); omtale/udeladelse, bestemthed/ubestemthed og ordstilling udgør kernen i maʿānī."
+    },
+    {
+      "term": "taqdīm og taʾkhīr (fremrykning og udskydelse)",
+      "desc": "Tilsigtet ændring af den normale rækkefølge mellem sætningsled med et retorisk formål."
+    },
+    {
+      "term": "dhikr og ḥadhf (omtale og ellipse)",
+      "desc": "At udtale et led eksplicit eller udelade det i tillid til kontekstuelle spor."
+    },
+    {
+      "term": "taʿrīf og tankīr (bestemthed og ubestemthed)",
+      "desc": "De retoriske formål bag bestemt og ubestemt form (forherligelse, ringeagt, mangfoldighed m.m.)."
+    },
+    {
+      "term": "qaṣr (indskrænkning / fokus)",
+      "desc": "At afgrænse en egenskab eller dom til noget bestemt; midler: nægtelse + illā, innamā, sideordning og fremrykning."
+    },
+    {
+      "term": "faṣl og waṣl (asyndese og syndese)",
+      "desc": "At forbinde sætninger med “og” eller undlade det ud fra forhold som fuld sammenhæng (kamāl al-ittiṣāl) eller fuld adskillelse (kamāl al-inqiṭāʿ)."
+    },
+    {
+      "term": "ījāz (kortfattethed)",
+      "desc": "At udtrykke en rig betydning fyldestgørende med få ord; opdeles i ījāz al-qaṣr og ījāz al-ḥadhf."
+    },
+    {
+      "term": "iṭnāb (udførlighed)",
+      "desc": "At bruge flere ord end strengt nødvendigt med et retorisk formål: forklaring efter uklarhed, gentagelse, indskud, eftersætning m.m."
+    },
+    {
+      "term": "musāwāh (ligevægt)",
+      "desc": "At ordmængde og betydning modsvarer hinanden nøjagtigt."
+    },
+    {
+      "term": "iltifāt (personskift)",
+      "desc": "Retorisk skift mellem 1., 2. og 3. person i løbet af talen."
+    },
+    {
+      "term": "khurūj ʿalā muqtaḍā al-ẓāhir",
+      "desc": "Bevidst at afvige fra den umiddelbart forventede udtryksform (f.eks. iltifāt, uslūb al-ḥakīm, taghlīb)."
+    },
+    {
+      "term": "uslūb al-ḥakīm (den vises stil)",
+      "desc": "At besvare et spørgsmål ved at vende opmærksomheden mod noget vigtigere end det, der blev spurgt om."
+    },
+    {
+      "term": "ʿilm al-bayān",
+      "desc": "Videnskaben om at udtrykke den samme betydning på forskellige måder med varierende grad af tydelighed."
+    },
+    {
+      "term": "tashbīh (sammenligning)",
+      "desc": "At knytte to størrelser sammen gennem en fælles egenskab; fire elementer: det sammenlignede, sammenligningsleddet, lighedspunktet og sammenligningspartiklen."
+    },
+    {
+      "term": "wajh al-shabah",
+      "desc": "Det fælles lighedspunkt, som sammenligningen hviler på."
+    },
+    {
+      "term": "tashbīh balīgh",
+      "desc": "Fortættet sammenligning, hvor både sammenligningspartikel og lighedspunkt er udeladt."
+    },
+    {
+      "term": "tashbīh tamthīlī",
+      "desc": "Sammenligning, hvor lighedspunktet udgør et sammensat billede af flere elementer."
+    },
+    {
+      "term": "tashbīh ḍimnī (implicit sammenligning)",
+      "desc": "Sammenligning, som ikke opstilles eksplicit, men antydes gennem meningssammenhængen."
+    },
+    {
+      "term": "ḥaqīqa (egentlig betydning)",
+      "desc": "Anvendelse af et ord i dets oprindeligt fastsatte, bogstavelige betydning."
+    },
+    {
+      "term": "majāz (overført betydning / trope)",
+      "desc": "Anvendelse af et ord uden for dets bogstavelige betydning på grundlag af en relation (ʿalāqa) og et kontekstuelt tegn (qarīna)."
+    },
+    {
+      "term": "qarīna (indikator)",
+      "desc": "Det kontekstuelle tegn, der viser, at den bogstavelige betydning ikke er tilsigtet."
+    },
+    {
+      "term": "ʿalāqa (betydningsrelation)",
+      "desc": "Forbindelsen mellem bogstavelig og overført betydning (lighed eller andre relationer)."
+    },
+    {
+      "term": "majāz mursal (metonymi / synekdoke)",
+      "desc": "Overført brug baseret på en anden relation end lighed: årsag, virkning, helhed, del, sted, tilstand, tidligere/fremtidig tilstand."
+    },
+    {
+      "term": "majāz ʿaqlī (rationel trope)",
+      "desc": "Tilskrivning af et verbum eller dets betydning til et andet subjekt end den egentlige handlende."
+    },
+    {
+      "term": "istiʿāra (metafor)",
+      "desc": "Overført betydning baseret på lighed; bestående af kildebegreb, målbegreb, det lånte ord og fællesnævneren."
+    },
+    {
+      "term": "istiʿāra taṣrīḥiyya (eksplicit metafor)",
+      "desc": "Metafor, hvor sammenligningsleddet (kildebegrebet) nævnes direkte."
+    },
+    {
+      "term": "istiʿāra makniyya (implicit metafor)",
+      "desc": "Metafor, hvor sammenligningsleddet udelades og blot antydes gennem en karakteristisk egenskab."
+    },
+    {
+      "term": "aṣliyya / tabaʿiyya",
+      "desc": "Metafor dannet i et grundsubstantiv over for metafor dannet i et verbum, afledt nomen eller en partikel."
+    },
+    {
+      "term": "tarshīḥ / tajrīd / iṭlāq",
+      "desc": "Inddeling af metaforer efter, om der tilføjes kendetegn, som hører til billedplanet, sagplanet eller ingen af delene."
+    },
+    {
+      "term": "istiʿāra tamthīliyya",
+      "desc": "Overførsel af et helt handlings- eller situationsbillede til en lignende situation; danner grundlag for de fleste ordsprog."
+    },
+    {
+      "term": "kināya (omskrivning / indirekte udtryk)",
+      "desc": "At nævne en ledsagende følge for at hentyde til det egentligt mente, mens den bogstavelige betydning stadig kan være gyldig. Typer: egenskab, bærer, relation."
+    },
+    {
+      "term": "taʿrīḍ (hentydning)",
+      "desc": "At rette talen i én retning, mens man i virkeligheden sigter til en anden."
+    },
+    {
+      "term": "ʿilm al-badīʿ",
+      "desc": "Disciplinen om de stilistiske virkemidler, der forskønner talen, når passende form og klarhed allerede er opnået."
+    },
+    {
+      "term": "ṭibāq (antitese)",
+      "desc": "Sammenstilling af to modsatte betydninger i samme udtryk."
+    },
+    {
+      "term": "muqābala (kontrastserie)",
+      "desc": "At opstille to eller flere betydninger og derefter bringe deres modsætninger i tilsvarende rækkefølge."
+    },
+    {
+      "term": "tawriya (dobbeltbetydning)",
+      "desc": "At bruge et ord med en nærliggende og en fjernere betydning, hvor den fjernere er den tilsigtede."
+    },
+    {
+      "term": "istikhdām",
+      "desc": "At bruge et flertydigt ord i én betydning og et tilbagevisende pronomen i en anden af ordets betydninger."
+    },
+    {
+      "term": "laff wa-nashr (samling og udfoldelse)",
+      "desc": "At opregne flere elementer og derefter bringe det tilhørende til hvert element, så tilhøreren selv forbinder dem."
+    },
+    {
+      "term": "jamʿ, tafrīq og taqsīm",
+      "desc": "At samle flere ting under én dom, adskille to instanser af samme art eller opdele i undergrupper."
+    },
+    {
+      "term": "mubālagha (hyperbel / overdrivelse)",
+      "desc": "At drive en egenskab ud over det sædvanlige til et fjernt eller umuligt niveau (tablīgh, ighrāq, ghuluww)."
+    },
+    {
+      "term": "ḥusn al-taʿlīl (poetisk ætiologi)",
+      "desc": "At give en fantasifuld og smuk, men ikke-bogstavelig årsagsforklaring på et fænomen."
+    },
+    {
+      "term": "taʾkīd al-madḥ bi-mā yushbih al-dhamm",
+      "desc": "At forstærke en ros gennem en vending, der ved første øjekast ligner en dadel."
+    },
+    {
+      "term": "tajāhul al-ʿārif (forstilt uvidenhed)",
+      "desc": "At spørge om noget, man udmærket ved, for at opnå en retorisk effekt."
+    },
+    {
+      "term": "mushākala",
+      "desc": "At betegne en ting med det samme ord som en anden ting, fordi de optræder sammen."
+    },
+    {
+      "term": "madhhab kalāmī",
+      "desc": "At indføre en argumentation i stil med den islamiske teologis (kalām) bevisførelse."
+    },
+    {
+      "term": "ḥusn al-ibtidāʾ / takhalluṣ / intihāʾ",
+      "desc": "Smuk indledning, elegant overgang mellem emner og virkningsfuld afslutning."
+    },
+    {
+      "term": "jinās (paronomasi / ordspil)",
+      "desc": "To ord med ens eller næsten ens udtale, men forskellig betydning; fuldstændig (tāmm) og ufuldstændig (nāqiṣ)."
+    },
+    {
+      "term": "sajʿ (rimprosa)",
+      "desc": "Rimende overensstemmelse i slutkonsonanten mellem prosaled (muṭarraf, mutawāzī, muraṣṣaʿ)."
+    },
+    {
+      "term": "radd al-ʿajuz ʿalā l-ṣadr",
+      "desc": "Gentagelse af et ord fra begyndelsen af et vers eller en sætning ved dens slutning."
+    },
+    {
+      "term": "qalb (palindrom)",
+      "desc": "En ytring, der giver samme ordlyd læst forfra og bagfra."
+    },
+    {
+      "term": "tarṣīʿ",
+      "desc": "At ordene i to parallelle led svarer nøje til hinanden i både metrum og rim."
+    },
+    {
+      "term": "iqtibās og taḍmīn (citatindfletning)",
+      "desc": "At indflette Koranvers/hadith (iqtibās) eller en anden digters verslinje (taḍmīn) i sin tekst."
+    },
+    {
+      "term": "luzūm mā lā yalzam",
+      "desc": "Frivilligt at binde sig til et ekstra rimbogstav ud over det påkrævede (som i Abū l-ʿAlāʾ al-Maʿarrīs Luzūmiyyāt)."
+    },
+    {
+      "term": "naqd (litteraturkritik)",
+      "desc": "Kritisk vurdering af poesi og tale; i den tidlige periode tæt sammenvævet med retorikken."
+    },
+    {
+      "term": "maṭbūʿ og maṣnūʿ",
+      "desc": "Poesi skabt af naturgivent talent (maṭbūʿ) over for bevidst kunstfærdigt udarbejdet poesi (maṣnūʿ)."
+    },
+    {
+      "term": "ʿamūd al-shiʿr",
+      "desc": "Den klassiske arabiske poesis normer og æstetiske kriterier (syv principper hos al-Marzūqī)."
+    },
+    {
+      "term": "sariqāt shiʿriyya (poetiske lån)",
+      "desc": "Digteres overtagelse af motiver og udtryk fra hinanden; klassificeret som akhdh, naskh, salkh og maskh."
+    },
+    {
+      "term": "muwāzana (komparativ kritik)",
+      "desc": "Sammenlignende kritisk vurdering af to digtere (al-Āmidī)."
+    },
+    {
+      "term": "naḥw (syntaks)",
+      "desc": "Videnskaben om ordenes funktioner i sætningen og deres endelsesbøjning (iʿrāb)."
+    },
+    {
+      "term": "ṣarf / taṣrīf (morfologi)",
+      "desc": "Videnskaben om ordets opbygning, mønstre og formforandringer."
+    },
+    {
+      "term": "iʿrāb og bināʾ",
+      "desc": "At et ords slutvokal ændrer sig efter en styrende faktor (iʿrāb) eller forbliver uforanderlig (bināʾ)."
+    },
+    {
+      "term": "ʿāmil (styrende faktor)",
+      "desc": "Det element, der bestemmer et ords kasus eller modus; ʿāmil-teorien udgør rygraden i arabisk syntaks."
+    },
+    {
+      "term": "marfūʿāt / manṣūbāt / majrūrāt",
+      "desc": "De klassiske hovedafsnit i arabiske syntaksbøger (nominativ-, akkusativ- og genitivled)."
+    },
+    {
+      "term": "mīzān ṣarfī (morfologisk vægt)",
+      "desc": "Skemaet ف ع ل til beskrivelse af arabiske ordmønstre."
+    },
+    {
+      "term": "mujarrad og mazīd",
+      "desc": "Verber og nominer bestående udelukkende af rodkonsonanter (mujarrad) eller med tillægsbogstaver (mazīd)."
+    },
+    {
+      "term": "ṣaḥīḥ og muʿtall",
+      "desc": "Ord uden (ṣaḥīḥ) henholdsvis med (muʿtall) svage konsonanter i roden."
+    },
+    {
+      "term": "iʿlāl, ibdāl og idghām",
+      "desc": "Morfologiens lydforandringsregler (svækkelse, lydskifte, assimilation); direkte forbundet med debatten om tanāfur."
+    },
+    {
+      "term": "ishtiqāq (afledning / etymologi)",
+      "desc": "Afledning af ord fra hinanden (lille, stor og største ishtiqāq)."
+    },
+    {
+      "term": "samāʿ og qiyās",
+      "desc": "De to hovedprincipper i arabisk grammatikteori: overleveret sprogbrug og analogi."
+    },
+    {
+      "term": "ʿilla (grammatisk begrundelse)",
+      "desc": "Begrundelsen bag en grammatisk regel (pædagogisk, analogisk og dialektisk — al-Zajjājī)."
+    }
+  ],
+  "miftah": [
+    {
+      "role": "Grundlæggende ramme",
+      "note": "Grundlaget for naẓm-teorien og bayān-æstetikken; opsummeret i Fakhr al-Dīn al-Rāzīs Nihāyat al-ījāz og ført videre til al-Sakkākī."
+    },
+    {
+      "role": "Systemets hovedtekst",
+      "note": "Grundlæggeren af tredelingen i maʿānī, bayān og badīʿ. Hovedkommentarer: al-Sayyid al-Sharīf (al-Miṣbāḥ) og al-Taftāzānī (Sharḥ al-Miftāḥ)."
+    },
+    {
+      "role": "Madrasa-kompendium (Iqtiṣār)",
+      "note": "Undervisningsuddraget af Miftāḥs retorikdel og forfatterens egen kommentar; sat på vers af al-Suyūṭī under titlen ʿUqūd al-jumān."
+    },
+    {
+      "role": "Store & mellemstore kommentarer (Iqtiṣād / Istiqṣāʾ)",
+      "note": "Standardlærebøger på mellem- (al-Mukhtaṣar) og avanceret niveau (al-Muṭawwal / al-Aṭwal) i osmanniske og islamiske madrasaer."
+    },
+    {
+      "role": "Glosser & tyrkisk tilpasning",
+      "note": "Den livlige glossetradition (ḥāshiya) over kommentarerne samt 1800-tallets tilpasning af klassisk retorik til osmannisk tyrkisk."
+    }
+  ],
+  "bookCats": {
+    "Arap edebiyatı tarihi ve eleştirisi (kitaplar)": "Arabisk litteraturhistorie og kritik (bøger)",
+    "Batı dillerinde belâgat kitapları": "Retorikværker på vestlige sprog",
+    "Belâgatın kuruluşu: i‘câz, mecâz, beyân (II–V/VIII–XI. yy)": "Retorikkens grundlæggelse: iʿjāz, majāz, bayān (2.–5./8.–11. årh.)",
+    "Corcî Zeydân ve tarihî roman (1891–1914)": "Jurjī Zaydān og den historiske roman (1891–1914)",
+    "Edep ve ahlak kitapları": "Adab- og etikværker",
+    "Lügat ve fıkhü’l-luga": "Leksikografi og fiqh al-lugha",
+    "Mağrib ve Sudan (1966–1993)": "Maghreb og Sudan (1966–1993)",
+    "Modern Arapça belâgat kitapları": "Moderne arabiske retorikbøger",
+    "Mısır romanı (1926–2008)": "Den egyptiske roman (1926–2008)",
+    "Nahda öncüleri (1850–1945)": "Nahda-pionerer (1850–1945)",
+    "Necîb Mahfûz (1939–1988)": "Naguib Mahfouz (1939–1988)",
+    "Nesir ve edeb klasikleri": "Klassikere i prosa og adab",
+    "Roman öncesi anlatı geleneği (Câhiliye–Memlük)": "Før-romansk fortælletradition (førislamisk–mamlukkisk)",
+    "Sistemleşme: Miftâh–Telhîs geleneği ve şerhler": "Systematisering: Miftāḥ–Talkhīṣ-traditionen og kommentarer",
+    "Türkçe belâgat kitapları": "Tyrkiske retorikbøger",
+    "Şam, Irak, Filistin ve Körfez (1963–2013)": "Levanten, Irak, Palæstina og Golfen (1963–2013)",
+    "Şiir eleştirisi (nakd) klasikleri": "Klassikere i poesikritik (naqd)",
+    "Şiir: dîvânlar ve antolojiler": "Poesi: diwaner og antologier"
+  },
+  "readingMods": {
+    "tarih": {
+      "title": "Retorikkens historie og grundlæggelse",
+      "desc": "Retoriktænkningens opståen fra al-Jāḥiẓ til ʿAbd al-Qāhir al-Jurjānī, iʿjāz-debatter og spørgsmålet om fremmed indflydelse."
+    },
+    "ekol": {
+      "title": "Terminologi og skoler",
+      "desc": "Begrebsdannelse, sammenligning mellem al-Sakkākī og al-Qazwīnī samt moderne litterære og pragmatiske læsninger."
+    },
+    "alanlar": {
+      "title": "Faṣāḥa, Maʿānī, Bayān og Badīʿ",
+      "desc": "Grundstudier over ordets faṣāḥa, tanāfur, kapitlerne i maʿānī, skellet mellem metafor og trope samt badīʿ-figurer."
+    },
+    "icaz": {
+      "title": "Iʿjāz, hovedskikkelser og nutidige tilgange",
+      "desc": "Al-Khafājī, al-ʿAskarī, al-Jurjānī, al-Zamakhsharī, al-Sakkākī samt moderne tekstlingvistiske perspektiver."
+    }
+  },
+  "readingItems": {
+    "r1": {
+      "topic": "Retorik generelt: historie (artikel)",
+      "why": "En klassisk oversigt over retorikkens historie fra al-Jāḥiẓ til al-Jurjānī og udgangspunktet for debatten om, i hvor høj grad græsk logik og filosofi påvirkede arabisk retorik. Velegnet som første læsning for at se ophavet til den udbredte model “al-Jāḥiẓ som grundlægger, al-Jurjānī som systematiker, stagnation efter al-Sakkākī”."
+    },
+    "r2": {
+      "topic": "Retorik generelt: historie (artikel)",
+      "why": "Her møder du på arabisk tesen om, at retorikken opstod i debatterne om Koranens iʿjāz, belyst gennem de tidligste værker inden for iʿjāz og maʿānī al-Qurʾān (Abū ʿUbayda, al-Farrāʾ, Ibn Qutayba, al-Rummānī, al-Khaṭṭābī, al-Bāqillānī). Samtidig en god øvelse i kilde- og bibliografikontrol."
+    },
+    "r3": {
+      "topic": "Terminologi og skoler (artikel)",
+      "why": "Kortlægger 32 arabiske specialer om, hvordan retoriske termer blev dannet. Fungerer både som indgang til terminologitrinnet og som forskningsoversigt, som du direkte kan bruge til at vurdere originalitetsrisikoen ved valg af specialeemne."
+    },
+    "r4": {
+      "topic": "Terminologi og skoler (artikel)",
+      "why": "Sammenligner to grundtekster i retorikkens klassiske tredeling: al-Sakkākīs Miftāḥ og al-Qazwīnīs Īḍāḥ. Viser begrebet “skole” gennem konkrete forskelle i, hvor de to værker placerer samme emne."
+    },
+    "r5": {
+      "topic": "Terminologi og skoler (artikel)",
+      "why": "Det engelske og teoretiske supplement til den arabiske sammenligning. Foreslår en modlæsning af den vestlige og arabiske kritik, som kalder al-Sakkākī “tør og regelbunden” (Smyth, al-Marāghī, Shawqī Ḍayf) — den aktuelle status i skoledebatten."
+    },
+    "r6": {
+      "topic": "Badīʿ (specialedag) (afhandling)",
+      "why": "Første specialedag. Viser en model for, hvordan én badīʿ-figur (laff wa-nashr) kan undersøges i specialeformat i Koranen: definition og historie (tamhīd), induktiv eksempelindsamling, statistik og analyse — en struktur, du kan tilpasse din egen specialedisposition."
+    },
+    "r8": {
+      "topic": "Maʿānī (artikel)",
+      "why": "Samler hovedemnerne i ʿilm al-maʿānī (علم المعاني) med koraneksempler i en kort engelsk tekst. Forklaringen på, hvorfor vestlig koranforskning ofte har overset klassisk retorik, er særdeles nyttig til din litteraturgennemgang."
+    },
+    "r9": {
+      "topic": "Bayān (artikel)",
+      "why": "Skelner pædagogisk mellem bayān-disciplinens to oftest forvekslede begreber: implicit metafor (istiʿāra makniyya) og rationel trope (majāz ʿaqlī). Kort, i klart arabisk og med konkrete eksempler, hvor isnād fra maʿānī møder bayān."
+    },
+    "r10": {
+      "topic": "Badīʿ (artikel)",
+      "why": "Viser i tabelform udviklingen af ʿilm al-badīʿ fra Ibn al-Muʿtazz til moderne tyrkiske lærebøger og stigningen i antallet af stilfigurer. Samtidig en god øvelse i at spotte interne modsigelser i en artikel."
+    },
+    "r11": {
+      "topic": "Forholdet mellem balāgha og faṣāḥa (artikel)",
+      "why": "En kort og skarp kortlægning, der forbinder skellet mellem faṣāḥa og balāgha med debatten om ordlyd og betydning: fire retninger, fire grupper af lærde. Etablerer 4. trin på én gang."
+    },
+    "r12": {
+      "topic": "Faṣāḥa: ord, tale, taler (artikel)",
+      "why": "En overskuelig tyrkisk gennemgang af faṣāḥa-emnet: ordets, talens og talerens veltalenhed samt tanāfur, gharāba, analogibrud, ḍaʿf al-taʾlīf og taʿqīd. Indgangen til det snævrere fokusområde (5. trin)."
+    },
+    "r13": {
+      "topic": "Hovedskikkelser: al-Khafājī (specialedag) (afhandling)",
+      "why": "Den vigtigste klassiske grundtekst om faṣāḥa er Sirr al-faṣāḥa, som dette speciale præsenterer på tyrkisk. Al-Khafājīs otte betingelser for ordets faṣāḥa er forløberen for al-Qazwīnīs tre betingelser."
+    },
+    "r15": {
+      "topic": "Faṣāḥa: tanāfur (artikel)",
+      "why": "Kerneartiklen i det snævre emne. Sammenligner alle forklaringsmodeller for tanāfur (artikulationsstedsteori, hørelse, dhawq, kontekst og moderne fonologi) samlet ét sted — ideel som rygrad i en litteraturgennemgang."
+    },
+    "r16": {
+      "topic": "Faṣāḥa: ordets faṣāḥa og Koranen (artikel)",
+      "why": "En kritisk al-Azhar-artikel, der efterprøver retorikernes kriterier for ordets faṣāḥa op imod faktisk sprogbrug i Koranen, hadith og klassisk poesi. Den arabiske og kritiske dimension af emnet."
+    },
+    "r17": {
+      "topic": "Snævert fokus: ordlængde og faṣāḥa (artikel)",
+      "why": "En sjælden empirisk undersøgelse med målbare data: efterprøver al-Khafājīs regel om, at lange ord ikke er veltalende, på lange ord i Koranen ud fra fonologi. Et stærkt forbillede, hvis du vil inddrage kvantitativ metode i dit speciale."
+    },
+    "r18": {
+      "topic": "Hovedskikkelser: al-Khafājī (talens faṣāḥa) (artikel)",
+      "why": "Bygger videre på al-Khafājīs ordfasāḥa ved at undersøge hans syn på sætningssammensætning — fremrykning/udskydelse, ombytning og fyldord — gennem moderne stilistik. Baggrunden for taʿqīd lafẓī hos al-Khafājī."
+    },
+    "r19": {
+      "topic": "Koranisk retorik og iʿjāz: naẓm (artikel)",
+      "why": "Med fundamentet i historie, skoler og faṣāḥa på plads er turen kommet til al-Jurjānī. Artiklen skematiserer naẓm-teorien gennem fem begreber (naẓm, tartīb, mawqiʿ, ṣiyāgha, taʿlīq); skemaet er nyttigt, mens artiklens reference- og bibliografimangler er lærerige i sig selv."
+    },
+    "r20": {
+      "topic": "Koranisk retorik og iʿjāz (specialedag) (afhandling)",
+      "why": "Giver indblik i opbygningen af en engelsksproget ph.d.-afhandling og læser al-Bāqillānīs iʿjāz-forståelse som sprogteori. Begreberne klarhed (bayān) og forståelighed knytter sig direkte til faṣāḥas klarhedsdimension."
+    },
+    "r22": {
+      "topic": "Koranisk retorik og iʿjāz (artikel)",
+      "why": "Sammenligner de tre afhandlinger i Thalāth rasāʾil fī iʿjāz al-Qurʾān (al-Rummānī, al-Khaṭṭābī, al-Jurjānī) ud fra ét spørgsmål: Hvad bruger hver forfatter koranbelægget til? Uddybning af iʿjāz-litteraturen og indblik i al-Jurjānī uden for Dalāʾil."
+    },
+    "r23": {
+      "topic": "Hovedskikkelser: al-ʿAskarī (artikel)",
+      "why": "Introducerer Abū Hilāl al-ʿAskarīs Kitāb al-Ṣināʿatayn gennem emnet sammenligning (tashbīh) og viser al-ʿAskarīs plads i kæden fra al-Rummānī til al-Jurjānī samt hans indre spændinger."
+    },
+    "r24": {
+      "topic": "Hovedskikkelser: ordlyd og betydning fra al-Jāḥiẓ til al-Jurjānī (artikel)",
+      "why": "En arabisk artikel skrevet i Tyrkiet, der forbinder al-Jāḥiẓ, Ibn Qutayba, Qudāma, al-ʿAskarī, al-Rummānī, al-Khaṭṭābī og al-Qāḍī ʿAbd al-Jabbārs syn på lafẓ–maʿnā med al-Jurjānīs naẓm. Samler dag 11 og 19 og præciserer al-Jāḥiẓ’ rolle."
+    },
+    "r25": {
+      "topic": "Hovedskikkelser: al-Sakkākī (artikel)",
+      "why": "Efter Ṭāhā Ḥusayn (dag 1) og Fontana (dag 5) giver denne arabiske artikel begge sider af den arabiske debat om al-Sakkākī (kritikere og forsvarere) og forankrer sin egen position i moderne stilistik."
+    },
+    "r26": {
+      "topic": "Moderne tilgange: retorik og pragmatik (artikel)",
+      "why": "Den mest udbredte moderne ramme for forholdet mellem retorik og lingvistik: Er klassisk arabisk retorik i sin kerne pragmatisk? Nødvendig teoretisk baggrund for at læse moderne arabisk retorikforskning og al-Sakkākī-studierne."
+    },
+    "r27": {
+      "topic": "Hovedskikkelser: al-Zamakhsharī (specialedag) (afhandling)",
+      "why": "Præsenterer al-Zamakhsharī gennem retorikordbogen Asās al-balāgha snarere end al-Kashshāf. Specialets fokus på lydforhold (makhraj, jahr–hams, idghām, ibdāl) knytter sig direkte til det fonologiske grundlag for tanāfur-debatten og tjener som model for et koncist speciale."
+    },
+    "r29": {
+      "topic": "Moderne tilgange: retorik og tekstlingvistik (artikel)",
+      "why": "Den anden store akse mellem retorik og lingvistik: fra sætningsgrammatik til tekstgrammatik. Viser, hvad retorik (særligt maʿānī) kan bidrage med på tekstniveau, samt de didaktiske udfordringer. Supplerer dag 26’s pragmatiske ramme."
+    },
+    "r30": {
+      "topic": "Moderne tilgange: naẓm og tekstanalyse (artikel)",
+      "why": "Månedens afslutning: al-Jurjānīs naẓm-teori anvendt på ét maʿānī-emne (ellipse/ḥadhf) i koranteksten. Forener maʿānī (dag 8), naẓm (dag 19 og 24) og tekstlingvistik (dag 29), og den engelske sprogform styrker kendskabet til engelsk fagterminologi (ellipsis = حذف, inimitability = إعجاز)."
+    }
+  }
+}

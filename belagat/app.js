@@ -1,11 +1,138 @@
-/* Belâgat & Edebiyat Atölyesi — Sözlük, 2.140 Kaynakça, Okuma Yolu, Kitaplar & Miftâh */
+/* Belâgat & Edebiyat Atölyesi — Sözlük, 2.140 Kaynakça, Okuma Yolu, Kitaplar & Miftâh (17 Dil) */
 (function () {
   'use strict';
   const CORE = window.BELAGAT_CORE;
   if (!CORE) return;
 
+  const I18N = window.AIBIC_I18N;
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+
+  const UI_TR = {
+    _title: 'Belâgat & Edebiyat Atölyesi — Kavram Sözlüğü, 2.140 Kaynakça & Okuma Yolu · Tümerkan Çimen',
+    _desc: 'Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram sözlüğü, 2.140 akademik makale/tez kaynakçası, 4 aşamalı okuma yolu, tez önerileri ve 281 temel kitap rehberi.',
+    back: '← Tümerkan Çimen',
+    navHarita: 'Harita & Silsileler',
+    navLehce: 'Lehçe Sözlüğü',
+    navYds: 'YDS Arapça ↗',
+    navIrab: "İ'râb Motoru ↗",
+    eyebrow: 'Açık Araştırma Merkezi',
+    title: 'Belâgat &amp; Edebiyat <em>Atölyesi</em>',
+    lead: 'Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, tez önerileri ve 281 klasik–modern eser rehberi.',
+    statConcept: 'Kavram',
+    statSource: 'Kaynak',
+    statReading: 'Okuma & Tez',
+    statBooks: 'Temel Kitap',
+    tabsAria: 'Atölye bölümleri',
+    tabGlossary: 'Kavram Sözlüğü',
+    tabBib: 'Akademik Kaynakça',
+    tabReading: 'Okuma Yolu & Tez',
+    tabBooks: 'Temel Kitaplar & Miftâh',
+    footCopy: '© 2026 Tümerkan Çimen · Belâgat & Edebiyat Atölyesi',
+    footHome: 'Ana sayfa',
+    footHarita: 'Harita',
+    footLehce: 'Lehçe',
+    footUpdates: 'Yenilikler',
+    all: 'Tümü',
+    quizDoneTitle: 'Kavram Testi Tamamlandı',
+    quizCorrect: 'doğru',
+    tryAgain: 'Tekrar dene',
+    close: 'Kapat',
+    quizTitle: 'Kavram Testi',
+    nextQ: 'Sonraki →',
+    seeResult: 'Sonucu gör',
+    glossarySearchPh: 'Terim, Arapça veya tanım ara...',
+    startQuiz: '✦ Kavram Testi',
+    exampleLbl: 'Şâhid · ',
+    loadingBib: 'Kaynakça arşivi yükleniyor…',
+    bibSearchPh: 'Yazar, başlık, eser veya dergi ara (2.140 kayıt)...',
+    allTopics: 'Tüm Konular',
+    allKinds: 'Tüm Türler',
+    allLangs: 'Tüm Diller',
+    onlyLinks: 'Yalnızca Linkli',
+    recordsFound: 'kayıt bulundu',
+    pageWord: 'Sayfa',
+    copyCite: 'Künyeyi kopyala',
+    copiedCite: 'Kopyalandı ✓',
+    openSource: 'Kaynağa git ↗',
+    prev: '← Önceki',
+    next: 'Sonraki →',
+    loadingReading: 'Okuma programı yükleniyor…',
+    suggestedThesis: 'Önerilen Tez Fikri',
+    problemLbl: 'Problem:',
+    questionLbl: 'Araştırma Sorusu:',
+    corpusLbl: 'İnceleme Alanı:',
+    methodLbl: 'Yöntem:',
+    readingProgress: 'Okuma İlerlemesi:',
+    readingHint: 'Tamamladığın okumaları işaretle; ilerlemen bu tarayıcıda saklanır.',
+    randThesis: '✦ Rastgele Tez Fikri Öner',
+    readingNum: 'Okuma',
+    doneBadge: 'Okundu ✓',
+    markDone: 'Okundu işaretle',
+    openText: 'Metni aç ↗',
+    whyRead: 'Neden Bu Okuma?',
+    recSection: 'Önerilen Okuma Bölümü',
+    summaryLbl: 'Özet',
+    evalLbl: 'Değerlendirme & Sınırlılıklar',
+    keyConcepts: 'Anahtar Kavramlar',
+    critQuestions: 'Eleştirel Okuma Soruları',
+    thesisFromRead: 'Bu Okumadan Doğan Tez Önerisi',
+    shortQ: 'Soru:',
+    miftahTitle: 'Miftâh Geleneği: Metin → Telhîs → Şerh → Hâşiye',
+    miftahSub: 'Klasik medrese belâgatının 5 katmanlı aktarım zinciri',
+    layerLbl: 'Katman',
+    booksTitle: 'Temel Kitaplar Rehberi',
+    booksSub: 'Belâgat, lügat, şiir/nesir klasikleri ve Arap romanı',
+    allSections: 'Tüm Bölümler',
+    booksSearchPh: 'Kitap, yazar veya Arapça ad ara...',
+    openAccess: 'Açık Erişim ↗',
+    searchShamela: 'Şâmile’de ara ↗',
+    kind_makale: 'makale',
+    kind_tez: 'tez',
+    kind_kitap: 'kitap',
+    kind_bolum: 'kitap bölümü',
+    kind_birincil: 'birincil',
+    topic_tarih: 'Belâgat Tarihi',
+    topic_fesahat: 'Fesâhat',
+    topic_meani: 'Meânî',
+    topic_beyan: 'Beyân',
+    topic_badi: 'Bedî‘',
+    topic_icaz: 'İ‘câzü’l-Kur’ân',
+    topic_osmanli: 'Osmanlı & Şerh',
+    topic_nahiv: 'Nahiv',
+    topic_sarf: 'Sarf',
+    topic_nakd: 'Şiir Tenkidi',
+    topic_sahsiyet: 'Şahsiyetler',
+    topic_terim: 'Terminoloji',
+    topic_ekol: 'Ekoller',
+    topic_modern: 'Çağdaş & Dilbilim',
+    topic_ogretim: 'Öğretim'
+  };
+
+  const TOPIC_KEYS = ['tarih','fesahat','meani','beyan','badi','icaz','osmanli','nahiv','sarf','nakd','sahsiyet','terim','ekol','modern','ogretim'];
+  const KIND_KEY_MAP = { 'makale': 'kind_makale', 'tez': 'kind_tez', 'kitap': 'kind_kitap', 'kitap bölümü': 'kind_bolum', 'birincil': 'kind_birincil' };
+
+  let pack = null;
+  let lang = I18N ? I18N.getLang('tr') : 'tr';
+  const loadPack = I18N ? I18N.createLoader('i18n', '20261226') : () => Promise.resolve(null);
+
+  function T(k) {
+    return (pack && pack.ui && pack.ui[k]) || UI_TR[k] || k;
+  }
+  function gCatLabel(c) {
+    return (pack && pack.glossaryCats && pack.glossaryCats[c]) || c;
+  }
+  function gEntry(x, idx) {
+    const trItem = pack && pack.glossary && pack.glossary[idx];
+    return {
+      cat: gCatLabel(x.cat),
+      term: (trItem && trItem.term) || (lang === 'en' && x.en ? x.en : x.tr),
+      desc: (trItem && trItem.desc) || x.desc
+    };
+  }
+  function bCatLabel(c) {
+    return (pack && pack.bookCats && pack.bookCats[c]) || c;
+  }
 
   const loadedScripts = {};
   function loadScript(src) {
@@ -26,9 +153,10 @@
   const gCats = [...new Set(CORE.glossary.map((x) => x.cat))];
 
   function startTermQuiz() {
-    const pool = [...CORE.glossary].sort(() => Math.random() - 0.5).slice(0, 8);
+    const indexed = CORE.glossary.map((item, idx) => ({ item, idx }));
+    const pool = [...indexed].sort(() => Math.random() - 0.5).slice(0, 8);
     const qs = pool.map((ans) => {
-      const others = CORE.glossary.filter((x) => x.tr !== ans.tr).sort(() => Math.random() - 0.5).slice(0, 3);
+      const others = indexed.filter((x) => x.idx !== ans.idx).sort(() => Math.random() - 0.5).slice(0, 3);
       const opts = [ans, ...others].sort(() => Math.random() - 0.5);
       return { ans, opts, picked: null };
     });
@@ -39,9 +167,9 @@
   function renderGlossary() {
     const host = $('#secSozluk');
     const q = gQuery.trim().toLowerCase();
-    const list = CORE.glossary.filter((x) => {
+    const list = CORE.glossary.map((x, idx) => ({ x, idx, loc: gEntry(x, idx) })).filter(({ x, loc }) => {
       if (gCat !== 'all' && x.cat !== gCat) return false;
-      if (q && !`${x.ar} ${x.tr} ${x.en} ${x.desc} ${x.ex}`.toLowerCase().includes(q)) return false;
+      if (q && !`${x.ar} ${x.tr} ${x.en} ${loc.term} ${loc.desc} ${x.desc} ${x.ex}`.toLowerCase().includes(q)) return false;
       return true;
     });
 
@@ -49,36 +177,38 @@
     if (gQuiz) {
       if (gQuiz.done) {
         quizHtml = `<div class="quiz-box" style="text-align:center">
-          <p class="eyebrow" style="justify-content:center">Kavram Testi Tamamlandı</p>
-          <h2 style="font-family:var(--font-display);margin:4px 0 12px">${gQuiz.ok} / ${gQuiz.qs.length} doğru</h2>
+          <p class="eyebrow" style="justify-content:center">${esc(T('quizDoneTitle'))}</p>
+          <h2 style="font-family:var(--font-display);margin:4px 0 12px">${gQuiz.ok} / ${gQuiz.qs.length} ${esc(T('quizCorrect'))}</h2>
           <div class="row-g" style="justify-content:center">
-            <button type="button" class="pill-btn is-accent" id="gqAgain">Tekrar dene</button>
-            <button type="button" class="pill-btn" id="gqClose">Kapat</button>
+            <button type="button" class="pill-btn is-accent" id="gqAgain">${esc(T('tryAgain'))}</button>
+            <button type="button" class="pill-btn" id="gqClose">${esc(T('close'))}</button>
           </div>
         </div>`;
       } else {
         const cur = gQuiz.qs[gQuiz.idx];
         const answered = cur.picked !== null;
+        const ansLoc = gEntry(cur.ans.item, cur.ans.idx);
         quizHtml = `<div class="quiz-box">
           <div class="row-g" style="justify-content:space-between">
-            <span class="g-cat-tag">Kavram Testi · ${gQuiz.idx + 1} / ${gQuiz.qs.length}</span>
-            <button type="button" class="pill-btn" id="gqClose">Kapat</button>
+            <span class="g-cat-tag">${esc(T('quizTitle'))} · ${gQuiz.idx + 1} / ${gQuiz.qs.length}</span>
+            <button type="button" class="pill-btn" id="gqClose">${esc(T('close'))}</button>
           </div>
-          <p style="margin:12px 0 4px;color:var(--ink-soft);font-size:0.98rem">${esc(cur.ans.desc)}</p>
+          <p style="margin:12px 0 4px;color:var(--ink-soft);font-size:0.98rem">${esc(ansLoc.desc)}</p>
           <div class="q-opts">
             ${cur.opts.map((o) => {
+              const oLoc = gEntry(o.item, o.idx);
               let cls = '';
               if (answered) {
-                if (o.tr === cur.ans.tr) cls = ' ok';
-                else if (o.tr === cur.picked) cls = ' bad';
+                if (o.idx === cur.ans.idx) cls = ' ok';
+                else if (o.idx === cur.picked) cls = ' bad';
               }
-              return `<button type="button" class="q-opt${cls}" data-gq="${esc(o.tr)}" ${answered ? 'disabled' : ''}>
-                <div>${esc(o.tr)}</div>
-                <div class="ar" style="font-size:1rem;color:var(--gold-bright)">${esc(o.ar)}</div>
+              return `<button type="button" class="q-opt${cls}" data-gq="${o.idx}" ${answered ? 'disabled' : ''}>
+                <div>${esc(oLoc.term)}</div>
+                <div class="ar" style="font-size:1rem;color:var(--gold-bright)">${esc(o.item.ar)}</div>
               </button>`;
             }).join('')}
           </div>
-          ${answered ? `<div style="margin-top:12px;text-align:end"><button type="button" class="pill-btn is-accent" id="gqNext">${gQuiz.idx < gQuiz.qs.length - 1 ? 'Sonraki →' : 'Sonucu gör'}</button></div>` : ''}
+          ${answered ? `<div style="margin-top:12px;text-align:end"><button type="button" class="pill-btn is-accent" id="gqNext">${esc(gQuiz.idx < gQuiz.qs.length - 1 ? T('nextQ') : T('seeResult'))}</button></div>` : ''}
         </div>`;
       }
     }
@@ -86,25 +216,25 @@
     host.innerHTML = `
       <div class="bar">
         <div class="row-g">
-          <button type="button" class="pill-btn" data-gcat="all" aria-pressed="${gCat === 'all'}">Tümü (${CORE.glossary.length})</button>
-          ${gCats.map((c) => `<button type="button" class="pill-btn" data-gcat="${esc(c)}" aria-pressed="${gCat === c}">${esc(c)}</button>`).join('')}
+          <button type="button" class="pill-btn" data-gcat="all" aria-pressed="${gCat === 'all'}">${esc(T('all'))} (${CORE.glossary.length})</button>
+          ${gCats.map((c) => `<button type="button" class="pill-btn" data-gcat="${esc(c)}" aria-pressed="${gCat === c}">${esc(gCatLabel(c))}</button>`).join('')}
         </div>
         <div class="row-g">
-          <input type="search" id="gSearch" class="inp" value="${esc(gQuery)}" placeholder="Terim, Arapça veya tanım ara...">
-          <button type="button" class="pill-btn is-accent" id="gStartQuiz">✦ Kavram Testi</button>
+          <input type="search" id="gSearch" class="inp" value="${esc(gQuery)}" placeholder="${esc(T('glossarySearchPh'))}">
+          <button type="button" class="pill-btn is-accent" id="gStartQuiz">${esc(T('startQuiz'))}</button>
         </div>
       </div>
       ${quizHtml}
       <div class="g-grid">
-        ${list.map((x) => `<article class="g-card">
-          <span class="g-cat-tag">${esc(x.cat)}</span>
+        ${list.map(({ x, loc }) => `<article class="g-card">
+          <span class="g-cat-tag">${esc(loc.cat)}</span>
           <div class="g-card-top">
-            <h3 class="g-term-tr">${esc(x.tr)}</h3>
+            <h3 class="g-term-tr">${esc(loc.term)}</h3>
             <span class="g-term-ar" lang="ar" dir="rtl">${esc(x.ar)}</span>
           </div>
-          <span class="g-term-en">${esc(x.en)}</span>
-          <p class="g-desc">${esc(x.desc)}</p>
-          ${x.ex ? `<div class="g-ex"><span style="color:var(--gold);font-size:0.74rem;letter-spacing:0.1em;text-transform:uppercase">Şâhid · </span>${esc(x.ex)}</div>` : ''}
+          ${lang !== 'en' && x.en ? `<span class="g-term-en">${esc(x.en)}</span>` : ''}
+          <p class="g-desc">${esc(loc.desc)}</p>
+          ${x.ex ? `<div class="g-ex"><span style="color:var(--gold);font-size:0.74rem;letter-spacing:0.1em;text-transform:uppercase">${esc(T('exampleLbl'))}</span>${esc(x.ex)}</div>` : ''}
         </article>`).join('')}
       </div>
     `;
@@ -123,8 +253,8 @@
     host.querySelectorAll('[data-gq]').forEach((b) => {
       b.onclick = () => {
         const cur = gQuiz.qs[gQuiz.idx];
-        cur.picked = b.dataset.gq;
-        if (cur.picked === cur.ans.tr) gQuiz.ok++;
+        cur.picked = Number(b.dataset.gq);
+        if (cur.picked === cur.ans.idx) gQuiz.ok++;
         renderGlossary();
       };
     });
@@ -137,17 +267,11 @@
 
   /* =================== 2. AKADEMİK KAYNAKÇA (2.140 ÇALIŞMA) =================== */
   let cKind = 'all', cTopic = 'all', cLang = 'all', cOnlyUrl = false, cQuery = '', cPage = 1;
-  const TOPIC_LABELS = {
-    tarih: 'Belâgat Tarihi', fesahat: 'Fesâhat', meani: 'Meânî', beyan: 'Beyân', badi: 'Bedî‘',
-    icaz: 'İ‘câzü’l-Kur’ân', osmanli: 'Osmanlı & Şerh', nahiv: 'Nahiv', sarf: 'Sarf',
-    nakd: 'Şiir Tenkidi', sahsiyet: 'Şahsiyetler', terim: 'Terminoloji', ekol: 'Ekoller',
-    modern: 'Çağdaş & Dilbilim', ogretim: 'Öğretim'
-  };
 
   async function renderCatalog() {
     const host = $('#secKaynakca');
     if (!window.BELAGAT_CATALOG) {
-      host.innerHTML = `<p style="padding:36px 0;color:var(--ink-muted)">Kaynakça arşivi yükleniyor…</p>`;
+      host.innerHTML = `<p style="padding:36px 0;color:var(--ink-muted)">${esc(T('loadingBib'))}</p>`;
       await loadScript('data-catalog.js');
     }
     const ALL = window.BELAGAT_CATALOG || [];
@@ -172,22 +296,22 @@
     host.innerHTML = `
       <div class="bar">
         <div class="row-g">
-          <input type="search" id="cSearch" class="inp" style="min-width:270px" value="${esc(cQuery)}" placeholder="Yazar, başlık, eser veya dergi ara (2.140 kayıt)...">
+          <input type="search" id="cSearch" class="inp" style="min-width:270px" value="${esc(cQuery)}" placeholder="${esc(T('bibSearchPh'))}">
           <select id="cTopicSel" class="inp">
-            <option value="all">Tüm Konular</option>
-            ${Object.entries(TOPIC_LABELS).map(([k, v]) => `<option value="${k}" ${cTopic === k ? 'selected' : ''}>${esc(v)}</option>`).join('')}
+            <option value="all">${esc(T('allTopics'))}</option>
+            ${TOPIC_KEYS.map((k) => `<option value="${k}" ${cTopic === k ? 'selected' : ''}>${esc(T('topic_' + k))}</option>`).join('')}
           </select>
           <select id="cKindSel" class="inp">
-            <option value="all">Tüm Türler</option>
-            ${kinds.map((k) => `<option value="${k}" ${cKind === k ? 'selected' : ''}>${esc(k)}</option>`).join('')}
+            <option value="all">${esc(T('allKinds'))}</option>
+            ${kinds.map((k) => `<option value="${k}" ${cKind === k ? 'selected' : ''}>${esc(T(KIND_KEY_MAP[k] || k))}</option>`).join('')}
           </select>
           <select id="cLangSel" class="inp" style="min-width:110px">
-            <option value="all">Tüm Diller</option>
+            <option value="all">${esc(T('allLangs'))}</option>
             ${langs.map((l) => `<option value="${l}" ${cLang === l ? 'selected' : ''}>${l.toUpperCase()}</option>`).join('')}
           </select>
-          <button type="button" class="pill-btn" id="cUrlToggle" aria-pressed="${cOnlyUrl}">Yalnızca Linkli</button>
+          <button type="button" class="pill-btn" id="cUrlToggle" aria-pressed="${cOnlyUrl}">${esc(T('onlyLinks'))}</button>
         </div>
-        <span style="font-size:0.84rem;color:var(--ink-muted)"><b>${filtered.length}</b> kayıt bulundu · Sayfa ${cPage}/${totalPages}</span>
+        <span style="font-size:0.84rem;color:var(--ink-muted)"><b>${filtered.length}</b> ${esc(T('recordsFound'))} · ${esc(T('pageWord'))} ${cPage}/${totalPages}</span>
       </div>
 
       <div class="cat-list">
@@ -195,22 +319,22 @@
           <div class="cat-cite">${esc(r[3])}</div>
           <div class="cat-foot">
             <div class="row-g">
-              <span class="mini-tag is-gold">${esc(r[0])}</span>
-              <span class="mini-tag">${esc(TOPIC_LABELS[r[1]] || r[1])}</span>
+              <span class="mini-tag is-gold">${esc(T(KIND_KEY_MAP[r[0]] || r[0]))}</span>
+              <span class="mini-tag">${esc(T('topic_' + r[1]) || r[1])}</span>
               <span class="mini-tag">${esc(r[2])}</span>
             </div>
             <div class="row-g">
-              <button type="button" class="pill-btn" data-copy-cite="${i}">Künyeyi kopyala</button>
-              ${r[4] ? `<a class="pill-btn is-accent" href="${esc(r[4])}" target="_blank" rel="noopener noreferrer">Kaynağa git ↗</a>` : ''}
+              <button type="button" class="pill-btn" data-copy-cite="${i}">${esc(T('copyCite'))}</button>
+              ${r[4] ? `<a class="pill-btn is-accent" href="${esc(r[4])}" target="_blank" rel="noopener noreferrer">${esc(T('openSource'))}</a>` : ''}
             </div>
           </div>
         </article>`).join('')}
       </div>
 
       ${totalPages > 1 ? `<div class="row-g" style="justify-content:center;padding-bottom:32px;gap:12px">
-        <button type="button" class="pill-btn" id="cPrev" ${cPage <= 1 ? 'disabled' : ''}>← Önceki</button>
-        <span style="font-size:0.86rem;color:var(--ink-muted)">Sayfa ${cPage} / ${totalPages}</span>
-        <button type="button" class="pill-btn" id="cNext" ${cPage >= totalPages ? 'disabled' : ''}>Sonraki →</button>
+        <button type="button" class="pill-btn" id="cPrev" ${cPage <= 1 ? 'disabled' : ''}>${esc(T('prev'))}</button>
+        <span style="font-size:0.86rem;color:var(--ink-muted)">${esc(T('pageWord'))} ${cPage} / ${totalPages}</span>
+        <button type="button" class="pill-btn" id="cNext" ${cPage >= totalPages ? 'disabled' : ''}>${esc(T('next'))}</button>
       </div>` : ''}
     `;
 
@@ -229,7 +353,7 @@
       b.onclick = async () => {
         const item = slice[Number(b.dataset.copyCite)];
         if (!item) return;
-        try { await navigator.clipboard.writeText(item[3] + (item[4] ? ' ' + item[4] : '')); b.textContent = 'Kopyalandı ✓'; setTimeout(() => { b.textContent = 'Künyeyi kopyala'; }, 1500); } catch (_) {}
+        try { await navigator.clipboard.writeText(item[3] + (item[4] ? ' ' + item[4] : '')); b.textContent = T('copiedCite'); setTimeout(() => { b.textContent = T('copyCite'); }, 1500); } catch (_) {}
       };
     });
     if ($('#cPrev')) $('#cPrev').onclick = () => { cPage--; renderCatalog(); scrollTo({ top: 0, behavior: 'smooth' }); };
@@ -247,7 +371,7 @@
   async function renderReading() {
     const host = $('#secOkuma');
     if (!window.BELAGAT_READING) {
-      host.innerHTML = `<p style="padding:36px 0;color:var(--ink-muted)">Okuma programı yükleniyor…</p>`;
+      host.innerHTML = `<p style="padding:36px 0;color:var(--ink-muted)">${esc(T('loadingReading'))}</p>`;
       await loadScript('data-reading.js');
     }
     const R = window.BELAGAT_READING;
@@ -256,60 +380,62 @@
 
     const thesisPickHtml = pickedThesis ? `<div class="thesis-box" style="margin-bottom:18px">
       <div class="row-g" style="justify-content:space-between">
-        <span class="g-cat-tag">Önerilen Tez Fikri</span>
-        <button type="button" class="pill-btn" id="closeThesis">Kapat</button>
+        <span class="g-cat-tag">${esc(T('suggestedThesis'))}</span>
+        <button type="button" class="pill-btn" id="closeThesis">${esc(T('close'))}</button>
       </div>
       <h3 style="font-family:var(--font-display);font-size:1.3rem;margin:8px 0 6px;color:var(--gold-bright)">${esc(pickedThesis.title)}</h3>
-      <p style="margin:0 0 6px;font-size:0.9rem;color:var(--ink-soft)"><b>Problem:</b> ${esc(pickedThesis.problem)}</p>
-      <p style="margin:0 0 6px;font-size:0.9rem;color:var(--ink-soft)"><b>Araştırma Sorusu:</b> ${esc(pickedThesis.question)}</p>
-      <p style="margin:0;font-size:0.86rem;color:var(--ink-muted)"><b>İnceleme Alanı:</b> ${esc(pickedThesis.corpus)} · <b>Yöntem:</b> ${esc(pickedThesis.method)}</p>
+      <p style="margin:0 0 6px;font-size:0.9rem;color:var(--ink-soft)"><b>${esc(T('problemLbl'))}</b> ${esc(pickedThesis.problem)}</p>
+      <p style="margin:0 0 6px;font-size:0.9rem;color:var(--ink-soft)"><b>${esc(T('questionLbl'))}</b> ${esc(pickedThesis.question)}</p>
+      <p style="margin:0;font-size:0.86rem;color:var(--ink-muted)"><b>${esc(T('corpusLbl'))}</b> ${esc(pickedThesis.corpus)} · <b>${esc(T('methodLbl'))}</b> ${esc(pickedThesis.method)}</p>
     </div>` : '';
 
     host.innerHTML = `
       <div class="prog-bar-wrap">
         <div>
-          <b style="color:var(--gold-bright)">Okuma İlerlemesi: ${doneSet.size} / ${R.items.length} (%${pct})</b>
-          <div style="font-size:0.83rem;color:var(--ink-muted);margin-top:2px">Tamamladığın okumaları işaretle; ilerlemen bu tarayıcıda saklanır.</div>
+          <b style="color:var(--gold-bright)">${esc(T('readingProgress'))} ${doneSet.size} / ${R.items.length} (${pct}%)</b>
+          <div style="font-size:0.83rem;color:var(--ink-muted);margin-top:2px">${esc(T('readingHint'))}</div>
         </div>
         <div class="row-g" style="gap:12px">
           <div class="prog-track"><div class="prog-fill" style="width:${pct}%"></div></div>
-          <button type="button" class="pill-btn is-emerald" id="randThesisBtn">✦ Rastgele Tez Fikri Öner</button>
+          <button type="button" class="pill-btn is-emerald" id="randThesisBtn">${esc(T('randThesis'))}</button>
         </div>
       </div>
       ${thesisPickHtml}
       ${R.modules.map((m) => {
+        const mLoc = (pack && pack.readingMods && pack.readingMods[m.id]) || {};
         const items = R.items.filter((x) => x.mod === m.id);
-        return `<div class="mod-heading"><h2>${esc(m.num)}. ${esc(m.title)}</h2><span>${esc(m.desc)}</span></div>` +
+        return `<div class="mod-heading"><h2>${esc(m.num)}. ${esc(mLoc.title || m.title)}</h2><span>${esc(mLoc.desc || m.desc)}</span></div>` +
           items.map((r) => {
+            const rLoc = (pack && pack.readingItems && pack.readingItems[r.id]) || {};
             const isDone = doneSet.has(r.id);
             return `<details class="read-card${isDone ? ' is-done' : ''}">
               <summary>
                 <div style="min-width:0">
                   <div class="row-g" style="gap:8px;margin-bottom:4px">
-                    <span class="mini-tag is-gold">Okuma ${r.order}</span>
+                    <span class="mini-tag is-gold">${esc(T('readingNum'))} ${r.order}</span>
                     <span class="mini-tag">${esc(r.lang)}</span>
-                    ${isDone ? '<span class="g-cat-tag">Okundu ✓</span>' : ''}
+                    ${isDone ? `<span class="g-cat-tag">${esc(T('doneBadge'))}</span>` : ''}
                   </div>
-                  <div style="font-size:1rem;color:var(--ink);font-weight:500">${esc(r.topic)}</div>
+                  <div style="font-size:1rem;color:var(--ink);font-weight:500">${esc(rLoc.topic || r.topic)}</div>
                   <div style="font-size:0.83rem;color:var(--ink-muted);margin-top:2px">${esc(r.citation)}</div>
                 </div>
                 <div class="row-g">
-                  <button type="button" class="pill-btn${isDone ? ' is-emerald' : ''}" data-toggle-done="${r.id}">${isDone ? 'Okundu ✓' : 'Okundu işaretle'}</button>
-                  ${r.url ? `<a class="pill-btn is-accent" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Metni aç ↗</a>` : ''}
+                  <button type="button" class="pill-btn${isDone ? ' is-emerald' : ''}" data-toggle-done="${r.id}">${esc(isDone ? T('doneBadge') : T('markDone'))}</button>
+                  ${r.url ? `<a class="pill-btn is-accent" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(T('openText'))}</a>` : ''}
                 </div>
               </summary>
               <div class="read-body">
-                ${r.why ? `<p class="read-sub">Neden Bu Okuma?</p><p style="margin:0">${esc(r.why)}</p>` : ''}
-                ${r.readSection ? `<p class="read-sub">Önerilen Okuma Bölümü</p><p style="margin:0">${esc(r.readSection)}</p>` : ''}
-                ${r.summary ? `<p class="read-sub">Özet</p><p style="margin:0">${esc(r.summary)}</p>` : ''}
-                ${r.conclusion ? `<p class="read-sub">Değerlendirme &amp; Sınırlılıklar</p><p style="margin:0">${esc(r.conclusion)}</p>` : ''}
-                ${r.concepts.length ? `<p class="read-sub">Anahtar Kavramlar</p><div class="row-g">${r.concepts.map((c) => `<span class="mini-tag is-gold" title="${esc(c.desc)}">${esc(c.tr)} · ${esc(c.ar)}</span>`).join('')}</div>` : ''}
-                ${r.critical ? `<p class="read-sub">Eleştirel Okuma Soruları</p><p style="margin:0">${esc(r.critical)}</p>` : ''}
+                ${(rLoc.why || r.why) ? `<p class="read-sub">${esc(T('whyRead'))}</p><p style="margin:0">${esc(rLoc.why || r.why)}</p>` : ''}
+                ${r.readSection ? `<p class="read-sub">${esc(T('recSection'))}</p><p style="margin:0">${esc(r.readSection)}</p>` : ''}
+                ${r.summary ? `<p class="read-sub">${esc(T('summaryLbl'))}</p><p style="margin:0">${esc(r.summary)}</p>` : ''}
+                ${r.conclusion ? `<p class="read-sub">${esc(T('evalLbl'))}</p><p style="margin:0">${esc(r.conclusion)}</p>` : ''}
+                ${r.concepts.length ? `<p class="read-sub">${esc(T('keyConcepts'))}</p><div class="row-g">${r.concepts.map((c) => `<span class="mini-tag is-gold" title="${esc(c.desc)}">${esc(c.tr)} · ${esc(c.ar)}</span>`).join('')}</div>` : ''}
+                ${r.critical ? `<p class="read-sub">${esc(T('critQuestions'))}</p><p style="margin:0">${esc(r.critical)}</p>` : ''}
                 ${r.thesis ? `<div class="thesis-box">
-                  <p class="read-sub" style="margin-top:0;color:var(--emerald)">Bu Okumadan Doğan Tez Önerisi</p>
+                  <p class="read-sub" style="margin-top:0;color:var(--emerald)">${esc(T('thesisFromRead'))}</p>
                   <b style="color:var(--ink)">${esc(r.thesis.title)}</b>
                   <p style="margin:6px 0 4px">${esc(r.thesis.problem)}</p>
-                  <p style="margin:0;font-size:0.84rem;color:var(--ink-muted)"><b>Soru:</b> ${esc(r.thesis.question)} · <b>Yöntem:</b> ${esc(r.thesis.method)}</p>
+                  <p style="margin:0;font-size:0.84rem;color:var(--ink-muted)"><b>${esc(T('shortQ'))}</b> ${esc(r.thesis.question)} · <b>${esc(T('methodLbl'))}</b> ${esc(r.thesis.method)}</p>
                 </div>` : ''}
               </div>
             </details>`;
@@ -344,38 +470,41 @@
     const q = bQuery.trim().toLowerCase();
     const list = CORE.books.filter((b) => {
       if (bCat !== 'all' && b.cat !== bCat) return false;
-      if (q && !`${b.ar} ${b.title} ${b.author} ${b.desc} ${b.cat}`.toLowerCase().includes(q)) return false;
+      if (q && !`${b.ar} ${b.title} ${b.author} ${b.desc} ${b.cat} ${bCatLabel(b.cat)}`.toLowerCase().includes(q)) return false;
       return true;
     });
 
     host.innerHTML = `
       <div class="mod-heading" style="margin-top:18px">
-        <h2>Miftâh Geleneği: Metin → Telhîs → Şerh → Hâşiye</h2>
-        <span>Klasik medrese belâgatının 5 katmanlı aktarım zinciri</span>
+        <h2>${esc(T('miftahTitle'))}</h2>
+        <span>${esc(T('miftahSub'))}</span>
       </div>
       <div class="miftah-stack">
-        ${CORE.miftah.map((m) => `<div class="miftah-step" style="margin-inline-start:${(m.level - 1) * 14}px">
-          <span class="mini-tag is-gold">Katman ${m.level} · ${esc(m.role)}</span>
-          <h3>${esc(m.title)}</h3>
-          <div style="font-size:0.86rem;color:var(--gold-bright);margin-bottom:4px">${esc(m.author)}</div>
-          <p style="margin:0;font-size:0.88rem;color:var(--ink-soft)">${esc(m.note)}</p>
-        </div>`).join('')}
+        ${CORE.miftah.map((m, i) => {
+          const ml = (pack && pack.miftah && pack.miftah[i]) || {};
+          return `<div class="miftah-step" style="margin-inline-start:${(m.level - 1) * 14}px">
+            <span class="mini-tag is-gold">${esc(T('layerLbl'))} ${m.level} · ${esc(ml.role || m.role)}</span>
+            <h3>${esc(m.title)}</h3>
+            <div style="font-size:0.86rem;color:var(--gold-bright);margin-bottom:4px">${esc(m.author)}</div>
+            <p style="margin:0;font-size:0.88rem;color:var(--ink-soft)">${esc(ml.note || m.note)}</p>
+          </div>`;
+        }).join('')}
       </div>
 
-      <div class="mod-heading"><h2>Temel Kitaplar Rehberi (${list.length})</h2><span>Belâgat, lügat, şiir/nesir klasikleri ve Arap romanı</span></div>
+      <div class="mod-heading"><h2>${esc(T('booksTitle'))} (${list.length})</h2><span>${esc(T('booksSub'))}</span></div>
       <div class="bar" style="padding-top:6px">
         <select id="bCatSel" class="inp" style="min-width:240px">
-          <option value="all">Tüm Bölümler (${CORE.books.length})</option>
-          ${bCats.map((c) => `<option value="${esc(c)}" ${bCat === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}
+          <option value="all">${esc(T('allSections'))} (${CORE.books.length})</option>
+          ${bCats.map((c) => `<option value="${esc(c)}" ${bCat === c ? 'selected' : ''}>${esc(bCatLabel(c))}</option>`).join('')}
         </select>
-        <input type="search" id="bSearch" class="inp" value="${esc(bQuery)}" placeholder="Kitap, yazar veya Arapça ad ara...">
+        <input type="search" id="bSearch" class="inp" value="${esc(bQuery)}" placeholder="${esc(T('booksSearchPh'))}">
       </div>
 
       <div class="g-grid">
         ${list.map((b) => {
           const shamelaQ = encodeURIComponent('site:shamela.ws ' + (b.ar || b.title));
           return `<article class="g-card">
-            <span class="g-cat-tag">${esc(b.cat)}</span>
+            <span class="g-cat-tag">${esc(bCatLabel(b.cat))}</span>
             <div class="g-card-top">
               <h3 class="g-term-tr" style="font-size:1.12rem">${esc(b.title)}</h3>
               ${b.ar ? `<span class="g-term-ar" lang="ar" dir="rtl" style="font-size:1.15rem">${esc(b.ar)}</span>` : ''}
@@ -383,8 +512,8 @@
             <div style="font-size:0.84rem;color:var(--gold-bright)">${esc(b.author)}${b.date ? ' · ' + esc(b.date) : ''}</div>
             ${b.desc ? `<p class="g-desc">${esc(b.desc)}</p>` : ''}
             <div class="row-g" style="margin-top:auto;padding-top:4px">
-              ${b.url ? `<a class="pill-btn is-accent" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">Açık Erişim ↗</a>` : ''}
-              ${b.lang === 'ar' ? `<a class="pill-btn" href="https://www.google.com/search?q=${shamelaQ}" target="_blank" rel="noopener noreferrer">Şâmile’de ara ↗</a>` : ''}
+              ${b.url ? `<a class="pill-btn is-accent" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">${esc(T('openAccess'))}</a>` : ''}
+              ${b.lang === 'ar' ? `<a class="pill-btn" href="https://www.google.com/search?q=${shamelaQ}" target="_blank" rel="noopener noreferrer">${esc(T('searchShamela'))}</a>` : ''}
             </div>
           </article>`;
         }).join('')}
@@ -414,6 +543,21 @@
     else if (tab === 'kitaplar') renderBooks();
   }
 
+  async function applyLanguage(newLang) {
+    lang = newLang;
+    pack = lang === 'tr' ? null : await loadPack(lang);
+    if (I18N) {
+      I18N.applyHtmlAttrs(lang);
+      I18N.applyDom(pack ? pack.ui : null);
+    }
+    switchTab(activeTab);
+  }
+
+  if (I18N) {
+    I18N.mountPicker($('#langSlot'));
+    I18N.onChange(applyLanguage);
+  }
+
   document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.tab)));
-  switchTab(activeTab);
+  applyLanguage(lang);
 })();

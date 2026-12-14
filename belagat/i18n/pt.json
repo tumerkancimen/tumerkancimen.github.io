@@ -1,0 +1,696 @@
+{
+  "ui": {
+    "_title": "Oficina de Retórica & Literatura — Glossário de Conceitos, 2.140 Referências & Percurso de Leitura · Tümerkan Çimen",
+    "_desc": "Glossário de 104 conceitos fundamentais de língua, retórica e literatura árabe, bibliografia de 2.140 artigos e teses acadêmicas, percurso de leitura em 4 etapas, propostas de tese e guia de 281 obras essenciais.",
+    "back": "← Tümerkan Çimen",
+    "navHarita": "Mapa & Linhagens",
+    "navLehce": "Dicionário de Dialeto",
+    "navYds": "YDS Árabe ↗",
+    "navIrab": "Motor de Iʿrāb ↗",
+    "eyebrow": "Centro de Pesquisa Aberto",
+    "title": "Oficina de Retórica &amp; <em>Literatura</em>",
+    "lead": "104 conceitos fundamentais de língua, retórica e literatura árabe, levantamento de 2.140 artigos e teses acadêmicas, percurso de leitura em 4 etapas, propostas de tese e guia de 281 obras clássicas e modernas.",
+    "statConcept": "Conceitos",
+    "statSource": "Fontes",
+    "statReading": "Leitura & Teses",
+    "statBooks": "Obras Essenciais",
+    "tabsAria": "Seções da oficina",
+    "tabGlossary": "Glossário de Conceitos",
+    "tabBib": "Bibliografia Acadêmica",
+    "tabReading": "Percurso de Leitura & Teses",
+    "tabBooks": "Obras Essenciais & Miftāḥ",
+    "footCopy": "© 2026 Tümerkan Çimen · Oficina de Retórica & Literatura",
+    "footHome": "Início",
+    "footHarita": "Mapa",
+    "footLehce": "Dialeto",
+    "footUpdates": "Novidades",
+    "all": "Todos",
+    "quizDoneTitle": "Teste de Conceitos Concluído",
+    "quizCorrect": "acertos",
+    "tryAgain": "Tentar novamente",
+    "close": "Fechar",
+    "quizTitle": "Teste de Conceitos",
+    "nextQ": "Próxima →",
+    "seeResult": "Ver resultado",
+    "glossarySearchPh": "Buscar termo, árabe ou definição...",
+    "startQuiz": "✦ Teste de Conceitos",
+    "exampleLbl": "Exemplo (shāhid) · ",
+    "loadingBib": "Carregando arquivo bibliográfico…",
+    "bibSearchPh": "Buscar autor, título, obra ou periódico (2.140 registros)...",
+    "allTopics": "Todos os Temas",
+    "allKinds": "Todos os Tipos",
+    "allLangs": "Todos os Idiomas",
+    "onlyLinks": "Somente com Link",
+    "recordsFound": "registros encontrados",
+    "pageWord": "Página",
+    "copyCite": "Copiar referência",
+    "copiedCite": "Copiado ✓",
+    "openSource": "Abrir fonte ↗",
+    "prev": "← Anterior",
+    "next": "Próxima →",
+    "loadingReading": "Carregando programa de leitura…",
+    "suggestedThesis": "Proposta de Tese Sugerida",
+    "problemLbl": "Problema:",
+    "questionLbl": "Questão de Pesquisa:",
+    "corpusLbl": "Corpus / Recorte:",
+    "methodLbl": "Metodologia:",
+    "readingProgress": "Progresso de Leitura:",
+    "readingHint": "Marque as leituras concluídas; seu progresso fica salvo neste navegador.",
+    "randThesis": "✦ Sugerir Ideia de Tese Aleatória",
+    "readingNum": "Leitura",
+    "doneBadge": "Lido ✓",
+    "markDone": "Marcar como lido",
+    "openText": "Abrir texto ↗",
+    "whyRead": "Por Que Esta Leitura?",
+    "recSection": "Seção Recomendada de Leitura",
+    "summaryLbl": "Resumo",
+    "evalLbl": "Avaliação & Limitações",
+    "keyConcepts": "Conceitos-Chave",
+    "critQuestions": "Perguntas de Leitura Crítica",
+    "thesisFromRead": "Proposta de Tese Derivada Desta Leitura",
+    "shortQ": "Pergunta:",
+    "miftahTitle": "Tradição do Miftāḥ: Texto-Base → Talkhīṣ → Comentário → Glosa",
+    "miftahSub": "A cadeia de transmissão em 5 camadas da retórica clássica de madrasa",
+    "layerLbl": "Camada",
+    "booksTitle": "Guia de Obras Essenciais",
+    "booksSub": "Clássicos de retórica, lexicografia, poesia/prosa e romance árabe",
+    "allSections": "Todas as Seções",
+    "booksSearchPh": "Buscar livro, autor ou título em árabe...",
+    "openAccess": "Acesso Aberto ↗",
+    "searchShamela": "Buscar na Shamela ↗",
+    "kind_makale": "artigo",
+    "kind_tez": "tese/dissertação",
+    "kind_kitap": "livro",
+    "kind_bolum": "capítulo de livro",
+    "kind_birincil": "fonte primária",
+    "topic_tarih": "História da Retórica",
+    "topic_fesahat": "Faṣāḥa (Eloquência)",
+    "topic_meani": "Maʿānī",
+    "topic_beyan": "Bayān",
+    "topic_badi": "Badīʿ",
+    "topic_icaz": "Iʿjāz do Alcorão",
+    "topic_osmanli": "Otomano & Comentários",
+    "topic_nahiv": "Sintaxe (Naḥw)",
+    "topic_sarf": "Morfologia (Ṣarf)",
+    "topic_nakd": "Crítica Poética",
+    "topic_sahsiyet": "Personalidades",
+    "topic_terim": "Terminologia",
+    "topic_ekol": "Escolas",
+    "topic_modern": "Contemporâneo & Linguística",
+    "topic_ogretim": "Ensino"
+  },
+  "glossaryCats": {
+    "Bedî‘: lafzî sanatlar": "Badīʿ: figuras de dicção (lafẓī)",
+    "Bedî‘: ma‘nevî sanatlar": "Badīʿ: figuras de sentido (maʿnawī)",
+    "Beyân": "Bayān (ciência das figuras)",
+    "Edebî tenkit ve şiir": "Crítica literária e poesia",
+    "Fesâhat ve kusurları": "Faṣāḥa e seus defeitos",
+    "Meânî": "Maʿānī (semântica retórica)",
+    "Nahiv ve sarf (temel)": "Sintaxe e morfologia (fundamentos)",
+    "Temel kavramlar": "Conceitos fundamentais"
+  },
+  "glossary": [
+    {
+      "term": "balāgha (retórica árabe)",
+      "desc": "A adequação do discurso eloquente (faṣīḥ) às exigências da situação (muqtaḍā al-ḥāl); ciência que abrange maʿānī, bayān e badīʿ."
+    },
+    {
+      "term": "faṣāḥa (eloquência / clareza)",
+      "desc": "A isenção de defeitos, a clareza e a fluidez na palavra e no discurso; pré-requisito da balāgha."
+    },
+    {
+      "term": "bayān",
+      "desc": "Em al-Jāḥiẓ, toda forma de expressão e compreensão; no sistema posterior, a disciplina que estuda o sentido figurado (majāz), o símile (tashbīh) e a metonímia/alusão (kināya)."
+    },
+    {
+      "term": "muqtaḍā al-ḥāl",
+      "desc": "O modo de expressão exigido pela circunstância e pelo estado do interlocutor; critério supremo da balāgha."
+    },
+    {
+      "term": "maqām (situação discursiva)",
+      "desc": "O contexto em que o discurso é proferido; “para cada situação há uma fala adequada” (لكل مقام مقال)."
+    },
+    {
+      "term": "naẓm (composição sintático-retórica)",
+      "desc": "Em ʿAbd al-Qāhir al-Jurjānī, o encadeamento das palavras segundo as relações semânticas da sintaxe; fonte da superioridade do discurso."
+    },
+    {
+      "term": "maʿānī al-naḥw (significados da sintaxe)",
+      "desc": "As relações semânticas veiculadas pelas estruturas sintáticas (anteposição, elipse, determinação etc.)."
+    },
+    {
+      "term": "lafẓ e maʿnā (expressão e sentido)",
+      "desc": "O debate clássico sobre se a excelência do discurso reside na forma verbal (lafẓ) ou no conteúdo semântico (maʿnā)."
+    },
+    {
+      "term": "iʿjāz (inimitabilidade)",
+      "desc": "A impossibilidade de produzir obra semelhante ao Alcorão; um dos motores históricos do surgimento da ciência da balāgha."
+    },
+    {
+      "term": "taḥaddī (desafio)",
+      "desc": "O desafio lançado pelo Alcorão para que se produza algo semelhante a ele (al-Isrāʾ 17:88; Hūd 11:13)."
+    },
+    {
+      "term": "ṣarfa",
+      "desc": "A tese de que Deus desviou os árabes de imitar o Alcorão (atribuída a al-Naẓẓām e adotada também por al-Khafājī)."
+    },
+    {
+      "term": "shāhid (testemunho textual)",
+      "desc": "Versículo corânico, hadith, verso ou dito aduzido para comprovar ou ilustrar uma regra linguística ou retórica."
+    },
+    {
+      "term": "período de iḥtijāj",
+      "desc": "A época cuja fala árabe é aceita como autoridade normativa para a língua (em geral até meados do século II/VIII)."
+    },
+    {
+      "term": "dhawq (gosto estético)",
+      "desc": "A sensibilidade linguística apurada considerada o árbitro final nos juízos de faṣāḥa e balāgha."
+    },
+    {
+      "term": "faṣāḥa da palavra",
+      "desc": "A isenção de dissonância fônica (tanāfur), raridade obscura (gharāba) e violação morfológica (mukhālafat al-qiyās), segundo al-Qazwīnī."
+    },
+    {
+      "term": "tanāfur al-ḥurūf (dissonância consonantal)",
+      "desc": "A sequência de fonemas que torna a pronúncia da palavra pesada e difícil."
+    },
+    {
+      "term": "gharāba (raridade obscura)",
+      "desc": "Palavra de sentido opaco e desusada na língua corrente."
+    },
+    {
+      "term": "mukhālafat al-qiyās (desvio analógico)",
+      "desc": "Desconformidade da palavra em relação às regras regulares da morfologia (ṣarf)."
+    },
+    {
+      "term": "karāha fī al-samʿ (aspereza ao ouvido)",
+      "desc": "Soar desagradável ao ouvido; considerada defeito autônomo por alguns retóricos e rejeitada por al-Qazwīnī."
+    },
+    {
+      "term": "faṣāḥa do discurso (kalām)",
+      "desc": "A ausência de fragilidade sintática (ḍaʿf al-taʾlīf), dissonância entre palavras (tanāfur al-kalimāt) e obscuridade (taʿqīd), além da eloquência de cada palavra isolada."
+    },
+    {
+      "term": "ḍaʿf al-taʾlīf (fragilidade sintática)",
+      "desc": "Composição da frase em desacordo com as regras consagradas da sintaxe."
+    },
+    {
+      "term": "tanāfur al-kalimāt (dissonância entre palavras)",
+      "desc": "Dificuldade articulatória gerada pela justaposição de palavras, mesmo quando cada uma é eloquente isoladamente."
+    },
+    {
+      "term": "taʿqīd lafẓī (obscuridade verbal)",
+      "desc": "Obscurecimento do sentido causado por deslocamentos, separações ou desordem sintática (como no célebre verso de al-Farazdaq)."
+    },
+    {
+      "term": "taʿqīd maʿnawī (obscuridade semântica)",
+      "desc": "Passagem obscura ao sentido pretendido devido a implicações remotas ou alusões (kināyāt) incomuns."
+    },
+    {
+      "term": "faṣāḥa do orador (mutakallim)",
+      "desc": "A faculdade de expressar o propósito desejado por meio de discurso eloquente."
+    },
+    {
+      "term": "talāʾum (harmonia fônica)",
+      "desc": "A consonância harmoniosa dos sons; possui três graus em al-Rummānī e opõe-se ao tanāfur."
+    },
+    {
+      "term": "makhraj (ponto de articulação)",
+      "desc": "O lugar de emissão do fonema; segundo al-Khafājī, o afastamento entre pontos de articulação é condição da faṣāḥa."
+    },
+    {
+      "term": "ʿilm al-maʿānī (ciência dos significados)",
+      "desc": "Disciplina que investiga os estados do discurso árabe pelos quais ele se adequa às exigências da situação."
+    },
+    {
+      "term": "khabar (enunciado assertivo)",
+      "desc": "Enunciado suscetível de ser avaliado como verdadeiro ou falso."
+    },
+    {
+      "term": "inshāʾ (enunciado performativo)",
+      "desc": "Enunciado não suscetível de juízo de verdade ou falsidade (ordem, proibição, interrogação, desejo, vocativo...)."
+    },
+    {
+      "term": "fāʾidat al-khabar / lāzim al-fāʾida",
+      "desc": "Transmitir uma informação ao interlocutor ou dar-lhe a saber que o falante já conhece essa informação."
+    },
+    {
+      "term": "tipos de enunciado assertivo (khabar)",
+      "desc": "Ibtidāʾī (sem ênfase), ṭalabī (com uma marca de ênfase) e inkārī (com múltiplas marcas de ênfase)."
+    },
+    {
+      "term": "inshāʾ ṭalabī (performativo diretivo)",
+      "desc": "Ordem (amr), proibição (nahy), interrogação (istifhām), desejo (tamannī) e vocativo (nidāʾ)."
+    },
+    {
+      "term": "isnād (predicação)",
+      "desc": "Atribuição de um predicado a um sujeito; pode ser literal (ḥaqīqī) ou figurada/intelectual (ʿaqlī)."
+    },
+    {
+      "term": "musnad ilayh / musnad",
+      "desc": "Sujeito lógico e predicado; seus estados de menção/elipse, determinação/indeterminação e anteposição/posposição constituem o núcleo do maʿānī."
+    },
+    {
+      "term": "taqdīm e taʾkhīr (anteposição e posposição)",
+      "desc": "Alteração intencional da ordem habitual dos constituintes da frase com finalidade retórica."
+    },
+    {
+      "term": "dhikr e ḥadhf (menção e elipse)",
+      "desc": "Explicitar um elemento da frase ou omiti-lo apoiando-se em indício contextual (qarīna)."
+    },
+    {
+      "term": "taʿrīf e tankīr (determinação e indeterminação)",
+      "desc": "Finalidades semânticas do definido e do indefinido (engrandecimento, diminuição, multiplicidade...)."
+    },
+    {
+      "term": "qaṣr (restrição)",
+      "desc": "Restringir um atributo a um sujeito específico; meios: negação + illā, innamā, coordenação e anteposição."
+    },
+    {
+      "term": "faṣl e waṣl (assíndeto e polissíndeto)",
+      "desc": "Ligar ou não orações com a conjunção “e” (wa); estados como kamāl al-ittiṣāl e kamāl al-inqiṭāʿ."
+    },
+    {
+      "term": "ījāz (concisão)",
+      "desc": "Expressar plenamente um sentido vasto com poucas palavras; divide-se em ījāz al-qaṣr (brevidade) e ījāz al-ḥadhf (elipse)."
+    },
+    {
+      "term": "iṭnāb (amplificação)",
+      "desc": "Uso de palavras além do sentido estrito com proveito retórico: explicitação após indeterminação, repetição, parêntese (iʿtirāḍ), adendo (tadhyīl)..."
+    },
+    {
+      "term": "musāwāt (equivalência)",
+      "desc": "Correspondência exata entre a extensão da expressão e o sentido pretendido."
+    },
+    {
+      "term": "iltifāt (mudança de pessoa gramatical)",
+      "desc": "Transição estilística entre primeira, segunda e terceira pessoas no interior do discurso."
+    },
+    {
+      "term": "khurūj ʿan muqtaḍā al-ẓāhir",
+      "desc": "Afastar-se deliberadamente do que a aparência literal exigiria (iltifāt, uslūb al-ḥakīm, taghlīb...)."
+    },
+    {
+      "term": "uslūb al-ḥakīm (estilo do sábio)",
+      "desc": "Responder a uma pergunta redirecionando o interlocutor para algo mais relevante do que aquilo que perguntou."
+    },
+    {
+      "term": "ʿilm al-bayān (ciência da exposição figurada)",
+      "desc": "Disciplina que estuda os modos de expressar um mesmo sentido com graus variados de clareza."
+    },
+    {
+      "term": "tashbīh (símile / comparação)",
+      "desc": "Aproximação de duas coisas por uma qualidade comum; pilares: comparado (mushabbah), termo de comparação (mushabbah bih), traço comum (wajh al-shabah) e partícula."
+    },
+    {
+      "term": "wajh al-shabah (traço comum)",
+      "desc": "A qualidade compartilhada sobre a qual se funda a comparação."
+    },
+    {
+      "term": "tashbīh balīgh (símile elíptico/eloquente)",
+      "desc": "Símile em que se omitem a partícula comparativa e o traço comum."
+    },
+    {
+      "term": "tashbīh tamthīlī (símile composto / alegórico)",
+      "desc": "Símile cujo traço comum forma uma cena composta por múltiplos elementos."
+    },
+    {
+      "term": "tashbīh ḍimnī (símile implícito)",
+      "desc": "Comparação que não se enuncia formalmente, mas se apreende implicitamente pelo sentido."
+    },
+    {
+      "term": "ḥaqīqa (sentido literal)",
+      "desc": "Emprego da palavra no sentido original para o qual foi instituída."
+    },
+    {
+      "term": "majāz (sentido figurado / tropo)",
+      "desc": "Emprego da palavra fora de seu sentido original mediante uma relação (ʿalāqa) e um indício (qarīna)."
+    },
+    {
+      "term": "qarīna (indício contextual)",
+      "desc": "Sinal verbal ou situacional que impede a interpretação literal."
+    },
+    {
+      "term": "ʿalāqa (relação semântica)",
+      "desc": "Vínculo entre o sentido literal e o figurado (semelhança ou outras relações de contiguidade)."
+    },
+    {
+      "term": "majāz mursal (metonímia / sinédoque)",
+      "desc": "Tropo cuja relação não é de semelhança: causalidade, efeito, todo/parte, lugar, conteúdo, estado anterior ou futuro."
+    },
+    {
+      "term": "majāz ʿaqlī (tropo predicativo/intelectual)",
+      "desc": "Atribuição de um verbo ou derivado a algo distinto de seu agente real."
+    },
+    {
+      "term": "istiʿāra (metáfora)",
+      "desc": "Tropo fundado na relação de semelhança; elementos: termo emprestado de (mustaʿār minh), termo para o qual se empresta (mustaʿār lah), expressão metafórica e traço comum."
+    },
+    {
+      "term": "istiʿāra taṣrīḥiyya (metáfora explícita)",
+      "desc": "Metáfora em que o termo de comparação (mushabbah bih) é enunciado explicitamente."
+    },
+    {
+      "term": "istiʿāra makniyya (metáfora implícita)",
+      "desc": "Metáfora em que o termo de comparação é omitido e sugerido por um de seus atributos característicos."
+    },
+    {
+      "term": "aṣliyya / tabaʿiyya (metáfora original / derivada)",
+      "desc": "Metáfora construída em substantivo primitivo (jāmid) versus metáfora construída em verbo, nome derivado ou partícula."
+    },
+    {
+      "term": "tarshīḥ / tajrīd / iṭlāq",
+      "desc": "Classificação da metáfora conforme se acrescentem elementos próprios do termo de comparação, do comparado ou de nenhum dos dois."
+    },
+    {
+      "term": "istiʿāra tamthīliyya (metáfora alegórica)",
+      "desc": "Metáfora em que toda uma cena ou situação é transferida a outra análoga; base da maioria dos provérbios."
+    },
+    {
+      "term": "kināya (alusão / metonímia sugestiva)",
+      "desc": "Enunciar uma consequência para significar sua causa, admitindo-se simultaneamente o sentido literal. Tipos: de qualidade, de ser qualificado e de atribuição."
+    },
+    {
+      "term": "taʿrīḍ (insinuação indireta)",
+      "desc": "Dirigir a fala aparentemente para um lado visando atingir obliquamente outro sentido ou destinatário."
+    },
+    {
+      "term": "ʿilm al-badīʿ (ciência da ornamentação retórica)",
+      "desc": "Disciplina que estuda os recursos de embelezamento do discurso após asseguradas a adequação e a clareza."
+    },
+    {
+      "term": "ṭibāq / muṭābaqa (antítese)",
+      "desc": "Reunir dois sentidos opostos no mesmo enunciado."
+    },
+    {
+      "term": "muqābala (contraposição paralela)",
+      "desc": "Apresentar dois ou mais sentidos e, em seguida, seus respectivos opostos na mesma ordem."
+    },
+    {
+      "term": "tawriya (duplo sentido velado)",
+      "desc": "Empregar uma palavra com um sentido próximo e outro remoto, visando o sentido remoto."
+    },
+    {
+      "term": "istikhdām (silepse semântica)",
+      "desc": "Empregar uma palavra num sentido e fazer um pronome que a retoma referir-se a outro sentido da mesma palavra."
+    },
+    {
+      "term": "laff wa-nashr (enumeração correlata)",
+      "desc": "Enumerar vários elementos e depois apresentar o que corresponde a cada um, deixando a associação ao ouvinte."
+    },
+    {
+      "term": "jamʿ, tafrīq e taqsīm",
+      "desc": "Reunir vários elementos sob um mesmo juízo, distinguir dois seres de uma mesma espécie ou distribuir em divisões."
+    },
+    {
+      "term": "mubālagha (hipérbole)",
+      "desc": "Elevar uma qualidade a grau extremo ou impossível (tablīgh, ighrāq, ghuluww)."
+    },
+    {
+      "term": "ḥusn al-taʿlīl (etiologia poética)",
+      "desc": "Atribuir a um fato uma causa fictícia, porém engenhosa e literariamente aprazível."
+    },
+    {
+      "term": "taʾkīd al-madḥ bi-mā yushbih al-dhamm",
+      "desc": "Reforçar um elogio valendo-se de uma formulação que aparenta censura."
+    },
+    {
+      "term": "tajāhul al-ʿārif (ignorância fingida)",
+      "desc": "Perguntar por algo que já se sabe, como se o ignorasse, para produzir efeito poético ou irônico."
+    },
+    {
+      "term": "mushākala (assimilação lexical)",
+      "desc": "Designar algo com a palavra própria de outro termo por figurar ao lado dele no discurso."
+    },
+    {
+      "term": "madhhab kalāmī (argumentação dialética)",
+      "desc": "Apresentar no discurso um argumento estruturado ao modo da teologia especulativa (kalām)."
+    },
+    {
+      "term": "ḥusn al-ibtidāʾ / takhalluṣ / intihāʾ",
+      "desc": "Abrir o discurso com elegância, transitar harmoniosamente de um tema a outro e encerrá-lo de modo memorável."
+    },
+    {
+      "term": "jinās / tajnīs (paronomásia)",
+      "desc": "Emprego de duas palavras semelhantes na pronúncia e distintas no significado; tipos completo (tāmm) e incompleto (nāqiṣ)."
+    },
+    {
+      "term": "sajʿ (prosa rimada)",
+      "desc": "Concordância da consoante final das cláusulas na prosa (muṭarraf, mutawāzī, muraṣṣaʿ)."
+    },
+    {
+      "term": "radd al-ʿajuz ʿalā al-ṣadr (epanadiplose)",
+      "desc": "Repetir no final do verso ou da frase uma palavra enunciada em seu início."
+    },
+    {
+      "term": "qalb / ʿaks (palíndromo / inversão)",
+      "desc": "Enunciado que mantém a mesma leitura quando lido de trás para frente."
+    },
+    {
+      "term": "tarṣīʿ (paralelismo rimado e métrico)",
+      "desc": "Correspondência exata de metro e rima entre as palavras de duas cláusulas paralelas."
+    },
+    {
+      "term": "iqtibās e taḍmīn (citação integrada)",
+      "desc": "Incorporar ao discurso versículo/hadith (iqtibās) ou verso de outro poeta (taḍmīn)."
+    },
+    {
+      "term": "luzūm mā lā yalzam (rima enriquecida)",
+      "desc": "Impor-se na rima a repetição de uma consoante adicional não exigida pela métrica (como nas Luzūmiyyāt de al-Maʿarrī)."
+    },
+    {
+      "term": "naqd (crítica literária)",
+      "desc": "Crítica da poesia e do discurso; intimamente entrelaçada à balāgha no período formativo."
+    },
+    {
+      "term": "maṭbūʿ e maṣnūʿ (natural e articioso)",
+      "desc": "Discurso nascido do talento espontâneo em contraste com o elaborado por artifício retórico."
+    },
+    {
+      "term": "ʿamūd al-shiʿr (pilar da poesia)",
+      "desc": "Os critérios estéticos da poesia árabe clássica (enumerados em sete princípios por al-Marzūqī)."
+    },
+    {
+      "term": "sariqāt shiʿriyya (empréstimos poéticos)",
+      "desc": "Circulação e apropriação de sentidos e expressões entre poetas; modalidades akhdh, naskh, salkh e maskh."
+    },
+    {
+      "term": "muwāzana (crítica comparativa)",
+      "desc": "Avaliação comparada entre dois poetas (método consagrado por al-Āmidī)."
+    },
+    {
+      "term": "naḥw (sintaxe)",
+      "desc": "Ciência que estuda as funções das palavras na frase e suas marcas flexionais (iʿrāb)."
+    },
+    {
+      "term": "ṣarf / taṣrīf (morfologia)",
+      "desc": "Ciência que estuda a estrutura interna das palavras, seus padrões e transformações."
+    },
+    {
+      "term": "iʿrāb e bināʾ (flexão e invariabilidade)",
+      "desc": "Variação da terminação da palavra conforme o regente (ʿāmil) versus sua imutabilidade."
+    },
+    {
+      "term": "ʿāmil (regente sintático)",
+      "desc": "Elemento que determina o caso gramatical (iʿrāb); a teoria do ʿāmil é a espinha dorsal da sintaxe árabe."
+    },
+    {
+      "term": "marfūʿāt / manṣūbāt / majrūrāt",
+      "desc": "As grandes divisões dos tratados de sintaxe (nominativos, acusativos e genitivos)."
+    },
+    {
+      "term": "mīzān ṣarfī (balança morfológica)",
+      "desc": "Medição do padrão morfológico das palavras pelo molde ف ع ل."
+    },
+    {
+      "term": "mujarrad e mazīd (raiz nua e aumentada)",
+      "desc": "Verbo ou nome formado apenas pelas consoantes radicais versus o que recebe letras aumentativas."
+    },
+    {
+      "term": "ṣaḥīḥ e muʿtall (são e fraco)",
+      "desc": "Palavra cuja raiz não contém consoantes fracas (wāw, yāʾ, alif) versus a que as contém."
+    },
+    {
+      "term": "iʿlāl, ibdāl, idghām",
+      "desc": "Processos morfofonológicos de alteração, substituição e assimilação; ligados diretamente ao debate sobre o tanāfur."
+    },
+    {
+      "term": "ishtiqāq (derivação)",
+      "desc": "Derivação de palavras umas a partir das outras (ṣaghīr, kabīr, akbar)."
+    },
+    {
+      "term": "samāʿ e qiyās (uso atestado e analogia)",
+      "desc": "Os dois fundamentos probatórios basilares da metodologia sintática."
+    },
+    {
+      "term": "ʿilla (causa/razão gramatical)",
+      "desc": "A justificativa explicativa de uma regra (pedagógica taʿlīmiyya, analógica qiyāsiyya e dialética jadaliyya — al-Zajjājī)."
+    }
+  ],
+  "miftah": [
+    {
+      "role": "Quadro Fundador",
+      "note": "Base da teoria do naẓm e da estética do bayān; sintetizada na Nihāyat al-ījāz de Fakhr al-Dīn al-Rāzī e transmitida a al-Sakkākī."
+    },
+    {
+      "role": "Texto-Matriz do Sistema",
+      "note": "Fundador da divisão tripartida em maʿānī, bayān e badīʿ. Principais comentários: al-Sayyid al-Sharīf (al-Miṣbāḥ) e al-Taftāzānī (Sharḥ al-Miftāḥ)."
+    },
+    {
+      "role": "Compêndio de Madrasa (Iqtiṣār)",
+      "note": "Resumo didático da seção retórica do Miftāḥ acompanhado do comentário do próprio autor (al-Īḍāḥ); versificado por al-Suyūṭī em ʿUqūd al-jumān."
+    },
+    {
+      "role": "Grandes & Médios Comentários (Iqtiṣād / Istiqṣāʾ)",
+      "note": "Manuais de nível intermediário (al-Mukhtaṣar) e avançado (al-Muṭawwal / al-Aṭwal) nas madrasas otomanas e islâmicas."
+    },
+    {
+      "role": "Glosas (Ḥawāshī) & Adaptação Otomana",
+      "note": "Tradição dialética de supercomentários sobre os sharḥs e adaptação da retórica clássica ao turco otomano no século XIX."
+    }
+  ],
+  "bookCats": {
+    "Arap edebiyatı tarihi ve eleştirisi (kitaplar)": "História e crítica da literatura árabe (livros)",
+    "Batı dillerinde belâgat kitapları": "Obras sobre retórica árabe em línguas ocidentais",
+    "Belâgatın kuruluşu: i‘câz, mecâz, beyân (II–V/VIII–XI. yy)": "Formação da retórica: iʿjāz, majāz, bayān (sécs. II–V/VIII–XI)",
+    "Corcî Zeydân ve tarihî roman (1891–1914)": "Jurjī Zaydān e o romance histórico (1891–1914)",
+    "Edep ve ahlak kitapları": "Livros de adab e ética",
+    "Lügat ve fıkhü’l-luga": "Lexicografia e filologia (fiqh al-lugha)",
+    "Mağrib ve Sudan (1966–1993)": "Magrebe e Sudão (1966–1993)",
+    "Modern Arapça belâgat kitapları": "Manuais modernos de retórica em árabe",
+    "Mısır romanı (1926–2008)": "Romance egípcio (1926–2008)",
+    "Nahda öncüleri (1850–1945)": "Pioneiros da Nahda (1850–1945)",
+    "Necîb Mahfûz (1939–1988)": "Naguib Mahfouz (1939–1988)",
+    "Nesir ve edeb klasikleri": "Clássicos de prosa e adab",
+    "Roman öncesi anlatı geleneği (Câhiliye–Memlük)": "Tradição narrativa pré-romance (Pré-Islâmico–Mameluco)",
+    "Sistemleşme: Miftâh–Telhîs geleneği ve şerhler": "Sistematização: tradição Miftāḥ–Talkhīṣ e comentários",
+    "Türkçe belâgat kitapları": "Livros de retórica em turco",
+    "Şam, Irak, Filistin ve Körfez (1963–2013)": "Levante, Iraque, Palestina e Golfo (1963–2013)",
+    "Şiir eleştirisi (nakd) klasikleri": "Clássicos da crítica poética (naqd)",
+    "Şiir: dîvânlar ve antolojiler": "Poesia: dīwāns e antologias"
+  },
+  "readingMods": {
+    "tarih": {
+      "title": "História e Formação da Retórica",
+      "desc": "Do surgimento do pensamento retórico entre al-Jāḥiẓ e ʿAbd al-Qāhir al-Jurjānī aos debates sobre o iʿjāz e influências externas."
+    },
+    "ekol": {
+      "title": "Terminologia e Escolas",
+      "desc": "Formação dos termos técnicos, comparação entre al-Sakkākī e al-Qazwīnī e releituras literárias e pragmáticas contemporâneas."
+    },
+    "alanlar": {
+      "title": "Faṣāḥa, Maʿānī, Bayān e Badīʿ",
+      "desc": "Estudos fundamentais sobre eloquência lexical, tanāfur, capítulos do maʿānī, distinção entre metáfora e tropo e figuras do badīʿ."
+    },
+    "icaz": {
+      "title": "Iʿjāz, Grandes Mestres e Abordagens Contemporâneas",
+      "desc": "Al-Khafājī, al-ʿAskarī, al-Jurjānī, al-Zamakhsharī, al-Sakkākī e perspectivas contemporâneas da linguística textual."
+    }
+  },
+  "readingItems": {
+    "r1": {
+      "topic": "Retórica geral: história (artigo)",
+      "why": "Um texto clássico com visão panorâmica da história da retórica de al-Jāḥiẓ a al-Jurjānī. É o ponto de partida do debate sobre em que medida a lógica e a filosofia gregas influenciaram a retórica árabe. Ideal como primeira leitura para enxergar a origem do esquema recorrente “al-Jāḥiẓ fundador, al-Jurjānī sistematizador, estagnação pós-al-Sakkākī”."
+    },
+    "r2": {
+      "topic": "Retórica geral: história (artigo)",
+      "why": "Permite ver em um texto árabe a tese de que a balāgha nasceu no interior das discussões sobre o iʿjāz corânico, passando pelas primeiras obras de iʿjāz e maʿānī al-Qurʾān (Abū ʿUbayda, al-Farrāʾ, Ibn Qutayba, al-Rummānī, al-Khaṭṭābī, al-Bāqillānī). Serve também como bom exercício de verificação bibliográfica."
+    },
+    "r3": {
+      "topic": "Terminologia e escolas (artigo)",
+      "why": "Mapeamento de 32 dissertações de mestrado em árabe dedicadas à formação dos termos retóricos. Funciona ao mesmo tempo como porta de entrada para o eixo terminológico e como resposta à pergunta “o que já foi pesquisado nesta área?”, útil para avaliar a originalidade ao escolher tema de tese."
+    },
+    "r4": {
+      "topic": "Terminologia e escolas (artigo)",
+      "why": "Compara os dois textos basilares da divisão tripartida clássica: o Miftāḥ de al-Sakkākī e o Īḍāḥ de al-Qazwīnī. Mostra concretamente o conceito de “escola” através de diferenças estruturais: o mesmo tópico ocupa lugares distintos nas duas obras."
+    },
+    "r5": {
+      "topic": "Terminologia e escolas (artigo)",
+      "why": "Complemento teórico em inglês à comparação em árabe lida anteriormente. Propõe uma releitura contra a crítica ocidental e árabe que rotula al-Sakkākī de “árido e normativo” (Smyth, al-Marāghī, Shawqī Ḍayf), atualizando o debate entre escolas."
+    },
+    "r6": {
+      "topic": "Badīʿ (dia de tese) (tese)",
+      "why": "Primeiro dia dedicado a uma tese. Modelo de como investigar uma figura de badīʿ (laff wa-nashr) no Alcorão em escala de dissertação: definição e histórico (tamhīd), coleta indutiva de ocorrências, estatística e análise — estrutura replicável em seu próprio plano de tese."
+    },
+    "r8": {
+      "topic": "Maʿānī (artigo)",
+      "why": "Reúne os temas centrais de ʿilm al-maʿānī (علم المعاني) com exemplos corânicos em um texto breve em inglês. Mostra por que os estudos ocidentais do Alcorão frequentemente negligenciam a balāgha, fornecendo material valioso para a revisão crítica de literatura."
+    },
+    "r9": {
+      "topic": "Bayān (artigo)",
+      "why": "Distingue pedagogicamente os dois conceitos mais confundidos de ʿilm al-bayān: a metáfora implícita (istiʿāra makniyya) e o tropo predicativo (majāz ʿaqlī). Curto, em árabe claro e com exemplos concretos, conectando a predicação (isnād) vista em maʿānī ao campo do bayān."
+    },
+    "r10": {
+      "topic": "Badīʿ (artigo)",
+      "why": "Apresenta em tabelas a trajetória de ʿilm al-badīʿ desde Ibn al-Muʿtazz até os manuais turcos modernos e o crescimento numérico das figuras. Serve também como exercício de leitura crítica para detectar contradições internas num artigo."
+    },
+    "r11": {
+      "topic": "Relação balāgha–faṣāḥa (artigo)",
+      "why": "Mapa conciso e nítido que liga a distinção faṣāḥa–balāgha ao debate expressão–sentido (lafẓ–maʿnā): quatro tendências e quatro grupos de autores. Estrutura em uma única leitura a 4.ª etapa (relação balāgha–faṣāḥa)."
+    },
+    "r12": {
+      "topic": "Faṣāḥa: palavra, discurso, orador (artigo)",
+      "why": "Panorama organizado em turco sobre a faṣāḥa: eloquência da palavra, do discurso e do orador; tanāfur, gharāba, desvio morfológico, ḍaʿf al-taʾlīf e taʿqīd. Porta de entrada para o recorte temático específico (5.ª etapa)."
+    },
+    "r13": {
+      "topic": "Grandes nomes: al-Khafājī (dia de tese) (tese)",
+      "why": "O texto clássico central para o tema específico da faṣāḥa é Sirr al-faṣāḥa, e esta tese apresenta sua introdução em turco. As oito condições de al-Khafājī para a eloquência da palavra são a matriz das três condições de al-Qazwīnī."
+    },
+    "r15": {
+      "topic": "Faṣāḥa: tanāfur (artigo)",
+      "why": "Artigo no cerne do recorte temático. Compara num só lugar todos os modelos explicativos do tanāfur (teoria dos pontos de articulação, audição, gosto estético, contexto, fonética moderna). Pode servir de núcleo para a revisão bibliográfica da tese."
+    },
+    "r16": {
+      "topic": "Faṣāḥa: eloquência lexical e Alcorão (artigo)",
+      "why": "Artigo da Universidade al-Azhar que testa criticamente as condições retóricas de eloquência lexical confrontando-as com o uso real no Alcorão, no hadith e na poesia clássica. Representa a vertente árabe e crítica do recorte."
+    },
+    "r17": {
+      "topic": "Recorte específico: extensão lexical e faṣāḥa (artigo)",
+      "why": "Estudo raro que produz dados mensuráveis diretamente aplicáveis ao recorte: testa foneticamente a condição de al-Khafājī de que palavras muito longas não seriam eloquentes a partir das palavras longas do Alcorão. Modelo valioso para abordagens quantitativas."
+    },
+    "r18": {
+      "topic": "Grandes nomes: al-Khafājī (faṣāḥa do discurso) (artigo)",
+      "why": "Após examinar a eloquência lexical em al-Khafājī no 13.º dia, este artigo analisa suas posições no nível da composição frasal — anteposição/posposição, inversão e redundância (ḥashw) — à luz da estilística moderna, iluminando os antecedentes do taʿqīd lafẓī."
+    },
+    "r19": {
+      "topic": "Retórica corânica e iʿjāz: naẓm (artigo)",
+      "why": "Agora, com a base ampla consolidada (história, escolas, faṣāḥa), chega-se a al-Jurjānī. O artigo esquematiza a teoria do naẓm em cinco conceitos (naẓm, tartīb, mawqiʿ, ṣiyāgha, taʿlīq); o esquema é útil, e as falhas bibliográficas do artigo também servem de lição metodológica."
+    },
+    "r20": {
+      "topic": "Retórica corânica e iʿjāz (dia de tese) (tese)",
+      "why": "Permite observar a arquitetura de uma tese de doutorado em inglês e ler a concepção de iʿjāz de al-Bāqillānī como teoria linguística. Os conceitos de clareza (bayān) e inteligibilidade ligam-se diretamente à dimensão de clareza da faṣāḥa."
+    },
+    "r22": {
+      "topic": "Retórica corânica e iʿjāz (artigo)",
+      "why": "Compara os três tratados reunidos em Thalāth rasāʾil fī iʿjāz al-Qurʾān (al-Rummānī, al-Khaṭṭābī e al-Jurjānī) sob uma pergunta comum: com que finalidade cada autor utiliza o testemunho corânico? Aprofunda a literatura do 2.º dia e apresenta al-Jurjānī para além dos Dalāʾil."
+    },
+    "r23": {
+      "topic": "Grandes nomes: al-ʿAskarī (artigo)",
+      "why": "Introduz o Kitāb al-Ṣināʿatayn de Abū Hilāl al-ʿAskarī por meio do capítulo sobre o símile (tashbīh), evidenciando o lugar de al-ʿAskarī na linhagem que vai de al-Rummānī a al-Jurjānī, bem como suas próprias inconsistências."
+    },
+    "r24": {
+      "topic": "Grandes nomes: lafẓ–maʿnā de al-Jāḥiẓ a al-Jurjānī (artigo)",
+      "why": "Artigo em árabe escrito na Turquia que conecta as concepções de expressão e sentido de al-Jāḥiẓ, Ibn Qutayba, Qudāma, al-ʿAskarī, al-Rummānī, al-Khaṭṭābī e al-Qāḍī ʿAbd al-Jabbār ao naẓm de al-Jurjānī. Sintetiza os dias 11 e 19 e esclarece o papel de al-Jāḥiẓ."
+    },
+    "r25": {
+      "topic": "Grandes nomes: al-Sakkākī (artigo)",
+      "why": "Após ver as avaliações de Ṭāhā Ḥusayn no 1.º dia e de Fontana no 5.º, este artigo em árabe apresenta de conjunto ambos os lados do debate no mundo árabe (críticos e defensores de al-Sakkākī) e fundamenta sua posição na estilística moderna."
+    },
+    "r26": {
+      "topic": "Abordagens modernas: retórica e pragmática (artigo)",
+      "why": "O enquadramento moderno mais difundido da relação balāgha–linguística: a retórica árabe é “essencialmente pragmática”? Sem dominar esta questão não se lê a literatura árabe contemporânea de balāgha; oferece o pano de fundo teórico das leituras sobre al-Sakkākī dos dias 5 e 25."
+    },
+    "r27": {
+      "topic": "Grandes nomes: al-Zamakhsharī (dia de tese) (tese)",
+      "why": "Apresenta al-Zamakhsharī para além de al-Kashshāf, a partir de seu léxico retórico Asās al-balāgha. O tema da tese (questões fonéticas: makhraj, jahr-hams, idghām, ibdāl) conecta-se diretamente à base fonológica do debate sobre o tanāfur, servindo ainda de modelo de dissertação de mestrado concisa."
+    },
+    "r29": {
+      "topic": "Abordagens modernas: retórica e linguística textual (artigo)",
+      "why": "O segundo grande eixo da interface balāgha–linguística: da gramática da frase à gramática do texto. Mostra o potencial da balāgha (sobretudo do maʿānī) no nível textual e os desafios de seu ensino, complementando o enfoque pragmático do 26.º dia."
+    },
+    "r30": {
+      "topic": "Abordagens modernas: naẓm e análise textual (artigo)",
+      "why": "Fechamento do mês: a teoria do naẓm de al-Jurjānī aplicada a um único recurso de maʿānī (a elipse / ḥadhf) e ao texto corânico. Articula os tópicos de maʿānī do 8.º dia, o naẓm dos dias 19 e 24 e a linguística textual do 29.º; escrito em inglês, reforça a equivalência terminológica internacional (ellipsis = حذف, inimitability = إعجاز)."
+    }
+  }
+}

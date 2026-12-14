@@ -1,0 +1,696 @@
+{
+  "ui": {
+    "_title": "Retoriikan ja kirjallisuuden työpaja — Käsitesanakirja, 2 140 lähdettä ja lukuohjelma · Tümerkan Çimen",
+    "_desc": "104 keskeisen käsitteen sanakirja arabian kielestä, retoriikasta (balāgha) ja kirjallisuudesta, 2 140 akateemisen artikkelin ja opinnäytteen bibliografia, 4-vaiheinen lukuohjelma, tutkielmaehdotukset sekä 281 perusteoksen opas.",
+    "back": "← Tümerkan Çimen",
+    "navHarita": "Kartta & perinnekehät",
+    "navLehce": "Murresanakirja",
+    "navYds": "YDS-arabia ↗",
+    "navIrab": "I‘rāb-moottori ↗",
+    "eyebrow": "Avoin tutkimuskeskus",
+    "title": "Retoriikan &amp; kirjallisuuden <em>työpaja</em>",
+    "lead": "104 keskeistä käsitettä arabian kielestä, retoriikasta (balāgha) ja kirjallisuudesta, 2 140 akateemisen artikkelin ja opinnäytteen haku, 4-vaiheinen lukuohjelma, tutkielmaehdotukset sekä 281 klassisen ja modernin teoksen opas.",
+    "statConcept": "Käsitettä",
+    "statSource": "Lähdettä",
+    "statReading": "Lukemisto & tutkielma",
+    "statBooks": "Perusteosta",
+    "tabsAria": "Työpajan osiot",
+    "tabGlossary": "Käsitesanakirja",
+    "tabBib": "Akateeminen bibliografia",
+    "tabReading": "Lukuohjelma & tutkielma",
+    "tabBooks": "Perusteokset & Miftāḥ",
+    "footCopy": "© 2026 Tümerkan Çimen · Retoriikan & kirjallisuuden työpaja",
+    "footHome": "Etusivu",
+    "footHarita": "Kartta",
+    "footLehce": "Murre",
+    "footUpdates": "Uutta",
+    "all": "Kaikki",
+    "quizDoneTitle": "Käsitetesti suoritettu",
+    "quizCorrect": "oikein",
+    "tryAgain": "Yritä uudelleen",
+    "close": "Sulje",
+    "quizTitle": "Käsitetesti",
+    "nextQ": "Seuraava →",
+    "seeResult": "Näytä tulos",
+    "glossarySearchPh": "Hae termiä, arabiankielistä muotoa tai määritelmää...",
+    "startQuiz": "✦ Käsitetesti",
+    "exampleLbl": "Esimerkki (shāhid) · ",
+    "loadingBib": "Ladataan lähdearkistoa…",
+    "bibSearchPh": "Hae tekijää, otsikkoa, teosta tai lehteä (2 140 tietuetta)...",
+    "allTopics": "Kaikki aiheet",
+    "allKinds": "Kaikki tyypit",
+    "allLangs": "Kaikki kielet",
+    "onlyLinks": "Vain linkilliset",
+    "recordsFound": "tietuetta löytyi",
+    "pageWord": "Sivu",
+    "copyCite": "Kopioi lähdeviite",
+    "copiedCite": "Kopioitu ✓",
+    "openSource": "Avaa lähde ↗",
+    "prev": "← Edellinen",
+    "next": "Seuraava →",
+    "loadingReading": "Ladataan lukuohjelmaa…",
+    "suggestedThesis": "Ehdotettu tutkielma-aihe",
+    "problemLbl": "Ongelma:",
+    "questionLbl": "Tutkimuskysymys:",
+    "corpusLbl": "Tutkimusaineisto:",
+    "methodLbl": "Menetelmä:",
+    "readingProgress": "Lukemisen edistyminen:",
+    "readingHint": "Merkitse lukemasi tekstit valmiiksi; edistymisesi tallentuu tähän selaimeen.",
+    "randThesis": "✦ Ehdota satunnainen tutkielma-aihe",
+    "readingNum": "Lukuteksti",
+    "doneBadge": "Luettu ✓",
+    "markDone": "Merkitse luetuksi",
+    "openText": "Avaa teksti ↗",
+    "whyRead": "Miksi lukea tämä?",
+    "recSection": "Suositeltu lukuosuus",
+    "summaryLbl": "Tiivistelmä",
+    "evalLbl": "Arviointi & rajoitukset",
+    "keyConcepts": "Avainkäsitteet",
+    "critQuestions": "Kriittisen lukemisen kysymykset",
+    "thesisFromRead": "Tästä tekstistä kumpuava tutkielmaehdotus",
+    "shortQ": "Kysymys:",
+    "miftahTitle": "Miftāḥ-perinne: Perusteksti → Talkhīṣ → Kommentaari → Reunahuomautus",
+    "miftahSub": "Klassisen madrasa-retoriikan viisikerroksinen välitysketju",
+    "layerLbl": "Kerros",
+    "booksTitle": "Perusteosten opas",
+    "booksSub": "Retoriikan, leksikografian, runouden/proosan klassikot ja arabialainen romaani",
+    "allSections": "Kaikki osiot",
+    "booksSearchPh": "Hae kirjaa, tekijää tai arabiankielistä nimeä...",
+    "openAccess": "Avoin saatavuus ↗",
+    "searchShamela": "Hae Shamilasta ↗",
+    "kind_makale": "artikkeli",
+    "kind_tez": "opinnäyte",
+    "kind_kitap": "kirja",
+    "kind_bolum": "kirjan luku",
+    "kind_birincil": "alkuperäislähde",
+    "topic_tarih": "Retoriikan historia",
+    "topic_fesahat": "Faṣāḥa (puhtaus & sujuvuus)",
+    "topic_meani": "Ma‘ānī (semantiikka)",
+    "topic_beyan": "Bayān (kuvakieli)",
+    "topic_badi": "Badī‘ (tyylikeinot)",
+    "topic_icaz": "Koraanin i‘jāz",
+    "topic_osmanli": "Osmanit & kommentaarit",
+    "topic_nahiv": "Syntaksi (naḥw)",
+    "topic_sarf": "Morfologia (ṣarf)",
+    "topic_nakd": "Runouskritiikki",
+    "topic_sahsiyet": "Merkkihenkilöt",
+    "topic_terim": "Terminologia",
+    "topic_ekol": "Koulukunnat",
+    "topic_modern": "Nykytutkimus & kielitiede",
+    "topic_ogretim": "Opetus"
+  },
+  "glossaryCats": {
+    "Bedî‘: lafzî sanatlar": "Badī‘: sanalliset tyylikeinot",
+    "Bedî‘: ma‘nevî sanatlar": "Badī‘: sisällölliset tyylikeinot",
+    "Beyân": "Bayān (kuvakieli)",
+    "Edebî tenkit ve şiir": "Kirjallisuuskritiikki ja runous",
+    "Fesâhat ve kusurları": "Faṣāḥa ja sen virheet",
+    "Meânî": "Ma‘ānī (semantiikka)",
+    "Nahiv ve sarf (temel)": "Syntaksi ja morfologia (perusteet)",
+    "Temel kavramlar": "Peruskäsitteet"
+  },
+  "glossary": [
+    {
+      "term": "balāgha (retoriikka / kaunopuheisuus)",
+      "desc": "Sujuvan ja virheettömän puheen (faṣīḥ) soveltuminen tilanteen vaatimukseen (muqtaḍā al-ḥāl); tieteenala, joka kattaa ma‘ānī-, bayān- ja badī‘-opit."
+    },
+    {
+      "term": "faṣāḥa (puheen puhtaus ja sujuvuus)",
+      "desc": "Sanan ja ilmaisun vapaus virheistä, selkeys ja sointuvuus; balāghan ennakkoehto."
+    },
+    {
+      "term": "bayān (selkeä ilmaisu / kuvakieli)",
+      "desc": "Al-Jāḥiẓilla kaikenlainen ilmaiseminen ja ymmärretyksi tuleminen; myöhemmässä järjestelmässä vertauksia (tashbīh), trooppeja (majāz) ja kiertoilmauksia (kināya) tutkiva tieteenala."
+    },
+    {
+      "term": "muqtaḍā al-ḥāl (tilanteen vaatimus)",
+      "desc": "Puhetilanteen ja kuulijan aseman edellyttämä ilmaisutapa; retorisen onnistumisen mittapuu."
+    },
+    {
+      "term": "maqām (puhetilanne / konteksti)",
+      "desc": "Tilanne, jossa puhe esitetään: ”jokaisella tilanteella on oma puheensa” (لكل مقام مقال)."
+    },
+    {
+      "term": "naẓm (syntaktis-semanttinen sommittelu)",
+      "desc": "Al-Jurjānīn teoriassa sanojen kytkeminen toisiinsa syntaksin merkityssuhteiden mukaisesti; kaunopuheisuuden ensisijainen lähde."
+    },
+    {
+      "term": "ma‘ānī al-naḥw (syntaksin merkityssuhteet)",
+      "desc": "Kieliopillisten rakenteiden kantamat merkitysvivahteet (sanojen siirto, ellipsi, määräisyys jne.)."
+    },
+    {
+      "term": "lafẓ ja ma‘nā (sanamuoto ja merkitys)",
+      "desc": "Klassinen kiista siitä, piileekö puheen ylivertaisuus sanallisessa muodossa vai merkityksessä."
+    },
+    {
+      "term": "i‘jāz (jäljittelemättömyys)",
+      "desc": "Koraanin kielellinen ja sisällöllinen jäljittelemättömyys; yksi arabialaisen retoriikan synnyn keskeisistä syistä."
+    },
+    {
+      "term": "taḥaddī (haaste)",
+      "desc": "Koraanin esittämä haaste tuottaa sen kaltainen teksti (al-Isrā’ 17:88; Hūd 11:13)."
+    },
+    {
+      "term": "ṣarfa (estämisoppi)",
+      "desc": "Näkemys, jonka mukaan Jumala esti arabeja tuottamasta Koraanin kaltaista teosta (liitetään al-Naẓẓāmiin; myös al-Khafājī omaksuu sen)."
+    },
+    {
+      "term": "shāhid (todistusesimerkki)",
+      "desc": "Koraanin jae, ḥadīth, säe tai lausuma, joka esitetään kielioppi- tai retoriikkasäännön todisteeksi tai havainnollistukseksi."
+    },
+    {
+      "term": "iḥtijāj-kausi (auktoritatiivisen kielen kausi)",
+      "desc": "Aikakausi, jonka kielenkäyttöä pidetään kieliopillisena todistusaineistona (yleensä 2./8. vuosisadan puoliväliin saakka)."
+    },
+    {
+      "term": "dhawq (kielikorva / esteettinen maku)",
+      "desc": "Terve kielellinen vaisto, jota pidetään faṣāḥan ja balāghan lopullisena tuomarina."
+    },
+    {
+      "term": "sanan faṣāḥa",
+      "desc": "Yksittäisen sanan vapaus äänteellisestä hankaluudesta (tanāfur), harvinaisuudesta (gharāba) ja morfologisen säännön vastaisuudesta (al-Qazwīnī)."
+    },
+    {
+      "term": "tanāfur al-ḥurūf (äänteiden yhteensopimattomuus)",
+      "desc": "Kirjainten/äänteiden yhdistelmä, joka tekee sanan ääntämisestä raskasta."
+    },
+    {
+      "term": "gharāba (outous / harvinaisuus)",
+      "desc": "Sana, jonka merkitys on epäselvä ja joka on käytössä tuntematon."
+    },
+    {
+      "term": "mukhālafat al-qiyās (säännönvastaisuus)",
+      "desc": "Sanan poikkeaminen vakiintuneista morfologisista säännöistä."
+    },
+    {
+      "term": "karāha fī al-sam‘ (epämiellyttävyys korvalle)",
+      "desc": "Sanan ruma tai epämiellyttävä sointi; joidenkin retorikkojen mukaan erillinen virhe, mutta al-Qazwīnī hylkää sen."
+    },
+    {
+      "term": "puheen (kalām) faṣāḥa",
+      "desc": "Vaikka yksittäiset sanat olisivat virheettömiä, koko ilmaisun on oltava vapaa rakenteen heikkoudesta (ḍa‘f al-ta’līf), sanojen yhteensopimattomuudesta ja monimutkaisuudesta (ta‘qīd)."
+    },
+    {
+      "term": "ḍa‘f al-ta’līf (rakenteellinen heikkous)",
+      "desc": "Lauseen muodostaminen yleisesti hyväksyttyjen syntaksisääntöjen vastaisesti."
+    },
+    {
+      "term": "tanāfur al-kalimāt (sanojen yhteensopimattomuus)",
+      "desc": "Yksittäin sujuvien sanojen peräkkäisyys, joka tekee lauseesta kielelle raskaan lausua."
+    },
+    {
+      "term": "ta‘qīd lafẓī (sanallinen monimutkaisuus)",
+      "desc": "Merkityksen hämärtyminen poikkeavan sanajärjestyksen, väliin kiilattujen osien tai muiden syntaktisten häiriöiden vuoksi (esim. al-Farazdaqin kuuluisa säe)."
+    },
+    {
+      "term": "ta‘qīd ma‘nawī (sisällöllinen monimutkaisuus)",
+      "desc": "Tarkoitetun merkityksen jääminen hämäräksi liian kaukaisten assosiaatioiden tai epätavallisten kiertoilmausten vuoksi."
+    },
+    {
+      "term": "puhujan (mutakallim) faṣāḥa",
+      "desc": "Puhujan kyky ja taito ilmaista tarkoituksensa virheettömällä ja sujuvalla kielellä."
+    },
+    {
+      "term": "talā’um (äänteellinen sopusointu)",
+      "desc": "Äänteiden harmonia; al-Rummānīlla sillä on kolme astetta, ja se on tanāfurin vastakohta."
+    },
+    {
+      "term": "makhraj (ääntymäpaikka)",
+      "desc": "Kohta puheelimistössä, jossa äänne muodostuu; al-Khafājīn mukaan ääntymäpaikkojen etäisyys on faṣāḥan ehto."
+    },
+    {
+      "term": "‘ilm al-ma‘ānī (merkitysoppi / retorinen semantiikka)",
+      "desc": "Tieteenala, joka tutkii arabiankielisen ilmaisun ominaisuuksia, joiden avulla puhe vastaa tilanteen vaatimusta."
+    },
+    {
+      "term": "khabar (toteamuslause)",
+      "desc": "Ilmaus, joka voi sinänsä olla tosi tai epätosi."
+    },
+    {
+      "term": "inshā’ (performatiivinen / ei-toteava ilmaus)",
+      "desc": "Ilmaus, johon totuusarvo ei sovellu (käsky, kielto, kysymys, toive, puhuttelu jne.)."
+    },
+    {
+      "term": "fā’idat al-khabar / lāzim al-fā’ida",
+      "desc": "Toteamuksen ensisijainen tarkoitus (tiedon välittäminen kuulijalle) tai toissijainen tarkoitus (sen osoittaminen, että puhuja itse tietää asian)."
+    },
+    {
+      "term": "toteamuksen lajit (aḍrub al-khabar)",
+      "desc": "Ibtidā’ī (ilman vahvistusta), ṭalabī (yksi vahvistus) ja inkārī (useita vahvistuksia)."
+    },
+    {
+      "term": "inshā’ ṭalabī (vaativa inshā’)",
+      "desc": "Käsky (amr), kielto (nahy), kysymys (istifhām), toive (tamannī) ja puhuttelu (nidā’)."
+    },
+    {
+      "term": "isnād (predikaatio)",
+      "desc": "Väitteen tai ominaisuuden liittäminen subjektiin; voi olla kirjaimellista (ḥaqīqī) tai älyllisesti kuvallista (majāz ‘aqlī)."
+    },
+    {
+      "term": "musnad ilayh / musnad (subjekti / predikaatti)",
+      "desc": "Se, josta jotain väitetään, ja itse väite; niiden mainitseminen, poisjättö, määräisyys ja järjestys ovat ‘ilm al-ma‘ānīn keskeisiä aiheita."
+    },
+    {
+      "term": "taqdīm ja ta’khīr (edelle- ja jälkeensiirto)",
+      "desc": "Lauseenjäsenten tavanomaisen järjestyksen tarkoituksellinen muuttaminen."
+    },
+    {
+      "term": "dhikr ja ḥadhf (mainitseminen ja ellipsi)",
+      "desc": "Lauseenosan eksplisiittinen ilmaiseminen tai sen poisjättäminen kontekstivihjeen varassa."
+    },
+    {
+      "term": "ta‘rīf ja tankīr (määräisyys ja epämääräisyys)",
+      "desc": "Määräisyyden ja epämääräisyyden retoriset tehtävät (kunnioitus, vähättely, paljouden korostus jne.)."
+    },
+    {
+      "term": "qaṣr (rajoittaminen / fokalisointi)",
+      "desc": "Väitteen rajaaminen yksinomaan tiettyyn kohteeseen; keinoja ovat kielto + illā, innamā, rinnastus ja edellesiirto."
+    },
+    {
+      "term": "faṣl ja waṣl (lauseiden erottaminen ja yhdistäminen)",
+      "desc": "Lauseiden kytkeminen wa-konjunktiolla tai kytkemättä jättäminen; tapauksia ovat mm. täydellinen yhteys (kamāl al-ittiṣāl) ja täydellinen ero (kamāl al-inqiṭā‘)."
+    },
+    {
+      "term": "ījāz (tiiviys)",
+      "desc": "Täyden merkityksen ilmaiseminen vähin sanoin; lajeina ījāz al-qaṣr (tiivis sisältö) ja ījāz al-ḥadhf (ellipsi)."
+    },
+    {
+      "term": "iṭnāb (laajentaminen)",
+      "desc": "Merkitystä runsaampi sanankäyttö retorisen hyödyn vuoksi: selvennys yleisen jälkeen, toisto, välihuomautus, loppulisäys jne."
+    },
+    {
+      "term": "musāwāt (tasapaino)",
+      "desc": "Sanojen ja merkityksen täsmällinen vastaavuus."
+    },
+    {
+      "term": "iltifāt (persoonanvaihdos)",
+      "desc": "Siirtyminen puheessa ensimmäisen, toisen ja kolmannen persoonan välillä."
+    },
+    {
+      "term": "khilāf muqtaḍā al-ẓāhir (ilmeisestä poikkeaminen)",
+      "desc": "Ilmaisun tietoinen muotoilu ulkoisen odotuksen vastaisesti (esim. iltifāt, uslūb al-ḥakīm, taghlīb)."
+    },
+    {
+      "term": "uslūb al-ḥakīm (viisaan tyyli)",
+      "desc": "Kysymykseen vastaaminen kääntämällä huomio kysyttyä tärkeämpään seikkaan."
+    },
+    {
+      "term": "‘ilm al-bayān (kuvakielen oppi)",
+      "desc": "Tieteenala, joka tutkii saman merkityksen ilmaisemista selkeydeltään eriasteisin tavoin."
+    },
+    {
+      "term": "tashbīh (vertaus)",
+      "desc": "Kahden asian yhdistäminen yhteisen ominaisuuden perusteella; neljä osaa: verrattava (mushabbah), vertailukohde (mushabbah bih), yhteinen piirre (wajh al-shabah) ja vertauspartikkeli."
+    },
+    {
+      "term": "wajh al-shabah (vertailuperuste)",
+      "desc": "Yhteinen ominaisuus, johon vertaus perustuu."
+    },
+    {
+      "term": "tashbīh balīgh (tiivis vertaus)",
+      "desc": "Vertaus, josta sekä vertauspartikkeli että vertailuperuste on jätetty pois."
+    },
+    {
+      "term": "tashbīh tamthīlī (allegorinen / kuvaelma-vertaus)",
+      "desc": "Vertaus, jossa vertailuperuste koostuu useista elementeistä muodostuvasta kokonaiskuvasta."
+    },
+    {
+      "term": "tashbīh ḍimnī (implisiittinen vertaus)",
+      "desc": "Vertaus, jota ei ilmaista suoraan muodollisin keinoin vaan joka hahmottuu merkityksestä."
+    },
+    {
+      "term": "ḥaqīqa (kirjaimellinen merkitys)",
+      "desc": "Sanan käyttäminen sen alkuperäisessä, vakiintuneessa merkityksessä."
+    },
+    {
+      "term": "majāz (kuvallinen merkitys / trooppi)",
+      "desc": "Sanan käyttäminen alkuperäisen merkityksensä ulkopuolella merkitysyhteyden (‘alāqa) ja kontekstivihjeen (qarīna) nojalla."
+    },
+    {
+      "term": "qarīna (kontekstivihje)",
+      "desc": "Vihje tai merkki, joka osoittaa, ettei kirjaimellista merkitystä tarkoiteta."
+    },
+    {
+      "term": "‘alāqa (merkityssuhde)",
+      "desc": "Yhteys kirjaimellisen ja kuvallisen merkityksen välillä (samankaltaisuus tai muu suhde)."
+    },
+    {
+      "term": "majāz mursal (metonymia / synekdokee)",
+      "desc": "Trooppi, jonka merkityssuhde perustuu muuhun kuin samankaltaisuuteen: syy, seuraus, kokonaisuus, osa, paikka, tila, mennyt tai tuleva olomuoto."
+    },
+    {
+      "term": "majāz ‘aqlī (älyllinen / predikatiivinen trooppi)",
+      "desc": "Verbin tai verbimerkityksisen ilmauksen liittäminen muuhun kuin sen todelliseen tekijään."
+    },
+    {
+      "term": "isti‘āra (metafora)",
+      "desc": "Trooppi, jonka merkityssuhde on samankaltaisuus; osatekijät: lainanlähde (musta‘ār minh), kohde (musta‘ār lah), lainattu sana (musta‘ār) ja yhdistävä piirre (jāmi‘)."
+    },
+    {
+      "term": "isti‘āra taṣrīḥiyya (eksplisiittinen metafora)",
+      "desc": "Metafora, jossa vertailukohde (mushabbah bih) mainitaan suoraan."
+    },
+    {
+      "term": "isti‘āra makniyya (implisiittinen metafora)",
+      "desc": "Metafora, jossa vertailukohdetta ei mainita, vaan siihen viitataan jollakin sille ominaisella piirteellä."
+    },
+    {
+      "term": "aṣliyya / taba‘iyya (alkuperäinen / johdettu metafora)",
+      "desc": "Johtamattomassa substantiivissa esiintyvä metafora vastaan verbissä, johdetussa substantiivissa tai partikkelissa esiintyvä metafora."
+    },
+    {
+      "term": "tarshīḥ / tajrīd / iṭlāq",
+      "desc": "Metaforan alalajit sen mukaan, liitetäänkö siihen vertailukohteelle ominainen lisäpiirre, verrattavalle ominainen piirre vai ei kumpaakaan."
+    },
+    {
+      "term": "isti‘āra tamthīliyya (tilannemetafora)",
+      "desc": "Kokonaisen tilannekuvan siirtäminen toiseen vastaavaan tilanteeseen; tyypillistä monille sananlaskuille."
+    },
+    {
+      "term": "kināya (kiertoilmaus / alluusio)",
+      "desc": "Seurauksen mainitseminen syyn tai ominaisuuden tarkoittamiseksi siten, että kirjaimellinenkin merkitys jää mahdolliseksi. Lajit: ominaisuus, kohde ja suhde."
+    },
+    {
+      "term": "ta‘rīḍ (epäsuora vihjaus)",
+      "desc": "Puheen suuntaaminen yhteen kohteeseen samalla kun sillä tarkoitetaan toista."
+    },
+    {
+      "term": "‘ilm al-badī‘ (tyylikeinojen oppi)",
+      "desc": "Puheen kaunistamisen keinot sen jälkeen, kun tilanteenmukaisuus ja selkeys on saavutettu."
+    },
+    {
+      "term": "ṭibāq / muṭābaqa (antiteesi)",
+      "desc": "Kahden vastakkaisen merkityksen yhdistäminen samassa ilmaisussa."
+    },
+    {
+      "term": "muqābala (rinnakkainen vastakkainasettelu)",
+      "desc": "Kahden tai useamman merkityksen esittäminen ja niiden vastakohtien tuominen samassa järjestyksessä."
+    },
+    {
+      "term": "tawriya (kaksoismerkitys)",
+      "desc": "Kahden merkityksen (läheisen ja kaukaisen) omaavan sanan käyttäminen siten, että tarkoitetaan kaukaista merkitystä."
+    },
+    {
+      "term": "istikhdām (kaksoisviittaus)",
+      "desc": "Sanan käyttäminen yhdessä merkityksessä ja siihen viittaavan pronominin käyttäminen toisessa merkityksessä."
+    },
+    {
+      "term": "laff wa-nashr (kokoaminen ja erittely)",
+      "desc": "Useiden asioiden luetteleminen ja sen jälkeen kullekin kuuluvan määreen esittäminen jättäen yhdistämisen kuulijalle."
+    },
+    {
+      "term": "jam‘, tafrīq, taqsīm (yhdistäminen, erottaminen, jakaminen)",
+      "desc": "Useiden asioiden kokoaminen saman väitteen alle, kahden samanlajisen erottaminen toisistaan tai jakaminen osiin."
+    },
+    {
+      "term": "mubālagha (liioittelu / hyperbola)",
+      "desc": "Ominaisuuden vieminen äärimmäiseen tai mahdottomaan asteeseen (tablīgh, ighrāq, ghuluww)."
+    },
+    {
+      "term": "ḥusn al-ta‘līl (runollinen etiologia)",
+      "desc": "Todellisen syyn sijaan kekseliään ja kauniin syyn esittäminen jollekin ilmiölle."
+    },
+    {
+      "term": "ta’kīd al-madḥ bi-mā yushbih al-dhamm",
+      "desc": "Ylistyksen vahvistaminen ilmauksella, joka ensi näkemältä muistuttaa moitetta."
+    },
+    {
+      "term": "tajāhul al-‘ārif (tietävän teeskentelemä tietämättömyys)",
+      "desc": "Kysymyksen esittäminen tyylikeinona asiasta, jonka puhuja jo tietää."
+    },
+    {
+      "term": "mushākala (sanallinen mukauttaminen)",
+      "desc": "Asian nimeäminen toisen asian sanalla, koska se esiintyy sen rinnalla."
+    },
+    {
+      "term": "madhhab kalāmī (teologis-looginen perustelutyyli)",
+      "desc": "Kalām-teologian argumentointitavan mukaisen todistelun käyttö retoriikassa."
+    },
+    {
+      "term": "ḥusn al-ibtidā’ / takhalluṣ / intihā’",
+      "desc": "Kaunis aloitus, sujuva siirtyminen aiheesta toiseen ja vaikuttava lopetus."
+    },
+    {
+      "term": "jinās / tajnīs (paronomasia / sanaleikki)",
+      "desc": "Kaksi äänteellisesti samankaltaista mutta merkitykseltään erilaista sanaa; lajeina täydellinen (tāmm) ja epätäydellinen (nāqiṣ)."
+    },
+    {
+      "term": "saj‘ (loppusoinnullinen proosa)",
+      "desc": "Proosajaksojen loppuäänteiden sointuminen keskenään (muṭarraf, mutawāzī, muraṣṣa‘)."
+    },
+    {
+      "term": "radd al-‘ajuz ‘alā al-ṣadr",
+      "desc": "Säkeen tai lauseen alussa esiintyvän sanan toistaminen sen lopussa."
+    },
+    {
+      "term": "qalb / ‘aks (palindromi / käännös)",
+      "desc": "Ilmaus, joka luettuna takaperin säilyy samana."
+    },
+    {
+      "term": "tarṣī‘ (rinnakkaissointu)",
+      "desc": "Kahden jakson sanojen vastaaminen toisiaan sekä runomitassa että loppusoinnussa."
+    },
+    {
+      "term": "iqtibās ja taḍmīn (lainaus ja upotus)",
+      "desc": "Koraanin jakeen/ḥadīthin (iqtibās) tai toisen runoilijan säkeen (taḍmīn) sisällyttäminen omaan tekstiin."
+    },
+    {
+      "term": "luzūm mā lā yalzam (ylimääräinen riimipakko)",
+      "desc": "Sellaisen ylimääräisen kirjaimen sitominen loppusointuun, jota runomitta ei vaadi (esim. Abū al-‘Alā’ al-Ma‘arrīn Luzūmiyyāt)."
+    },
+    {
+      "term": "naqd (kirjallisuuskritiikki)",
+      "desc": "Runouden ja puheen arviointi; varhaiskaudella läheisesti yhteen kietoutunut retoriikan kanssa."
+    },
+    {
+      "term": "maṭbū‘ ja maṣnū‘ (luontainen ja työstetty tyyli)",
+      "desc": "Luontaisen lahjakkuuden synnyttämä puhe vastaan tietoisella taiteellisella työllä hiottu puhe."
+    },
+    {
+      "term": "‘amūd al-shi‘r (klassisen runouden kaanon)",
+      "desc": "Klassisen arabialaisen runouden ihanteet ja kriteerit (al-Marzūqīn luettelon mukaan seitsemän kohtaa)."
+    },
+    {
+      "term": "sariqāt shi‘riyya (runolliset lainaukset)",
+      "desc": "Merkitysten ja ilmaisujen siirtyminen runoilijalta toiselle; lajeina akhdh, naskh, salkh ja maskh."
+    },
+    {
+      "term": "muwāzana (vertaileva runouskritiikki)",
+      "desc": "Kahden runoilijan järjestelmällinen vertaileva arviointi (al-Āmidī)."
+    },
+    {
+      "term": "naḥw (syntaksi)",
+      "desc": "Tieteenala, joka tutkii sanojen tehtäviä lauseessa ja niiden taivutuspäätteitä (i‘rāb)."
+    },
+    {
+      "term": "ṣarf / taṣrīf (morfologia)",
+      "desc": "Tieteenala, joka tutkii sanan rakennetta, kaavoja ja muodonmuutoksia."
+    },
+    {
+      "term": "i‘rāb ja binā’ (taivutus ja taipumattomuus)",
+      "desc": "Sanan lopun muuttuminen hallitsevan tekijän (‘āmil) vaikutuksesta tai sen pysyminen muuttumattomana."
+    },
+    {
+      "term": "‘āmil (rektiotekijä)",
+      "desc": "Tekijä, joka määrää sanan taivutussijan; ‘āmil-teoria on arabialaisen syntaksin selkäranka."
+    },
+    {
+      "term": "marfū‘āt / manṣūbāt / majrūrāt",
+      "desc": "Arabialaisen syntaksin pääosiot (nominatiivi-, akkusatiivi- ja genetiivisijaiset rakenteet)."
+    },
+    {
+      "term": "mīzān ṣarfī (morfologinen kaava)",
+      "desc": "Sanan rakenteen mittaaminen ف ع ل -juurikaavan avulla."
+    },
+    {
+      "term": "mujarrad ja mazīd (perus- ja johdettu muoto)",
+      "desc": "Pelkistä juurikonsonanteista koostuva verbi tai nomini vastaan lisäkirjaimilla laajennettu muoto."
+    },
+    {
+      "term": "ṣaḥīḥ ja mu‘tall (terve ja heikko juuri)",
+      "desc": "Sana, jonka juuressa ei ole puolivokaaleja (heikkoja kirjaimia), vastaan sana, jonka juuressa niitä on."
+    },
+    {
+      "term": "i‘lāl, ibdāl, idghām (äännevaihtelut)",
+      "desc": "Morfologian äänneopilliset muutokset; kytkeytyvät suoraan tanāfur-keskusteluun."
+    },
+    {
+      "term": "ishtiqāq (sanajohto / etymologia)",
+      "desc": "Sanojen johtaminen toisistaan (pieni ṣaghīr, suuri kabīr ja suurin akbar)."
+    },
+    {
+      "term": "samā‘ ja qiyās (kuuloperinne ja analogia)",
+      "desc": "Arabialaisen kielioppitieteen kaksi perustodistelukeinoa."
+    },
+    {
+      "term": "‘illa (kieliopillinen perustelu)",
+      "desc": "Säännön syy tai perustelu (opetuksellinen ta‘līmī, analoginen qiyāsī, dialektinen jadalī — al-Zajjājī)."
+    }
+  ],
+  "miftah": [
+    {
+      "role": "Perustava viitekehys",
+      "note": "Naẓm-teorian ja bayān-estetiikan perusta; tiivistyy Fakhr al-Dīn al-Rāzīn teoksessa Nihāyat al-ījāz ja siirtyy al-Sakkākīlle."
+    },
+    {
+      "role": "Järjestelmän pääteksti",
+      "note": "Ma‘ānī-, bayān- ja badī‘-kolmijaon luoja. Pääkommentaarit: al-Sayyid al-Sharīf al-Jurjānī (al-Miṣbāḥ) ja al-Taftāzānī (Sharḥ al-Miftāḥ)."
+    },
+    {
+      "role": "Madrasan tiivistelmäteksti (iqtiṣār)",
+      "note": "Miftāḥin retoriikkaosan opetuskelpoinen tiivistelmä ja tekijän oma kommentaari; al-Suyūṭī runoili sen teoksessaan ‘Uqūd al-jumān."
+    },
+    {
+      "role": "Suuret ja keskilaajat kommentaarit (iqtiṣād / istiqṣā’)",
+      "note": "Osmanien ja islamilaisen maailman madrasojen keskitason (al-Mukhtaṣar) ja edistyneen tason (al-Muṭawwal / al-Aṭwal) oppikirjat."
+    },
+    {
+      "role": "Reunahuomautukset & turkkilainen sovellus",
+      "note": "Kommentaareihin liittyvä väittelevä ḥāshiya-perinne sekä klassisen retoriikan soveltaminen osmaninturkkiin 1800-luvulla."
+    }
+  ],
+  "bookCats": {
+    "Arap edebiyatı tarihi ve eleştirisi (kitaplar)": "Arabian kirjallisuuden historia ja kritiikki (kirjat)",
+    "Batı dillerinde belâgat kitapları": "Länsimaisilla kielillä julkaistut retoriikkakirjat",
+    "Belâgatın kuruluşu: i‘câz, mecâz, beyân (II–V/VIII–XI. yy)": "Retoriikan muotoutuminen: i‘jāz, majāz, bayān (2.–5./8.–11. vs.)",
+    "Corcî Zeydân ve tarihî roman (1891–1914)": "Jurjī Zaydān ja historiallinen romaani (1891–1914)",
+    "Edep ve ahlak kitapları": "Adab- ja moraalikirjallisuus",
+    "Lügat ve fıkhü’l-luga": "Leksikografia ja filologia (fiqh al-lugha)",
+    "Mağrib ve Sudan (1966–1993)": "Maghrib ja Sudan (1966–1993)",
+    "Modern Arapça belâgat kitapları": "Modernit arabiankieliset retoriikkakirjat",
+    "Mısır romanı (1926–2008)": "Egyptiläinen romaani (1926–2008)",
+    "Nahda öncüleri (1850–1945)": "Nahḍa-kauden edelläkävijät (1850–1945)",
+    "Necîb Mahfûz (1939–1988)": "Naguib Mahfouz (1939–1988)",
+    "Nesir ve edeb klasikleri": "Proosa- ja adab-klassikot",
+    "Roman öncesi anlatı geleneği (Câhiliye–Memlük)": "Romaania edeltävä kertomusperinne (jāhiliyya–mamelukkikausi)",
+    "Sistemleşme: Miftâh–Telhîs geleneği ve şerhler": "Systematisoituminen: Miftāḥ–Talkhīṣ-perinne ja kommentaarit",
+    "Türkçe belâgat kitapları": "Turkinkieliset retoriikkakirjat",
+    "Şam, Irak, Filistin ve Körfez (1963–2013)": "Syyria, Irak, Palestiina ja Persianlahti (1963–2013)",
+    "Şiir eleştirisi (nakd) klasikleri": "Runouskritiikin (naqd) klassikot",
+    "Şiir: dîvânlar ve antolojiler": "Runous: dīwānit ja antologiat"
+  },
+  "readingMods": {
+    "tarih": {
+      "title": "Retoriikan historia ja synty",
+      "desc": "Retorisen ajattelun synty al-Jāḥiẓista ‘Abd al-Qāhir al-Jurjānīin, i‘jāz-kiistat ja vieraiden vaikutteiden kysymys."
+    },
+    "ekol": {
+      "title": "Terminologia ja koulukunnat",
+      "desc": "Termien muodostuminen, al-Sakkākīn ja al-Qazwīnīn vertailu sekä modernit kirjalliset ja pragmaattiset luennat."
+    },
+    "alanlar": {
+      "title": "Faṣāḥa, Ma‘ānī, Bayān ja Badī‘",
+      "desc": "Perustutkimuksia sanan faṣāḥasta, tanāfurista, ma‘ānīn pääluvuista, metaforan ja troopin erosta sekä badī‘-tyylikeinoista."
+    },
+    "icaz": {
+      "title": "I‘jāz, merkkihenkilöt ja nykylähestymistavat",
+      "desc": "Al-Khafājī, al-‘Askarī, al-Jurjānī, al-Zamakhsharī, al-Sakkākī sekä modernin tekstilingvistiikan näkökulmat."
+    }
+  },
+  "readingItems": {
+    "r1": {
+      "topic": "Retoriikka yleisesti: historia (artikkeli)",
+      "why": "Klassinen yleiskatsaus retoriikan historiaan al-Jāḥiẓista al-Jurjānīin. Se on lähtökohta keskustelulle siitä, missä määrin kreikkalainen logiikka ja filosofia vaikuttivat arabialaiseen retoriikkaan. Sopii ensimmäiseksi tekstiksi, jotta näet kirjallisuudessa toistuvan kaavan ”al-Jāḥiẓ perustaja, al-Jurjānī systematisoija, al-Sakkākīn jälkeinen pysähtyneisyys” alkuperän."
+    },
+    "r2": {
+      "topic": "Retoriikka yleisesti: historia (artikkeli)",
+      "why": "Näet arabiankielisessä tekstissä teesiä retoriikan synnystä Koraanin i‘jāz-keskustelujen piirissä varhaisten i‘jāz- ja ma‘ānī al-Qur’ān -teosten kautta (Abū ‘Ubayda, al-Farrā’, Ibn Qutayba, al-Rummānī, al-Khaṭṭābī, al-Bāqillānī). Samalla hyvä harjoitus lähdeviitteiden ja bibliografian tarkistamiseen."
+    },
+    "r3": {
+      "topic": "Terminologia ja koulukunnat (artikkeli)",
+      "why": "Kartoitus 32 arabiankielisestä pro gradu -tutkielmasta, jotka käsittelevät retoristen termien muotoutumista. Sekä johdatus terminologiaportaalle että vastaus kysymykseen ”mitä alalla on jo tutkittu”. Hyödyllinen suoraan tutkielma-aiheen omaperäisyyden arviointiin."
+    },
+    "r4": {
+      "topic": "Terminologia ja koulukunnat (artikkeli)",
+      "why": "Vertaa retoriikan klassisen kolmijaon kahta päätekstiä, al-Sakkākīn Miftāḥia ja al-Qazwīnīn Īḍāḥia. Hahmotat ”koulukunnan” käsitteen konkreettisten erojen kautta: sama aihe sijoitetaan kahdessa teoksessa eri paikkoihin."
+    },
+    "r5": {
+      "topic": "Terminologia ja koulukunnat (artikkeli)",
+      "why": "Englanninkielinen ja teoreettinen täydennys edellisenä päivänä luetulle arabiankieliselle vertailulle. Esittää vastaluennan länsimaiselle ja arabialaiselle kritiikille (Smyth, al-Marāghī, Shawqī Ḍayf), joka pitää al-Sakkākīa ”kuivana ja sääntökeskeisenä”. Koulukuntakeskustelun ajankohtainen tilanne."
+    },
+    "r6": {
+      "topic": "Badī‘ (tutkielmapäivä) (opinnäyte)",
+      "why": "Ensimmäinen tutkielmapäivä. Malli siitä, miten yhtä badī‘-tyylikeinoa (laff wa-nashr) voidaan tutkia Koraanissa opinnäytteen laajuudessa: määritelmä ja historia (tamhīd), induktiivinen esimerkkien keruu, tilastointi ja analyysi. Tätä rakennetta voi soveltaa omaan tutkielmasuunnitelmaan."
+    },
+    "r8": {
+      "topic": "Ma‘ānī (artikkeli)",
+      "why": "Kokoaa ‘ilm al-ma‘ānīn (علم المعاني) pääaiheet Koraani-esimerkkeineen tiiviissä englanninkielisessä tekstissä. Osoittaa, miksi länsimainen Koraani-tutkimus usein sivuuttaa retoriikan — hyödyllistä oman tutkielman kirjallisuuskatsauksen kritiikissä."
+    },
+    "r9": {
+      "topic": "Bayān (artikkeli)",
+      "why": "Erottaa opetuksellisesta näkökulmasta kaksi bayān-opin useimmin sekoitettua käsitettä: implisiittisen metaforan (isti‘āra makniyya) ja älyllisen troopin (majāz ‘aqlī). Lyhyt, selkeää arabiaa ja konkreettisia esimerkkejä. Edellisen päivän isnād-aihe leikkaa tässä bayānin kanssa."
+    },
+    "r10": {
+      "topic": "Badī‘ (artikkeli)",
+      "why": "Esittää taulukkomuodossa badī‘-opin kehityksen Ibn al-Mu‘tazzista moderneihin turkinkielisiin oppikirjoihin sekä tyylikeinojen määrän kasvun. Samalla hyvä harjoitus artikkelin sisäisten ristiriitojen havaitsemiseen."
+    },
+    "r11": {
+      "topic": "Balāghan ja faṣāḥan suhde (artikkeli)",
+      "why": "Lyhyt ja selkeä kartta, joka yhdistää faṣāḥa–balāgha-erottelun lafẓ–ma‘nā-keskusteluun: neljä suuntausta, neljä oppineiden ryhmää. Rakentaa 4. portaan (balāghan ja faṣāḥan suhde) yhdellä istumalla."
+    },
+    "r12": {
+      "topic": "Faṣāḥa: sana, puhe, puhuja (artikkeli)",
+      "why": "Tiivis turkinkielinen yleiskartta faṣāḥasta: sanan, puheen ja puhujan faṣāḥa; tanāfur, gharāba, säännönvastaisuus, ḍa‘f al-ta’līf ja ta‘qīd. Portti kapeampaan erityisaiheeseen (5. porras)."
+    },
+    "r13": {
+      "topic": "Merkkihenkilöt: al-Khafājī (tutkielmapäivä) (opinnäyte)",
+      "why": "Erityisaiheen (faṣāḥa) keskeisin klassinen teksti on Sirr al-faṣāḥa, ja tämä opinnäyte on sen turkinkielinen esittely. Al-Khafājīn sanan faṣāḥalle asettamat kahdeksan ehtoa ovat al-Qazwīnīn kolmen ehdon esikuva."
+    },
+    "r15": {
+      "topic": "Faṣāḥa: tanāfur (artikkeli)",
+      "why": "Erityisaiheen ydinartikkeli. Vertaa samassa paikassa kaikkia tanāfurin syitä koskevia selitysmalleja (ääntymäpaikkateoria, kuuloaisti, dhawq, konteksti, moderni fonetiikka). Voi toimia tutkielman kirjallisuuskatsauksen ytimenä."
+    },
+    "r16": {
+      "topic": "Faṣāḥa: sanan faṣāḥa ja Koraani (artikkeli)",
+      "why": "Al-Azharissa julkaistu kriittinen artikkeli, joka koettelee retorikkojen sanan faṣāḥa -ehtoja Koraanin, ḥadīthin ja klassisen runouden todellisen käytön valossa. Erityisaiheen arabiankielinen ja kriittinen puoli."
+    },
+    "r17": {
+      "topic": "Kapea aihe: sanan pituus ja faṣāḥa (artikkeli)",
+      "why": "Harvinainen mitattavaa dataa tuottava tutkimus, joka osuu suoraan erityisaiheeseen: testaa fonetiikan keinoin al-Khafājīn ehtoa ”monikirjaiminen sana ei ole faṣīḥ” Koraanin pitkillä sanoilla. Malli kvantitatiivisen menetelmän käyttöön tutkielmassa."
+    },
+    "r18": {
+      "topic": "Merkkihenkilöt: al-Khafājī (puheen faṣāḥa) (artikkeli)",
+      "why": "Päivänä 13 tutustuit al-Khafājīn käsitykseen sanan faṣāḥasta; tämä artikkeli lukee hänen lausetason näkemyksiään (taqdīm–ta’khīr, qalb, ḥashw) modernin stilistiikan kautta. Sanallisen monimutkaisuuden (ta‘qīd lafẓī) tausta al-Khafājīlla."
+    },
+    "r19": {
+      "topic": "Koraanin retoriikka ja i‘jāz: naẓm (artikkeli)",
+      "why": "Nyt voit siirtyä al-Jurjānīin, kun laaja pohja (historia, koulukunnat, faṣāḥa) on luotu. Artikkeli jäsentää naẓm-teorian viiden käsitteen (naẓm, tartīb, mawqi‘, ṣiyāgha, ta‘līq) kautta; kaavio on hyödyllinen, ja artikkelin viite- ja lähdeongelmat toimivat samalla opettavaisena esimerkkinä."
+    },
+    "r20": {
+      "topic": "Koraanin retoriikka ja i‘jāz (tutkielmapäivä) (opinnäyte)",
+      "why": "Havainnollistaa englanninkielisen väitöskirjan rakennetta ja lukee al-Bāqillānīn i‘jāz-käsitystä kieliteoriana. Selkeyden (bayān) ja ymmärrettävyyden käsitteet liittyvät suoraan faṣāḥan selkeysulottuvuuteen."
+    },
+    "r22": {
+      "topic": "Koraanin retoriikka ja i‘jāz (artikkeli)",
+      "why": "Vertaa Thalāth rasā’il fī i‘jāz al-Qur’ān -kokoelman kolmea tutkielmaa (al-Rummānī, al-Khaṭṭābī, al-Jurjānī) yhden kysymyksen kautta: mihin kukin tekijä käyttää Koraanin todistusjakeita? Syventää 2. päivän i‘jāz-kirjallisuutta ja esittelee al-Jurjānīn Dalā’ilin ulkopuolelta."
+    },
+    "r23": {
+      "topic": "Merkkihenkilöt: al-‘Askarī (artikkeli)",
+      "why": "Tutustut Abū Hilāl al-‘Askarīn Kitāb al-Ṣinā‘atayn -teokseen vertauksen (tashbīh) kautta; samalla näkyvät al-‘Askarīn paikka al-Rummānīsta al-Jurjānīin kulkevassa ketjussa ja hänen sisäiset epäjohdonmukaisuutensa."
+    },
+    "r24": {
+      "topic": "Merkkihenkilöt: lafẓ–ma‘nā al-Jāḥiẓista al-Jurjānīin (artikkeli)",
+      "why": "Turkissa kirjoitettu arabiankielinen artikkeli, joka kytkee al-Jāḥiẓin, Ibn Qutayban, Qudāman, al-‘Askarīn, al-Rummānīn, al-Khaṭṭābīn ja al-Qāḍī ‘Abd al-Jabbārin lafẓ–ma‘nā-näkemykset al-Jurjānīn naẓm-teoriaan. Yhdistää 11. ja 19. päivän ja selkeyttää al-Jāḥiẓin asemaa."
+    },
+    "r25": {
+      "topic": "Merkkihenkilöt: al-Sakkākī (artikkeli)",
+      "why": "Päivänä 1 näit Ṭāhā Ḥusaynin ja päivänä 5 Fontanan arvion al-Sakkākīsta. Tämä arabiankielinen artikkeli kokoaa arabimaailman keskustelun molemmat puolet (kriitikot ja puolustajat) ja perustaa oman kantansa moderniin stilistiikkaan."
+    },
+    "r26": {
+      "topic": "Nykylähestymistavat: retoriikka ja pragmatiikka (artikkeli)",
+      "why": "Yleisin moderni viitekehys retoriikan ja kielitieteen suhteelle: onko balāgha ”ytimeltään pragmaattista”? Ilman tätä kysymystä modernia arabiankielistä retoriikkakirjallisuutta on vaikea lukea. Tarjoaa teoreettisen taustan 5. ja 25. päivän al-Sakkākī-luennoille."
+    },
+    "r27": {
+      "topic": "Merkkihenkilöt: al-Zamakhsharī (tutkielmapäivä) (opinnäyte)",
+      "why": "Tutustut al-Zamakhsharīin al-Kashshāfin ulkopuolelta, hänen retoriikkasanakirjansa Asās al-balāghan kautta. Tutkielman aihe (äännekysymykset: makhraj, jahr–hams, idghām, ibdāl) kytkeytyy suoraan tanāfur-keskustelun foneettiseen pohjaan. Hyödyllinen myös tiiviin maisterintutkielman mallina."
+    },
+    "r29": {
+      "topic": "Nykylähestymistavat: retoriikka ja tekstilingvistiikka (artikkeli)",
+      "why": "Retoriikan ja kielitieteen suhteen toinen suuri akseli: lausekieliopista tekstikielioppiin. Näet, mitä hyötyä retoriikasta (erityisesti ma‘ānīsta) on tekstitasolla ja mitä ongelmia sen opetukseen liittyy. Täydentää 26. päivän pragmatiikkakehystä."
+    },
+    "r30": {
+      "topic": "Nykylähestymistavat: naẓm ja tekstianalyysi (artikkeli)",
+      "why": "Kuukauden päätös: al-Jurjānīn naẓm-teoriaa sovelletaan yhteen ma‘ānī-aiheeseen (ellipsi / ḥadhf) ja Koraanin tekstiin. Kokoaa yhteen 8. päivän ma‘ānī-aiheet, 19. ja 24. päivän naẓm-teorian sekä 29. päivän tekstilingvistiikan. Englanninkielinen teksti vahvistaa samalla termien englanninkielisiä vastineita (ellipsis = حذف, inimitability = إعجاز)."
+    }
+  }
+}

@@ -417,15 +417,11 @@
     <div class="map-topbar">
       <a class="back-pill" id="backHome" href="../index.html">← Tümerkan Çimen</a>
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-        <a class="back-pill" href="../belagat/" style="font-size:0.8rem">Belâgat Atölyesi</a>
-        <a class="back-pill" href="../lehce/" style="font-size:0.8rem">Lehçe Sözlüğü</a>
-        <a class="back-pill" href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" style="font-size:0.8rem">YDS Arapça ↗</a>
-        <a class="back-pill" href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" style="font-size:0.8rem">İ'râb Motoru ↗</a>
-        <span class="lang-switch" aria-label="Dil">
-        <button type="button" class="m-pill" data-lang-btn="tr" aria-pressed="true" style="padding:4px 10px;border:none;background:transparent">TR</button>
-        <button type="button" class="m-pill" data-lang-btn="ar" aria-pressed="false" style="padding:4px 10px;border:none;background:transparent">ع</button>
-        <button type="button" class="m-pill" data-lang-btn="en" aria-pressed="false" style="padding:4px 10px;border:none;background:transparent">EN</button>
-      </span>
+        <a class="back-pill" id="navBelagat" href="../belagat/" style="font-size:0.8rem">Belâgat Atölyesi</a>
+        <a class="back-pill" id="navLehce" href="../lehce/" style="font-size:0.8rem">Lehçe Sözlüğü</a>
+        <a class="back-pill" id="navYds" href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" style="font-size:0.8rem">YDS Arapça ↗</a>
+        <a class="back-pill" id="navIrab" href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" style="font-size:0.8rem">İ'râb Motoru ↗</a>
+        <span id="langSlot"></span>
       </div>
     </div>
 
@@ -527,9 +523,10 @@
   </footer>
 </main>
 
+<script src="../assets/i18n-core.js?v=20261226"></script>
 <script src="geo.js"></script>
 <script src="data.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=20261226"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -1,0 +1,885 @@
+{
+  "ui": {
+    "_title": "Arabisk poesi & retorikkens geografi — Tümerkan Çimen",
+    "back": "← Tümerkan Çimen",
+    "navBelagat": "Retorikværksted",
+    "navLehce": "Dialektordbog",
+    "navYds": "YDS Arabisk ↗",
+    "navIrab": "I‘rāb-motor ↗",
+    "eyebrow": "Interaktivt historisk kort & retorisk atlas",
+    "title": "Arabisk poesi <em>&amp; retorikkens geografi</em>",
+    "lead": "Byerne for 101 digtere og retoriklærde fra jāhiliyya-tiden til moderne tid (inkl. de ti mu‘allaqāt samt nahḍa- og modernismepionerer), 6 traditionsruter, 115 akademiske afhandlinger/artikler og spillet Hvem skrev værket?.",
+    "figures": "Personligheder",
+    "cities": "Byer",
+    "papers": "Afhandlinger & artikler",
+    "tabMap": "Kort & traditionslinjer",
+    "tabQuiz": "Hvem skrev værket?",
+    "tabQuizBadge": "Spil",
+    "tabLit": "Litteraturfortegnelse",
+    "all": "Alle",
+    "poets": "Digtere",
+    "scholars": "Retorik- & sproglærde",
+    "poetOne": "Digter",
+    "scholarOne": "Retorik- & sproglærd",
+    "trailsLbl": "Traditionsruter:",
+    "tagsLbl": "Delområde:",
+    "clearTrail": "Luk rute",
+    "routeLeg": "┅ Rute / traditionslinje",
+    "searchPh": "Søg efter digter, lærd, by eller værk...",
+    "play": "Afspil århundreder",
+    "pause": "Pause",
+    "allEras": "Alle epoker",
+    "until": "500 e.Kr. — ",
+    "listTitle": "Personligheder",
+    "showAll": "← Hele listen",
+    "cityFigures": "Personligheder i byen",
+    "bioLabel": "Biografi",
+    "routeLabel": "Byer og lærdomsrute",
+    "worksLabel": "Hovedværker",
+    "quoteLabel": "Udvalgt vers / citat",
+    "summaryLabel": "Litterært & videnskabeligt bidrag",
+    "papersLabel": "Afhandlinger & artikler i biblioteket",
+    "refsLabel": "Primærkilder",
+    "tdv": "TDV Islamisk Encyklopædi ↗",
+    "shamela": "Søg i Shamila ↗",
+    "arWiki": "Arabisk Wikipedia ↗",
+    "linksLabel": "Traditionslinje & samspil",
+    "noMatch": "Ingen personligheder matchede dette filter.",
+    "seas": [
+      "MIDDELHAVET",
+      "DET RØDE HAV",
+      "DEN PERSISKE BUGT",
+      "DET KASPISKE HAV"
+    ],
+    "note": "<strong>Kildenote:</strong> Personoversigterne og de 115 links til afhandlinger og artikler er koblet til samlingen <em>Retorik- &amp; litteraturværksted</em>. Ved akademiske henvisninger bør primærkilderne via TDV Islamisk Encyklopædi og Shamila-links på hvert kort lægges til grund.",
+    "footHome": "Forside",
+    "footUpdates": "Nyheder",
+    "quizDaily": "Dagens 10 spørgsmål",
+    "quizFree": "Fri øvelse",
+    "quizPrompt": "Hvem tilhører dette værk?",
+    "quizRight": "Rigtigt!",
+    "quizWrong": "Forkert — Det rigtige svar er:",
+    "quizNext": "Næste spørgsmål →",
+    "quizFinish": "Se resultat",
+    "quizDoneTitle": "Runde gennemført!",
+    "quizShare": "Del resultat",
+    "quizCopied": "Resultat kopieret til udklipsholder!",
+    "quizAgain": "Ny fri runde",
+    "quizSeeMap": "Vis på kortet →",
+    "litSearchPh": "Søg efter afhandling, artikel eller lærd...",
+    "litAll": "Alle",
+    "litTez": "Afhandling",
+    "litMakale": "Artikel",
+    "litKitap": "Bog",
+    "litOpen": "Åbn studie ↗",
+    "litEmpty": "Ingen matchende studier fundet."
+  },
+  "eras": {
+    "cahiliye": "Førislamisk tid (jāhiliyya)",
+    "emevi": "Tidlig islam & umayyaderne",
+    "abbasi": "Abbasidernes guldalder",
+    "endulus": "Al-Andalus & retorikkens højdepunkt",
+    "memluk": "Mamluk- & kommentarepoken",
+    "modern": "Nahḍa & moderne tid"
+  },
+  "cities": {
+    "kurtuba": "Córdoba",
+    "isbiliye": "Sevilla",
+    "kayrevan": "Kairouan",
+    "kahire": "Kairo",
+    "mekke": "Mekka",
+    "medine": "Medina",
+    "necid": "Najd",
+    "sam": "Damaskus",
+    "halep": "Aleppo",
+    "maarra": "Ma‘arrat al-Nu‘mān",
+    "beyrut": "Beirut",
+    "lazkiye": "Latakia",
+    "ankara": "Ankara",
+    "istanbul": "Istanbul",
+    "cizre": "Jazīrat Ibn ‘Umar (Cizre)",
+    "musul": "Mosul",
+    "hire": "Al-Ḥīra",
+    "kufe": "Kufa",
+    "bagdat": "Bagdad",
+    "samerra": "Samarra",
+    "basra": "Basra",
+    "ahvaz": "Ahvaz",
+    "siraz": "Shiraz",
+    "kazvin": "Qazvin",
+    "curcan": "Jurjān",
+    "nisabur": "Nishapur",
+    "harizm": "Khwarazm",
+    "semerkant": "Samarkand",
+    "kartaca": "Cartagena",
+    "tunus": "Tunis",
+    "lofca": "Lovetsj",
+    "edirne": "Edirne",
+    "bursa": "Bursa",
+    "desuk": "Desouk",
+    "dimyat": "Damietta",
+    "tokat": "Tokat",
+    "sivas": "Sivas",
+    "sana": "Sanaa",
+    "rey": "Rayy",
+    "isferayin": "Esfarayen",
+    "umman": "Oman",
+    "herat": "Herat",
+    "bust": "Bust",
+    "belh": "Balkh",
+    "bahreyn": "Al-Baḥrayn (Hajar)",
+    "yemame": "Al-Yamāma",
+    "kudus": "Jerusalem",
+    "amman": "Amman",
+    "asvan": "Aswan",
+    "iskenderiye": "Alexandria",
+    "tuzer": "Tozeur",
+    "hartum": "Khartoum"
+  },
+  "tagMeta": {
+    "siir": "Poesi",
+    "nahiv": "Grammatik",
+    "belagat": "Ma‘ānī & Bayān",
+    "bedi": "Badī‘",
+    "icaz": "Koranens i‘jāz",
+    "nakd": "Poesikritik",
+    "osmanli": "Osmannisk & kommentarer",
+    "misir": "Al-Azhar & Egypten",
+    "endulus": "Al-Andalus & Maghrib"
+  },
+  "trails": {
+    "muallakat": {
+      "title": "De ti mu‘allaqāt",
+      "desc": "Geografien bag de syv mu‘allaqa-digtere samt de tre klassiske tilføjelser (al-Nābigha, al-A‘shā og ‘Abīd ibn al-Abraṣ) på tværs af Najd, al-Ḥīra, al-Baḥrayn, al-Yamāma og Hijaz."
+    },
+    "icaz-nazm": {
+      "title": "I‘jāz- og naẓm-linjen",
+      "desc": "Otte grundlæggende tænkere, der sporer Koranens uefterlignelighed gennem naẓm, fra al-Jāḥiẓ til al-Jurjānī, al-Zamakhsharī og al-Rāzī."
+    },
+    "telhis-osmanli": {
+      "title": "Talkhīṣ og osmannisk retorik",
+      "desc": "Hvordan al-Sakkākīs og al-Qazwīnīs tredelte retorik rejste fra Khwarazm og Damaskus til Samarkand, Bursa, Istanbul og al-Azhar."
+    },
+    "fesahat-tenafur": {
+      "title": "Velklangs- og faṣāḥa-debatten",
+      "desc": "Hvad gør tale velklingende? Fra al-Khalīls fonetik og al-Khafājīs otte kriterier til ørets dom og den forfinede sprogsmag (dhawq)."
+    },
+    "siir-tenkidi": {
+      "title": "Klassisk poesikritik",
+      "desc": "Gammel kontra moderne stil, sammenlignende kritik (muwāzana) og poetisk forestillingsevne (takhyīl) i Bagdad, Aleppo, Kairouan og al-Andalus."
+    },
+    "nahda-modern": {
+      "title": "Nahḍa og moderne poesi",
+      "desc": "Fra al-Bārūdīs og Shawqīs genoplivning samt Muṭrāns og al-Shābbīs romantik over Gibrans mahjar-litteratur og al-Sayyābs og al-Malā’ikas frie vers-revolution til al-Jawāhirī, Qabbānī, Darwish og Adonis."
+    }
+  },
+  "figures": {
+    "imruulkays": {
+      "hijri": "d. ca. 540 e.Kr.",
+      "name": "Imru’ al-Qays",
+      "epithet": "Førislamisk mu‘allaqa-digter",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Stands, I to, lad os græde ved mindet om en elsket og en boplads ved randen af de bugtede klitter mellem al-Dakhūl og Ḥawmal."
+    },
+    "abid-ebras": {
+      "hijri": "d. ca. 555 e.Kr.",
+      "name": "‘Abīd ibn al-Abraṣ",
+      "epithet": "Førislamisk digter blandt de ti mu‘allaqāt",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Malḥūb er efterladt øde for sine beboere, og det samme er al-Quṭabiyyāt og al-Dhanūb."
+    },
+    "tarafe": {
+      "hijri": "d. ca. 564 e.Kr.",
+      "name": "Ṭarafa ibn al-‘Abd",
+      "epithet": "Mu‘allaqa-digter fra Bakr ibn Wā’il",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Efter Khawla findes spor af lejrpladser på Thahmads stenede slette, der glimter som rester af en tatovering på en håndryg."
+    },
+    "haris-hillize": {
+      "hijri": "d. ca. 570 e.Kr.",
+      "name": "Al-Ḥārith ibn Ḥilliza",
+      "epithet": "Mu‘allaqa-digter fra Bakr ibn Wā’il",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Asmā’ har varslet sin afrejse for os; mangen en gæst bliver så længe, at hans nærvær bliver trættende."
+    },
+    "amr-kulsum": {
+      "hijri": "d. ca. 584 e.Kr.",
+      "name": "‘Amr ibn Kulthūm",
+      "epithet": "Mu‘allaqa-digter og høvding for Taghlib",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Rejs dig nu med din skål og skænk os vor morgendrik, og spar ikke på vinene fra al-Andarīn."
+    },
+    "nabiga": {
+      "hijri": "d. ca. 604 e.Kr.",
+      "name": "Al-Nābigha al-Dhubyānī",
+      "epithet": "Dommer ved poesimarkedet i ‘Ukāẓ",
+      "works": "Dīwān · Undskyldningsoder (i‘tidhāriyyāt)",
+      "quote": "Thi du er en sol, og andre konger er stjerner; når solen står op, forbliver ingen enkelt stjerne synlig."
+    },
+    "antere": {
+      "hijri": "d. ca. 608 e.Kr.",
+      "name": "‘Antara ibn Shaddād",
+      "epithet": "Krigerdigter blandt mu‘allaqāt",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Har digterne efterladt nogen lap uopbødet? Eller genkendte du lejrpladsen efter al din tvivl?"
+    },
+    "zuheyr": {
+      "hijri": "d. ca. 609 e.Kr.",
+      "name": "Zuhayr ibn Abī Sulmā",
+      "epithet": "Visdommens og fredens mu‘allaqa-digter",
+      "works": "Mu‘allaqa · Ḥawliyyāt",
+      "quote": "Er disse tavse lejrspor på de stenede sletter ved al-Darrāj og al-Mutathallam det, der er tilbage efter Umm Awfā?"
+    },
+    "asa": {
+      "hijri": "d. ca. 629 e.Kr.",
+      "name": "Al-A‘shā (Maymūn ibn Qays)",
+      "epithet": "Digter blandt de ti mu‘allaqāt · Arabernes cymbel",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Tag afsked med Hurayra, for karavanen er ved at bryde op; men kan du virkelig bære en afsked, o mand?"
+    },
+    "lebid": {
+      "hijri": "d. 41/661",
+      "name": "Labīd ibn Rabī‘a",
+      "epithet": "Mu‘allaqa-digter og ledsager (mukhaḍram)",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Udslettede er bopladserne, både de korte lejre og de faste lejrpladser; i Minā er både Ghawl og Rijām groet vildt til."
+    },
+    "hutaya": {
+      "hijri": "d. ca. 45/665",
+      "name": "Al-Ḥuṭay’a",
+      "epithet": "Mukhaḍram-tidens mester i satire",
+      "works": "Dīwān al-Ḥuṭay’a",
+      "quote": "Den, der gør godt, skal aldrig mangle sin løn; godhed går aldrig tabt mellem Gud og mennesker."
+    },
+    "hassan": {
+      "hijri": "d. 54/674",
+      "name": "Ḥassān ibn Thābit",
+      "epithet": "Profetens digter",
+      "works": "Dīwān Ḥassān ibn Thābit",
+      "quote": "Mine øjne har aldrig skuet nogen skønnere end dig, og ingen kvinde har født en mere ædel."
+    },
+    "cerir": {
+      "hijri": "d. 110/728",
+      "name": "Jarīr ibn ‘Aṭiyya",
+      "epithet": "Umayyadetidens mester i naqā’iḍ og ghazal",
+      "works": "Dīwān · Naqā’iḍ",
+      "quote": "Disse øjne med dyb mørk kontrast i blikket dræbte os og bragte aldrig deres faldne tilbage til livet."
+    },
+    "ferezdak": {
+      "hijri": "d. 114/732",
+      "name": "Al-Farazdaq",
+      "epithet": "Umayyadetidens digter i fakhr og smædepoesi",
+      "works": "Dīwān · Ode til Zayn al-‘Ābidīn",
+      "quote": "Dette er ham, hvis fodtrin Mekkas dal kender, kendt af Det Hellige Hus, både inden for og uden for helligdommen."
+    },
+    "halil": {
+      "hijri": "d. 175/791",
+      "name": "Al-Khalīl ibn Aḥmad",
+      "epithet": "Grundlægger af arabisk metrik og leksikografi",
+      "works": "Kitāb al-‘Ayn · Metrikkens cirkler (‘arūḍ)",
+      "quote": "Mennesker er af fire slags: den, der ved og ved, at han ved, er en lærd — følg ham."
+    },
+    "sibeveyhi": {
+      "hijri": "d. 180/796",
+      "name": "Sībawayh",
+      "epithet": "Den arabiske grammatiks imam",
+      "works": "Al-Kitāb (Grammatikkens bog)",
+      "quote": "Dette er kapitlet om, hvad ord er på arabisk: et ord er et nomen, et verbum eller en partikel, der bærer betydning."
+    },
+    "ebu-nuvas": {
+      "hijri": "d. 198/813",
+      "name": "Abū Nuwās",
+      "epithet": "Pioner for abbasidisk modernistisk poesi",
+      "works": "Dīwān · Zuhdiyyāt",
+      "quote": "O Herre, selv om mine synder er talrige og store, ved jeg vel, at Din tilgivelse er endnu større."
+    },
+    "ferra": {
+      "hijri": "d. 207/822",
+      "name": "Al-Farrā’",
+      "epithet": "Ledende mester i Kufas grammatikskole",
+      "works": "Ma‘ānī al-Qur’ān",
+      "quote": "Søjle i Kufas grammatik; undersøgte korthed, udvidelse, spørgsmål og metafor i sit værk Ma‘ānī al-Qur’ān."
+    },
+    "ebu-ubeyde": {
+      "hijri": "d. 210/825",
+      "name": "Abū ‘Ubayda Ma‘mar ibn al-Muthannā",
+      "epithet": "Filolog fra Basra og pioner for majāz",
+      "works": "Majāz al-Qur’ān",
+      "quote": "Forklarede koraniske vendinger gennem tidlig arabisk sprogbrug; blandt de første til at anvende termen majāz om udtryksformer."
+    },
+    "ebul-atahiye": {
+      "hijri": "d. 211/826",
+      "name": "Abū al-‘Atāhiya",
+      "epithet": "Mester i asketisk og gnomisk poesi",
+      "works": "Dīwān · Dhāt al-amthāl",
+      "quote": "Gid ungdommen ville vende tilbage blot for en enkelt dag, så jeg kunne fortælle den, hvad de grå hår har gjort ved mig."
+    },
+    "ebu-temmam": {
+      "hijri": "d. 231/846",
+      "name": "Abū Tammām",
+      "epithet": "Mester i badī‘-stil og samler af al-Ḥamāsa",
+      "works": "Dīwān · Antologien al-Ḥamāsa",
+      "quote": "Sværdet bringer sandere tidender end astrologernes bøger; i dets æg ligger grænsen mellem alvor og leg."
+    },
+    "cahiz": {
+      "hijri": "d. 255/869",
+      "name": "Al-Jāḥiẓ",
+      "epithet": "Mester i arabisk prosa og grundlæggende retorik",
+      "works": "Al-Bayān wa-l-tabyīn · Dyrenes bog",
+      "quote": "Betydninger ligger spredt langs vejen, kendt af både arabere og ikke-arabere; mesterskabet ligger i ordvalget og udformningen."
+    },
+    "ibn-kuteybe": {
+      "hijri": "d. 276/889",
+      "name": "Ibn Qutayba",
+      "epithet": "Bagdad-lærd inden for adab, eksegese og kritik",
+      "works": "Ta’wīl mushkil al-Qur’ān; al-Shi‘r wa-l-shu‘arā’; Adab al-kātib",
+      "quote": "Forsvarede Koranens retorik gennem billedsprogsanalyse og foreslog en firedeling af poesien efter ordlyd og betydning."
+    },
+    "buhturi": {
+      "hijri": "d. 284/897",
+      "name": "Al-Buḥturī",
+      "epithet": "Forkæmper for naturlig lyrik (‘amūd al-shi‘r)",
+      "works": "Dīwān · Sīniyya-oden",
+      "quote": "Jeg vogtede min sjæl mod alt, hvad der kunne plette den, og hævede mig over enhver ussel mands gunst."
+    },
+    "muberred": {
+      "hijri": "d. 285/898",
+      "name": "Al-Mubarrad",
+      "epithet": "Den sidste store mester i Basras grammatikskole",
+      "works": "Al-Kāmil; al-Muqtaḍab",
+      "quote": "Hans al-Kāmil — som Ibn Khaldūn regnede blandt adabs fire grundsøjler — rummer tidlige kapitler om sammenligning og stil."
+    },
+    "ibnul-mutez": {
+      "hijri": "d. 296/908",
+      "name": "Ibn al-Mu‘tazz",
+      "epithet": "Forfatter til den første afhandling om badī‘",
+      "works": "Kitāb al-Badī‘ · Ṭabaqāt al-shu‘arā’",
+      "quote": "Samlede i Kitāb al-Badī‘ for første gang metafor, paronomasi og antitese i en selvstændig afhandling baseret på Koranen og tidlig arabisk poesi."
+    },
+    "kudame": {
+      "hijri": "d. 337/948",
+      "name": "Qudāma ibn Ja‘far",
+      "epithet": "Pioner inden for systematisk poesikritik",
+      "works": "Naqd al-shi‘r (Poesikritik)",
+      "quote": "Poesi er metrisk, rimet tale, der betegner en betydning."
+    },
+    "mutenebbi": {
+      "hijri": "d. 354/965",
+      "name": "Al-Mutanabbī",
+      "epithet": "Højdepunktet i klassisk arabisk poesi",
+      "works": "Dīwān · Sayfiyyāt",
+      "quote": "Store beslutninger kommer i mål med de beslutsomme, og ædle gerninger i mål med de ædle."
+    },
+    "amidi": {
+      "hijri": "d. 370/981",
+      "name": "Al-Āmidī",
+      "epithet": "Mester i sammenlignende poesikritik (muwāzana)",
+      "works": "Al-Muwāzana bayna Abī Tammām wa-l-Buḥturī",
+      "quote": "Forfattede den klassiske sammenlignende kritik, der satte Abū Tammāms kunstfærdige stil op mod al-Buḥturīs naturlige lyrik."
+    },
+    "rummani": {
+      "hijri": "d. 384/994",
+      "name": "Al-Rummānī",
+      "epithet": "Teoretiker inden for Koranens i‘jāz og fonetisk harmoni",
+      "works": "Al-Nukat fī i‘jāz al-Qur’ān",
+      "quote": "Opdelte veltalenhed i tre niveauer og ti kategorier og fremhævede fonetisk harmoni (talā’um) som modsætningen til dissonans."
+    },
+    "hattabi": {
+      "hijri": "d. 388/998",
+      "name": "Al-Khaṭṭābī",
+      "epithet": "Ḥadīth- og i‘jāz-lærd · forløber for naẓm-teorien",
+      "works": "Bayān i‘jāz al-Qur’ān",
+      "quote": "Placerede Koranens uefterlignelighed i foreningen af ordlyd, betydning og syntaktisk sammenføjning (naẓm) og banede vejen for al-Jurjānī."
+    },
+    "kadi-curcani": {
+      "hijri": "d. 392/1002",
+      "name": "Al-Qāḍī al-Jurjānī",
+      "epithet": "Afbalanceret dommer i striden om al-Mutanabbī",
+      "works": "Al-Wasāṭa bayna al-Mutanabbī wa-khuṣūmih",
+      "quote": "Tilbød en afmålt og retfærdig ramme til vurdering af al-Mutanabbī og bedømmelse af poetiske lån (sariqāt)."
+    },
+    "askeri": {
+      "hijri": "d. ca. 400/1009",
+      "name": "Abū Hilāl al-‘Askarī",
+      "epithet": "Mester i retorik og semantiske distinktioner",
+      "works": "Kitāb al-Ṣinā‘atayn · Al-Furūq al-lughawiyya",
+      "quote": "Efter kundskaben om Gud er den disciplin, der er mest værd at studere og beherske, videnskaben om veltalenhed og retorik."
+    },
+    "bakillani": {
+      "hijri": "d. 403/1013",
+      "name": "Al-Bāqillānī",
+      "epithet": "Ash‘ari-teolog og forfatter til I‘jāz al-Qur’ān",
+      "works": "I‘jāz al-Qur’ān; al-Taqrīb wa-l-irshād",
+      "quote": "Argumenterede for, at retoriske troper alene ikke kan forklare i‘jāz; den beror snarere på den uefterlignelige helhed i Koranens komposition."
+    },
+    "kadi-abdulcebbar": {
+      "hijri": "d. 415/1025",
+      "name": "Al-Qāḍī ‘Abd al-Jabbār",
+      "epithet": "Mu‘tazili-teolog og forløber for syntaktisk naẓm",
+      "works": "Al-Mughnī (bd. XVI: i‘jāz)",
+      "quote": "Knyttede veltalenhed ikke til isolerede ord, men til deres mønstrede syntaktiske sammenføjning — et direkte fundament for al-Jurjānīs naẓm."
+    },
+    "sealibi": {
+      "hijri": "d. 429/1038",
+      "name": "Al-Tha‘ālibī",
+      "epithet": "Filolog og litterær antologist",
+      "works": "Fiqh al-lugha · Yatīmat al-dahr",
+      "quote": "Den, der elsker Gud, elsker Hans sendebud, og den, der elsker sendebudet, elsker det arabiske sprog, hvori Bogen blev åbenbaret."
+    },
+    "maarri": {
+      "hijri": "d. 449/1057",
+      "name": "Abū al-‘Alā’ al-Ma‘arrī",
+      "epithet": "Filosofdigteren fra Ma‘arra",
+      "works": "Luzūmiyyāt · Tilgivelsens epistel (Risālat al-ghufrān)",
+      "quote": "Træd varsomt, thi jeg tror, at selve jordens skorpe intet andet er end disse legemer."
+    },
+    "ibn-resik": {
+      "hijri": "d. 456/1064",
+      "name": "Ibn Rashīq al-Qayrawānī",
+      "epithet": "Maghribinsk poetikteoretiker",
+      "works": "Al-‘Umda (Poetikkens søjle)",
+      "quote": "Udtrykket er et legeme og betydningen er dets ånd; deres bånd er som båndet mellem ånd og legeme."
+    },
+    "ibn-zeydun": {
+      "hijri": "d. 463/1071",
+      "name": "Ibn Zaydūn",
+      "epithet": "Andalusisk lyrikmester bag Nūniyya-oden",
+      "works": "Dīwān · Nūniyya-oden",
+      "quote": "Afstand har afløst vor nærhed, og fremmedgørelse står i stedet for vore søde møder."
+    },
+    "hafaci": {
+      "hijri": "d. 466/1073",
+      "name": "Ibn Sinān al-Khafājī",
+      "epithet": "Kritiker fra Aleppo og forfatter til Sirr al-faṣāḥa",
+      "works": "Sirr al-faṣāḥa (454/1062)",
+      "quote": "Opstillede otte fonetiske og leksikalske betingelser for enkeltordets velklang i Sirr al-faṣāḥa."
+    },
+    "curcani": {
+      "hijri": "d. 471/1078",
+      "name": "‘Abd al-Qāhir al-Jurjānī",
+      "epithet": "Grundlægger af klassisk arabisk retorik og naẓm-teorien",
+      "works": "Dalā’il al-i‘jāz · Asrār al-balāgha",
+      "quote": "Litterær komposition (naẓm) er intet andet end at sætte sin tale i den orden, som grammatikkens semantiske relationer kræver."
+    },
+    "zemahseri": {
+      "hijri": "d. 538/1144",
+      "name": "Al-Zamakhsharī",
+      "epithet": "Retorisk ekseget og leksikograf",
+      "works": "Al-Kashshāf · Asās al-balāgha",
+      "quote": "Anvendte ma‘ānī og bayān systematisk i al-Kashshāf og skelnede mellem bogstavelig og billedlig brug i leksikonet i Asās al-balāgha."
+    },
+    "vatvat": {
+      "hijri": "d. 573/1177",
+      "name": "Rashīd al-Dīn Waṭwāṭ",
+      "epithet": "Bro mellem arabisk og persisk badī‘-tradition",
+      "works": "Ḥadā’iq al-siḥr fī daqā’iq al-shi‘r",
+      "quote": "Sammenføjede arabiske og persiske stilfigurer i Ḥadā’iq al-siḥr og prægede poetikken i Iran og den tyrkiske verden."
+    },
+    "fahreddin-razi": {
+      "hijri": "d. 606/1210",
+      "name": "Fakhr al-Dīn al-Rāzī",
+      "epithet": "Ekseget og bro fra al-Jurjānī til al-Sakkākī",
+      "works": "Nihāyat al-ījāz fī dirāyat al-i‘jāz; Mafātīḥ al-ghayb",
+      "quote": "Omorganiserede al-Jurjānīs to hovedværker til en logisk taksonomi i Nihāyat al-ījāz og slog bro direkte til al-Sakkākī."
+    },
+    "sekkaki": {
+      "hijri": "d. 626/1229",
+      "name": "Al-Sakkākī",
+      "epithet": "Systematiker af den tredelte retorik",
+      "works": "Miftāḥ al-‘ulūm (Videnskabernes nøgle)",
+      "quote": "Forenede morfologi, syntaks og retorik i Miftāḥ al-‘ulūm og etablerede den varige tredeling: ma‘ānī, bayān og badī‘."
+    },
+    "ibnul-esir": {
+      "hijri": "d. 637/1239",
+      "name": "Ḍiyā’ al-Dīn Ibn al-Athīr",
+      "epithet": "Litteraturkritiker inden for prosa og poesi",
+      "works": "Al-Mathal al-sā’ir",
+      "quote": "Veltalenhedens videnskab står i samme forhold til prosa og vers som retsteori står til retslære."
+    },
+    "ibn-ebil-isba": {
+      "hijri": "d. 654/1256",
+      "name": "Ibn Abī al-Iṣba‘ al-Miṣrī",
+      "epithet": "Egyptisk katalogisator af badī‘-figurer",
+      "works": "Taḥrīr al-taḥbīr; Badī‘ al-Qur’ān",
+      "quote": "Udvidede og dokumenterede badī‘-figurer med koraniske og poetiske belæg og lagde grunden til badī‘iyya-genren."
+    },
+    "kartacenni": {
+      "hijri": "d. 684/1285",
+      "name": "Ḥāzim al-Qarṭājannī",
+      "epithet": "Andalusisk teoretiker om poetisk forestillingsevne (takhyīl)",
+      "works": "Minhāj al-bulaghā’ wa-sirāj al-udabā’",
+      "quote": "Forenede klassisk arabisk poetik med Ibn Sīnās og al-Fārābīs forestillingsteorier (takhyīl) i Minhāj al-bulaghā’."
+    },
+    "kazvini": {
+      "hijri": "d. 739/1338",
+      "name": "Al-Khaṭīb al-Qazwīnī",
+      "epithet": "Arkitekt bag det klassiske retorikpensum",
+      "works": "Talkhīṣ al-Miftāḥ · Al-Īḍāḥ",
+      "quote": "Veltalenhed i tale er dens overensstemmelse med situationens krav forenet med sproglig klarhed."
+    },
+    "yahya-alevi": {
+      "hijri": "d. 749/1348",
+      "name": "Yaḥyā ibn Ḥamza al-‘Alawī",
+      "epithet": "Yemenitisk forfatter til det encyklopædiske værk al-Ṭirāz",
+      "works": "Al-Ṭirāz al-mutaḍammin li-asrār al-balāgha",
+      "quote": "Kombinerede al-Jurjānī og Ibn al-Athīr i det omfattende al-Ṭirāz og gjorde æstetisk smag (dhawq) til den endelige dommer over velklang."
+    },
+    "ibnul-verdi": {
+      "hijri": "d. 749/1349",
+      "name": "Ibn al-Wardī",
+      "epithet": "Digter bag det berømte læredigt Lāmiyya",
+      "works": "Lāmiyyat Ibn al-Wardī · Dīwān",
+      "quote": "Vend dig bort fra ørkesløse sange og letfærdige vers; tal det afgørende og hold dig fra letsind."
+    },
+    "subki": {
+      "hijri": "d. 773/1372",
+      "name": "Bahā’ al-Dīn al-Subkī",
+      "epithet": "Forfatter til den store Talkhīṣ-kommentar ‘Arūs al-afrāḥ",
+      "works": "‘Arūs al-afrāḥ fī sharḥ Talkhīṣ al-Miftāḥ",
+      "quote": "Hans ‘Arūs al-afrāḥ blev en af grundkommentarerne i den klassiske samling Shurūḥ al-Talkhīṣ."
+    },
+    "teftazani": {
+      "hijri": "d. 792/1390",
+      "name": "Sa‘d al-Dīn al-Taftāzānī",
+      "epithet": "Mesterkommentator til al-Qazwīnīs Talkhīṣ",
+      "works": "Al-Muṭawwal · Mukhtaṣar al-ma‘ānī",
+      "quote": "Hans to kommentarer til al-Qazwīnīs Talkhīṣ — al-Muṭawwal og Mukhtaṣar al-ma‘ānī — tjente i århundreder som kernepensum i retorik ved madrasaer."
+    },
+    "seyyid-serif": {
+      "hijri": "d. 816/1413",
+      "name": "Al-Sayyid al-Sharīf al-Jurjānī",
+      "epithet": "Forfatter til al-Miṣbāḥ og al-Ta‘rīfāt · al-Taftāzānīs rival",
+      "works": "Al-Miṣbāḥ fī sharḥ al-Miftāḥ; Ḥāshiya ‘alā al-Muṭawwal; al-Ta‘rīfāt",
+      "quote": "Berømt for sine lærde debatter med al-Taftāzānī; hans glosse til al-Muṭawwal og kommentar til al-Miftāḥ forankrede osmanniske undervisningsplaner."
+    },
+    "molla-husrev": {
+      "hijri": "d. 885/1480",
+      "name": "Molla Hüsrev",
+      "epithet": "Osmannisk shaykh al-islām og kommentator til al-Muṭawwal",
+      "works": "Ḥāshiya ‘alā al-Muṭawwal",
+      "quote": "Blandt de tidligste osmanniske lærde, der skrev glosser til al-Muṭawwal ved siden af sine banebrydende værker inden for retslære."
+    },
+    "hasan-celebi": {
+      "hijri": "d. 886/1481",
+      "name": "Hasan Çelebi al-Fanārī",
+      "epithet": "Barnebarn af Molla Fanārī og førende osmannisk glossator",
+      "works": "Ḥāshiya ‘alā al-Muṭawwal",
+      "quote": "Hans glosse til al-Muṭawwal var blandt de mest studerede superkommentarer i retorik på osmanniske madrasaer."
+    },
+    "semerkandi": {
+      "hijri": "d. efter 888/1483",
+      "name": "Abū al-Qāsim al-Samarqandī",
+      "epithet": "Forfatter til den klassiske afhandling om metafor",
+      "works": "Al-Risāla al-Samarqandiyya (Risālat al-isti‘ārāt)",
+      "quote": "Hans koncise afhandling om metafor (al-Risāla al-Samarqandiyya) blev en selvstændig kerne-lærebog i osmanniske skoler."
+    },
+    "suyuti": {
+      "hijri": "d. 911/1505",
+      "name": "Jalāl al-Dīn al-Suyūṭī",
+      "epithet": "Encyklopædisk mamlukisk lærd inden for sprog- og koranvidenskab",
+      "works": "Al-Muzhir; al-Itqān; Mu‘tarak al-aqrān; ‘Uqūd al-jumān (versificering af Talkhīṣ)",
+      "quote": "Versificerede al-Talkhīṣ i ‘Uqūd al-jumān og bevarede århundreders sproglig og retorisk viden i al-Muzhir og al-Itqān."
+    },
+    "kemalpasazade": {
+      "hijri": "d. 940/1534",
+      "name": "Kemalpaşazade (Ibn Kamāl)",
+      "epithet": "Osmannisk polyhistor og forfatter til sproglige afhandlinger",
+      "works": "Retorikafhandlinger; al-Falāḥ sharḥ al-Marāḥ (morfologi)",
+      "quote": "Forfattede hundredvis af afhandlinger på arabisk, persisk og tyrkisk og prægede osmannisk filologi, syntaks og retorik."
+    },
+    "isferayini": {
+      "hijri": "d. 945/1538",
+      "name": "‘Iṣām al-Dīn al-Isfarāyīnī",
+      "epithet": "Forfatter til al-Aṭwal og kommentator til al-Samarqandiyya",
+      "works": "Al-Aṭwal (Talkhīṣ-kommentar); Sharḥ al-Risāla al-Samarqandiyya",
+      "quote": "Skrev al-Aṭwal — endnu mere udførlig end al-Muṭawwal — sammen med en udbredt kommentar til al-Samarqandiyya."
+    },
+    "desuki": {
+      "hijri": "d. 1230/1815",
+      "name": "Muḥammad al-Dasūqī",
+      "epithet": "Azhar-glossator til al-Taftāzānīs Mukhtaṣar",
+      "works": "Ḥāshiya ‘alā Mukhtaṣar al-Sa‘d",
+      "quote": "Hans glosse til al-Taftāzānīs Mukhtaṣar blev en grundpille i retorikundervisningen ved al-Azhar."
+    },
+    "yazici": {
+      "hijri": "1800–1871",
+      "name": "Nāṣīf al-Yāzijī",
+      "epithet": "Nahḍa-grammatiker og genopliver af klassisk retorik",
+      "works": "Faṣl al-khiṭāb · Majma‘ al-baḥrayn",
+      "quote": "I 1800-tallets Beirut genoplivede hans Faṣl al-khiṭāb og Majma‘ al-baḥrayn klassisk arabisk grammatik, retorik og maqāma-traditionen."
+    },
+    "sidyak": {
+      "hijri": "1804–1887",
+      "name": "Aḥmad Fāris al-Shidyāq",
+      "epithet": "Nahḍa-leksikograf, satiriker og udgiver",
+      "works": "Ghunyat al-ṭālib · Ben over ben (al-Sāq ‘alā al-sāq)",
+      "quote": "På tværs af Libanon, Kairo og Istanbul formede han moderne arabisk prosa gennem leksikografisk kritik, grammatik (Ghunyat al-ṭālib) og avisen al-Jawā’ib."
+    },
+    "cevdet-pasa": {
+      "hijri": "d. 1312/1895",
+      "name": "Ahmed Cevdet Paşa",
+      "epithet": "Forfatter til Belâgat-ı Osmâniyye og formand for Mecelle-kommissionen",
+      "works": "Belâgat-ı Osmâniyye (1299/1882)",
+      "quote": "Tilpassede klassisk arabisk retorik til osmannisk tyrkisk med strukturerede eksempler i Belâgat-ı Osmâniyye (1882)."
+    },
+    "barudi": {
+      "hijri": "d. 1904",
+      "name": "Maḥmūd Sāmī al-Bārūdī",
+      "epithet": "Grundlægger af den nyklassiske genoplivning (iḥyā’)",
+      "works": "Dīwān al-Bārūdī · Mukhtārāt",
+      "quote": "Hvis et menneske ikke afværger tyranniets hånd, når den rammer, så lad det ikke sørge, når dets værdighed går tabt."
+    },
+    "menfeluti": {
+      "hijri": "d. 1924",
+      "name": "Muṣṭafā Luṭfī al-Manfalūṭī",
+      "epithet": "Mester i nahḍa-tidens prosastil",
+      "works": "Al-Naẓarāt · Al-‘Abarāt",
+      "quote": "Sand ære vindes ved at vie sit liv til tjeneste for det menneskelige samfund."
+    },
+    "cibran": {
+      "hijri": "d. 1931",
+      "name": "Kahlil Gibran (Jubrān Khalīl Jubrān)",
+      "epithet": "Leder af Penneforbundet (mahjar-litteratur)",
+      "works": "Profeten · Al-Mawākib · Brudte vinger",
+      "quote": "Giv mig rørfløjten og syng, thi sangen er tilværelsens hemmelighed."
+    },
+    "sevki": {
+      "hijri": "1868–1932",
+      "name": "Aḥmad Shawqī",
+      "epithet": "Digternes fyrste (Amīr al-shu‘arā’)",
+      "works": "Al-Shawqiyyāt · Nahj al-burda",
+      "quote": "Rejs dig for læreren og vis ham fuld ærbødighed; læreren er næsten som en sendebud."
+    },
+    "hafiz-ibrahim": {
+      "hijri": "d. 1932",
+      "name": "Ḥāfiẓ Ibrāhīm",
+      "epithet": "Nilens digter",
+      "works": "Dīwān · Ode til det arabiske sprog",
+      "quote": "Jeg er havet, i hvis dyb perlerne ligger skjult; har de spurgt dykkeren om mine skaller?"
+    },
+    "sabbi": {
+      "hijri": "d. 1934",
+      "name": "Abū al-Qāsim al-Shābbī",
+      "epithet": "Tunesisk romantisk digter",
+      "works": "Livets sange · Den poetiske fantasi hos araberne",
+      "quote": "Hvis folket en dag vil leve, da må skæbnen uundgåeligt svare."
+    },
+    "rafii": {
+      "hijri": "d. 1937",
+      "name": "Muṣṭafā Ṣādiq al-Rāfi‘ī",
+      "epithet": "Mester i moderne arabisk retorik og prosa",
+      "works": "Waḥy al-qalam · I‘jāz al-Qur’ān",
+      "quote": "Aldrig ydmyges et folks sprog, uden at folket selv ydmyges, og aldrig går det tilbage, uden at dets lykke viger."
+    },
+    "ibrahim-tukan": {
+      "hijri": "d. 1941",
+      "name": "Ibrāhīm Ṭūqān",
+      "epithet": "Pioner for palæstinensisk modstandspoesi",
+      "works": "Dīwān · Mawṭinī",
+      "quote": "Mit fædreland, mit fædreland! Højhed, skønhed, pragt og glans bor på dine høje."
+    },
+    "hasimi": {
+      "hijri": "d. 1362/1943",
+      "name": "Aḥmad al-Hāshimī",
+      "epithet": "Forfatter til den udbredte Jawāhir al-balāgha",
+      "works": "Jawāhir al-balāgha fī al-ma‘ānī wa-l-bayān wa-l-badī‘",
+      "quote": "Præsenterede al-Qazwīnīs system i tilgængelig form med rige eksempler i Jawāhir al-balāgha, som stadig undervises verden over."
+    },
+    "rusafi": {
+      "hijri": "d. 1945",
+      "name": "Ma‘rūf al-Ruṣāfī",
+      "epithet": "Irakisk samfundskritisk nahḍa-digter",
+      "works": "Dīwān al-Ruṣāfī · Daf‘ al-hujna",
+      "quote": "O folk, tal ikke — thi selve talen er forbudt!"
+    },
+    "carim-emin": {
+      "hijri": "d. 1368/1949",
+      "name": "‘Alī al-Jārim & Muṣṭafā Amīn",
+      "epithet": "Forfattere til al-Balāgha al-wāḍiḥa",
+      "works": "Al-Balāgha al-wāḍiḥa",
+      "quote": "Skabte al-Balāgha al-wāḍiḥa med en klar regel–eksempel–øvelse-pædagogik, der anvendes vidt i Egypten og Tyrkiet."
+    },
+    "mutran": {
+      "hijri": "d. 1949",
+      "name": "Khalīl Muṭrān",
+      "epithet": "De to landes digter · Pioner for arabisk romantik",
+      "works": "Dīwān al-Khalīl · Al-Masā’ (Aften)",
+      "quote": "En sygdom ramte mig, og jeg bildte mig ind, at den ville læge min længsel, men min pine blev blot fordoblet."
+    },
+    "arar": {
+      "hijri": "d. 1949",
+      "name": "Muṣṭafā Wahbī al-Tall (‘Arār)",
+      "epithet": "Jordans nationaldigter",
+      "works": "‘Ashiyyāt Wādī al-Yābis",
+      "quote": "Blandt nomadeteltene findes hverken slave eller trælkvinde, ej heller trælle klædt i frie mænds dragt."
+    },
+    "meragi": {
+      "hijri": "d. 1371/1952",
+      "name": "Aḥmad Muṣṭafā al-Marāghī",
+      "epithet": "Azhar-ekseget og historiker for arabisk retorik",
+      "works": "‘Ulūm al-balāgha; Tārīkh ‘ulūm al-balāgha",
+      "quote": "Forfattede ‘Ulūm al-balāgha og en retorikhistorie og fremhævede sund sprogsmag (dhawq salīm) i stilbedømmelsen."
+    },
+    "ebu-madi": {
+      "hijri": "d. 1957",
+      "name": "Īliyyā Abū Māḍī",
+      "epithet": "Mahjar-digter med eftertænksomhed og optimisme",
+      "works": "Al-Jadāwil · Al-Khamā’il · Talismanerne",
+      "quote": "Jeg kom uden at vide hvorfra, dog kom jeg; og da jeg så en vej foran mig, gik jeg videre."
+    },
+    "akkad": {
+      "hijri": "d. 1964",
+      "name": "‘Abbās Maḥmūd al-‘Aqqād",
+      "epithet": "Medstifter af Dīwān-skolen · Kritiker og tænker",
+      "works": "Al-Dīwān · Al-‘Abqariyyāt",
+      "quote": "Forsvarede den organiske enhed i det arabiske digt og definerede poesi som autentisk selvudtryk frem for lejlighedshåndværk."
+    },
+    "seyyab": {
+      "hijri": "d. 1964",
+      "name": "Badr Shākir al-Sayyāb",
+      "epithet": "Pioner for moderne arabiske frie vers",
+      "works": "Regnsang (Unshūdat al-maṭar)",
+      "quote": "Dine øjne er to palmelunde ved daggryets time, eller to balkoner, hvorfra månen begynder at vige."
+    },
+    "emin-huli": {
+      "hijri": "d. 1385/1966",
+      "name": "Amīn al-Khūlī",
+      "epithet": "Pioner for litterær eksegese og fornyelse af retorikken",
+      "works": "Manāhij tajdīd fī al-naḥw wa-l-balāgha wa-l-tafsīr wa-l-adab",
+      "quote": "Opfordrede i Manāhij tajdīd til at forny arabisk retorik gennem stilistik og litterær sensibilitet."
+    },
+    "taha-huseyin": {
+      "hijri": "d. 1973",
+      "name": "Ṭāhā Ḥusayn",
+      "epithet": "Den arabiske litteraturs dekan",
+      "works": "Dagene (al-Ayyām) · Onsdagssamtaler",
+      "quote": "Han kan ikke huske navnet på den dag eller placere den dér, hvor Gud satte den i måneden og året."
+    },
+    "emel-dunkul": {
+      "hijri": "d. 1983",
+      "name": "Amal Dunqul",
+      "epithet": "Ikonisk stemme i egyptisk modernistisk poesi",
+      "works": "Papirer fra værelse 8 · Slut ikke fred",
+      "quote": "Slut ikke fred, selv om de skænker dig guld! Hvis jeg stikker dine øjne ud og sætter to juveler i deres sted, kan du da se?"
+    },
+    "nuayme": {
+      "hijri": "d. 1988",
+      "name": "Mīkhā’īl Nu‘ayma",
+      "epithet": "Teoretiker inden for mahjar-litteraturkritik",
+      "works": "Sien (al-Ghirbāl) · Mirdads bog",
+      "quote": "Definerede litteraturkritik som en si, der skiller levende, autentisk kunst fra stiv formel efterligning."
+    },
+    "ebu-rise": {
+      "hijri": "d. 1990",
+      "name": "‘Umar Abū Rīsha",
+      "epithet": "Syrisk nyklassisk og episk digter",
+      "works": "Dīwān · Efter Nakba",
+      "quote": "O min nation, har du endnu blandt nationerne en prædikestol for sværdet eller for pennen?"
+    },
+    "cevahiri": {
+      "hijri": "d. 1997",
+      "name": "Muḥammad Mahdī al-Jawāhirī",
+      "epithet": "Det 20. århundredes største klassiske arabiske digter",
+      "works": "Dīwān · O overflodens Tigris",
+      "quote": "På afstand har jeg hilst dine bredder — hils mig igen, o overflodens Tigris, o havernes moder!"
+    },
+    "nizar-kabbani": {
+      "hijri": "d. 1998",
+      "name": "Nizār Qabbānī",
+      "epithet": "Syriens fejrede digter om kærlighed, Damaskus og politik",
+      "works": "Damaskus-digt · Randnoter til nederlagets bog",
+      "quote": "Her er Damaskus, her er bæger og vin; jeg er forelsket, og visse kærligheder skærer ind til benet."
+    },
+    "beyati": {
+      "hijri": "d. 1999",
+      "name": "‘Abd al-Wahhāb al-Bayātī",
+      "epithet": "Pioner for irakisk frie vers- og eksilpoesi",
+      "works": "Knuste krukker · Ord, der ikke dør",
+      "quote": "Solen, de magre æsler og fluerne — og en gammel soldats støvle, der går fra hånd til hånd."
+    },
+    "fedva-tukan": {
+      "hijri": "d. 2003",
+      "name": "Fadwā Ṭūqān",
+      "epithet": "Førende palæstinensisk kvindelig digter",
+      "works": "Alene med dagene · En bjergrig rejse",
+      "quote": "Det er mig nok at forblive i mit fædrelands favn — som jord, græs og en enkelt blomst."
+    },
+    "sevki-dayf": {
+      "hijri": "d. 1426/2005",
+      "name": "Shawqī Ḍayf",
+      "epithet": "Førende moderne historiker inden for arabisk litteratur og retorik",
+      "works": "Al-Balāgha: taṭawwur wa-tārīkh (1965)",
+      "quote": "Skrev standardværket om retorikkens historie (al-Balāgha: taṭawwur wa-tārīkh) samt en 10-binds arabisk litteraturhistorie."
+    },
+    "necib-mahfuz": {
+      "hijri": "d. 2006",
+      "name": "Naguib Mahfouz",
+      "epithet": "Nobelprismodtager (1988) · Forfatter til Kairo-trilogien",
+      "works": "Kairo-trilogien · Gebelawis børn · Midaq-gyden",
+      "quote": "Forvandlede den kairinske gyde til et universelt spejl af menneskelighed, tid og samfundsforandring."
+    },
+    "magut": {
+      "hijri": "d. 2006",
+      "name": "Muḥammad al-Māghūṭ",
+      "epithet": "Pioner for det arabiske prosadigt",
+      "works": "Sorg i måneskin · Glæde er ikke mit erhverv",
+      "quote": "Formede det moderne arabiske prosadigt med et skarpt hverdagssprog, der forener sort ironi med dyb menneskelig sorg."
+    },
+    "nazik-melaike": {
+      "hijri": "d. 2007",
+      "name": "Nāzik al-Malā’ika",
+      "epithet": "Pioner og teoretiker for arabiske frie vers",
+      "works": "Nattens elsker · Samtidspoesiens spørgsmål",
+      "quote": "Natten er blevet tavs; lyt til ekkoet af støn — i mørkets dyb, under stilheden, over de døde."
+    },
+    "mahmud-dervis": {
+      "hijri": "d. 2008",
+      "name": "Maḥmūd Darwīsh",
+      "epithet": "Palæstinas nationaldigter og moderne arabisk ikon",
+      "works": "Olivenblade · Vægmaleri (Jidāriyya)",
+      "quote": "På denne jord findes det, der gør livet værd at leve: aprils tøven, duften af brød ved daggry."
+    },
+    "tayyib-salih": {
+      "hijri": "d. 2009",
+      "name": "Al-Ṭayyib Ṣāliḥ",
+      "epithet": "Sudanesisk romanforfatter · Forfatter til Træktid mod nord",
+      "works": "Træktid mod nord (Mawsim al-hijra ilā al-shamāl) · Zeins bryllup",
+      "quote": "Træktid mod nord står blandt det 20. århundredes hovedværker om mødet mellem øst og vest og spørgsmålet om identitet."
+    },
+    "suleyman-isa": {
+      "hijri": "1921–2013",
+      "name": "Sulaymān al-‘Īsā",
+      "epithet": "Syrisk digter og pioner inden for arabisk børnepoesi",
+      "works": "Dīwān al-aṭfāl (Børnenes dīwān)",
+      "quote": "En førende stemme i moderne syrisk poesi, der gennem Dīwān al-aṭfāl grundlagde en rig og rytmisk arabisk børnepoesitradition."
+    },
+    "semih-kasim": {
+      "hijri": "d. 2014",
+      "name": "Samīḥ al-Qāsim",
+      "epithet": "Palæstinensisk modstandsdigter",
+      "works": "Gydernes sange · Oprejst går jeg",
+      "quote": "Oprejst går jeg, med løftet hoved går jeg; i min hånd en olivengren og på min skulder min båre."
+    },
+    "adonis": {
+      "hijri": "f. 1930",
+      "name": "Adonis (‘Alī Aḥmad Sa‘īd)",
+      "epithet": "Førende stemme i moderne arabisk poesi og poetik",
+      "works": "Ental i flertalsform · Det statiske og det dynamiske",
+      "quote": "Genlæste den arabiske litteraturkanon i Det statiske og det dynamiske og banede vejen for eksperimenterende moderne poetik i værker som Ental i flertalsform."
+    },
+    "ebu-dib": {
+      "hijri": "Samtidig",
+      "name": "Kamal Abu-Deeb",
+      "epithet": "Moderne teoretiker om al-Jurjānīs poetiske billedsprog",
+      "works": "Al-Jurjānī’s Theory of Poetic Imagery (1979)",
+      "quote": "Slog bro mellem al-Jurjānīs teori om poetisk billedsprog og moderne litteraturteori i sin skelsættende afhandling fra 1979 (Oxford / SOAS)."
+    },
+    "ebu-musa": {
+      "hijri": "Samtidig",
+      "name": "Muḥammad Muḥammad Abū Mūsā",
+      "epithet": "Førende samtidig Azhar-mester i retorik",
+      "works": "Al-Balāgha al-Qur’āniyya fī tafsīr al-Zamakhsharī; al-I‘jāz al-balāghī; Dalālāt al-tarākīb",
+      "quote": "Genoplivede dybdegående analytiske læsninger af al-Jurjānī og al-Zamakhsharī i Dalālāt al-tarākīb og al-Balāgha al-Qur’āniyya."
+    }
+  }
+}

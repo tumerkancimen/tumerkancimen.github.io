@@ -1,21 +1,82 @@
-/* Ürdün & Şam Günlük Arapçası Sözlüğü — Arama, Çalışma Kartları ve Günlük 6'lı Eşleştirme */
+/* Ürdün & Şam Günlük Arapçası Sözlüğü — Arama, Çalışma Kartları ve Günlük 6'lı Eşleştirme (17 Dil) */
 (function () {
   'use strict';
   const DATA = window.LEHCE_DATA || [];
   if (!DATA.length) return;
 
+  const I18N = window.AIBIC_I18N;
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 
-  const CATS = {
-    all: 'Tümü',
-    mutfak: 'Mutfak & Yiyecek',
-    ev: 'Ev & Eşya',
-    sehir: 'Şehir & Teknoloji',
-    ifade: 'Günlük İfadeler',
-    fiil: 'Fiiller',
-    duygu: 'İnsan, Duygu & Genel'
+  const UI_TR = {
+    _title: 'Günlük Arapça Lehçe Sözlüğü (Ürdün & Şam) — Tümerkan Çimen',
+    _desc: 'Ürdün ve Şam günlük konuşma Arapçasından 800 kelime ve ifade: anlık arama, telaffuz dinleme, çalışma kartları ve günlük 6\'lı eşleştirme.',
+    back: '← Tümerkan Çimen',
+    navBelagat: 'Belâgat Atölyesi',
+    navHarita: 'Harita & Silsileler',
+    navYds: 'YDS Arapça ↗',
+    navIrab: "İ'râb Motoru ↗",
+    eyebrow: 'Günlük Konuşma Arapçası · Ürdün & Şam',
+    title: 'Günlük Arapça <em>Lehçe Sözlüğü</em>',
+    lead: 'Ürdün’de geçen beş yılın saha notlarından derlenen 800 günlük kelime, deyim ve sokak ifadesi — anlık arama, çalışma kartları ve günlük eşleştirme oyunuyla.',
+    statWord: 'Kelime',
+    statKnown: 'Öğrenilen',
+    tabsAria: 'Sözlük modları',
+    tabDict: 'Sözlük & Arama',
+    tabCards: 'Çalışma Kartları',
+    tabMatch: 'Günün Eşleştirmesi',
+    footCopy: '© 2026 Tümerkan Çimen · Ürdün & Şam Lehçesi',
+    footHome: 'Ana sayfa',
+    footBelagat: 'Belâgat',
+    footHarita: 'Harita',
+    footUpdates: 'Yenilikler',
+    cat_all: 'Tümü',
+    cat_mutfak: 'Mutfak & Yiyecek',
+    cat_ev: 'Ev & Eşya',
+    cat_sehir: 'Şehir & Teknoloji',
+    cat_ifade: 'Günlük İfadeler',
+    cat_fiil: 'Fiiller',
+    cat_duygu: 'İnsan, Duygu & Genel',
+    searchPh: 'Arapça veya anlam ara...',
+    wordsUnit: 'kelime',
+    listen: 'Dinle',
+    copy: 'Kopyala',
+    prev: '← Önceki',
+    next: 'Sonraki →',
+    pageOf: 'Sayfa',
+    cardLabel: 'Kart',
+    tapToReveal: 'Anlamını görmek için karta dokun',
+    knownDone: 'Öğrenildi ✓',
+    markKnown: 'Öğrendim ✓',
+    nextCard: 'Sonraki kart →',
+    daily6: '✦ Günün 6 Kelimesi',
+    freeRound: 'Serbest Tur',
+    secUnit: 'sn',
+    matchHint: 'Arapça ifadeyi karşılığıyla eşleştir',
+    errorsLabel: 'Hata:',
+    completed: 'Tamamlandı!',
+    errWord: 'hata',
+    shareScore: 'Skoru paylaş',
+    copiedScore: 'Skor panoya kopyalandı!',
+    newFreeRound: 'Yeni serbest tur',
+    shareTitle: 'Günün Lehçe Eşleştirmesi'
   };
+
+  const CAT_KEYS = ['all', 'mutfak', 'ev', 'sehir', 'ifade', 'fiil', 'duygu'];
+  let pack = null;
+  let lang = I18N ? I18N.getLang('tr') : 'tr';
+  const loadPack = I18N ? I18N.createLoader('i18n', '20261226') : () => Promise.resolve(null);
+
+  function T(k) {
+    return (pack && pack.ui && pack.ui[k]) || UI_TR[k] || k;
+  }
+  function catName(c) {
+    return T('cat_' + c);
+  }
+  function meaning(w) {
+    if (lang === 'tr' || !pack || !pack.w) return w.tr;
+    return pack.w[w.tr] || w.tr;
+  }
 
   const KNOWN_KEY = 'lehce_known_v1';
   function getKnown() {
@@ -42,7 +103,6 @@
 
   const SPK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9 9 0 0 1 0 14"/></svg>';
 
-  // Interleave categories for a rich, varied default view instead of grouped synonym runs
   const INTERLEAVED = (() => {
     const order = ['ifade', 'mutfak', 'fiil', 'ev', 'sehir', 'duygu'];
     const buckets = order.map((c) => DATA.filter((w) => w.c === c));
@@ -67,7 +127,7 @@
     const base = (dCat === 'all' && !q) ? INTERLEAVED : DATA;
     const list = base.filter((w) => {
       if (dCat !== 'all' && w.c !== dCat) return false;
-      if (q && !`${w.ar} ${w.tr} ${w.p}`.toLowerCase().includes(q)) return false;
+      if (q && !`${w.ar} ${meaning(w)} ${w.tr} ${w.p}`.toLowerCase().includes(q)) return false;
       return true;
     });
     const perPage = 60;
@@ -79,23 +139,23 @@
     host.innerHTML = `
       <div class="bar">
         <div class="row-g">
-          ${Object.entries(CATS).map(([k, v]) => `<button type="button" class="pill-btn" data-dcat="${k}" aria-pressed="${dCat === k}">${esc(v)}</button>`).join('')}
+          ${CAT_KEYS.map((k) => `<button type="button" class="pill-btn" data-dcat="${k}" aria-pressed="${dCat === k}">${esc(catName(k))}</button>`).join('')}
         </div>
         <div class="row-g">
-          <input type="search" id="dSearch" class="inp" value="${esc(dQuery)}" placeholder="Arapça veya Türkçe ara...">
-          <span style="font-size:0.83rem;color:var(--ink-muted)"><b>${list.length}</b> kelime</span>
+          <input type="search" id="dSearch" class="inp" value="${esc(dQuery)}" placeholder="${esc(T('searchPh'))}">
+          <span style="font-size:0.83rem;color:var(--ink-muted)"><b>${list.length}</b> ${esc(T('wordsUnit'))}</span>
         </div>
       </div>
 
       <div class="w-grid">
         ${slice.map((w, i) => `<article class="w-card">
           <div class="w-ar" lang="ar" dir="rtl">${esc(w.ar)}</div>
-          <div class="w-tr">${esc(w.tr)}</div>
+          <div class="w-tr">${esc(meaning(w))}</div>
           <div class="w-foot">
-            <span class="w-pron">${w.p ? esc(w.p) : esc(CATS[w.c] || '')}</span>
+            <span class="w-pron">${w.p ? esc(w.p) : esc(catName(w.c) || '')}</span>
             <div class="row-g" style="gap:4px">
-              <button type="button" class="w-mini-btn" data-spk="${i}" title="Dinle" aria-label="Dinle">${SPK_SVG}</button>
-              <button type="button" class="w-mini-btn" data-cp="${i}" title="Kopyala">Kopyala</button>
+              <button type="button" class="w-mini-btn" data-spk="${i}" title="${esc(T('listen'))}" aria-label="${esc(T('listen'))}">${SPK_SVG}</button>
+              <button type="button" class="w-mini-btn" data-cp="${i}" title="${esc(T('copy'))}">${esc(T('copy'))}</button>
               <button type="button" class="w-mini-btn" data-kn="${esc(w.ar)}" style="${known.has(w.ar) ? 'border-color:var(--emerald);color:var(--emerald)' : ''}">${known.has(w.ar) ? '✓' : '+'}</button>
             </div>
           </div>
@@ -103,9 +163,9 @@
       </div>
 
       ${totalPages > 1 ? `<div class="row-g" style="justify-content:center;padding-bottom:32px;gap:12px">
-        <button type="button" class="pill-btn" id="dPrev" ${dPage <= 1 ? 'disabled' : ''}>← Önceki</button>
-        <span style="font-size:0.86rem;color:var(--ink-muted)">Sayfa ${dPage} / ${totalPages}</span>
-        <button type="button" class="pill-btn" id="dNext" ${dPage >= totalPages ? 'disabled' : ''}>Sonraki →</button>
+        <button type="button" class="pill-btn" id="dPrev" ${dPage <= 1 ? 'disabled' : ''}>${esc(T('prev'))}</button>
+        <span style="font-size:0.86rem;color:var(--ink-muted)">${esc(T('pageOf'))} ${dPage} / ${totalPages}</span>
+        <button type="button" class="pill-btn" id="dNext" ${dPage >= totalPages ? 'disabled' : ''}>${esc(T('next'))}</button>
       </div>` : ''}
     `;
 
@@ -121,7 +181,7 @@
     host.querySelectorAll('[data-cp]').forEach((b) => {
       b.onclick = async () => {
         const w = slice[Number(b.dataset.cp)];
-        try { await navigator.clipboard.writeText(`${w.ar} — ${w.tr}`); b.textContent = '✓'; setTimeout(() => { b.textContent = 'Kopyala'; }, 1200); } catch (_) {}
+        try { await navigator.clipboard.writeText(`${w.ar} — ${meaning(w)}`); b.textContent = '✓'; setTimeout(() => { b.textContent = T('copy'); }, 1200); } catch (_) {}
       };
     });
     host.querySelectorAll('[data-kn]').forEach((b) => {
@@ -156,21 +216,21 @@
 
     host.innerHTML = `
       <div class="bar" style="justify-content:center">
-        ${Object.entries(CATS).map(([k, v]) => `<button type="button" class="pill-btn" data-fcat="${k}" aria-pressed="${fcCat === k}">${esc(v)}</button>`).join('')}
+        ${CAT_KEYS.map((k) => `<button type="button" class="pill-btn" data-fcat="${k}" aria-pressed="${fcCat === k}">${esc(catName(k))}</button>`).join('')}
       </div>
       <div class="fc-wrap">
         <div class="fc-card" id="fcBox" role="button" tabindex="0">
-          <span style="font-size:0.74rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-muted)">${esc(CATS[w.c])} · Kart ${(fcIdx % fcDeck.length) + 1} / ${fcDeck.length}</span>
+          <span style="font-size:0.74rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-muted)">${esc(catName(w.c))} · ${esc(T('cardLabel'))} ${(fcIdx % fcDeck.length) + 1} / ${fcDeck.length}</span>
           <div class="fc-ar" lang="ar" dir="rtl">${esc(w.ar)}</div>
           ${w.p ? `<div class="w-pron" style="font-size:0.9rem">${esc(w.p)}</div>` : ''}
           ${fcFlipped
-            ? `<div class="fc-tr" style="margin-top:8px">${esc(w.tr)}</div>`
-            : `<div style="font-size:0.86rem;color:var(--ink-muted);margin-top:10px">Türkçe anlamını görmek için karta dokun</div>`}
+            ? `<div class="fc-tr" style="margin-top:8px">${esc(meaning(w))}</div>`
+            : `<div style="font-size:0.86rem;color:var(--ink-muted);margin-top:10px">${esc(T('tapToReveal'))}</div>`}
         </div>
         <div class="row-g" style="justify-content:center;margin-top:14px;gap:10px">
-          <button type="button" class="pill-btn" id="fcSpk" style="display:inline-flex;align-items:center;gap:6px">${SPK_SVG} Dinle</button>
-          <button type="button" class="pill-btn is-emerald" id="fcKnow">${isKnown ? 'Öğrenildi ✓' : 'Öğrendim ✓'}</button>
-          <button type="button" class="pill-btn is-accent" id="fcNext">Sonraki kart →</button>
+          <button type="button" class="pill-btn" id="fcSpk" style="display:inline-flex;align-items:center;gap:6px">${SPK_SVG} ${esc(T('listen'))}</button>
+          <button type="button" class="pill-btn is-emerald" id="fcKnow">${esc(isKnown ? T('knownDone') : T('markKnown'))}</button>
+          <button type="button" class="pill-btn is-accent" id="fcNext">${esc(T('nextCard'))}</button>
         </div>
       </div>
     `;
@@ -204,20 +264,23 @@
   }
 
   let mTimer = null;
+  let mMode = 'daily';
   function stopMTimer() { if (mTimer) { clearInterval(mTimer); mTimer = null; } }
 
   function startMatch(mode) {
+    mMode = mode;
     stopMTimer();
     const host = $('#lOyun');
     const ymd = todayYmd();
     const rnd = mode === 'daily' ? mulberry32(hashSeed('lehce-daily-' + ymd)) : Math.random;
     const pool = DATA.filter((w) => w.tr.length <= 32);
-    const chosen = [], usedAr = new Set(), usedTr = new Set();
+    const chosen = [], usedAr = new Set(), usedMean = new Set();
     let guard = 0;
     while (chosen.length < 6 && guard < 300) {
       guard++;
       const w = pool[Math.floor(rnd() * pool.length)];
-      if (!usedAr.has(w.ar) && !usedTr.has(w.tr)) { usedAr.add(w.ar); usedTr.add(w.tr); chosen.push(w); }
+      const mn = meaning(w);
+      if (!usedAr.has(w.ar) && !usedMean.has(mn)) { usedAr.add(w.ar); usedMean.add(mn); chosen.push(w); }
     }
     const left = [...chosen].sort(() => rnd() - 0.5);
     const right = [...chosen].sort(() => rnd() - 0.5);
@@ -227,19 +290,19 @@
     host.innerHTML = `<div class="m-wrap">
       <div class="row-g" style="justify-content:space-between;margin-bottom:12px">
         <div class="row-g">
-          <button type="button" class="pill-btn" id="mDailyBtn" aria-pressed="${mode === 'daily'}">✦ Günün 6 Kelimesi</button>
-          <button type="button" class="pill-btn" id="mFreeBtn" aria-pressed="${mode === 'free'}">Serbest Tur</button>
+          <button type="button" class="pill-btn" id="mDailyBtn" aria-pressed="${mode === 'daily'}">${esc(T('daily6'))}</button>
+          <button type="button" class="pill-btn" id="mFreeBtn" aria-pressed="${mode === 'free'}">${esc(T('freeRound'))}</button>
         </div>
-        <span style="font-size:0.86rem;color:var(--gold-bright)" id="mClock">⏱ 0 sn</span>
+        <span style="font-size:0.86rem;color:var(--gold-bright)" id="mClock">⏱ 0 ${esc(T('secUnit'))}</span>
       </div>
       <div class="m-box" id="mBox">
         <div class="row-g" style="justify-content:space-between">
-          <span style="font-size:0.86rem;color:var(--ink-muted)">Arapça ifadeyi Türkçe karşılığıyla eşleştir</span>
-          <span style="font-size:0.84rem;color:var(--ink-muted)">Hata: <b id="mErrs">0</b></span>
+          <span style="font-size:0.86rem;color:var(--ink-muted)">${esc(T('matchHint'))}</span>
+          <span style="font-size:0.84rem;color:var(--ink-muted)">${esc(T('errorsLabel'))} <b id="mErrs">0</b></span>
         </div>
         <div class="m-cols">
           <div>${left.map((w) => `<button type="button" class="m-btn" data-side="L" data-key="${esc(w.ar)}"><span class="ar" style="font-size:1.3rem">${esc(w.ar)}</span></button>`).join('')}</div>
-          <div>${right.map((w) => `<button type="button" class="m-btn" data-side="R" data-key="${esc(w.ar)}"><span>${esc(w.tr)}</span></button>`).join('')}</div>
+          <div>${right.map((w) => `<button type="button" class="m-btn" data-side="R" data-key="${esc(w.ar)}"><span>${esc(meaning(w))}</span></button>`).join('')}</div>
         </div>
       </div>
     </div>`;
@@ -248,7 +311,7 @@
     $('#mFreeBtn').onclick = () => startMatch('free');
     mTimer = setInterval(() => {
       const c = $('#mClock'); if (!c) { stopMTimer(); return; }
-      c.textContent = '⏱ ' + Math.round((Date.now() - t0) / 1000) + ' sn';
+      c.textContent = '⏱ ' + Math.round((Date.now() - t0) / 1000) + ' ' + T('secUnit');
     }, 500);
 
     host.querySelectorAll('.m-btn').forEach((b) => {
@@ -265,19 +328,19 @@
             stopMTimer();
             const sec = Math.max(1, Math.round((Date.now() - t0) / 1000) + errs * 5);
             const stars = errs === 0 ? '⭐⭐⭐' : errs <= 2 ? '⭐⭐' : '⭐';
-            const shareTxt = `tumerkancimen.com/lehce · Günün Lehçe Eşleştirmesi (${ymd})\n${stars}  ⏱ ${sec} sn · ${errs} hata\nhttps://tumerkancimen.com/lehce/?tab=oyun`;
+            const shareTxt = `tumerkancimen.com/lehce · ${T('shareTitle')} (${ymd})\n${stars}  ⏱ ${sec} ${T('secUnit')} · ${errs} ${T('errWord')}\nhttps://tumerkancimen.com/lehce/?tab=oyun`;
             setTimeout(() => {
               $('#mBox').innerHTML = `<div style="text-align:center;padding:12px 0">
-                <p class="eyebrow" style="justify-content:center">Tamamlandı!</p>
-                <h2 style="font-family:var(--font-display);font-size:1.8rem;margin:6px 0">${sec} sn · ${errs} hata</h2>
+                <p class="eyebrow" style="justify-content:center">${esc(T('completed'))}</p>
+                <h2 style="font-family:var(--font-display);font-size:1.8rem;margin:6px 0">${sec} ${esc(T('secUnit'))} · ${errs} ${esc(T('errWord'))}</h2>
                 <div style="font-size:1.3rem;margin-bottom:16px">${stars}</div>
                 <div class="row-g" style="justify-content:center;gap:10px">
-                  <button type="button" class="pill-btn is-accent" id="mShare">Skoru paylaş</button>
-                  <button type="button" class="pill-btn" id="mAgain">Yeni serbest tur</button>
+                  <button type="button" class="pill-btn is-accent" id="mShare">${esc(T('shareScore'))}</button>
+                  <button type="button" class="pill-btn" id="mAgain">${esc(T('newFreeRound'))}</button>
                 </div>
                 <p id="mMsg" style="font-size:0.84rem;color:var(--emerald);margin:10px 0 0"></p>
               </div>`;
-              $('#mShare').onclick = async () => { try { await navigator.clipboard.writeText(shareTxt); $('#mMsg').textContent = 'Skor panoya kopyalandı!'; } catch (_) {} };
+              $('#mShare').onclick = async () => { try { await navigator.clipboard.writeText(shareTxt); $('#mMsg').textContent = T('copiedScore'); } catch (_) {} };
               $('#mAgain').onclick = () => startMatch('free');
             }, 350);
           }
@@ -301,10 +364,25 @@
     $('#lOyun').hidden = tab !== 'oyun';
     if (tab === 'sozluk') renderDict();
     else if (tab === 'kart') renderCards();
-    else if (tab === 'oyun') startMatch('daily');
+    else if (tab === 'oyun') startMatch(mMode);
+  }
+
+  async function applyLanguage(newLang) {
+    lang = newLang;
+    pack = lang === 'tr' ? null : await loadPack(lang);
+    if (I18N) {
+      I18N.applyHtmlAttrs(lang);
+      I18N.applyDom(pack ? pack.ui : null);
+    }
+    switchTab(activeTab);
+  }
+
+  if (I18N) {
+    I18N.mountPicker($('#langSlot'));
+    I18N.onChange(applyLanguage);
   }
 
   document.querySelectorAll('[data-ltab]').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.ltab)));
   updateStats();
-  switchTab(activeTab);
+  applyLanguage(lang);
 })();

@@ -1,0 +1,885 @@
+{
+  "ui": {
+    "_title": "Arabialaisen runouden & retoriikan maantiede — Tümerkan Çimen",
+    "back": "← Tümerkan Çimen",
+    "navBelagat": "Retoriikan työpaja",
+    "navLehce": "Murresanakirja",
+    "navYds": "YDS-arabia ↗",
+    "navIrab": "I‘rāb-moottori ↗",
+    "eyebrow": "Interaktiivinen historiallinen kartta & retoriikan atlas",
+    "title": "Arabialaisen runouden <em>&amp; retoriikan maantiede</em>",
+    "lead": "101 runoilijan ja retoriikan oppineen kaupungit jāhiliyya-kaudesta nykyaikaan (mukaan lukien kymmenen mu‘allaqaa sekä nahḍa-kauden ja modernismin edelläkävijät), 6 perinnereittiä, 115 akateemista opinnäytettä ja artikkelia sekä Kenen teos? -peli.",
+    "figures": "Merkkihenkilöä",
+    "cities": "Kaupunkia",
+    "papers": "Opinnäytettä & artikkelia",
+    "tabMap": "Kartta & perinnekehät",
+    "tabQuiz": "Kenen teos tämä on?",
+    "tabQuizBadge": "Peli",
+    "tabLit": "Kirjallisuusluettelo",
+    "all": "Kaikki",
+    "poets": "Runoilijat",
+    "scholars": "Retoriikan & kielen oppineet",
+    "poetOne": "Runoilija",
+    "scholarOne": "Retoriikan & kielen oppinut",
+    "trailsLbl": "Perinnereitit:",
+    "tagsLbl": "Osa-alue:",
+    "clearTrail": "Sulje reitti",
+    "routeLeg": "┅ Reitti / perinneketju",
+    "searchPh": "Hae runoilijaa, oppinutta, kaupunkia tai teosta...",
+    "play": "Toista vuosisadat",
+    "pause": "Tauko",
+    "allEras": "Kaikki aikakaudet",
+    "until": "500 jKr. — ",
+    "listTitle": "Merkkihenkilöt",
+    "showAll": "← Koko luettelo",
+    "cityFigures": "Kaupungin merkkihenkilöt",
+    "bioLabel": "Elämäkerta",
+    "routeLabel": "Kaupungit ja opintie",
+    "worksLabel": "Pääteokset",
+    "quoteLabel": "Valittu säe / sitaatti",
+    "summaryLabel": "Kirjallinen & tieteellinen panos",
+    "papersLabel": "Kirjaston opinnäytteet & artikkelit",
+    "refsLabel": "Ensisijaiset lähteet",
+    "tdv": "TDV:n islamin tietosanakirja ↗",
+    "shamela": "Hae Shamilasta ↗",
+    "arWiki": "Arabiankielinen Wikipedia ↗",
+    "linksLabel": "Perinneketju & vuorovaikutus",
+    "noMatch": "Tällä suodattimella ei löytynyt merkkihenkilöitä.",
+    "seas": [
+      "VÄLIMERI",
+      "PUNAINENMERI",
+      "PERSIANLAHTI",
+      "KASPIANMERI"
+    ],
+    "note": "<strong>Lähdehuomautus:</strong> Henkilötiivistelmät ja 115 opinnäyte- ja artikkelilinkkiä on yhdistetty <em>Retoriikan &amp; kirjallisuuden työpaja</em> -kokoelmaan. Käytä akateemisissa viittauksissa kunkin kortin TDV:n islamin tietosanakirja- ja Shamila-linkkien kautta löytyviä alkuperäislähteitä.",
+    "footHome": "Etusivu",
+    "footUpdates": "Uutta",
+    "quizDaily": "Päivän 10 kysymystä",
+    "quizFree": "Vapaa harjoitus",
+    "quizPrompt": "Kenen teos tämä on?",
+    "quizRight": "Oikein!",
+    "quizWrong": "Väärin — Oikea vastaus:",
+    "quizNext": "Seuraava kysymys →",
+    "quizFinish": "Näytä tulos",
+    "quizDoneTitle": "Kierros suoritettu!",
+    "quizShare": "Jaa tulos",
+    "quizCopied": "Tulos kopioitu leikepöydälle!",
+    "quizAgain": "Uusi vapaa kierros",
+    "quizSeeMap": "Näytä kartalla →",
+    "litSearchPh": "Hae opinnäytettä, artikkelia tai oppineen nimeä...",
+    "litAll": "Kaikki",
+    "litTez": "Opinnäyte",
+    "litMakale": "Artikkeli",
+    "litKitap": "Kirja",
+    "litOpen": "Avaa tutkimus ↗",
+    "litEmpty": "Vastaavia tutkimuksia ei löytynyt."
+  },
+  "eras": {
+    "cahiliye": "Esi-islamilainen kausi (jāhiliyya)",
+    "emevi": "Varhaisislam & umaijadit",
+    "abbasi": "Abbasidien kultakausi",
+    "endulus": "Al-Andalus & retoriikan huippu",
+    "memluk": "Mamelukki- & kommentaarikausi",
+    "modern": "Nahḍa & nykyaika"
+  },
+  "cities": {
+    "kurtuba": "Córdoba",
+    "isbiliye": "Sevilla",
+    "kayrevan": "Kairouan",
+    "kahire": "Kairo",
+    "mekke": "Mekka",
+    "medine": "Medina",
+    "necid": "Najd",
+    "sam": "Damaskos",
+    "halep": "Aleppo",
+    "maarra": "Ma‘arrat al-Nu‘mān",
+    "beyrut": "Beirut",
+    "lazkiye": "Latakia",
+    "ankara": "Ankara",
+    "istanbul": "Istanbul",
+    "cizre": "Jazīrat Ibn ‘Umar (Cizre)",
+    "musul": "Mosul",
+    "hire": "Al-Ḥīra",
+    "kufe": "Kufa",
+    "bagdat": "Bagdad",
+    "samerra": "Samarra",
+    "basra": "Basra",
+    "ahvaz": "Ahvaz",
+    "siraz": "Šīrāz",
+    "kazvin": "Qazvin",
+    "curcan": "Jurjān",
+    "nisabur": "Nišapur",
+    "harizm": "Horezm",
+    "semerkant": "Samarkand",
+    "kartaca": "Cartagena",
+    "tunus": "Tunis",
+    "lofca": "Lovetš",
+    "edirne": "Edirne",
+    "bursa": "Bursa",
+    "desuk": "Desouk",
+    "dimyat": "Damietta",
+    "tokat": "Tokat",
+    "sivas": "Sivas",
+    "sana": "Sanaa",
+    "rey": "Rayy",
+    "isferayin": "Esfarayen",
+    "umman": "Oman",
+    "herat": "Herat",
+    "bust": "Bust",
+    "belh": "Balkh",
+    "bahreyn": "Al-Baḥrayn (Hajar)",
+    "yemame": "Al-Yamāma",
+    "kudus": "Jerusalem",
+    "amman": "Amman",
+    "asvan": "Assuan",
+    "iskenderiye": "Aleksandria",
+    "tuzer": "Tozeur",
+    "hartum": "Khartum"
+  },
+  "tagMeta": {
+    "siir": "Runous",
+    "nahiv": "Kielioppi",
+    "belagat": "Ma‘ānī & Bayān",
+    "bedi": "Badī‘",
+    "icaz": "Koraanin i‘jāz",
+    "nakd": "Runouskritiikki",
+    "osmanli": "Osmanit & kommentaarit",
+    "misir": "Al-Azhar & Egypti",
+    "endulus": "Al-Andalus & Maghrib"
+  },
+  "trails": {
+    "muallakat": {
+      "title": "Kymmenen mu‘allaqaa",
+      "desc": "Seitsemän mu‘allaqa-runoilijan sekä kolmen klassisen lisäyksen (al-Nābigha, al-A‘shā ja ‘Abīd ibn al-Abraṣ) maantiede Najdissa, al-Ḥīrassa, al-Baḥraynissa, al-Yamāmassa ja Hijazissa."
+    },
+    "icaz-nazm": {
+      "title": "I‘jāz- ja naẓm-perinneketju",
+      "desc": "Kahdeksan uraauurtavaa ajattelijaa, jotka jäljittävät Koraanin jäljittelemättömyyttä naẓmin kautta al-Jāḥiẓista al-Jurjānīin, al-Zamakhsharīin ja al-Rāzīin."
+    },
+    "telhis-osmanli": {
+      "title": "Talkhīṣ ja osmanien retoriikka",
+      "desc": "Miten al-Sakkākīn ja al-Qazwīnīn kolmijakoinen retoriikka matkasi Horezmista ja Damaskoksesta Samarkandiin, Bursaan, Istanbuliin ja al-Azhariin."
+    },
+    "fesahat-tenafur": {
+      "title": "Sointuvuus- ja faṣāḥa-keskustelu",
+      "desc": "Mikä tekee puheesta sointuvan? Al-Khalīlin fonetiikasta ja al-Khafājīn kahdeksasta kriteeristä kuulovaikutelmaan ja hienostuneeseen kielikorvaan (dhawq)."
+    },
+    "siir-tenkidi": {
+      "title": "Klassinen runouskritiikki",
+      "desc": "Vanhan ja uuden tyylin vastakkainasettelu, vertaileva kritiikki (muwāzana) ja runollinen mielikuvitus (takhyīl) Bagdadissa, Aleppossa, Kairouanissa ja al-Andalusissa."
+    },
+    "nahda-modern": {
+      "title": "Nahḍa ja moderni runous",
+      "desc": "Al-Bārūdīn ja Shawqīn elvytyksestä sekä Muṭrānin ja al-Shābbīn romantiikasta Gibranin mahjar-kirjallisuuden ja al-Sayyābin sekä al-Malā’ikan vapaamittaisen runouden vallankumouksen kautta al-Jawāhirīin, Qabbānīin, Darwishiin ja Adonikseen."
+    }
+  },
+  "figures": {
+    "imruulkays": {
+      "hijri": "k. n. 540 jKr.",
+      "name": "Imru’ al-Qays",
+      "epithet": "Esi-islamilainen mu‘allaqa-runoilija",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Pysähtykää, te kaksi, itkekäämme rakastetun ja asuinsijan muistoa, kiemurtelevien hiekkadyynien laidalla al-Dakhūlin ja Ḥawmalin välissä."
+    },
+    "abid-ebras": {
+      "hijri": "k. n. 555 jKr.",
+      "name": "‘Abīd ibn al-Abraṣ",
+      "epithet": "Kymmenen mu‘allaqan esi-islamilainen runoilija",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Malḥūb on jäänyt autioksi asukkaistaan, samoin al-Quṭabiyyāt ja al-Dhanūb."
+    },
+    "tarafe": {
+      "hijri": "k. n. 564 jKr.",
+      "name": "Ṭarafa ibn al-‘Abd",
+      "epithet": "Bakr ibn Wā’ilin heimon mu‘allaqa-runoilija",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Khawlalla on leiripaikkojen jälkiä Thahmadin kivikkotasangolla; ne hohtavat kuin tatuoinnin jäänteet kädenselässä."
+    },
+    "haris-hillize": {
+      "hijri": "k. n. 570 jKr.",
+      "name": "Al-Ḥārith ibn Ḥilliza",
+      "epithet": "Bakr ibn Wā’ilin heimon mu‘allaqa-runoilija",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Asmā’ ilmoitti meille lähdöstään; moni viipyjä jää, kunnes hänen läsnäolonsa käy raskaaksi."
+    },
+    "amr-kulsum": {
+      "hijri": "k. n. 584 jKr.",
+      "name": "‘Amr ibn Kulthūm",
+      "epithet": "Taghlib-heimon päällikkö ja mu‘allaqa-runoilija",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Nouse nyt maljasi kanssa ja kaada meille aamujuomamme, äläkä säästä yhtäkään al-Andarīnin viineistä."
+    },
+    "nabiga": {
+      "hijri": "k. n. 604 jKr.",
+      "name": "Al-Nābigha al-Dhubyānī",
+      "epithet": "‘Ukāẓin runousmarkkinoiden tuomari",
+      "works": "Dīwān · Anteeksipyyntöoodit (i‘tidhāriyyāt)",
+      "quote": "Sillä sinä olet aurinko ja muut kuninkaat ovat tähtiä; kun aurinko nousee, yksikään tähti ei jää näkyviin."
+    },
+    "antere": {
+      "hijri": "k. n. 608 jKr.",
+      "name": "‘Antara ibn Shaddād",
+      "epithet": "Mu‘allaqa-kauden soturirunoilija",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Ovatko runoilijat jättäneet yhtään paikkaa paikkaamatta? Vai tunnistitko leiripaikan kaiken epäilysi jälkeen?"
+    },
+    "zuheyr": {
+      "hijri": "k. n. 609 jKr.",
+      "name": "Zuhayr ibn Abī Sulmā",
+      "epithet": "Viisauden ja rauhan mu‘allaqa-runoilija",
+      "works": "Mu‘allaqa · Ḥawliyyāt",
+      "quote": "Ovatko nämä mykät leirinjäljet al-Darrājin ja al-Mutathallamin kivikoilla kaikki, mitä Umm Awfāsta on jäljellä?"
+    },
+    "asa": {
+      "hijri": "k. n. 629 jKr.",
+      "name": "Al-A‘shā (Maymūn ibn Qays)",
+      "epithet": "Kymmenen mu‘allaqan runoilija · Arabien symbaali",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Hyvästele Hurayra, sillä karavaani on lähdössä; mutta kestätkö todella hyvästit, oi mies?"
+    },
+    "lebid": {
+      "hijri": "k. 41/661",
+      "name": "Labīd ibn Rabī‘a",
+      "epithet": "Mu‘allaqa-runoilija ja profeetan kumppani (mukhaḍram)",
+      "works": "Mu‘allaqa · Dīwān",
+      "quote": "Asuinsijat ovat pyyhkiytyneet pois, sekä lyhyet leirit että pitkät pysähdyspaikat; Mināssa sekä Ghawl että Rijām ovat villiintyneet."
+    },
+    "hutaya": {
+      "hijri": "k. n. 45/665",
+      "name": "Al-Ḥuṭay’a",
+      "epithet": "Mukhaḍram-kauden satiirin mestari",
+      "works": "Dīwān al-Ḥuṭay’a",
+      "quote": "Joka tekee hyvää, ei koskaan jää vaille palkkaansa; hyvyys ei koskaan katoa Jumalan ja ihmisten väliltä."
+    },
+    "hassan": {
+      "hijri": "k. 54/674",
+      "name": "Ḥassān ibn Thābit",
+      "epithet": "Profeetan runoilija",
+      "works": "Dīwān Ḥassān ibn Thābit",
+      "quote": "Silmäni eivät ole koskaan nähneet ketään sinua kauniimpaa, eikä yksikään nainen ole synnyttänyt jalompaa."
+    },
+    "cerir": {
+      "hijri": "k. 110/728",
+      "name": "Jarīr ibn ‘Aṭiyya",
+      "epithet": "Umaijadikauden naqā’iḍ- ja ghazal-runouden mestari",
+      "works": "Dīwān · Naqā’iḍ",
+      "quote": "Nuo silmät, joiden katseessa on syvä mustan ja valkoisen kontrasti, surmasivat meidät eivätkä koskaan herättäneet surmaamiaan eloon."
+    },
+    "ferezdak": {
+      "hijri": "k. 114/732",
+      "name": "Al-Farazdaq",
+      "epithet": "Umaijadikauden ylpeys- ja pilkkarunouden mestari",
+      "works": "Dīwān · Oodi Zayn al-‘Ābidīnille",
+      "quote": "Tämä on hän, jonka askelten jäljet Mekan laakso tuntee, jonka tuntee Pyhä huone, sekä pyhäkköalue että sen ulkopuolinen maa."
+    },
+    "halil": {
+      "hijri": "k. 175/791",
+      "name": "Al-Khalīl ibn Aḥmad",
+      "epithet": "Arabialaisen runousopin ja leksikografian perustaja",
+      "works": "Kitāb al-‘Ayn · Runomittojen kehät (‘arūḍ)",
+      "quote": "Ihmisiä on neljää lajia: se, joka tietää ja tietää tietävänsä, on oppinut — seuraa häntä."
+    },
+    "sibeveyhi": {
+      "hijri": "k. 180/796",
+      "name": "Sībawayh",
+      "epithet": "Arabian kieliopin imaami",
+      "works": "Al-Kitāb (Kieliopin kirja)",
+      "quote": "Tämä on luku siitä, mitä sanat arabiassa ovat: sana on nomini, verbi tai merkitystä kantava partikkeli."
+    },
+    "ebu-nuvas": {
+      "hijri": "k. 198/813",
+      "name": "Abū Nuwās",
+      "epithet": "Abbasidikauden modernistisen runouden edelläkävijä",
+      "works": "Dīwān · Zuhdiyyāt",
+      "quote": "Oi Herra, vaikka syntini olisivat kuinka suuret määrältään, tiedän hyvin, että Sinun anteeksiantosi on vielä suurempi."
+    },
+    "ferra": {
+      "hijri": "k. 207/822",
+      "name": "Al-Farrā’",
+      "epithet": "Kufan kielioppikoulukunnan johtava mestari",
+      "works": "Ma‘ānī al-Qur’ān",
+      "quote": "Kufan kieliopin tukipilari; tarkasteli teoksessaan Ma‘ānī al-Qur’ān tiiviyttä, laajennusta, kysymyslauseita ja kuvakieltä."
+    },
+    "ebu-ubeyde": {
+      "hijri": "k. 210/825",
+      "name": "Abū ‘Ubayda Ma‘mar ibn al-Muthannā",
+      "epithet": "Basralainen filologi ja majāzin uranuurtaja",
+      "works": "Majāz al-Qur’ān",
+      "quote": "Selitti Koraanin ilmauksia varhaisen arabian käytön valossa; ensimmäisiä, jotka käyttivät termiä majāz ilmaisutavasta."
+    },
+    "ebul-atahiye": {
+      "hijri": "k. 211/826",
+      "name": "Abū al-‘Atāhiya",
+      "epithet": "Askeettisen ja mietelmärunouden mestari",
+      "works": "Dīwān · Dhāt al-amthāl",
+      "quote": "Jospa nuoruus palaisi edes yhdeksi päiväksi, niin kertoisin sille, mitä harmaat hiukset ovat minulle tehneet."
+    },
+    "ebu-temmam": {
+      "hijri": "k. 231/846",
+      "name": "Abū Tammām",
+      "epithet": "Badī‘-tyylin mestari ja al-Ḥamāsan kokoaja",
+      "works": "Dīwān · Al-Ḥamāsa-antologia",
+      "quote": "Miekka antaa totuudellisemman sanoman kuin astrologien kirjat; sen terässä kulkee raja vakavan ja leikin välillä."
+    },
+    "cahiz": {
+      "hijri": "k. 255/869",
+      "name": "Al-Jāḥiẓ",
+      "epithet": "Arabialaisen proosan ja varhaisen retoriikan mestari",
+      "works": "Al-Bayān wa-l-tabyīn · Kitāb al-Ḥayawān",
+      "quote": "Merkitykset lojuvat tien varrella kaikkien, sekä arabien että muiden, tuntemina; taito piilee sanojen valinnassa ja muodon luomisessa."
+    },
+    "ibn-kuteybe": {
+      "hijri": "k. 276/889",
+      "name": "Ibn Qutayba",
+      "epithet": "Bagdadilainen adabin, eksegeesin ja kritiikin oppinut",
+      "works": "Ta’wīl mushkil al-Qur’ān; al-Shi‘r wa-l-shu‘arā’; Adab al-kātib",
+      "quote": "Puolusti Koraanin retoriikkaa kuvakielen analyysin avulla ja esitti runouden nelijaon sanamuodon ja merkityksen perusteella."
+    },
+    "buhturi": {
+      "hijri": "k. 284/897",
+      "name": "Al-Buḥturī",
+      "epithet": "Luontevan lyriikan (‘amūd al-shi‘r) puolestapuhuja",
+      "works": "Dīwān · Sīniyya-oodi",
+      "quote": "Varjelin sieluni kaikelta, mikä sen tahraisi, ja kohosin jokaisen halpamaisen miehen suosionosoitusten yläpuolelle."
+    },
+    "muberred": {
+      "hijri": "k. 285/898",
+      "name": "Al-Mubarrad",
+      "epithet": "Basran kielioppikoulukunnan viimeinen suuri mestari",
+      "works": "Al-Kāmil; al-Muqtaḍab",
+      "quote": "Hänen teoksensa al-Kāmil — jonka Ibn Khaldūn luki adabin neljän peruspilarin joukkoon — sisältää varhaisia lukuja vertauksesta ja tyylistä."
+    },
+    "ibnul-mutez": {
+      "hijri": "k. 296/908",
+      "name": "Ibn al-Mu‘tazz",
+      "epithet": "Ensimmäisen badī‘-tutkielman kirjoittaja",
+      "works": "Kitāb al-Badī‘ · Ṭabaqāt al-shu‘arā’",
+      "quote": "Kokosi Kitāb al-Badī‘issa ensimmäisenä metaforan, paronomasian ja antiteesin itsenäiseksi tutkielmaksi Koraanin ja varhaisen arabirunouden pohjalta."
+    },
+    "kudame": {
+      "hijri": "k. 337/948",
+      "name": "Qudāma ibn Ja‘far",
+      "epithet": "Systemaattisen runouskritiikin edelläkävijä",
+      "works": "Naqd al-shi‘r (Runouden kritiikki)",
+      "quote": "Runous on mitallista, loppusoinnullista puhetta, joka osoittaa merkitystä."
+    },
+    "mutenebbi": {
+      "hijri": "k. 354/965",
+      "name": "Al-Mutanabbī",
+      "epithet": "Klassisen arabialaisen runouden huippu",
+      "works": "Dīwān · Sayfiyyāt",
+      "quote": "Suuret päätökset tulevat päättäväisten mitan mukaan, ja jalot teot jalojen mitan mukaan."
+    },
+    "amidi": {
+      "hijri": "k. 370/981",
+      "name": "Al-Āmidī",
+      "epithet": "Vertailevan runouskritiikin (muwāzana) mestari",
+      "works": "Al-Muwāzana bayna Abī Tammām wa-l-Buḥturī",
+      "quote": "Laati klassisen vertailevan kritiikin, joka asetti vastakkain Abū Tammāmin taidokkaan koristeellisuuden ja al-Buḥturīn luontevan lyriikan."
+    },
+    "rummani": {
+      "hijri": "k. 384/994",
+      "name": "Al-Rummānī",
+      "epithet": "Koraanin i‘jāzin ja äänteellisen harmonian teoreetikko",
+      "works": "Al-Nukat fī i‘jāz al-Qur’ān",
+      "quote": "Jakoi kaunopuheisuuden kolmeen tasoon ja kymmeneen luokkaan korostaen äänteellistä sopusointua (talā’um) yhteensopimattomuuden vastakohtana."
+    },
+    "hattabi": {
+      "hijri": "k. 388/998",
+      "name": "Al-Khaṭṭābī",
+      "epithet": "Ḥadīth- ja i‘jāz-oppinut · naẓm-teorian edeltäjä",
+      "works": "Bayān i‘jāz al-Qur’ān",
+      "quote": "Paikansi Koraanin jäljittelemättömyyden sanamuodon, merkityksen ja syntaktisen sommittelun (naẓm) ykseyteen raivaten tietä al-Jurjānīlle."
+    },
+    "kadi-curcani": {
+      "hijri": "k. 392/1002",
+      "name": "Al-Qāḍī al-Jurjānī",
+      "epithet": "Al-Mutanabbī-kiistan tasapuolinen sovittelija",
+      "works": "Al-Wasāṭa bayna al-Mutanabbī wa-khuṣūmih",
+      "quote": "Tarjosi punnitun ja oikeudenmukaisen viitekehyksen al-Mutanabbīn arviointiin sekä runollisten lainausten (sariqāt) tarkasteluun."
+    },
+    "askeri": {
+      "hijri": "k. n. 400/1009",
+      "name": "Abū Hilāl al-‘Askarī",
+      "epithet": "Retoriikan ja merkityserojen mestari",
+      "works": "Kitāb al-Ṣinā‘atayn · Al-Furūq al-lughawiyya",
+      "quote": "Jumalan tuntemisen jälkeen opiskelun ja hallitsemisen arvoisin tieteenala on kaunopuheisuuden ja retoriikan tiede."
+    },
+    "bakillani": {
+      "hijri": "k. 403/1013",
+      "name": "Al-Bāqillānī",
+      "epithet": "Ash‘ari-teologi ja I‘jāz al-Qur’ānin kirjoittaja",
+      "works": "I‘jāz al-Qur’ān; al-Taqrīb wa-l-irshād",
+      "quote": "Esitti, etteivät retoriset tyylikeinot yksin selitä i‘jāzia, vaan se piilee Koraanin sommittelun jäljittelemättömässä kokonaisuudessa."
+    },
+    "kadi-abdulcebbar": {
+      "hijri": "k. 415/1025",
+      "name": "Al-Qāḍī ‘Abd al-Jabbār",
+      "epithet": "Mu‘tazili-teologi ja syntaktisen naẓmin edeltäjä",
+      "works": "Al-Mughnī (osa XVI: i‘jāz)",
+      "quote": "Kytki kaunopuheisuuden yksittäisten sanojen sijaan niiden rakenteelliseen syntaktiseen yhteenliittämiseen — suora pohja al-Jurjānīn naẓmille."
+    },
+    "sealibi": {
+      "hijri": "k. 429/1038",
+      "name": "Al-Tha‘ālibī",
+      "epithet": "Filologi ja kirjallisuusantologisti",
+      "works": "Fiqh al-lugha · Yatīmat al-dahr",
+      "quote": "Joka rakastaa Jumalaa, rakastaa Hänen lähettilästään, ja joka rakastaa lähettilästä, rakastaa arabian kieltä, jolla Kirja ilmoitettiin."
+    },
+    "maarri": {
+      "hijri": "k. 449/1057",
+      "name": "Abū al-‘Alā’ al-Ma‘arrī",
+      "epithet": "Ma‘arran filosofirunoilija",
+      "works": "Luzūmiyyāt · Anteeksiannon kirje (Risālat al-ghufrān)",
+      "quote": "Astu kevyesti, sillä uskon, ettei maan pinta koostu mistään muusta kuin näistä ruumiista."
+    },
+    "ibn-resik": {
+      "hijri": "k. 456/1064",
+      "name": "Ibn Rashīq al-Qayrawānī",
+      "epithet": "Maghribilainen runousopin teoreetikko",
+      "works": "Al-‘Umda (Runousopin pylväs)",
+      "quote": "Ilmaus on ruumis ja merkitys sen henki; niiden side on kuin hengen ja ruumiin side."
+    },
+    "ibn-zeydun": {
+      "hijri": "k. 463/1071",
+      "name": "Ibn Zaydūn",
+      "epithet": "Nūniyya-oodin andalusialainen lyyrikko",
+      "works": "Dīwān · Nūniyya-oodi",
+      "quote": "Etäisyys on tullut läheisyytemme tilalle, ja vieraantuminen seisoo suloisten tapaamistemme paikalla."
+    },
+    "hafaci": {
+      "hijri": "k. 466/1073",
+      "name": "Ibn Sinān al-Khafājī",
+      "epithet": "Aleppolainen kriitikko ja Sirr al-faṣāḥan kirjoittaja",
+      "works": "Sirr al-faṣāḥa (454/1062)",
+      "quote": "Määritteli teoksessaan Sirr al-faṣāḥa kahdeksan foneettista ja leksikaalista ehtoa yksittäisen sanan sointuvuudelle."
+    },
+    "curcani": {
+      "hijri": "k. 471/1078",
+      "name": "‘Abd al-Qāhir al-Jurjānī",
+      "epithet": "Klassisen arabialaisen retoriikan ja naẓm-teorian perustaja",
+      "works": "Dalā’il al-i‘jāz · Asrār al-balāgha",
+      "quote": "Kirjallinen sommittelu (naẓm) ei ole muuta kuin puheen asettamista siihen järjestykseen, jota kieliopin merkityssuhteet edellyttävät."
+    },
+    "zemahseri": {
+      "hijri": "k. 538/1144",
+      "name": "Al-Zamakhsharī",
+      "epithet": "Retorinen eksegeetti ja leksikografi",
+      "works": "Al-Kashshāf · Asās al-balāgha",
+      "quote": "Sovelsi ma‘ānīa ja bayānia järjestelmällisesti al-Kashshāfissa sekä erotteli kirjaimellisen ja kuvallisen käytön sanastossa teoksessaan Asās al-balāgha."
+    },
+    "vatvat": {
+      "hijri": "k. 573/1177",
+      "name": "Rashīd al-Dīn Waṭwāṭ",
+      "epithet": "Silta arabialaisen ja persialaisen badī‘-perinteen välillä",
+      "works": "Ḥadā’iq al-siḥr fī daqā’iq al-shi‘r",
+      "quote": "Yhdisti arabialaiset ja persialaiset tyylikeinot teoksessaan Ḥadā’iq al-siḥr muovaten runousoppia Iranissa ja turkkilaisessa maailmassa."
+    },
+    "fahreddin-razi": {
+      "hijri": "k. 606/1210",
+      "name": "Fakhr al-Dīn al-Rāzī",
+      "epithet": "Eksegeetti ja silta al-Jurjānīsta al-Sakkākīin",
+      "works": "Nihāyat al-ījāz fī dirāyat al-i‘jāz; Mafātīḥ al-ghayb",
+      "quote": "Järjesti al-Jurjānīn kaksi pääteosta loogiseksi taksonomiaksi teoksessaan Nihāyat al-ījāz luoden suoran sillan al-Sakkākīlle."
+    },
+    "sekkaki": {
+      "hijri": "k. 626/1229",
+      "name": "Al-Sakkākī",
+      "epithet": "Kolmijakoisen retoriikan systematisoija",
+      "works": "Miftāḥ al-‘ulūm (Tieteiden avain)",
+      "quote": "Yhdisti morfologian, syntaksin ja retoriikan Miftāḥ al-‘ulūmissa vakiinnuttaen kestävän kolmijaon: ma‘ānī, bayān ja badī‘."
+    },
+    "ibnul-esir": {
+      "hijri": "k. 637/1239",
+      "name": "Ḍiyā’ al-Dīn Ibn al-Athīr",
+      "epithet": "Proosan ja runouden kirjallisuuskriitikko",
+      "works": "Al-Mathal al-sā’ir",
+      "quote": "Kaunopuheisuuden tiede on proosalle ja runoudelle samaa kuin oikeusteoria on lainopille."
+    },
+    "ibn-ebil-isba": {
+      "hijri": "k. 654/1256",
+      "name": "Ibn Abī al-Iṣba‘ al-Miṣrī",
+      "epithet": "Egyptiläinen badī‘-tyylikeinojen luetteloija",
+      "works": "Taḥrīr al-taḥbīr; Badī‘ al-Qur’ān",
+      "quote": "Laajensi ja dokumentoi badī‘-tyylikeinot Koraanin ja runouden esimerkein luoden pohjan badī‘iyya-lajityypille."
+    },
+    "kartacenni": {
+      "hijri": "k. 684/1285",
+      "name": "Ḥāzim al-Qarṭājannī",
+      "epithet": "Runollisen mielikuvituksen (takhyīl) andalusialainen teoreetikko",
+      "works": "Minhāj al-bulaghā’ wa-sirāj al-udabā’",
+      "quote": "Yhdisti klassisen arabialaisen runousopin Ibn Sīnān ja al-Fārābīn mielikuvitusteorioihin (takhyīl) teoksessaan Minhāj al-bulaghā’."
+    },
+    "kazvini": {
+      "hijri": "k. 739/1338",
+      "name": "Al-Khaṭīb al-Qazwīnī",
+      "epithet": "Retoriikan vakiintuneen opetusohjelman arkkitehti",
+      "works": "Talkhīṣ al-Miftāḥ · Al-Īḍāḥ",
+      "quote": "Puheen kaunopuheisuus on sen mukautumista tilanteen vaatimuksiin yhdessä kielellisen selkeyden ja puhtauden kanssa."
+    },
+    "yahya-alevi": {
+      "hijri": "k. 749/1348",
+      "name": "Yaḥyā ibn Ḥamza al-‘Alawī",
+      "epithet": "Jemeniläinen ensyklopedisen al-Ṭirāzin tekijä",
+      "works": "Al-Ṭirāz al-mutaḍammin li-asrār al-balāgha",
+      "quote": "Yhdisti al-Jurjānīn ja Ibn al-Athīrin laajassa al-Ṭirāzissa asettaen esteettisen maun (dhawq) sointuvuuden lopulliseksi tuomariksi."
+    },
+    "ibnul-verdi": {
+      "hijri": "k. 749/1349",
+      "name": "Ibn al-Wardī",
+      "epithet": "Kuuluisan opettavaisen Lāmiyya-oodin runoilija",
+      "works": "Lāmiyyat Ibn al-Wardī · Dīwān",
+      "quote": "Käänny pois turhista lauluista ja joutavista säkeistä; puhu ratkaisevaa ja pysy erossa kevytmielisyydestä."
+    },
+    "subki": {
+      "hijri": "k. 773/1372",
+      "name": "Bahā’ al-Dīn al-Subkī",
+      "epithet": "Suuren Talkhīṣ-kommentaarin ‘Arūs al-afrāḥin tekijä",
+      "works": "‘Arūs al-afrāḥ fī sharḥ Talkhīṣ al-Miftāḥ",
+      "quote": "Hänen teoksestaan ‘Arūs al-afrāḥ tuli yksi klassisen Shurūḥ al-Talkhīṣ -kokoelman peruskommentaareista."
+    },
+    "teftazani": {
+      "hijri": "k. 792/1390",
+      "name": "Sa‘d al-Dīn al-Taftāzānī",
+      "epithet": "Al-Qazwīnīn Talkhīṣin mestarikommentaattori",
+      "works": "Al-Muṭawwal · Mukhtaṣar al-ma‘ānī",
+      "quote": "Hänen kaksi kommentaariaan al-Qazwīnīn Talkhīṣiin — al-Muṭawwal ja Mukhtaṣar al-ma‘ānī — toimivat vuosisatojen ajan madrasojen keskeisinä retoriikan oppikirjoina."
+    },
+    "seyyid-serif": {
+      "hijri": "k. 816/1413",
+      "name": "Al-Sayyid al-Sharīf al-Jurjānī",
+      "epithet": "Al-Miṣbāḥin ja al-Ta‘rīfātin tekijä · al-Taftāzānīn kilpakumppani",
+      "works": "Al-Miṣbāḥ fī sharḥ al-Miftāḥ; Ḥāshiya ‘alā al-Muṭawwal; al-Ta‘rīfāt",
+      "quote": "Kuuluisa tieteellisistä väittelyistään al-Taftāzānīn kanssa; hänen reunahuomautuksensa al-Muṭawwaliin ja kommentaarinsa al-Miftāḥiin ankkuroiduivat osmanien opetusohjelmiin."
+    },
+    "molla-husrev": {
+      "hijri": "k. 885/1480",
+      "name": "Molla Hüsrev",
+      "epithet": "Osmanien šaikh al-islām ja al-Muṭawwalin selittäjä",
+      "works": "Ḥāshiya ‘alā al-Muṭawwal",
+      "quote": "Ensimmäisiä osmanioppineita, jotka laativat reunahuomautuksia al-Muṭawwaliin merkittävien oikeustieteellisten teostensa ohella."
+    },
+    "hasan-celebi": {
+      "hijri": "k. 886/1481",
+      "name": "Hasan Çelebi al-Fanārī",
+      "epithet": "Molla Fenārīn pojanpoika ja johtava osmanikommentaattori",
+      "works": "Ḥāshiya ‘alā al-Muṭawwal",
+      "quote": "Hänen al-Muṭawwal-reunahuomautuksensa kuului osmanien madrasojen luetuimpiin retoriikan superkommentaareihin."
+    },
+    "semerkandi": {
+      "hijri": "k. 888/1483 jälkeen",
+      "name": "Abū al-Qāsim al-Samarqandī",
+      "epithet": "Klassisen metaforatutkielman tekijä",
+      "works": "Al-Risāla al-Samarqandiyya (Risālat al-isti‘ārāt)",
+      "quote": "Hänen tiiviistä metaforatutkielmastaan (al-Risāla al-Samarqandiyya) tuli itsenäinen perusoppikirja osmanien kouluissa."
+    },
+    "suyuti": {
+      "hijri": "k. 911/1505",
+      "name": "Jalāl al-Dīn al-Suyūṭī",
+      "epithet": "Kielen ja Koraani-tieteiden ensyklopedinen mamelukkioppinut",
+      "works": "Al-Muzhir; al-Itqān; Mu‘tarak al-aqrān; ‘Uqūd al-jumān (Talkhīṣin runomittainen versio)",
+      "quote": "Runoili al-Talkhīṣin teoksessaan ‘Uqūd al-jumān ja tallensi vuosisatojen kieli- ja retoriikkatiedon teoksiin al-Muzhir ja al-Itqān."
+    },
+    "kemalpasazade": {
+      "hijri": "k. 940/1534",
+      "name": "Kemalpaşazade (Ibn Kamāl)",
+      "epithet": "Osmanien yleisnero ja kielitieteellisten tutkielmien tekijä",
+      "works": "Retoriikkatutkielmat; al-Falāḥ sharḥ al-Marāḥ (morfologia)",
+      "quote": "Kirjoitti satoja tutkielmia arabiaksi, persiaksi ja turkiksi muovaten osmanien filologiaa, syntaksia ja retoriikkaa."
+    },
+    "isferayini": {
+      "hijri": "k. 945/1538",
+      "name": "‘Iṣām al-Dīn al-Isfarāyīnī",
+      "epithet": "Al-Aṭwalin tekijä ja al-Samarqandiyyan kommentaattori",
+      "works": "Al-Aṭwal (Talkhīṣ-kommentaari); Sharḥ al-Risāla al-Samarqandiyya",
+      "quote": "Laati al-Muṭawwaliakin yksityiskohtaisemman al-Aṭwalin sekä laajalti opetetun kommentaarin al-Samarqandiyyaan."
+    },
+    "desuki": {
+      "hijri": "k. 1230/1815",
+      "name": "Muḥammad al-Dasūqī",
+      "epithet": "Al-Taftāzānīn Mukhtaṣarin azharilainen selittäjä",
+      "works": "Ḥāshiya ‘alā Mukhtaṣar al-Sa‘d",
+      "quote": "Hänen reunahuomautuksestaan al-Taftāzānīn Mukhtaṣariin tuli al-Azharin retoriikkaopetuksen kulmakivi."
+    },
+    "yazici": {
+      "hijri": "1800–1871",
+      "name": "Nāṣīf al-Yāzijī",
+      "epithet": "Nahḍa-kauden kieliopintutkija ja retoriikan elvyttäjä",
+      "works": "Faṣl al-khiṭāb · Majma‘ al-baḥrayn",
+      "quote": "1800-luvun Beirutissa hänen teoksensa Faṣl al-khiṭāb ja Majma‘ al-baḥrayn elvyttivät klassisen arabian kieliopin, retoriikan ja maqāma-perinteen."
+    },
+    "sidyak": {
+      "hijri": "1804–1887",
+      "name": "Aḥmad Fāris al-Shidyāq",
+      "epithet": "Nahḍa-kauden leksikografi, satiirikko ja kustantaja",
+      "works": "Ghunyat al-ṭālib · Al-Sāq ‘alā al-sāq",
+      "quote": "Libanonissa, Kairossa ja Istanbulissa hän muovasi modernia arabiankielistä proosaa leksikografisella kritiikillään, kieliopillaan (Ghunyat al-ṭālib) ja al-Jawā’ib-sanomalehdellään."
+    },
+    "cevdet-pasa": {
+      "hijri": "k. 1312/1895",
+      "name": "Ahmed Cevdet Paşa",
+      "epithet": "Belâgat-ı Osmâniyyen tekijä ja Mecelle-komitean puheenjohtaja",
+      "works": "Belâgat-ı Osmâniyye (1299/1882)",
+      "quote": "Sovelsi klassisen arabialaisen retoriikan osmaninturkkiin jäsennellyin esimerkein teoksessaan Belâgat-ı Osmâniyye (1882)."
+    },
+    "barudi": {
+      "hijri": "k. 1904",
+      "name": "Maḥmūd Sāmī al-Bārūdī",
+      "epithet": "Uusklassisen elvytyksen (iḥyā’) perustaja",
+      "works": "Dīwān al-Bārūdī · Mukhtārāt",
+      "quote": "Jos ihminen ei torju sortajan kättä sen iskiessä, älköön hän surko arvokkuutensa menettämistä."
+    },
+    "menfeluti": {
+      "hijri": "k. 1924",
+      "name": "Muṣṭafā Luṭfī al-Manfalūṭī",
+      "epithet": "Nahḍa-kauden proosatyylin mestari",
+      "works": "Al-Naẓarāt · Al-‘Abarāt",
+      "quote": "Todellinen kunnia ansaitaan omistamalla elämänsä ihmisyhteisön palvelemiselle."
+    },
+    "cibran": {
+      "hijri": "k. 1931",
+      "name": "Kahlil Gibran (Jubrān Khalīl Jubrān)",
+      "epithet": "Kynäliiton johtaja (mahjar-kirjallisuus)",
+      "works": "Profeetta · Al-Mawākib · Särkyneet siivet",
+      "quote": "Anna minulle ruokohuilu ja laula, sillä laulu on olemassaolon salaisuus."
+    },
+    "sevki": {
+      "hijri": "1868–1932",
+      "name": "Aḥmad Shawqī",
+      "epithet": "Runoilijoiden ruhtinas (Amīr al-shu‘arā’)",
+      "works": "Al-Shawqiyyāt · Nahj al-burda",
+      "quote": "Nouse opettajan edessä ja osoita hänelle täysi kunnioitus; opettaja on melkein kuin sanansaattaja."
+    },
+    "hafiz-ibrahim": {
+      "hijri": "k. 1932",
+      "name": "Ḥāfiẓ Ibrāhīm",
+      "epithet": "Niilin runoilija",
+      "works": "Dīwān · Oodi arabian kielelle",
+      "quote": "Minä olen meri, jonka syvyyksissä helmet piilevät; ovatko he kysyneet sukeltajalta minun simpukoistani?"
+    },
+    "sabbi": {
+      "hijri": "k. 1934",
+      "name": "Abū al-Qāsim al-Shābbī",
+      "epithet": "Tunisialainen romanttinen runoilija",
+      "works": "Elämän laulut · Runollinen mielikuvitus arabien keskuudessa",
+      "quote": "Jos kansa jonain päivänä tahtoo elää, kohtalon on varmasti vastattava."
+    },
+    "rafii": {
+      "hijri": "k. 1937",
+      "name": "Muṣṭafā Ṣādiq al-Rāfi‘ī",
+      "epithet": "Modernin arabialaisen retoriikan ja proosan mestari",
+      "works": "Waḥy al-qalam · I‘jāz al-Qur’ān",
+      "quote": "Koskaan ei kansan kieli alennu ilman, että kansa itse alentuisi, eikä se taannu ilman, että sen kohtalo väistyisi."
+    },
+    "ibrahim-tukan": {
+      "hijri": "k. 1941",
+      "name": "Ibrāhīm Ṭūqān",
+      "epithet": "Palestiinalaisen vastarintarunouden edelläkävijä",
+      "works": "Dīwān · Mawṭinī",
+      "quote": "Isänmaani, isänmaani! Majesteetti, kauneus, loisto ja säteily asuvat kukkuloillasi."
+    },
+    "hasimi": {
+      "hijri": "k. 1362/1943",
+      "name": "Aḥmad al-Hāshimī",
+      "epithet": "Laajalti käytetyn Jawāhir al-balāghan tekijä",
+      "works": "Jawāhir al-balāgha fī al-ma‘ānī wa-l-bayān wa-l-badī‘",
+      "quote": "Esitti al-Qazwīnīn järjestelmän helppotajuisessa muodossa runsain esimerkein teoksessaan Jawāhir al-balāgha, jota opetetaan yhä ympäri maailmaa."
+    },
+    "rusafi": {
+      "hijri": "k. 1945",
+      "name": "Ma‘rūf al-Ruṣāfī",
+      "epithet": "Irakilainen yhteiskuntakriittinen nahḍa-runoilija",
+      "works": "Dīwān al-Ruṣāfī · Daf‘ al-hujna",
+      "quote": "Oi ihmiset, älkää puhuko — sillä itse puhe on kielletty!"
+    },
+    "carim-emin": {
+      "hijri": "k. 1368/1949",
+      "name": "‘Alī al-Jārim & Muṣṭafā Amīn",
+      "epithet": "Al-Balāgha al-wāḍiḥan tekijät",
+      "works": "Al-Balāgha al-wāḍiḥa",
+      "quote": "Loivat teoksen al-Balāgha al-wāḍiḥa selkeällä sääntö–esimerkki–harjoitus-pedagogiikalla, jota käytetään laajalti Egyptissä ja Turkissa."
+    },
+    "mutran": {
+      "hijri": "k. 1949",
+      "name": "Khalīl Muṭrān",
+      "epithet": "Kahden maan runoilija · Arabialaisen romantiikan edelläkävijä",
+      "works": "Dīwān al-Khalīl · Al-Masā’ (Ilta)",
+      "quote": "Vaiva iski, ja kuvittelin sen parantavan kaipuuni, mutta tuskani vain kaksinkertaistui."
+    },
+    "arar": {
+      "hijri": "k. 1949",
+      "name": "Muṣṭafā Wahbī al-Tall (‘Arār)",
+      "epithet": "Jordanian kansallisrunoilija",
+      "works": "‘Ashiyyāt Wādī al-Yābis",
+      "quote": "Paimentolaisten telttojen keskellä ei ole orjaa eikä orjatarta eikä vapaiden vaatteisiin puettuja alamaisia."
+    },
+    "meragi": {
+      "hijri": "k. 1371/1952",
+      "name": "Aḥmad Muṣṭafā al-Marāghī",
+      "epithet": "Azharilainen eksegeetti ja arabialaisen retoriikan historioitsija",
+      "works": "‘Ulūm al-balāgha; Tārīkh ‘ulūm al-balāgha",
+      "quote": "Kirjoitti teokset ‘Ulūm al-balāgha ja retoriikan historian puolustaen tervettä kielikorvaa (dhawq salīm) tyyliarvioinnissa."
+    },
+    "ebu-madi": {
+      "hijri": "k. 1957",
+      "name": "Īliyyā Abū Māḍī",
+      "epithet": "Mietiskelevän ja optimistisen mahjar-runouden mestari",
+      "works": "Al-Jadāwil · Al-Khamā’il · Al-Ṭalāsim",
+      "quote": "Tulin tietämättä mistä, mutta tulin; ja nähdessäni tien edessäni lähdin kulkemaan."
+    },
+    "akkad": {
+      "hijri": "k. 1964",
+      "name": "‘Abbās Maḥmūd al-‘Aqqād",
+      "epithet": "Dīwān-koulukunnan perustajajäsen · Kriitikko ja ajattelija",
+      "works": "Al-Dīwān · Al-‘Abqariyyāt",
+      "quote": "Puolusti arabialaisen runon orgaanista ykseyttä määritellen runouden aidoksi itseilmaisuksi tilapäisen käsityön sijaan."
+    },
+    "seyyab": {
+      "hijri": "k. 1964",
+      "name": "Badr Shākir al-Sayyāb",
+      "epithet": "Modernin arabialaisen vapaamittaisen runouden edelläkävijä",
+      "works": "Sateen laulu (Unshūdat al-maṭar)",
+      "quote": "Silmäsi ovat kaksi palmulehtoa aamunkoiton hetkellä, tai kaksi parveketta, joilta kuu alkaa väistyä."
+    },
+    "emin-huli": {
+      "hijri": "k. 1385/1966",
+      "name": "Amīn al-Khūlī",
+      "epithet": "Kirjallisen eksegeesin ja retoriikan uudistamisen uranuurtaja",
+      "works": "Manāhij tajdīd fī al-naḥw wa-l-balāgha wa-l-tafsīr wa-l-adab",
+      "quote": "Vaati teoksessaan Manāhij tajdīd arabialaisen retoriikan uudistamista stilistiikan ja kirjallisen herkkyyden kautta."
+    },
+    "taha-huseyin": {
+      "hijri": "k. 1973",
+      "name": "Ṭāhā Ḥusayn",
+      "epithet": "Arabialaisen kirjallisuuden dekaani",
+      "works": "Päivät (al-Ayyām) · Keskiviikkopuheet",
+      "quote": "Hän ei pysty muistamaan tuon päivän nimeä eikä sijoittamaan sitä paikalleen, jonka Jumala sille kuukaudessa ja vuodessa määräsi."
+    },
+    "emel-dunkul": {
+      "hijri": "k. 1983",
+      "name": "Amal Dunqul",
+      "epithet": "Egyptiläisen modernistisen runouden ikoninen ääni",
+      "works": "Huoneen 8 paperit · Älä tee sovintoa",
+      "quote": "Älä tee sovintoa, vaikka he antaisivat sinulle kultaa! Jos puhkaisen silmäsi ja asetan tilalle kaksi jalokiveä, näetkö silloin?"
+    },
+    "nuayme": {
+      "hijri": "k. 1988",
+      "name": "Mīkhā’īl Nu‘ayma",
+      "epithet": "Mahjar-kirjallisuuskritiikin teoreetikko",
+      "works": "Seula (al-Ghirbāl) · Mirdadin kirja",
+      "quote": "Määritteli kirjallisuuskritiikin seulaksi, joka erottaa elävän ja aidon taiteen jäykästä muodollisesta jäljittelystä."
+    },
+    "ebu-rise": {
+      "hijri": "k. 1990",
+      "name": "‘Umar Abū Rīsha",
+      "epithet": "Syyrialainen uusklassinen ja eeppinen runoilija",
+      "works": "Dīwān · Nakban jälkeen",
+      "quote": "Oi kansakuntani, onko sinulla yhä kansojen keskellä saarnastuoli miekalle tai kynälle?"
+    },
+    "cevahiri": {
+      "hijri": "k. 1997",
+      "name": "Muḥammad Mahdī al-Jawāhirī",
+      "epithet": "1900-luvun suurin klassisen arabirunouden mestari",
+      "works": "Dīwān · Oi runsauden Tigris",
+      "quote": "Kaukaa olen tervehtinyt rantojasi — tervehdi minua takaisin, oi runsauden Tigris, oi puutarhojen äiti!"
+    },
+    "nizar-kabbani": {
+      "hijri": "k. 1998",
+      "name": "Nizār Qabbānī",
+      "epithet": "Syyrian juhlittu rakkauden, Damaskoksen ja politiikan runoilija",
+      "works": "Damaskolainen runo · Reunahuomautuksia tappion kirjaan",
+      "quote": "Tässä on Damaskos, tässä ovat malja ja viini; olen rakastunut, ja jotkin rakkaudet viiltävät luuhun saakka."
+    },
+    "beyati": {
+      "hijri": "k. 1999",
+      "name": "‘Abd al-Wahhāb al-Bayātī",
+      "epithet": "Irakilaisen vapaamittaisen ja maanpakolaisrunouden uranuurtaja",
+      "works": "Särkyneet ruukut · Sanat, jotka eivät kuole",
+      "quote": "Aurinko, laihat aasit ja kärpäset — sekä vanhan sotilaan saapas, joka kulkee kädestä käteen."
+    },
+    "fedva-tukan": {
+      "hijri": "k. 2003",
+      "name": "Fadwā Ṭūqān",
+      "epithet": "Johtava palestiinalainen naisrunoilija",
+      "works": "Yksin päivien kanssa · Vuoristoinen matka",
+      "quote": "Minulle riittää, että saan jäädä isänmaani syliin — maaksi, ruohoksi ja yhdeksi kukaksi."
+    },
+    "sevki-dayf": {
+      "hijri": "k. 1426/2005",
+      "name": "Shawqī Ḍayf",
+      "epithet": "Arabialaisen kirjallisuuden ja retoriikan johtava moderni historioitsija",
+      "works": "Al-Balāgha: taṭawwur wa-tārīkh (1965)",
+      "quote": "Kirjoitti modernin retoriikan historian perusteoksen (al-Balāgha: taṭawwur wa-tārīkh) sekä 10-osaisen arabian kirjallisuuden historian."
+    },
+    "necib-mahfuz": {
+      "hijri": "k. 2006",
+      "name": "Naguib Mahfouz",
+      "epithet": "Nobelin kirjallisuuspalkinnon saaja (1988) · Kairo-trilogian tekijä",
+      "works": "Kairo-trilogia · Gebelawin lapset · Midaq-kuja",
+      "quote": "Muutti kairilaisen kujan yleismaailmalliseksi ihmisyyden, ajan ja yhteiskunnallisen muutoksen peiliksi."
+    },
+    "magut": {
+      "hijri": "k. 2006",
+      "name": "Muḥammad al-Māghūṭ",
+      "epithet": "Arabialaisen proosarunon uranuurtaja",
+      "works": "Suru kuunvalossa · Ilo ei ole ammattini",
+      "quote": "Muovasi modernia arabialaista proosarunoa terävällä arkikielellä, jossa musta ironia yhdistyy syvään inhimilliseen suruun."
+    },
+    "nazik-melaike": {
+      "hijri": "k. 2007",
+      "name": "Nāzik al-Malā’ika",
+      "epithet": "Arabialaisen vapaamittaisen runouden uranuurtaja ja teoreetikko",
+      "works": "Yön rakastaja · Nykyrunouden kysymyksiä",
+      "quote": "Yö on vaiennut; kuuntele valitusten kaikua — pimeyden syvyyksissä, hiljaisuuden alla, kuolleiden yllä."
+    },
+    "mahmud-dervis": {
+      "hijri": "k. 2008",
+      "name": "Maḥmūd Darwīsh",
+      "epithet": "Palestiinan kansallisrunoilija ja modernin arabirunouden ikoni",
+      "works": "Oliivipuun lehtiä · Seinämaalaus (Jidāriyya)",
+      "quote": "Tällä maalla on se, mikä tekee elämästä elämisen arvoisen: huhtikuun epäröinti, leivän tuoksu aamunkoitteessa."
+    },
+    "tayyib-salih": {
+      "hijri": "k. 2009",
+      "name": "Al-Ṭayyib Ṣāliḥ",
+      "epithet": "Sudanilainen kirjailija · Kausi pohjoiseen -romaanin tekijä",
+      "works": "Kausi pohjoiseen (Mawsim al-hijra ilā al-shamāl) · Zeinin häät",
+      "quote": "Kausi pohjoiseen kuuluu 1900-luvun merkkiteoksiin, jotka tarkastelevat idän ja lännen kohtaamista sekä identiteettiä."
+    },
+    "suleyman-isa": {
+      "hijri": "1921–2013",
+      "name": "Sulaymān al-‘Īsā",
+      "epithet": "Syyrialainen runoilija ja arabialaisen lastenrunouden uranuurtaja",
+      "works": "Dīwān al-aṭfāl (Lasten dīwān)",
+      "quote": "Modernin syyrialaisen runouden johtavia ääniä, joka loi Dīwān al-aṭfālin myötä rikkaan ja rytmisen arabialaisen lastenrunouden perinteen."
+    },
+    "semih-kasim": {
+      "hijri": "k. 2014",
+      "name": "Samīḥ al-Qāsim",
+      "epithet": "Palestiinalainen vastarintarunoilija",
+      "works": "Kujien lauluja · Suoraselkäisenä kuljen",
+      "quote": "Suoraselkäisenä kuljen, pää pystyssä kuljen; kämmenelläni oliivipuun oksa ja olallani paarini."
+    },
+    "adonis": {
+      "hijri": "s. 1930",
+      "name": "Adonis (‘Alī Aḥmad Sa‘īd)",
+      "epithet": "Modernin arabialaisen runouden ja runousopin johtava ääni",
+      "works": "Yksikkö monikon muodossa · Pysyvä ja muuttuva",
+      "quote": "Luki uudelleen arabialaisen kirjallisuuden kaanonia teoksessaan Pysyvä ja muuttuva ja raivasi tietä kokeelliselle modernille runousopille teoksissa kuten Yksikkö monikon muodossa."
+    },
+    "ebu-dib": {
+      "hijri": "Nykyaika",
+      "name": "Kamal Abu-Deeb",
+      "epithet": "Al-Jurjānīn runollisen kuvaston moderni teoreetikko",
+      "works": "Al-Jurjānī’s Theory of Poetic Imagery (1979)",
+      "quote": "Rakensi sillan al-Jurjānīn runollisen kuvaston teorian ja modernin kirjallisuusteorian välille käänteentekevässä vuoden 1979 tutkimuksessaan (Oxford / SOAS)."
+    },
+    "ebu-musa": {
+      "hijri": "Nykyaika",
+      "name": "Muḥammad Muḥammad Abū Mūsā",
+      "epithet": "Johtava nykypäivän azharilainen retoriikan mestari",
+      "works": "Al-Balāgha al-Qur’āniyya fī tafsīr al-Zamakhsharī; al-I‘jāz al-balāghī; Dalālāt al-tarākīb",
+      "quote": "Elvytti syvälliset analyyttiset luennat al-Jurjānīsta ja al-Zamakhsharīsta teoksissaan Dalālāt al-tarākīb ja al-Balāgha al-Qur’āniyya."
+    }
+  }
+}

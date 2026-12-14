@@ -1,0 +1,885 @@
+{
+  "ui": {
+    "_title": "Arab Sheʼriyati & Balogʻat Geografiyasi — Tümerkan Çimen",
+    "back": "← Tümerkan Çimen",
+    "navBelagat": "Balogʻat Ustaxonasi",
+    "navLehce": "Lahja Lugʻati",
+    "navYds": "YDS Arabcha ↗",
+    "navIrab": "Iʼrob Dvigateli ↗",
+    "eyebrow": "Interaktiv Tarixiy Xarita & Balogʻat Atlasi",
+    "title": "Arab Sheʼriyati <em>&amp; Balogʻat Geografiyasi</em>",
+    "lead": "Johiliyatdan zamonaviy davrgacha 101 nafar shoir va balogʻat olimining shaharlari (10 Muallaqa va Nahda/Zamonaviy peshqadamlari bilan), 6 silsila yoʻnalishi, 115 ta akademik dissertatsiya/maqola va «Qaysi asar kimniki?» oʻyini.",
+    "figures": "Shaxsiyat",
+    "cities": "Shahar",
+    "papers": "Dissertatsiya & Maqola",
+    "tabMap": "Xarita & Silsilalar",
+    "tabQuiz": "Qaysi asar kimniki?",
+    "tabQuizBadge": "Oʻyin",
+    "tabLit": "Adabiyotlar Koʻrsatkichi",
+    "all": "Barchasi",
+    "poets": "Shoirlar",
+    "scholars": "Balogʻat & Til Olimlari",
+    "poetOne": "Shoir",
+    "scholarOne": "Balogʻat & Til Olimi",
+    "trailsLbl": "Silsila Sayohatlari:",
+    "tagsLbl": "Yoʻnalish:",
+    "clearTrail": "Silsilani yopish",
+    "routeLeg": "┅ Yoʻnalish / Silsila",
+    "searchPh": "Shoir, olim, shahar yoki asar qidiring...",
+    "play": "Asrlarni Oʻynatish",
+    "pause": "Toʻxtatib turish",
+    "allEras": "Barcha Davrlar",
+    "until": "M. 500 — ",
+    "listTitle": "Shaxsiyatlar",
+    "showAll": "← Barcha roʻyxat",
+    "cityFigures": "Shahardagi shaxsiyatlar",
+    "bioLabel": "Hayoti",
+    "routeLabel": "Shaharlar va Ilm Yoʻli",
+    "worksLabel": "Asosiy Asarlar",
+    "quoteLabel": "Tanlangan Bayt / Ibora",
+    "summaryLabel": "Adabiy & Ilmiy Hissa",
+    "papersLabel": "Kutubxonadagi Dissertatsiya & Maqolalar",
+    "refsLabel": "Birlamchi Manbalar",
+    "tdv": "TDV Islom Ensiklopediyasi ↗",
+    "shamela": "Shomiladan qidirish ↗",
+    "arWiki": "Arabcha Vikipediya ↗",
+    "linksLabel": "Silsila & Taʼsir",
+    "noMatch": "Ushbu filtr boʻyicha mos shaxsiyat topilmadi.",
+    "seas": [
+      "OʻRTA YER DENGIZI",
+      "QIZIL DENGIZ",
+      "BASRA KOʻRFAZI",
+      "KASPIY"
+    ],
+    "note": "<strong>Manba Izohi:</strong> Shaxsiyatlar xulosalari va 115 ta dissertatsiya/maqola havolasi <em>Balogʻat &amp; Adabiyot Ustaxonasi</em> toʻplami bilan uygʻunlashtirilgan. Akademik iqtiboslarda har bir kartadagi TDV Islom Ensiklopediyasi va Shomila havolalaridagi birlamchi manbalarga tayaning.",
+    "footHome": "Bosh sahifa",
+    "footUpdates": "Yangiliklar",
+    "quizDaily": "Kunning 10 Savoli",
+    "quizFree": "Erkin Mashq",
+    "quizPrompt": "Ushbu asar kimga tegishli?",
+    "quizRight": "Toʻgʻri!",
+    "quizWrong": "Notoʻgʻri — Toʻgʻri javob:",
+    "quizNext": "Keyingi savol →",
+    "quizFinish": "Natijani koʻrish",
+    "quizDoneTitle": "Bosqich Yakunlandi!",
+    "quizShare": "Natijani ulashish",
+    "quizCopied": "Natija xotiraga nusxalandi!",
+    "quizAgain": "Yangi erkin bosqich",
+    "quizSeeMap": "Xaritada koʻrish →",
+    "litSearchPh": "Dissertatsiya, maqola yoki olim nomi boʻyicha qidiring...",
+    "litAll": "Barchasi",
+    "litTez": "Dissertatsiya",
+    "litMakale": "Maqola",
+    "litKitap": "Kitob",
+    "litOpen": "Tadqiqotni ochish ↗",
+    "litEmpty": "Mos tadqiqot topilmadi."
+  },
+  "eras": {
+    "cahiliye": "Johiliyat davri",
+    "emevi": "Ilk Islom va Umaviylar",
+    "abbasi": "Abbosiylar Oltin Davri",
+    "endulus": "Andalus va Balogʻat Choʻqqisi",
+    "memluk": "Mamluklar va Sharhlar Davri",
+    "modern": "Nahda va Zamonaviy Davr"
+  },
+  "cities": {
+    "kurtuba": "Qurtuba",
+    "isbiliye": "Ishbiliya",
+    "kayrevan": "Qayravon",
+    "kahire": "Qohira",
+    "mekke": "Makka",
+    "medine": "Madina",
+    "necid": "Najd",
+    "sam": "Damashq",
+    "halep": "Halab",
+    "maarra": "Maʼarrat an-Nuʼmon",
+    "beyrut": "Bayrut",
+    "lazkiye": "Loziqiya",
+    "ankara": "Anqara",
+    "istanbul": "Istanbul",
+    "cizre": "Jazirat Ibn Umar",
+    "musul": "Mavsil",
+    "hire": "Hira",
+    "kufe": "Kufa",
+    "bagdat": "Bagʻdod",
+    "samerra": "Samarro",
+    "basra": "Basra",
+    "ahvaz": "Ahvoz",
+    "siraz": "Sheroz",
+    "kazvin": "Qazvin",
+    "curcan": "Jurjon",
+    "nisabur": "Nishopur",
+    "harizm": "Xorazm",
+    "semerkant": "Samarqand",
+    "kartaca": "Kartaxena",
+    "tunus": "Tunis",
+    "lofca": "Lovech",
+    "edirne": "Edirne",
+    "bursa": "Bursa",
+    "desuk": "Dasuq",
+    "dimyat": "Dimyot",
+    "tokat": "Tokat",
+    "sivas": "Sivas",
+    "sana": "Sano",
+    "rey": "Ray",
+    "isferayin": "Isfaroyin",
+    "umman": "Ummon",
+    "herat": "Hirot",
+    "bust": "Bust",
+    "belh": "Balx",
+    "bahreyn": "Bahrayn (Hajar)",
+    "yemame": "Yamoma",
+    "kudus": "Quddus",
+    "amman": "Amman",
+    "asvan": "Asvon",
+    "iskenderiye": "Iskandariya",
+    "tuzer": "Tuzar",
+    "hartum": "Xartum"
+  },
+  "tagMeta": {
+    "siir": "Sheʼriyat",
+    "nahiv": "Nahv",
+    "belagat": "Maoniy & Bayon",
+    "bedi": "Badiʼ",
+    "icaz": "Qurʼon Eʼjozi",
+    "nakd": "Sheʼr Tanqidi",
+    "osmanli": "Usmonli & Sharhlar",
+    "misir": "Azhar & Misr",
+    "endulus": "Andalus & Magʻrib"
+  },
+  "trails": {
+    "muallakat": {
+      "title": "Oʻn Muallaqa",
+      "desc": "Yetti Muallaqa shoiri hamda mumtoz qoʻshimcha uch shoirning (Nobigʻa, Aʼsho va Abid ibn al-Abras) Najd, Hira, Bahrayn, Yamoma va Hijoz boʻylab geografiyasi."
+    },
+    "icaz-nazm": {
+      "title": "Eʼjoz va Nazm Silsilasi",
+      "desc": "Johizdan Jurjoniy, Zamaxshariy va Roziygacha Qurʼon eʼjozini nazm orqali tadqiq etgan sakkiz asoschi mutafakkir."
+    },
+    "telhis-osmanli": {
+      "title": "Talxis va Usmonli Balogʻati",
+      "desc": "Sakkokiy va Qazviniyning uchlik balogʻat tizimi Xorazm va Damashqdan Samarqand, Bursa, Istanbul hamda al-Azhargacha qanday yoyilgani."
+    },
+    "fesahat-tenafur": {
+      "title": "Fasohat va Tanofur Bahsi",
+      "desc": "Kalomni nima ravon va fasih qiladi? Xalil fonetikasi va Xafojiyning sakkiz mezonidan quloq hukmi va nozik zavqqacha."
+    },
+    "siir-tenkidi": {
+      "title": "Mumtoz Sheʼr Tanqidi",
+      "desc": "Bagʻdod, Halab, Qayravon va Andalusda qadimiy–yangi uslub bahsi, muvozana va sheʼriy taxyil nazariyasi."
+    },
+    "nahda-modern": {
+      "title": "Nahda va Zamonaviy Sheʼriyat",
+      "desc": "Borudiy va Shavqiyning uygʻonish davridan Mutron va Shobbiy romantizmi, Jubronning Mahjar adabiyoti, Sayyob va Maloikaning erkin sheʼr inqilobi orqali Javohiriy, Qabboniy, Darvish va Adonisgacha."
+    }
+  },
+  "figures": {
+    "imruulkays": {
+      "hijri": "vaf. taxm. 540 m.",
+      "name": "Imruʼul-Qays",
+      "epithet": "Johiliyat davri Muallaqa shoiri",
+      "works": "Muallaqa · Devon",
+      "quote": "Toʻxtang, ikki doʻst, mahbuba va manzil xotirasiga yigʻlaylik, Daxul va Havmal oraligʻidagi qum tepalar etagida."
+    },
+    "abid-ebras": {
+      "hijri": "vaf. taxm. 555 m.",
+      "name": "Abid ibn al-Abras",
+      "epithet": "Oʻn Muallaqa safidagi johiliyat shoiri",
+      "works": "Muallaqa · Devon",
+      "quote": "Malhub oʻz ahlidan huvillab qoldi, Qutabiyyot ham, Zanub ham."
+    },
+    "tarafe": {
+      "hijri": "vaf. taxm. 564 m.",
+      "name": "Tarafa ibn al-Abd",
+      "epithet": "Bakr ibn Voil qabilasining Muallaqa shoiri",
+      "works": "Muallaqa · Devon",
+      "quote": "Xavlaning Sahmad toshloqlaridagi manzil izlari qoʻl ustidagi naqsh qoldigʻidek miltirab koʻrinadi."
+    },
+    "haris-hillize": {
+      "hijri": "vaf. taxm. 570 m.",
+      "name": "al-Horis ibn Hilliza",
+      "epithet": "Bakr ibn Voil qabilasining Muallaqa shoiri",
+      "works": "Muallaqa · Devon",
+      "quote": "Asmo bizga joʻnab ketishini bildirdi; koʻp muqimlar borki, qolishi kishini malol keltiradi."
+    },
+    "amr-kulsum": {
+      "hijri": "vaf. taxm. 584 m.",
+      "name": "Amr ibn Kulsum",
+      "epithet": "Muallaqa shoiri va Tagʻlib qabilasi sardori",
+      "works": "Muallaqa · Devon",
+      "quote": "Tur endi, kosangni tut va bizga tonggi sharobdan quy, Andarin maylaridan hech birini qoldirma."
+    },
+    "nabiga": {
+      "hijri": "vaf. taxm. 604 m.",
+      "name": "an-Nobigʻa az-Zubyoniy",
+      "epithet": "Ukoz sheʼriyat bozori hakami",
+      "works": "Devon · Uzr qasidalari (Iʼtizoriyot)",
+      "quote": "Zero sen quyoshsan, oʻzga podshohlar esa yulduzlardir; quyosh chiqqach, biror yulduz koʻrinmay qolur."
+    },
+    "antere": {
+      "hijri": "vaf. taxm. 608 m.",
+      "name": "Antara ibn Shaddod",
+      "epithet": "Muallaqalar jangchi-shoiri",
+      "works": "Muallaqa · Devon",
+      "quote": "Shoirlar yamalmagan biron joy qoldirdilarmi? Yoki shuncha gumondan keyin manzilni tanib qoldingmi?"
+    },
+    "zuheyr": {
+      "hijri": "vaf. taxm. 609 m.",
+      "name": "Zuhayr ibn Abu Sulmo",
+      "epithet": "Hikmat va sulh Muallaqa shoiri",
+      "works": "Muallaqa · Havliyot",
+      "quote": "Darroj va Mutasallam toshloqlaridagi soʻzsiz xarobalar Ummu Avfodan qolgan izlarmikin?"
+    },
+    "asa": {
+      "hijri": "vaf. taxm. 629 m.",
+      "name": "al-Aʼsho (Maymun ibn Qays)",
+      "epithet": "Oʻn Muallaqa shoiri · Arablarning sanjchisi",
+      "works": "Muallaqa · Devon",
+      "quote": "Hurayra bilan xayrlash, karvon joʻnamoqda; biroq ey inson, vidoga chiday olarmikansan?"
+    },
+    "lebid": {
+      "hijri": "vaf. 41/661",
+      "name": "Labid ibn Rabiʼa",
+      "epithet": "Muallaqa shoiri va sahoba (Muxadram)",
+      "works": "Muallaqa · Devon",
+      "quote": "Oʻchib ketdi manzillar — qisqa qoʻnoqlar ham, uzoq qarorgohlar ham; Minoda Gʻavl va Rijom yovvoyilashdi."
+    },
+    "hutaya": {
+      "hijri": "vaf. taxm. 45/665",
+      "name": "al-Hutayʼa",
+      "epithet": "Muxadram hajv ustasi",
+      "works": "al-Hutayʼa devoni",
+      "quote": "Kim yaxshilik qilsa, uning mukofotidan mahrum qolmas; ezgulik Alloh bilan insonlar orasida aslo zoye ketmas."
+    },
+    "hassan": {
+      "hijri": "vaf. 54/674",
+      "name": "Hasson ibn Sobit",
+      "epithet": "Paygʻambar shoiri",
+      "works": "Hasson ibn Sobit devoni",
+      "quote": "Sendan goʻzalrogʻini koʻzim aslo koʻrmagan, sendan mukarramrogʻini hech bir ona tugʻmagan."
+    },
+    "cerir": {
+      "hijri": "vaf. 110/728",
+      "name": "Jarir ibn Atiya",
+      "epithet": "Umaviylar davri naqoiz va gʻazal ustasi",
+      "works": "Devon · Naqoiz",
+      "quote": "Qorachigʻi timqora oʻsha koʻzlar bizni halok etdi, ammo oʻz qurbonlarini qayta tiriltirmadi."
+    },
+    "ferezdak": {
+      "hijri": "vaf. 114/732",
+      "name": "al-Farazdaq",
+      "epithet": "Umaviylar davri faxriya va hajviy bahs shoiri",
+      "works": "Devon · Zaynulobidinga qasida",
+      "quote": "Bu zotning qadamini Makka vodiysi bilur, uni Baytulloh ham, Haram va uning tashqarisi ham tanir."
+    },
+    "halil": {
+      "hijri": "vaf. 175/791",
+      "name": "al-Xalil ibn Ahmad",
+      "epithet": "Arab aruzi va lugʻatshunosligi asoschisi",
+      "works": "Kitobul-ayn · Aruz doiralari",
+      "quote": "Insonlar toʻrt toifadir: biladigan va bilishini biladigan kishi olimdir — unga ergashing."
+    },
+    "sibeveyhi": {
+      "hijri": "vaf. 180/796",
+      "name": "Sibavayh",
+      "epithet": "Arab nahvi imomi",
+      "works": "al-Kitob (Nahv kitobi)",
+      "quote": "Bu arab tilidagi soʻzlar haqidagi bobdir: soʻz ism, feʼl yoki biror maʼno uchun kelgan harfdir."
+    },
+    "ebu-nuvas": {
+      "hijri": "vaf. 198/813",
+      "name": "Abu Nuvos",
+      "epithet": "Abbosiylar yangi sheʼriyati peshqadami",
+      "works": "Devon · Zuhdiyot",
+      "quote": "Ey Parvardigor, gunohlarim behisob boʻlsa-da, bilamanki, Sening magʻfirating undan ham ulugʻroqdir."
+    },
+    "ferra": {
+      "hijri": "vaf. 207/822",
+      "name": "al-Farro",
+      "epithet": "Kufa nahv maktabining yetakchi imomi",
+      "works": "Maoniyul-Qurʼon",
+      "quote": "Kufa nahvining tayanchi; «Maoniyul-Qurʼon» asarida ijoz, itnob, istifhom va majoz hodisalarini tadqiq etgan."
+    },
+    "ebu-ubeyde": {
+      "hijri": "vaf. 210/825",
+      "name": "Abu Ubayda Maʼmar ibn al-Musanno",
+      "epithet": "Basralik filolog va majoz atamasining peshqadami",
+      "works": "Majozul-Qurʼon",
+      "quote": "Qurʼon iboralarini ilk arab nutqi asosida izohlagan; ifoda usuli maʼnosida «majoz» atamasini ilk qoʻllagan olimlardan."
+    },
+    "ebul-atahiye": {
+      "hijri": "vaf. 211/826",
+      "name": "Abul-Atahiya",
+      "epithet": "Zuhd va hikmat sheʼriyati ustasi",
+      "works": "Devon · Zotul-amsol",
+      "quote": "Qaniydi yoshlik bir kunga boʻlsa-da qaytsaydi, oq soch menga nimalar qilganini unga aytib berardim."
+    },
+    "ebu-temmam": {
+      "hijri": "vaf. 231/846",
+      "name": "Abu Tammom",
+      "epithet": "Badiʼ uslubi ustasi va «al-Hamosa» tuzuvchisi",
+      "works": "Devon · al-Hamosa antologiyasi",
+      "quote": "Qilich munajjimlar kitoblaridan koʻra rostgoʻyroq xabar beradi; uning tigʻida jiddiylik bilan hazil chegarasi yotadi."
+    },
+    "cahiz": {
+      "hijri": "vaf. 255/869",
+      "name": "al-Johiz",
+      "epithet": "Arab nasri ustasi va balogʻat asoschisi",
+      "works": "al-Bayon vat-tabyin · Kitobul-hayavon",
+      "quote": "Maʼnolar yoʻl ustida sochilib yotibdi, ularni arab ham, ajam ham biladi; mahorat esa lafz tanlash va shakllantirishdadir."
+    },
+    "ibn-kuteybe": {
+      "hijri": "vaf. 276/889",
+      "name": "Ibn Qutayba",
+      "epithet": "Bagʻdodlik adab, tafsir va tanqid olimi",
+      "works": "Taʼvilu mushkilil-Qurʼon; ash-Sheʼr vash-shuaro; Adabul-kotib",
+      "quote": "Qurʼon balogʻatini majoziy tahlil orqali himoya qilgan hamda sheʼrni lafz va maʼno jihatidan toʻrt qismga ajratgan."
+    },
+    "buhturi": {
+      "hijri": "vaf. 284/897",
+      "name": "al-Buhturiy",
+      "epithet": "Tabiiy lirika («amudush-sheʼr») himoyachisi",
+      "works": "Devon · Siniya qasidasi",
+      "quote": "Nafsimni unga dogʻ tushiradigan barcha narsadan asradim va har qanday pastkashning minnatidan yuksak turdim."
+    },
+    "muberred": {
+      "hijri": "vaf. 285/898",
+      "name": "al-Mubarrad",
+      "epithet": "Basra nahvining soʻnggi buyuk imomi",
+      "works": "al-Komil; al-Muqtazab",
+      "quote": "Ibn Xaldun adabning toʻrt ustunidan biri sanagan «al-Komil» asari tashbeh va uslubga oid ilk boblarni oʻz ichiga oladi."
+    },
+    "ibnul-mutez": {
+      "hijri": "vaf. 296/908",
+      "name": "Ibnul-Muʼtaz",
+      "epithet": "Badiʼ ilmi boʻyicha ilk mustaqil risola muallifi",
+      "works": "Kitobul-badiʼ · Tabaqotush-shuaro",
+      "quote": "«Kitobul-badiʼ»da istiora, jinos va tiboq sanʼatlarini ilk bor Qurʼon va mumtoz sheʼriyat dalillari bilan mustaqil risolada jamlagan."
+    },
+    "kudame": {
+      "hijri": "vaf. 337/948",
+      "name": "Qudoma ibn Jaʼfar",
+      "epithet": "Tizimli sheʼr tanqidi peshqadami",
+      "works": "Naqdush-sheʼr (Sheʼr tanqidi)",
+      "quote": "Sheʼr maʼnoga dalolat qiluvchi vaznli va qofiyali kalomdir."
+    },
+    "mutenebbi": {
+      "hijri": "vaf. 354/965",
+      "name": "al-Mutanabbiy",
+      "epithet": "Mumtoz arab sheʼriyatining choʻqqisi",
+      "works": "Devon · Sayfiyot",
+      "quote": "Ulugʻ azmu qarorlar azm ahlining darajasiga yarasha, olijanob ishlar esa karim zotlarga yarasha kelur."
+    },
+    "amidi": {
+      "hijri": "vaf. 370/981",
+      "name": "al-Omidiy",
+      "epithet": "Qiyosiy sheʼr tanqidi (muvozana) ustasi",
+      "works": "al-Muvozana bayna Abi Tammom val-Buhturiy",
+      "quote": "Abu Tammomning bezakli sanʼatkorligi bilan Buhturiyning tabiiy ravonligini qiyoslagan mumtoz tanqid asarini yaratgan."
+    },
+    "rummani": {
+      "hijri": "vaf. 384/994",
+      "name": "ar-Rummoniy",
+      "epithet": "Qurʼon eʼjozi va fonetik uygʻunlik nazariyotchisi",
+      "works": "an-Nukat fi eʼjozil-Qurʼon",
+      "quote": "Balogʻatni uch daraja va oʻn boʻlimga ajratib, tanofurning ziddi sifatida tovush ohangdoshligini (taloum) taʼkidlagan."
+    },
+    "hattabi": {
+      "hijri": "vaf. 388/998",
+      "name": "al-Xattobiy",
+      "epithet": "Hadis va eʼjoz olimi · nazm nazariyasi peshqadami",
+      "works": "Bayonu eʼjozil-Qurʼon",
+      "quote": "Qurʼon eʼjozini lafz, maʼno va sintaktik uygʻunlik (nazm) birligida koʻrib, Jurjoniyga yoʻl ochgan."
+    },
+    "kadi-curcani": {
+      "hijri": "vaf. 392/1002",
+      "name": "al-Qozi al-Jurjoniy",
+      "epithet": "Mutanabbiy bahsining muvozanatli hakami",
+      "works": "al-Vasota baynal-Mutanabbiy va xusumih",
+      "quote": "Mutanabbiy ijodini xolis baholash va sheʼriy oʻzlashtirishlarni (sariqot) mezonlash uchun adolatli asos yaratgan."
+    },
+    "askeri": {
+      "hijri": "vaf. taxm. 400/1009",
+      "name": "Abu Hilol al-Askariy",
+      "epithet": "Balogʻat va maʼno farqlari ustasi",
+      "works": "Kitobus-sinoatayn · al-Furuqul-lugʻaviya",
+      "quote": "Allohni tanishdan keyin oʻrganish va egallashga eng loyiq ilm fasohat va balogʻat ilmidir."
+    },
+    "bakillani": {
+      "hijri": "vaf. 403/1013",
+      "name": "al-Boqilloniy",
+      "epithet": "Ashʼariy mutakallimi va «Eʼjozul-Qurʼon» muallifi",
+      "works": "Eʼjozul-Qurʼon; at-Taqrib val-irshod",
+      "quote": "Badiʼ sanʼatlarining oʻzi eʼjozni izohlay olmasligini, eʼjoz Qurʼon nazmining betakror yaxlitligida ekanini isbotlagan."
+    },
+    "kadi-abdulcebbar": {
+      "hijri": "vaf. 415/1025",
+      "name": "al-Qozi Abduljabbor",
+      "epithet": "Muʼtaziliy mutakallim va sintaktik nazm peshqadami",
+      "works": "al-Mugʻniy (XVI jild: eʼjoz)",
+      "quote": "Fasohatni alohida soʻzlarga emas, ularning muayyan sintaktik bogʻlanishiga bogʻlagan — Jurjoniy nazmiga bevosita poydevor qoʻygan."
+    },
+    "sealibi": {
+      "hijri": "vaf. 429/1038",
+      "name": "as-Saolibiy",
+      "epithet": "Filolog va adabiy antologiya ustasi",
+      "works": "Fiqhul-lugʻa · Yatimatu-d-dahr",
+      "quote": "Kim Allohni sevsa, Uning Rasulini sevadi; kim Rasulni sevsa, Kitob nozil qilingan arab tilini sevadi."
+    },
+    "maarri": {
+      "hijri": "vaf. 449/1057",
+      "name": "Abul-Alo al-Maʼarriy",
+      "epithet": "Maʼarra faylasuf-shoiri",
+      "works": "Luzumiyot · Risolatul-gʻufron",
+      "quote": "Yengil qadam bos, zero menimcha, yerning ustki qatlami faqat mana shu jasadlardangina iborat."
+    },
+    "ibn-resik": {
+      "hijri": "vaf. 456/1064",
+      "name": "Ibn Rashiq al-Qayravoniy",
+      "epithet": "Magʻriblik poetika nazariyotchisi",
+      "works": "al-Umda (Sheʼriyat ustuni)",
+      "quote": "Lafz jasad, maʼno esa uning ruhidir; ularning bogʻliqligi ruhning jasadga bogʻliqligi kabidir."
+    },
+    "ibn-zeydun": {
+      "hijri": "vaf. 463/1071",
+      "name": "Ibn Zaydun",
+      "epithet": "Nuniya qasidasining andaluslik lirik ustasi",
+      "works": "Devon · Nuniya qasidasi",
+      "quote": "Yaqinligimiz oʻrnini ayrolik egalladi, shirin uchrashuvlarimiz oʻrniga hijron keldi."
+    },
+    "hafaci": {
+      "hijri": "vaf. 466/1073",
+      "name": "Ibn Sinon al-Xafojiy",
+      "epithet": "Halablik tanqidchi va «Sirrul-fasoha» muallifi",
+      "works": "Sirrul-fasoha (454/1062)",
+      "quote": "«Sirrul-fasoha» asarida alohida soʻz fasohati uchun sakkiz fonetik va leksik shartni belgilab bergan."
+    },
+    "curcani": {
+      "hijri": "vaf. 471/1078",
+      "name": "Abdulqohir al-Jurjoniy",
+      "epithet": "Mumtoz arab balogʻati va nazm nazariyasi asoschisi",
+      "works": "Daloilul-eʼjoz · Asrorul-balogʻa",
+      "quote": "Nazm soʻzingizni nahv ilmining maʼno munosabatlari talab qilgan tartibda joylashtirishdan oʻzga narsa emas."
+    },
+    "zemahseri": {
+      "hijri": "vaf. 538/1144",
+      "name": "az-Zamaxshariy",
+      "epithet": "Balogʻiy mufassir va lugʻatshunos",
+      "works": "al-Kashshof · Asosul-balogʻa",
+      "quote": "«al-Kashshof»da maoniy va bayonni tizimli qoʻllagan, «Asosul-balogʻa»da esa butun lugʻat boʻylab haqiqiy va majoziy maʼnolarni ajratgan."
+    },
+    "vatvat": {
+      "hijri": "vaf. 573/1177",
+      "name": "Rashididdin Vatvot",
+      "epithet": "Arab va fors badiʼ anʼanalari oʻrtasidagi koʻprik",
+      "works": "Hadoiqus-sehr fi daqoiqish-sheʼr",
+      "quote": "«Hadoiqus-sehr»da arab va fors badiiy sanʼatlarini uygʻunlashtirib, Eron va turkiy dunyo poetikasiga kuchli taʼsir koʻrsatgan."
+    },
+    "fahreddin-razi": {
+      "hijri": "vaf. 606/1210",
+      "name": "Faxriddin ar-Roziy",
+      "epithet": "Mufassir va Jurjoniydan Sakkokiyga koʻprik",
+      "works": "Nihoyatul-ijoz fi diroyatil-eʼjoz; Mafotihul-gʻayb",
+      "quote": "Jurjoniyning ikki shoh asarini «Nihoyatul-ijoz»da mantiqiy tasnifga solib, Sakkokiy tizimiga bevosita koʻprik qurgan."
+    },
+    "sekkaki": {
+      "hijri": "vaf. 626/1229",
+      "name": "as-Sakkokiy",
+      "epithet": "Uchlik balogʻat tizimining asoschisi",
+      "works": "Miftohul-ulum (Ilmlar kaliti)",
+      "quote": "«Miftohul-ulum»da sarf, nahv va balogʻatni birlashtirib, maoniy, bayon va badiʼdan iborat barqaror uchlik tasnifni joriy etgan."
+    },
+    "ibnul-esir": {
+      "hijri": "vaf. 637/1239",
+      "name": "Ziyouddin Ibnul-Asir",
+      "epithet": "Nasr va sheʼr adabiy tanqidchisi",
+      "works": "al-Masalus-soir",
+      "quote": "Bayon ilmi nasr va nazm uchun fiqhda usuli fiqh qanday oʻrin tutsa, xuddi shunday oʻrin tutadi."
+    },
+    "ibn-ebil-isba": {
+      "hijri": "vaf. 654/1256",
+      "name": "Ibn Abil-Isbaʼ al-Misriy",
+      "epithet": "Misrlik badiʼ sanʼatlari tasnifchisi",
+      "works": "Tahrirut-tahbir; Badiʼul-Qurʼon",
+      "quote": "Badiʼ sanʼatlarini Qurʼon va sheʼriy shohidlar bilan kengaytirib hujjatlashtirgan va badiʼiya janriga zamin yaratgan."
+    },
+    "kartacenni": {
+      "hijri": "vaf. 684/1285",
+      "name": "Hozim al-Qartajanniy",
+      "epithet": "Andaluslik sheʼriy taxyil nazariyotchisi",
+      "works": "Minhojul-bulagʻo va sirojul-udabo",
+      "quote": "«Minhojul-bulagʻo»da mumtoz arab poetikasini Ibn Sino va Forobiyning taxyil nazariyalari bilan uygʻunlashtirgan."
+    },
+    "kazvini": {
+      "hijri": "vaf. 739/1338",
+      "name": "al-Xatib al-Qazviniy",
+      "epithet": "Standart balogʻat oʻquv dasturi meʼmori",
+      "works": "Talxisul-Miftoh · al-Izoh",
+      "quote": "Kalomdagi balogʻat uning fasohat bilan birga muqtazoyi holga muvofiq boʻlishidir."
+    },
+    "yahya-alevi": {
+      "hijri": "vaf. 749/1348",
+      "name": "Yahyo ibn Hamza al-Alaviy",
+      "epithet": "Qomusiy «at-Tiroz» asarining yamanlik muallifi",
+      "works": "at-Tiroz al-mutazammin li-asroril-balogʻa",
+      "quote": "Keng koʻlamli «at-Tiroz»da Jurjoniy va Ibnul-Asir qarashlarini birlashtirib, fasohatda estetik zavqni yakuniy hakam qilgan."
+    },
+    "ibnul-verdi": {
+      "hijri": "vaf. 749/1349",
+      "name": "Ibnul-Vardiy",
+      "epithet": "Mashhur «Lomiya» didaktik qasidasi shoiri",
+      "works": "Ibnul-Vardiy Lomiyasi · Devon",
+      "quote": "Behuda kuy-qoʻshiq va yengil-yelpi gʻazallardan yuz oʻgir; qatʼiy soʻz ayt va bekorchilikdan yiroq yur."
+    },
+    "subki": {
+      "hijri": "vaf. 773/1372",
+      "name": "Bahouddin as-Subkiy",
+      "epithet": "«Talxis»ning yirik «Arusul-afroh» sharhi muallifi",
+      "works": "Arusul-afroh fi sharhi Talxisil-Miftoh",
+      "quote": "Uning «Arusul-afroh» asari mumtoz «Shuruhut-Talxis» majmuasining asosiy sharhlaridan biriga aylangan."
+    },
+    "teftazani": {
+      "hijri": "vaf. 792/1390",
+      "name": "Saʼduddin at-Taftazoniy",
+      "epithet": "Qazviniy «Talxis»ining buyuk shorihi",
+      "works": "al-Mutavval · Muxtasarul-maoniy",
+      "quote": "Qazviniyning «Talxis»iga yozgan ikki sharhi — «al-Mutavval» va «Muxtasarul-maoniy» — asrlar davomida madrasalarda asosiy balogʻat darsliklari boʻlib xizmat qilgan."
+    },
+    "seyyid-serif": {
+      "hijri": "vaf. 816/1413",
+      "name": "as-Sayyid ash-Sharif al-Jurjoniy",
+      "epithet": "«al-Misboh», «at-Taʼrifot» muallifi va Taftazoniyning ilmiy raqibi",
+      "works": "al-Misboh fi sharhil-Miftoh; Hoshiya alal-Mutavval; at-Taʼrifot",
+      "quote": "Taftazoniy bilan ilmiy munozaralari bilan mashhur; «al-Mutavval»ga hoshiyasi va «al-Miftoh» sharhi Usmonli dasturlarining tayanchi boʻlgan."
+    },
+    "molla-husrev": {
+      "hijri": "vaf. 885/1480",
+      "name": "Mulla Xusrav",
+      "epithet": "Usmonli shayxulislomi va «al-Mutavval» muhashshisi",
+      "works": "Hoshiya alal-Mutavval",
+      "quote": "Fiqhdagi mashhur asarlari qatorida «al-Mutavval»ga hoshiya bitgan ilk Usmonli olimlaridan biri."
+    },
+    "hasan-celebi": {
+      "hijri": "vaf. 886/1481",
+      "name": "Hasan Chalabiy al-Fanoriy",
+      "epithet": "Mulla Fanoriy nabirasi va yetakchi Usmonli muhashshisi",
+      "works": "Hoshiya alal-Mutavval",
+      "quote": "«al-Mutavval»ga yozgan hoshiyasi Usmonli madrasalarida eng koʻp oʻqitilgan balogʻat hoshiyalari qatorida turgan."
+    },
+    "semerkandi": {
+      "hijri": "vaf. 888/1483 dan keyin",
+      "name": "Abul-Qosim as-Samarqandiy",
+      "epithet": "Istiora haqidagi mumtoz risola muallifi",
+      "works": "ar-Risolatus-Samarqandiya (Risolatul-istiorot)",
+      "quote": "Istiora haqidagi ixcham risolasi («ar-Risolatus-Samarqandiya») Usmonli maktablarida mustaqil asosiy darslikka aylangan."
+    },
+    "suyuti": {
+      "hijri": "vaf. 911/1505",
+      "name": "Jaloliddin as-Suyutiy",
+      "epithet": "Til va Qurʼon ilmlarining qomusiy mamluk olimi",
+      "works": "al-Muzhir; al-Itqon; Muʼtarakul-aqron; Uqudul-jumon (Talxis nazmi)",
+      "quote": "«at-Talxis»ni «Uqudul-jumon»da nazmga solgan hamda asrlar davomidagi tilshunoslik va balogʻat merosini «al-Muzhir» va «al-Itqon»da saqlab qolgan."
+    },
+    "kemalpasazade": {
+      "hijri": "vaf. 940/1534",
+      "name": "Kamolposhozoda (Ibn Kamol)",
+      "epithet": "Usmonli qomusiy olimi va tilshunoslik risolalari muallifi",
+      "works": "Balogʻat risolalari; Faloh sharhul-Maroh (sarf)",
+      "quote": "Arab, fors va turk tillarida yuzlab risolalar yozib, Usmonli filologiyasi, nahv va balogʻatini shakllantirgan."
+    },
+    "isferayini": {
+      "hijri": "vaf. 945/1538",
+      "name": "Isomuddin al-Isfaroyiniy",
+      "epithet": "«al-Atval» muallifi va «Samarqandiya» shorihi",
+      "works": "al-Atval (Talxis sharhi); Sharhur-Risolatis-Samarqandiya",
+      "quote": "«al-Mutavval»dan ham mufassalroq «al-Atval»ni hamda keng oʻqitilgan «Samarqandiya» sharhini yaratgan."
+    },
+    "desuki": {
+      "hijri": "vaf. 1230/1815",
+      "name": "Muhammad ad-Dasuqiy",
+      "epithet": "Taftazoniy «Muxtasar»ining azharlik muhashshisi",
+      "works": "Hoshiya alo Muxtasaris-Saʼd",
+      "quote": "Taftazoniyning «Muxtasar»iga yozgan hoshiyasi al-Azhardagi balogʻat taʼlimining ustuniga aylangan."
+    },
+    "yazici": {
+      "hijri": "1800–1871",
+      "name": "Nosif al-Yozijiy",
+      "epithet": "Nahda davri nahvchisi va balogʻat jonlantiruvchisi",
+      "works": "Faslul-xitob · Majmaʼul-bahrayn",
+      "quote": "XIX asr Bayrutida «Faslul-xitob» va «Majmaʼul-bahrayn» orqali mumtoz arab nahvi, balogʻati va maqoma anʼanasini qayta jonlantirgan."
+    },
+    "sidyak": {
+      "hijri": "1804–1887",
+      "name": "Ahmad Foris ash-Shidyoq",
+      "epithet": "Nahda lugʻatshunosi, hajvchisi va noshiri",
+      "works": "Gʻunyatut-tolib · as-Soq alas-soq",
+      "quote": "Livan, Qohira va Istanbul boʻylab lugʻat tanqidi, nahv («Gʻunyatut-tolib») va «al-Javoib» gazetasi orqali zamonaviy arab nasrini shakllantirgan."
+    },
+    "cevdet-pasa": {
+      "hijri": "vaf. 1312/1895",
+      "name": "Ahmad Javdat Posho",
+      "epithet": "«Balogʻati Usmoniya» muallifi va Majalla raisi",
+      "works": "Balogʻati Usmoniya (1299/1882)",
+      "quote": "«Balogʻati Usmoniya» (1882) asarida mumtoz arab balogʻatini tizimli misollar bilan usmonli turkchasiga moslashtirgan."
+    },
+    "barudi": {
+      "hijri": "vaf. 1904",
+      "name": "Mahmud Somiy al-Borudiy",
+      "epithet": "Neoklassik uygʻonish (Ihyo) maktabi asoschisi",
+      "works": "al-Borudiy devoni · Muxtorot",
+      "quote": "Kishi zulm qoʻli urilganda uni qaytarmasa, qadr-qimmati boy berilganda afsuslanmasin."
+    },
+    "menfeluti": {
+      "hijri": "vaf. 1924",
+      "name": "Mustafo Lutfiy al-Manfalutiy",
+      "epithet": "Nahda davri nasr uslubi ustasi",
+      "works": "an-Nazarot · al-Abarot",
+      "quote": "Haqiqiy sharaf insoniyat jamiyatiga xizmat qilishga hayotini bagʻishlash bilan qozoniladi."
+    },
+    "cibran": {
+      "hijri": "vaf. 1931",
+      "name": "Jubron Xalil Jubron",
+      "epithet": "«Qalam uyushmasi» (Mahjar adabiyoti) yetakchisi",
+      "works": "Paygʻambar · al-Mavokib · Singan qanotlar",
+      "quote": "Menga nayni ber va kuyla, zero qoʻshiq borliqning siridir."
+    },
+    "sevki": {
+      "hijri": "1868–1932",
+      "name": "Ahmad Shavqiy",
+      "epithet": "Shoirlar amiri (Amirush-shuaro)",
+      "works": "ash-Shavqiyot · Nahjul-Burda",
+      "quote": "Muallim uchun oʻrningdan tur va toʻla ehtirom koʻrsat; zero muallim deyarli rasul maqomidadir."
+    },
+    "hafiz-ibrahim": {
+      "hijri": "vaf. 1932",
+      "name": "Hofiz Ibrohim",
+      "epithet": "Nil shoiri",
+      "works": "Devon · Arab tili haqida qasida",
+      "quote": "Men tubida durlar yashiringan dengizman; ular gʻavvosdan mening sadaflarim haqida soʻradilarmi?"
+    },
+    "sabbi": {
+      "hijri": "vaf. 1934",
+      "name": "Abul-Qosim ash-Shobbiy",
+      "epithet": "Tunislik romantik shoir",
+      "works": "Hayot qoʻshiqlari · Arablarda sheʼriy tasavvur",
+      "quote": "Agar xalq bir kun yashashni iroda etsa, taqdir albatta unga javob bermogʻi muqarrardir."
+    },
+    "rafii": {
+      "hijri": "vaf. 1937",
+      "name": "Mustafo Sodiq ar-Rofiʼiy",
+      "epithet": "Zamonaviy arab balogʻati va nasri ustasi",
+      "works": "Vahyul-qalam · Eʼjozul-Qurʼon",
+      "quote": "Hech bir xalqning tili xorlanmay turib oʻsha xalq xorlanmas, tili tanazzulga yuz tutmay turib uning iqboli ham pasaymas."
+    },
+    "ibrahim-tukan": {
+      "hijri": "vaf. 1941",
+      "name": "Ibrohim Tuqon",
+      "epithet": "Falastin qarshilik sheʼriyatining peshqadami",
+      "works": "Devon · Mavtiniy (Vatanim)",
+      "quote": "Vatanim, vatanim! Ulugʻvorlik, goʻzallik, koʻrk va nur sening tepaliklaringda mujassam."
+    },
+    "hasimi": {
+      "hijri": "vaf. 1362/1943",
+      "name": "Ahmad al-Hoshimiy",
+      "epithet": "Keng tarqalgan «Javohirul-balogʻa» muallifi",
+      "works": "Javohirul-balogʻa fil-maoniy val-bayon val-badiʼ",
+      "quote": "Qazviniy tizimini boy misollar bilan tushunarli shaklda «Javohirul-balogʻa»da taqdim etgan; asar hanuz butun dunyoda oʻqitiladi."
+    },
+    "rusafi": {
+      "hijri": "vaf. 1945",
+      "name": "Maʼruf ar-Rusofiy",
+      "epithet": "Ijtimoiy tanqid yoʻnalishidagi iroqlik Nahda shoiri",
+      "works": "ar-Rusofiy devoni · Dafʼul-hujna",
+      "quote": "Ey odamlar, gapirmang — zero soʻzlashning oʻzi ham harom qilingan!"
+    },
+    "carim-emin": {
+      "hijri": "vaf. 1368/1949",
+      "name": "Ali al-Jorim va Mustafo Amin",
+      "epithet": "«al-Balogʻatul-voziha» mualliflari",
+      "works": "al-Balogʻatul-voziha",
+      "quote": "Misr va Turkiyada keng qoʻllaniladigan aniq qoida–misol–mashq metodikasiga asoslangan «al-Balogʻatul-voziha»ni yaratganlar."
+    },
+    "mutran": {
+      "hijri": "vaf. 1949",
+      "name": "Xalil Mutron",
+      "epithet": "Ikki yurt shoiri · Arab romantizmining peshqadami",
+      "works": "al-Xalil devoni · al-Maso (Oqshom)",
+      "quote": "Bir dard yetdi-yu, uni sogʻinchimga davo boʻlar deb oʻyladim, ammo azobim ikki karra ortdi."
+    },
+    "arar": {
+      "hijri": "vaf. 1949",
+      "name": "Mustafo Vahbiy at-Tall (Arar)",
+      "epithet": "Iordaniyaning milliy shoiri",
+      "works": "Ashiyotu Vodiy al-Yobis",
+      "quote": "Koʻchmanchi chodirlar orasida na qul bor, na choʻri, na ozodlar libosini kiygan asirlar."
+    },
+    "meragi": {
+      "hijri": "vaf. 1371/1952",
+      "name": "Ahmad Mustafo al-Marogʻiy",
+      "epithet": "Azharlik mufassir va arab balogʻati tarixchisi",
+      "works": "Ulumul-balogʻa; Tarixu ulumil-balogʻa",
+      "quote": "«Ulumul-balogʻa» va balogʻat tarixini yozgan, uslubni baholashda sogʻlom zavqni (zavqi salim) himoya qilgan."
+    },
+    "ebu-madi": {
+      "hijri": "vaf. 1957",
+      "name": "Ilyo Abu Moziy",
+      "epithet": "Tafakkur va nekbinlik Mahjar shoiri",
+      "works": "al-Jadovil · al-Xamoil · Tilsimlar",
+      "quote": "Qayerdan kelganimni bilmay keldim, lekin keldim; oldimda bir yoʻlni koʻrdim-u, undan yurib ketdim."
+    },
+    "akkad": {
+      "hijri": "vaf. 1964",
+      "name": "Abbos Mahmud al-Aqqod",
+      "epithet": "«Devon» maktabi asoschilaridan · Tanqidchi va mutafakkir",
+      "works": "ad-Devon · al-Abqariyot",
+      "quote": "Arab qasidasida organik birlikni himoya qilib, sheʼrni tasodifiy hunar emas, chinakam qalb ifodasi deb taʼriflagan."
+    },
+    "seyyab": {
+      "hijri": "vaf. 1964",
+      "name": "Badr Shokir as-Sayyob",
+      "epithet": "Zamonaviy arab erkin sheʼriyatining peshqadami",
+      "works": "Yomgʻir qoʻshigʻi (Unshudatul-matar)",
+      "quote": "Koʻzlaring sahar chogʻidagi ikki xurmozordir, yoki oy ulardan chekina boshlagan ikki shiypondir."
+    },
+    "emin-huli": {
+      "hijri": "vaf. 1385/1966",
+      "name": "Amin al-Xuliy",
+      "epithet": "Adabiy tafsir va balogʻatni yangilash peshqadami",
+      "works": "Manohiju tajdid fin-nahv val-balogʻa vat-tafsir val-adab",
+      "quote": "«Manohiju tajdid» asarida arab balogʻatini uslubshunoslik va adabiy did orqali yangilashga chaqirgan."
+    },
+    "taha-huseyin": {
+      "hijri": "vaf. 1973",
+      "name": "Toho Husayn",
+      "epithet": "Arab adabiyoti amidi",
+      "works": "Kunlar (al-Ayyom) · Chorshanba suhbatlari",
+      "quote": "U oʻsha kunning nomini ham eslay olmaydi, Alloh uni oy va yil ichida qayerga qoʻyganini ham bilmaydi."
+    },
+    "emel-dunkul": {
+      "hijri": "vaf. 1983",
+      "name": "Amal Dunqul",
+      "epithet": "Misr zamonaviy sheʼriyatining ramziy ovozi",
+      "works": "8-xona qogʻozlari · Yarashma",
+      "quote": "Yarashma, senga oltin taqdim etsalar ham! Koʻzlaringni oʻyib olib oʻrniga ikki javhar qoʻysam, koʻra olarmiding?"
+    },
+    "nuayme": {
+      "hijri": "vaf. 1988",
+      "name": "Mixoil Nuʼayma",
+      "epithet": "Mahjar adabiy tanqidining nazariyotchisi",
+      "works": "Elak (al-Gʻirbol) · Mirdod kitobi",
+      "quote": "Adabiy tanqidni jonli, haqiqiy sanʼatni qotib qolgan shakliy taqliddan ajratuvchi elak deb taʼriflagan."
+    },
+    "ebu-rise": {
+      "hijri": "vaf. 1990",
+      "name": "Umar Abu Risha",
+      "epithet": "Suriyalik neoklassik va epik shoir",
+      "works": "Devon · Nakbadan keyin",
+      "quote": "Ey ummatim, xalqlar orasida hali ham qilich yoki qalam uchun minbaring bormi?"
+    },
+    "cevahiri": {
+      "hijri": "vaf. 1997",
+      "name": "Muhammad Mahdiy al-Javohiriy",
+      "epithet": "XX asrning eng buyuk mumtoz arab shoiri",
+      "works": "Devon · Ey xayrli Dajla",
+      "quote": "Olisdan sohillaringga salom yoʻlladim — menga javob qaytar, ey xayrli Dajla, ey bogʻlar onasi!"
+    },
+    "nizar-kabbani": {
+      "hijri": "vaf. 1998",
+      "name": "Nizor Qabboniy",
+      "epithet": "Suriyaning muhabbat, Damashq va siyosat shoiri",
+      "works": "Damashq qasidasi · Magʻlubiyat daftariga hoshiyalar",
+      "quote": "Mana Damashq, mana qadah va sharob; men oshiqman, baʼzi ishqlar esa suyakka qadar kesib oʻtadi."
+    },
+    "beyati": {
+      "hijri": "vaf. 1999",
+      "name": "Abdulvahhob al-Bayotiy",
+      "epithet": "Iroq erkin sheʼriyati va quvgʻin sheʼriyati peshqadami",
+      "works": "Singan koʻzalar · Oʻlmaydigan soʻzlar",
+      "quote": "Quyosh, oriq eshaklar va pashshalar — hamda qoʻldan qoʻlga oʻtayotgan eski askar etigi."
+    },
+    "fedva-tukan": {
+      "hijri": "vaf. 2003",
+      "name": "Fadvo Tuqon",
+      "epithet": "Falastinning yetakchi shoira ayoli",
+      "works": "Kunlar bilan yolgʻiz · Togʻli safar",
+      "quote": "Vatanim quchogʻida qolishim menga kifoya — tuproq, maysa va bitta gul sifatida."
+    },
+    "sevki-dayf": {
+      "hijri": "vaf. 1426/2005",
+      "name": "Shavqiy Zayf",
+      "epithet": "Arab adabiyoti va balogʻatining yetakchi zamonaviy tarixchisi",
+      "works": "al-Balogʻa: tatavvur va tarix (1965)",
+      "quote": "Zamonaviy balogʻat tarixining asosiy asarini («al-Balogʻa: tatavvur va tarix») hamda 10 jildlik arab adabiyoti tarixini yozgan."
+    },
+    "necib-mahfuz": {
+      "hijri": "vaf. 2006",
+      "name": "Najib Mahfuz",
+      "epithet": "Nobel mukofoti sovrindori (1988) · Qohira trilogiyasi muallifi",
+      "works": "Qohira trilogiyasi · Jabaloviy bolalari · Midaq koʻchasi",
+      "quote": "Qohira koʻchasini insoniyat, zamon va ijtimoiy oʻzgarishlarning umuminsoniy koʻzgusiga aylantirgan."
+    },
+    "magut": {
+      "hijri": "vaf. 2006",
+      "name": "Muhammad al-Mogʻut",
+      "epithet": "Arab nasriy sheʼriyatining peshqadami",
+      "works": "Oy yogʻdusidagi gʻam · Quvonch mening kasbim emas",
+      "quote": "Achchiq kinoya va chuqur insoniy gʻamni uygʻunlashtirgan oʻtkir kundalik til bilan zamonaviy arab nasriy sheʼrini shakllantirgan."
+    },
+    "nazik-melaike": {
+      "hijri": "vaf. 2007",
+      "name": "Nozik al-Maloika",
+      "epithet": "Arab erkin sheʼriyatining peshqadami va nazariyotchisi",
+      "works": "Tun oshigʻi · Zamonaviy sheʼriyat masalalari",
+      "quote": "Tun sukutga choʻmdi; tingla oh-nolalar aks-sadosini — zulmat qaʼrida, sukut ostida, oʻliklar ustida."
+    },
+    "mahmud-dervis": {
+      "hijri": "vaf. 2008",
+      "name": "Mahmud Darvish",
+      "epithet": "Falastinning milliy shoiri va zamonaviy arab sheʼriyati ramzi",
+      "works": "Zaytun barglari · Devornoma (Jidoriyya)",
+      "quote": "Bu yer yuzida yashashga arziydigan narsa bor: aprelning ikkilanishi, tong sahardagi non ifori."
+    },
+    "tayyib-salih": {
+      "hijri": "vaf. 2009",
+      "name": "at-Toyyib Solih",
+      "epithet": "Sudanlik romannavis · «Shimolga hijrat mavsumi» muallifi",
+      "works": "Shimolga hijrat mavsumi · Zaynning toʻyi",
+      "quote": "«Shimolga hijrat mavsumi» Sharq–Gʻarb uchrashuvi va oʻzlik masalasini tadqiq etgan XX asrning eng muhim romanlaridan biridir."
+    },
+    "suleyman-isa": {
+      "hijri": "1921–2013",
+      "name": "Sulaymon al-Iso",
+      "epithet": "Suriyalik shoir va arab bolalar sheʼriyati peshqadami",
+      "works": "Devonul-atfol (Bolalar devoni)",
+      "quote": "Zamonaviy Suriya sheʼriyatining yetakchi ovozlaridan biri boʻlib, «Devonul-atfol» orqali arab bolalar sheʼriyatining boy va ohangdor anʼanasini yaratgan."
+    },
+    "semih-kasim": {
+      "hijri": "vaf. 2014",
+      "name": "Samih al-Qosim",
+      "epithet": "Falastin qarshilik shoiri",
+      "works": "Koʻchalar qoʻshiqlari · Qaddimni tik tutib yuraman",
+      "quote": "Qaddimni tik tutib yuraman, boshimni baland tutib yuraman; kaftimda zaytun shoxi, yelkamda esa tobutim."
+    },
+    "adonis": {
+      "hijri": "tugʻ. 1930",
+      "name": "Adonis (Ali Ahmad Saʼid)",
+      "epithet": "Zamonaviy arab sheʼriyati va poetikasining yetakchi ovozi",
+      "works": "Koʻplik shaklidagi birlik · Turgʻun va oʻzgaruvchan",
+      "quote": "«Turgʻun va oʻzgaruvchan» asarida arab adabiy merosini qayta oʻqib, «Koʻplik shaklidagi birlik» kabi asarlarida tajribaviy zamonaviy poetikani boshlab bergan."
+    },
+    "ebu-dib": {
+      "hijri": "Zamonaviy",
+      "name": "Kamol Abu Dib",
+      "epithet": "Jurjoniyning sheʼriy obraz nazariyasining zamonaviy tadqiqotchisi",
+      "works": "Al-Jurjānī’s Theory of Poetic Imagery (1979)",
+      "quote": "1979-yildagi muhim tadqiqotida (Oxford / SOAS) Jurjoniyning sheʼriy obraz nazariyasini zamonaviy adabiyot nazariyasi bilan bogʻlagan."
+    },
+    "ebu-musa": {
+      "hijri": "Zamonaviy",
+      "name": "Muhammad Muhammad Abu Muso",
+      "epithet": "Zamonaviy Azhar balogʻat maktabining yetakchi ustodi",
+      "works": "al-Balogʻatul-Qurʼoniya fi tafsiriz-Zamaxshariy; al-Eʼjozul-balogʻiy; Dalolotut-tarokib",
+      "quote": "«Dalolotut-tarokib» va «al-Balogʻatul-Qurʼoniya» asarlarida Jurjoniy hamda Zamaxshariyning chuqur tahliliy mutolaasini qayta jonlantirgan."
+    }
+  }
+}

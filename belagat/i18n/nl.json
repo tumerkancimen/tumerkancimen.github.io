@@ -1,0 +1,696 @@
+{
+  "ui": {
+    "_title": "Atelier voor Retorica & Literatuur — Begrippenwoordenboek, 2.140 Bronnen & Leesplan · Tümerkan Çimen",
+    "_desc": "104 kernbegrippen over Arabische taal, retorica en literatuur, een academische bibliografie van 2.140 artikelen en scripties, een 4-fasen leesplan, scriptievoorstellen en een gids met 281 basiswerken.",
+    "back": "← Tümerkan Çimen",
+    "navHarita": "Kaart & Tradities",
+    "navLehce": "Dialectwoordenboek",
+    "navYds": "YDS Arabisch ↗",
+    "navIrab": "İ'râb Motoru ↗",
+    "eyebrow": "Open Onderzoekscentrum",
+    "title": "Atelier voor Retorica &amp; <em>Literatuur</em>",
+    "lead": "104 kernbegrippen uit de Arabische taal, retorica en literatuur, 2.140 academische artikelen en scripties, een 4-fasen leesplan, scriptievoorstellen en een gids met 281 klassieke en moderne werken.",
+    "statConcept": "Begrippen",
+    "statSource": "Bronnen",
+    "statReading": "Leesplan & Scriptie",
+    "statBooks": "Basiswerken",
+    "tabsAria": "Onderdelen van het atelier",
+    "tabGlossary": "Begrippenwoordenboek",
+    "tabBib": "Academische Bibliografie",
+    "tabReading": "Leesplan & Scriptie",
+    "tabBooks": "Basiswerken & Miftāḥ",
+    "footCopy": "© 2026 Tümerkan Çimen · Atelier voor Retorica & Literatuur",
+    "footHome": "Startpagina",
+    "footHarita": "Kaart",
+    "footLehce": "Dialect",
+    "footUpdates": "Updates",
+    "all": "Alles",
+    "quizDoneTitle": "Begrippentest voltooid",
+    "quizCorrect": "juist",
+    "tryAgain": "Opnieuw proberen",
+    "close": "Sluiten",
+    "quizTitle": "Begrippentest",
+    "nextQ": "Volgende →",
+    "seeResult": "Resultaat bekijken",
+    "glossarySearchPh": "Zoek op term, Arabisch of definitie...",
+    "startQuiz": "✦ Begrippentest",
+    "exampleLbl": "Bewijsplaats (šāhid) · ",
+    "loadingBib": "Bibliografiearchief wordt geladen…",
+    "bibSearchPh": "Zoek op auteur, titel, werk of tijdschrift (2.140 vermeldingen)...",
+    "allTopics": "Alle onderwerpen",
+    "allKinds": "Alle soorten",
+    "allLangs": "Alle talen",
+    "onlyLinks": "Alleen met link",
+    "recordsFound": "vermeldingen gevonden",
+    "pageWord": "Pagina",
+    "copyCite": "Bronvermelding kopiëren",
+    "copiedCite": "Gekopieerd ✓",
+    "openSource": "Naar de bron ↗",
+    "prev": "← Vorige",
+    "next": "Volgende →",
+    "loadingReading": "Leesprogramma wordt geladen…",
+    "suggestedThesis": "Voorgesteld scriptie-idee",
+    "problemLbl": "Probleemstelling:",
+    "questionLbl": "Onderzoeksvraag:",
+    "corpusLbl": "Onderzoeksgebied:",
+    "methodLbl": "Methode:",
+    "readingProgress": "Leesvoortgang:",
+    "readingHint": "Vink voltooide lezingen af; je voortgang wordt opgeslagen in deze browser.",
+    "randThesis": "✦ Willekeurig scriptie-idee voorstellen",
+    "readingNum": "Lezing",
+    "doneBadge": "Gelezen ✓",
+    "markDone": "Als gelezen markeren",
+    "openText": "Tekst openen ↗",
+    "whyRead": "Waarom deze lezing?",
+    "recSection": "Aanbevolen leesgedeelte",
+    "summaryLbl": "Samenvatting",
+    "evalLbl": "Evaluatie & Beperkingen",
+    "keyConcepts": "Kernbegrippen",
+    "critQuestions": "Kritische leesvragen",
+    "thesisFromRead": "Scriptievoorstel uit deze lezing",
+    "shortQ": "Vraag:",
+    "miftahTitle": "De Miftāḥ-traditie: Basistekst → Talḫīṣ → Commentaar (Šarḥ) → Glosse (Ḥāšiya)",
+    "miftahSub": "De vijfledige overleveringsketen van de klassieke madrasa-retorica",
+    "layerLbl": "Laag",
+    "booksTitle": "Gids van Basiswerken",
+    "booksSub": "Retorica, lexicografie, klassiekers uit poëzie/proza en de Arabische roman",
+    "allSections": "Alle rubrieken",
+    "booksSearchPh": "Zoek op boek, auteur of Arabische titel...",
+    "openAccess": "Open Access ↗",
+    "searchShamela": "Zoeken in Shamela ↗",
+    "kind_makale": "artikel",
+    "kind_tez": "scriptie/proefschrift",
+    "kind_kitap": "boek",
+    "kind_bolum": "boekhoofdstuk",
+    "kind_birincil": "primair",
+    "topic_tarih": "Geschiedenis van de Retorica",
+    "topic_fesahat": "Faṣāḥa (Welsprekendheid)",
+    "topic_meani": "Ma‘ānī",
+    "topic_beyan": "Bayān",
+    "topic_badi": "Badī‘",
+    "topic_icaz": "I‘jāz al-Qur’ān",
+    "topic_osmanli": "Osmaans & Commentaren",
+    "topic_nahiv": "Syntaxis (Naḥw)",
+    "topic_sarf": "Morfologie (Ṣarf)",
+    "topic_nakd": "Poëziekritiek",
+    "topic_sahsiyet": "Sleutelfiguren",
+    "topic_terim": "Terminologie",
+    "topic_ekol": "Scholen",
+    "topic_modern": "Hedendaags & Taalkunde",
+    "topic_ogretim": "Onderwijs"
+  },
+  "glossaryCats": {
+    "Bedî‘: lafzî sanatlar": "Badī‘: klank- en woordfiguren",
+    "Bedî‘: ma‘nevî sanatlar": "Badī‘: betekenisfiguren",
+    "Beyân": "Bayān",
+    "Edebî tenkit ve şiir": "Literaire kritiek en poëzie",
+    "Fesâhat ve kusurları": "Faṣāḥa en haar gebreken",
+    "Meânî": "Ma‘ānī",
+    "Nahiv ve sarf (temel)": "Syntaxis en morfologie (basis)",
+    "Temel kavramlar": "Kernbegrippen"
+  },
+  "glossary": [
+    {
+      "term": "balāgha (retorica / welsprekendheid)",
+      "desc": "De overeenstemming van zuivere, heldere taal met de eisen van de situatie (muqtaḍā l-ḥāl); de discipline die ma‘ānī, bayān en badī‘ omvat."
+    },
+    {
+      "term": "faṣāḥa (taalzuiverheid)",
+      "desc": "Het vrij zijn van woord en uiting van gebreken, gepaard met helderheid en vlotheid; de voorwaarde voor balāgha."
+    },
+    {
+      "term": "bayān",
+      "desc": "Bij al-Jāḥiẓ iedere vorm van uitdrukken en begrijpen; in het latere systeem de leer van figuurlijk taalgebruik (majāz), vergelijking (tašbīh) en indirecte aanduiding (kināya)."
+    },
+    {
+      "term": "muqtaḍā l-ḥāl (eis van de situatie)",
+      "desc": "De wijze van spreken die de situatie en de gesteldheid van de toehoorder vereisen; het maatgevende criterium van de balāgha."
+    },
+    {
+      "term": "maqām (context / spreeksituatie)",
+      "desc": "De omstandigheid waarin gesproken wordt; “elke situatie heeft haar eigen woord” (لكل مقام مقال)."
+    },
+    {
+      "term": "naẓm (syntactische ordening)",
+      "desc": "Bij al-Jurjānī het aaneenschakelen van woorden volgens de betekenisrelaties van de syntaxis; de bron van stilistische voortreffelijkheid."
+    },
+    {
+      "term": "ma‘ānī l-naḥw (syntactische betekenissen)",
+      "desc": "De betekenisrelaties die door syntactische constructies worden gedragen (vooropplaatsing, ellips, bepaaldheid enz.)."
+    },
+    {
+      "term": "lafẓ en ma‘nā (vorm en betekenis)",
+      "desc": "Het klassieke debat over de vraag of de voortreffelijkheid van een uiting in de bewoording of in de betekenis schuilt."
+    },
+    {
+      "term": "i‘jāz (onnavolgbaarheid)",
+      "desc": "De onmogelijkheid een gelijke van de Koran voort te brengen; een van de centrale aanleidingen voor het ontstaan van de retoricawetenschap."
+    },
+    {
+      "term": "taḥaddī (uitdaging)",
+      "desc": "De uitdaging van de Koran om iets gelijkwaardigs voort te brengen (al-Isrā’ 17/88; Hūd 11/13)."
+    },
+    {
+      "term": "ṣarfa (afwendingstheorie)",
+      "desc": "De opvatting dat God de Arabieren ervan weerhield een gelijke van de Koran voort te brengen (toegeschreven aan al-Naẓẓām; ook aangehangen door al-Ḫafājī)."
+    },
+    {
+      "term": "šāhid (bewijsplaats)",
+      "desc": "Een Koranvers, hadith, dichtregel of uitspraak aangevoerd om een taalregel te bewijzen of te illustreren."
+    },
+    {
+      "term": "iḥtijāj-periode (periode van taalgezag)",
+      "desc": "Het tijdvak waarvan het taalgebruik als gezaghebbend bewijs voor taalregels geldt (doorgaans tot het midden van de 2e/8e eeuw)."
+    },
+    {
+      "term": "ḏawq (taalgevoel / smaak)",
+      "desc": "Het geschoolde taalgevoel dat als hoogste rechter geldt bij het oordeel over faṣāḥa en balāgha."
+    },
+    {
+      "term": "faṣāḥat al-kalima (zuiverheid van het woord)",
+      "desc": "Het vrij zijn van een woord van klankbotsing (tanāfur), ongebruikelijkheid (ġarāba) en strijdigheid met de morfologische analogie (al-Qazwīnī)."
+    },
+    {
+      "term": "tanāfur al-ḥurūf (klankbotsing van letters)",
+      "desc": "Een opeenvolging van klanken die de uitspraak bemoeilijkt."
+    },
+    {
+      "term": "ġarāba (onbekendheid / gezochtheid)",
+      "desc": "Een woord waarvan de betekenis niet direct duidelijk is en dat buiten het gangbare gebruik valt."
+    },
+    {
+      "term": "muḫālafat al-qiyās (strijdigheid met de analogie)",
+      "desc": "Het afwijken van een woord van de geldende morfologische regels."
+    },
+    {
+      "term": "karāha fī l-sam‘ (wanklank voor het gehoor)",
+      "desc": "Het onaangenaam klinken van een woord; door sommige retorici als afzonderlijk gebrek beschouwd, maar door al-Qazwīnī verworpen."
+    },
+    {
+      "term": "faṣāḥat al-kalām (zuiverheid van de uiting)",
+      "desc": "Het vrij zijn van een zin, naast zuivere afzonderlijke woorden, van zwakke zinsbouw (ḍa‘f al-ta’līf), klankbotsing tussen woorden en ondoorzichtigheid (ta‘qīd)."
+    },
+    {
+      "term": "ḍa‘f al-ta’līf (zwakke zinsbouw)",
+      "desc": "Een woordschikking die indruist tegen de gangbare syntactische regels."
+    },
+    {
+      "term": "tanāfur al-kalimāt (botsing van woorden)",
+      "desc": "Woorden die op zichzelf zuiver zijn, maar achter elkaar geplaatst stroef over de tong rollen."
+    },
+    {
+      "term": "ta‘qīd lafẓī (verbale ondoorzichtigheid)",
+      "desc": "Het versluierd raken van de betekenis door verstorende omzettingen of tussenvoegingen in de woordvolgorde (zoals in het beroemde vers van al-Farazdaq)."
+    },
+    {
+      "term": "ta‘qīd ma‘nawī (semantische ondoorzichtigheid)",
+      "desc": "Een moeilijk te volgen overgang naar de bedoelde betekenis (vergezochte associaties of ongebruikelijke indirecte aanduidingen)."
+    },
+    {
+      "term": "faṣāḥat al-mutakallim (welsprekendheid van de spreker)",
+      "desc": "Het vermogen om het bedoelde in zuivere, heldere taal uit te drukken."
+    },
+    {
+      "term": "talā’um (klankharmonie)",
+      "desc": "De welluidende harmonie van klanken; kent bij al-Rummānī drie graden en vormt het tegendeel van tanāfur."
+    },
+    {
+      "term": "maḫraj (articulatieplaats)",
+      "desc": "De plaats in het spraakkanaal waar een klank wordt gevormd; volgens al-Ḫafājī is afstand tussen articulatieplaatsen een voorwaarde voor faṣāḥa."
+    },
+    {
+      "term": "‘ilm al-ma‘ānī (leer van de zinsbetekenissen)",
+      "desc": "De wetenschap die de kenmerken van de taaluiting bestudeert waardoor zij beantwoordt aan de eisen van de situatie."
+    },
+    {
+      "term": "ḫabar (mededeling / bewering)",
+      "desc": "Een uiting die waar of onwaar kan zijn."
+    },
+    {
+      "term": "inšā’ (performatieve / niet-bewerdende uiting)",
+      "desc": "Een uiting waarop waar of onwaar niet van toepassing is (bevel, verbod, vraag, wens, aanspreking…)."
+    },
+    {
+      "term": "fā’idat al-ḫabar / lāzim al-fā’ida",
+      "desc": "Met een mededeling nieuwe informatie verschaffen aan de hoorder, dan wel laten blijken dat de spreker die informatie zelf kent."
+    },
+    {
+      "term": "soorten van de mededeling (aḍrub al-ḫabar)",
+      "desc": "Ibtidā’ī (zonder nadruk), ṭalabī (met één versterking) en inkārī (met meerdere versterkingen)."
+    },
+    {
+      "term": "inšā’ ṭalabī (verzoekend / eisend inšā’)",
+      "desc": "Bevel (amr), verbod (nahy), vraag (istifhām), wens (tamannī) en aanspreking (nidā’)."
+    },
+    {
+      "term": "isnād (predicatie)",
+      "desc": "Het toekennen van een oordeel of handeling aan een subject; kan letterlijk (ḥaqīqī) of intellectueel-figuurlijk (‘aqlī) zijn."
+    },
+    {
+      "term": "musnad ilayh / musnad (subject / predicaat)",
+      "desc": "Waarover iets wordt gezegd en wat erover wordt gezegd; vermelding of weglating, bepaaldheid of onbepaaldheid en volgorde zijn kernonderwerpen van ma‘ānī."
+    },
+    {
+      "term": "taqdīm en ta’ḫīr (voorop- en achteropplaatsing)",
+      "desc": "Het doelbewust wijzigen van de gebruikelijke volgorde van zinsdelen."
+    },
+    {
+      "term": "ḏikr en ḥaḏf (vermelding en ellips)",
+      "desc": "Een zinsdeel expliciet uitspreken of het op grond van een contextaanwijzing weglaten."
+    },
+    {
+      "term": "ta‘rīf en tankīr (bepaaldheid en onbepaaldheid)",
+      "desc": "De semantische doeleinden van bepaald en onbepaald gebruik (verheffing, verkleining, veelheid…)."
+    },
+    {
+      "term": "qaṣr (beperking / exclusiviteit)",
+      "desc": "Het toeschrijven van een predicaat uitsluitend aan iets bepaalds; middelen: ontkenning + illā, innamā, nevenschikking, vooropplaatsing."
+    },
+    {
+      "term": "faṣl en waṣl (asyndeton en syndeton)",
+      "desc": "Zinnen al dan niet met “en” (wa) verbinden; toestanden zoals kamāl al-ittiṣāl en kamāl al-inqiṭā‘."
+    },
+    {
+      "term": "ījāz (beknoptheid)",
+      "desc": "Een betekenis volledig uitdrukken met weinig woorden; onderverdeeld in ījāz al-qiṣar en ījāz al-ḥaḏf."
+    },
+    {
+      "term": "iṭnāb (uitvoerigheid)",
+      "desc": "Meer woorden gebruiken dan strikt nodig voor een retorisch doel: verduidelijking na vaagheid, herhaling, tussenzin, afsluitende bekrachtiging…"
+    },
+    {
+      "term": "musāwāh (evenredigheid)",
+      "desc": "Het precies in evenwicht zijn van woordomvang en betekenis."
+    },
+    {
+      "term": "iltifāt (persoonswisseling)",
+      "desc": "Het stilistisch wisselen tussen eerste, tweede en derde persoon binnen een rede."
+    },
+    {
+      "term": "ḫurūj ‘an muqtaḍā l-ẓāhir (afwijking van het voor de hand liggende)",
+      "desc": "Bewust anders formuleren dan de uiterlijke situatie schijnt te vragen (iltifāt, uslūb al-ḥakīm, taġlīb…)."
+    },
+    {
+      "term": "uslūb al-ḥakīm (stijl van de wijze)",
+      "desc": "Een vraag beantwoorden door de aandacht te richten op iets dat belangrijker is dan wat werd gevraagd."
+    },
+    {
+      "term": "‘ilm al-bayān (leer van de beeldspraak)",
+      "desc": "De wetenschap die onderzoekt hoe één betekenis op verschillende manieren met uiteenlopende graden van directheid wordt uitgedrukt."
+    },
+    {
+      "term": "tašbīh (vergelijking)",
+      "desc": "Het verbinden van twee zaken op grond van een gedeelde eigenschap; pijlers: mušabbah, mušabbah bih, wajh al-šabah en vergelijkingspartikel."
+    },
+    {
+      "term": "wajh al-šabah (punt van overeenkomst)",
+      "desc": "De gemeenschappelijke eigenschap waarop een vergelijking berust."
+    },
+    {
+      "term": "tašbīh balīġ (beknopte / krachtige vergelijking)",
+      "desc": "Een vergelijking waarin zowel het vergelijkingspartikel als het punt van overeenkomst wordt weggelaten."
+    },
+    {
+      "term": "tašbīh tamṯīlī (beeldende / samengestelde vergelijking)",
+      "desc": "Een vergelijking waarbij het punt van overeenkomst een uit meerdere elementen samengesteld tafereel vormt."
+    },
+    {
+      "term": "tašbīh ḍimnī (impliciete vergelijking)",
+      "desc": "Een vergelijking die niet expliciet wordt geformuleerd maar uit de samenhang wordt aangevoeld."
+    },
+    {
+      "term": "ḥaqīqa (letterlijke betekenis)",
+      "desc": "Het gebruik van een woord in de oorspronkelijk vastgelegde betekenis."
+    },
+    {
+      "term": "majāz (figuurlijk taalgebruik)",
+      "desc": "Het gebruik van een woord buiten zijn oorspronkelijke betekenis op grond van een verband (‘alāqa) en een aanwijzing (qarīna)."
+    },
+    {
+      "term": "qarīna (contextaanwijzing)",
+      "desc": "Het signaal dat aangeeft dat niet de letterlijke betekenis is bedoeld."
+    },
+    {
+      "term": "‘alāqa (betekenisverband)",
+      "desc": "De relatie tussen letterlijke en figuurlijke betekenis (gelijkenis of een ander verband)."
+    },
+    {
+      "term": "majāz mursal (metonymie / niet-gelijkenismajāz)",
+      "desc": "Figuurlijk gebruik waarvan het verband niet op gelijkenis berust: oorzaak, gevolg, geheel, deel, plaats, toestand, wat iets was of zal worden."
+    },
+    {
+      "term": "majāz ‘aqlī (intellectueel-figuurlijke predicatie)",
+      "desc": "Het toeschrijven van een werkwoord of handeling aan iets anders dan de eigenlijke handelende instantie."
+    },
+    {
+      "term": "isti‘āra (metafoor)",
+      "desc": "Figuurlijk gebruik gebaseerd op gelijkenis; elementen: musta‘ār minh, musta‘ār lah, musta‘ār en jāmi‘."
+    },
+    {
+      "term": "isti‘āra taṣrīḥiyya (expliciete metafoor)",
+      "desc": "Een metafoor waarin het beeld (mušabbah bih) expliciet wordt genoemd."
+    },
+    {
+      "term": "isti‘āra makniyya (impliciete metafoor)",
+      "desc": "Een metafoor waarin het beeld niet wordt genoemd maar door een typisch kenmerk wordt gesuggereerd."
+    },
+    {
+      "term": "aṣliyya / taba‘iyya (oorspronkelijke / afgeleide metafoor)",
+      "desc": "Metafoor op een niet-afgeleid zelfstandig naamwoord tegenover metafoor op een werkwoord, afgeleid naamwoord of partikel."
+    },
+    {
+      "term": "taršīḥ / tajrīd / iṭlāq",
+      "desc": "Indeling van de metafoor naargelang een kenmerk wordt toegevoegd dat hoort bij het beeld, bij het vergeleken object, of geen van beide."
+    },
+    {
+      "term": "isti‘āra tamṯīliyya (allegorische / spreekwoordelijke metafoor)",
+      "desc": "Een metafoor waarbij een volledig tafereel wordt overgedragen op een vergelijkbare situatie; de basis van de meeste spreekwoorden."
+    },
+    {
+      "term": "kināya (indirecte aanduiding)",
+      "desc": "Het noemen van een begeleidend gevolg om de bijbehorende zaak te bedoelen, waarbij ook de letterlijke zin mogelijk blijft. Soorten: eigenschap, drager, toeschrijving."
+    },
+    {
+      "term": "ta‘rīḍ (toespeling / bedekte zinspeling)",
+      "desc": "Een uitspraak in de ene richting formuleren terwijl een andere richting wordt bedoeld."
+    },
+    {
+      "term": "‘ilm al-badī‘ (leer van de stijlversiering)",
+      "desc": "De kunstgrepen die de taal verfraaien nadat passendheid en helderheid zijn gewaarborgd."
+    },
+    {
+      "term": "ṭibāq / muṭābaqa (antithese)",
+      "desc": "Het naast elkaar plaatsen van twee tegengestelde betekenissen."
+    },
+    {
+      "term": "muqābala (parallelle antithese)",
+      "desc": "Het aanvoeren van twee of meer betekenissen, gevolgd door hun tegendelen in overeenkomstige volgorde."
+    },
+    {
+      "term": "tawriya (dubbelzinnigheid)",
+      "desc": "Het gebruik van een woord met een voor de hand liggende en een verder weg liggende betekenis, waarbij de laatste is bedoeld."
+    },
+    {
+      "term": "istiḫdām (dubbelbetekenis via voornaamwoord)",
+      "desc": "Een woord in één betekenis gebruiken en een ernaar verwijzend voornaamwoord in een andere betekenis."
+    },
+    {
+      "term": "laff wa-našr (opsomming met latere toewijzing)",
+      "desc": "Verschillende zaken noemen en vervolgens bij elk het bijbehorende element geven, waarbij de luisteraar ze zelf koppelt."
+    },
+    {
+      "term": "jam‘, tafrīq, taqsīm (samenbrengen, scheiden, verdelen)",
+      "desc": "Meerdere zaken onder één oordeel brengen, twee leden van dezelfde soort onderscheiden, of een geheel in delen uitsplitsen."
+    },
+    {
+      "term": "mubālaġa (hyperbool / overdrijving)",
+      "desc": "Een eigenschap opvoeren tot een onwaarschijnlijke of onmogelijke graad (tablīġ, iġrāq, ġuluww)."
+    },
+    {
+      "term": "ḥusn al-ta‘līl (poëtische etiologie)",
+      "desc": "Voor een verschijnsel een niet-werkelijke maar treffende en sierlijke reden aanvoeren."
+    },
+    {
+      "term": "ta’kīd al-madḥ bi-mā yušbih al-ḏamm",
+      "desc": "Lof versterken door een wending die aanvankelijk als berisping klinkt."
+    },
+    {
+      "term": "tajāhul al-‘ārif (gespeelde onwetendheid)",
+      "desc": "Omwille van een stilistisch effect vragen naar iets wat men wel degelijk weet."
+    },
+    {
+      "term": "mušākala (woordaanpassing)",
+      "desc": "Iets benoemen met het woord van een andere zaak omdat ze samen voorkomen."
+    },
+    {
+      "term": "maḏhab kalāmī (dialectische redeneerstijl)",
+      "desc": "Het aanvoeren van een argument op de wijze van de theologisch-dialectische redeneerkunst."
+    },
+    {
+      "term": "ḥusn al-ibtidā’ / taḫalluṣ / intihā’",
+      "desc": "Een geslaagde opening, een soepele overgang van het ene thema naar het andere en een fraai slot."
+    },
+    {
+      "term": "jinās / tajnīs (paronomasie / klankspel)",
+      "desc": "Twee woorden met gelijke of verwante klank maar verschillende betekenis; volledig (tāmm) en onvolledig (nāqiṣ)."
+    },
+    {
+      "term": "saj‘ (rijmend proza)",
+      "desc": "Overeenstemming van de slotklanken van zinsdelen in proza (muṭarraf, mutawāzī, muraṣṣa‘)."
+    },
+    {
+      "term": "radd al-‘ajuz ‘alā l-ṣadr",
+      "desc": "Het herhalen aan het eind van een versregel of zin van een woord uit het begin."
+    },
+    {
+      "term": "qalb / ‘aks (palindroom / omkering)",
+      "desc": "Een uiting die ook achterstevoren gelezen dezelfde blijft."
+    },
+    {
+      "term": "tarṣī‘ (symmetrische inlegging)",
+      "desc": "Twee zinsdelen waarvan de overeenkomstige woorden in metrum en eindrijm aan elkaar gelijk zijn."
+    },
+    {
+      "term": "iqtibās en taḍmīn (citaat en dichterlijke inlassing)",
+      "desc": "Het verweven van een Koranvers/hadith (iqtibās) of een versregel van een andere dichter (taḍmīn) in de eigen tekst."
+    },
+    {
+      "term": "luzūm mā lā yalzam (dubbele rijmdwang)",
+      "desc": "Een extra letter vóór de verplichte rijmletter consequent aanhouden (zoals in al-Ma‘arrī’s Luzūmiyyāt)."
+    },
+    {
+      "term": "naqd (literaire kritiek)",
+      "desc": "Beoordeling van poëzie en taaluitingen; in de vroege periode nauw verweven met de balāgha."
+    },
+    {
+      "term": "maṭbū‘ en maṣnū‘ (natuurlijk en gekunsteld)",
+      "desc": "Spontaan vanuit natuurlijk talent geschreven taal tegenover bewust bewerkte, kunstmatige stijl."
+    },
+    {
+      "term": "‘amūd al-ši‘r (pijler van de klassieke poëzie)",
+      "desc": "De normen van de klassieke Arabische dichtkunst (door al-Marzūqī opgesomd in zeven criteria)."
+    },
+    {
+      "term": "sariqāt ši‘riyya (poëtische ontleningen)",
+      "desc": "Uitwisseling van motieven en bewoordingen tussen dichters; vormen zoals aḫḏ, nasḫ, salḫ en masḫ."
+    },
+    {
+      "term": "muwāzana (vergelijkende poëziekritiek)",
+      "desc": "Het tegen elkaar afwegen van twee dichters (klassiek bij al-Āmidī)."
+    },
+    {
+      "term": "naḥw (syntaxis)",
+      "desc": "De wetenschap die de zinsfuncties en naamvalsuitgangen (i‘rāb) van woorden bestudeert."
+    },
+    {
+      "term": "ṣarf / taṣrīf (morfologie)",
+      "desc": "De wetenschap die de interne woordstructuur, patronen en vormveranderingen bestudeert."
+    },
+    {
+      "term": "i‘rāb en binā’ (buiging en onveranderlijkheid)",
+      "desc": "Het al dan niet veranderen van de woorduitgang onder invloed van een regent (‘āmil)."
+    },
+    {
+      "term": "‘āmil (syntactische regent)",
+      "desc": "Het element dat de i‘rāb bepaalt; de regententheorie vormt de ruggengraat van de Arabische syntaxis."
+    },
+    {
+      "term": "marfū‘āt / manṣūbāt / majrūrāt",
+      "desc": "De hoofdindelingen van klassieke grammaticaboeken (nominatief, accusatief, genitief)."
+    },
+    {
+      "term": "mīzān ṣarfī (morfologische maatstaf)",
+      "desc": "Het analyseren van woordpatronen met behulp van de grondwortel ف ع ل."
+    },
+    {
+      "term": "mujarrad en mazīd (onvermeerderd en vermeerderd)",
+      "desc": "Een werkwoord of naamwoord bestaande uit enkel wortelletters, tegenover een vorm met toegevoegde letters."
+    },
+    {
+      "term": "ṣaḥīḥ en mu‘tall (sterk en zwak)",
+      "desc": "Een woord zonder dan wel met een zwakke letter (wāw, yā’, alif) in de wortel."
+    },
+    {
+      "term": "i‘lāl, ibdāl, idġām (klankveranderingen)",
+      "desc": "Morfofonologische veranderingen; rechtstreeks verbonden met het debat over klankbotsing (tanāfur)."
+    },
+    {
+      "term": "ištiqāq (woordafleiding)",
+      "desc": "Het afleiden van woorden uit elkaar (ṣaġīr, kabīr, akbar)."
+    },
+    {
+      "term": "samā‘ en qiyās (overlevering en analogie)",
+      "desc": "De twee grondpijlers van de Arabische grammaticamethodologie."
+    },
+    {
+      "term": "‘illa (grammaticale reden / verklaring)",
+      "desc": "De onderbouwing achter een taalregel (didactisch, analogisch, dialectisch — al-Zajjājī)."
+    }
+  ],
+  "miftah": [
+    {
+      "role": "Grondleggend Kader",
+      "note": "De basis van de naẓm-theorie en de bayān-esthetiek; samengevat in Faḫr al-Dīn al-Rāzī’s Nihāyat al-ījāz en zo overgedragen aan al-Sakkākī."
+    },
+    {
+      "role": "Systematische Basistekst",
+      "note": "Grondlegger van de driedeling ma‘ānī, bayān en badī‘. Belangrijkste commentaren: al-Sayyid al-Šarīf (al-Miṣbāḥ) en al-Taftāzānī (Šarḥ al-Miftāḥ)."
+    },
+    {
+      "role": "Madrasa-compendium (Iqtiṣār)",
+      "note": "Tot leerboek bewerkte samenvatting van het retoricadeel van al-Miftāḥ met auteurscommentaar; door al-Suyūṭī berijmd als ‘Uqūd al-jumān."
+    },
+    {
+      "role": "Grote & Middelgrote Commentaren (Iqtiṣād / Istiqṣā’)",
+      "note": "Standaardleerboeken op middelbaar (Muḫtaṣar) en gevorderd niveau (Muṭawwal / Aṭwal) in Osmaanse en islamitische madrasa's."
+    },
+    {
+      "role": "Glossen (Ḥawāšī) & Turkse Bewerking",
+      "note": "De debatterende glossentraditie op de commentaren en de 19e-eeuwse bewerking van de klassieke retorica naar het Osmaans-Turks."
+    }
+  ],
+  "bookCats": {
+    "Arap edebiyatı tarihi ve eleştirisi (kitaplar)": "Geschiedenis en kritiek van de Arabische literatuur (boeken)",
+    "Batı dillerinde belâgat kitapları": "Retoricaboeken in westerse talen",
+    "Belâgatın kuruluşu: i‘câz, mecâz, beyân (II–V/VIII–XI. yy)": "Ontstaan van de retorica: i‘jāz, majāz, bayān (2e–5e / 8e–11e eeuw)",
+    "Corcî Zeydân ve tarihî roman (1891–1914)": "Jurjī Zaydān en de historische roman (1891–1914)",
+    "Edep ve ahlak kitapları": "Adab- en ethiekwerken",
+    "Lügat ve fıkhü’l-luga": "Lexicografie en filologie (fiqh al-luġa)",
+    "Mağrib ve Sudan (1966–1993)": "Maghreb en Soedan (1966–1993)",
+    "Modern Arapça belâgat kitapları": "Moderne Arabische retoricaboeken",
+    "Mısır romanı (1926–2008)": "De Egyptische roman (1926–2008)",
+    "Nahda öncüleri (1850–1945)": "Pioniers van de Nahda (1850–1945)",
+    "Necîb Mahfûz (1939–1988)": "Nagieb Mahfoez (1939–1988)",
+    "Nesir ve edeb klasikleri": "Proza- en adab-klassiekers",
+    "Roman öncesi anlatı geleneği (Câhiliye–Memlük)": "Pre-romantische verteltraditie (Pre-islam–Mammeloeken)",
+    "Sistemleşme: Miftâh–Telhîs geleneği ve şerhler": "Systematisering: de Miftāḥ–Talḫīṣ-traditie en commentaren",
+    "Türkçe belâgat kitapları": "Turkse retoricaboeken",
+    "Şam, Irak, Filistin ve Körfez (1963–2013)": "Levant, Irak, Palestina en de Golf (1963–2013)",
+    "Şiir eleştirisi (nakd) klasikleri": "Klassiekers van de poëziekritiek (naqd)",
+    "Şiir: dîvânlar ve antolojiler": "Poëzie: dīwāns en bloemlezingen"
+  },
+  "readingMods": {
+    "tarih": {
+      "title": "Geschiedenis en Ontstaan van de Retorica",
+      "desc": "De opkomst van het retorisch denken van al-Jāḥiẓ tot ‘Abd al-Qāhir al-Jurjānī, i‘jāz-debatten en vraagstukken rond buitenlandse invloeden."
+    },
+    "ekol": {
+      "title": "Terminologie en Scholen",
+      "desc": "Vorming van vaktermen, vergelijking tussen al-Sakkākī en al-Qazwīnī en moderne literaire en pragmatische benaderingen."
+    },
+    "alanlar": {
+      "title": "Faṣāḥa, Ma‘ānī, Bayān en Badī‘",
+      "desc": "Kernstudies over woordzuiverheid, klankbotsing, hoofdstukken van ma‘ānī, het onderscheid tussen metafoor en majāz en badī‘-stijlfiguren."
+    },
+    "icaz": {
+      "title": "I‘jāz, Sleutelfiguren en Hedendaagse Benaderingen",
+      "desc": "Al-Ḫafājī, al-‘Askarī, al-Jurjānī, al-Zamaḫšarī, al-Sakkākī en moderne tekstlinguïstische perspectieven."
+    }
+  },
+  "readingItems": {
+    "r1": {
+      "topic": "Retorica algemeen: geschiedenis (artikel)",
+      "why": "Een klassieke vogelvlucht over de geschiedenis van de retorica van al-Jāḥiẓ tot al-Jurjānī. Het vormt het startpunt van het debat over de invloed van de Griekse logica en filosofie op de Arabische retorica. Ideaal als eerste lezing om de oorsprong te zien van het veelgehoorde schema “al-Jāḥiẓ als grondlegger, al-Jurjānī als systematisator, stagnatie na al-Sakkākī”."
+    },
+    "r2": {
+      "topic": "Retorica algemeen: geschiedenis (artikel)",
+      "why": "In deze Arabische tekst zie je de stelling dat de retorica ontstond binnen de debatten rond de onnavolgbaarheid van de Koran (i‘jāz), aan de hand van de vroegste i‘jāz- en ma‘ānī l-Qur’ān-werken (Abū ‘Ubayda, al-Farrā’, Ibn Qutayba, al-Rummānī, al-Ḫaṭṭābī, al-Bāqillānī). Tegelijk een goede oefening in bronnen- en bibliografiecontrole."
+    },
+    "r3": {
+      "topic": "Terminologie en scholen (artikel)",
+      "why": "Een overzichtskaart van 32 Arabische masterscripties die onderzoeken hoe retorische termen zijn gevormd. Zowel een ingang tot de terminologiefase als een antwoord op de vraag “wat is er al onderzocht?”. Direct bruikbaar om het originaliteitsrisico bij het kiezen van een scriptieonderwerp in te schatten."
+    },
+    "r4": {
+      "topic": "Terminologie en scholen (artikel)",
+      "why": "Vergelijkt de twee sleutelteksten van de klassieke driedeling: al-Sakkākī’s Miftāḥ en al-Qazwīnī’s Īḍāḥ. Je ziet het begrip “school” concreet aan het werk: hetzelfde onderwerp krijgt in beide boeken een andere plaats."
+    },
+    "r5": {
+      "topic": "Terminologie en scholen (artikel)",
+      "why": "De Engelstalige en theoretische aanvulling op de Arabische vergelijking van de vorige lezing. Biedt een tegenlezing voor de westerse en Arabische kritiek (Smyth, al-Marāġī, Šawqī Ḍayf) die al-Sakkākī als “dor en formalistisch” afdoet. De actuele stand van het scholendebat."
+    },
+    "r6": {
+      "topic": "Badī‘ (scriptiedag) (scriptie)",
+      "why": "De eerste scriptiedag. Een model voor hoe één badī‘-figuur (laff wa-našr) in de Koran op scriptieniveau kan worden onderzocht: definitie en geschiedenis (inleiding), inductieve materiaalverzameling, statistiek en analyse. Deze opbouw kun je direct gebruiken voor je eigen scriptieopzet."
+    },
+    "r8": {
+      "topic": "Ma‘ānī (artikel)",
+      "why": "Brengt de kernonderwerpen van ‘ilm al-ma‘ānī (علم المعاني) samen in een beknopt Engelstalig artikel met Koranvoorbeelden. Dat het laat zien waarom westerse Koranstudies de retorica vaak missen, komt goed van pas bij de literatuurkritiek in je scriptie."
+    },
+    "r9": {
+      "topic": "Bayān (artikel)",
+      "why": "Onderscheidt vanuit didactisch oogpunt de twee meest verwarde begrippen uit ‘ilm al-bayān: isti‘āra makniyya en majāz ‘aqlī. Kort, in helder Arabisch en met concrete voorbeelden. Het onderwerp isnād uit ma‘ānī kruist hier met bayān."
+    },
+    "r10": {
+      "topic": "Badī‘ (artikel)",
+      "why": "Toont in tabelvorm de ontwikkeling van ‘ilm al-badī‘ vanaf Ibn al-Mu‘tazz tot moderne Turkse leerboeken en hoe het aantal stijlfiguren groeide. Tegelijk een oefening in het opsporen van interne tegenstrijdigheden in een artikel."
+    },
+    "r11": {
+      "topic": "Verhouding balāgha–faṣāḥa (artikel)",
+      "why": "Een korte, heldere kaart die het onderscheid tussen faṣāḥa en balāgha verbindt aan het lafẓ–ma‘nā-debat: vier stromingen, vier groepen geleerden. Legt de vierde trede (de relatie balāgha–faṣāḥa) in één keer vast."
+    },
+    "r12": {
+      "topic": "Faṣāḥa: woord, uiting, spreker (artikel)",
+      "why": "Een overzichtelijke Turkse kaart van faṣāḥa: de zuiverheid van woord, uiting en spreker; tanāfur, ġarāba, muḫālafat al-qiyās, ḍa‘f al-ta’līf en ta‘qīd. De toegangspoort tot het gespecialiseerde thema (vijfde trede)."
+    },
+    "r13": {
+      "topic": "Sleutelfiguren: al-Ḫafājī (scriptiedag) (scriptie)",
+      "why": "De belangrijkste klassieke basistekst voor faṣāḥa is Sirr al-faṣāḥa, en deze scriptie vormt er een Turkse inleiding op. De acht voorwaarden die al-Ḫafājī stelt voor woordzuiverheid vormen de voorloper van al-Qazwīnī’s drie criteria."
+    },
+    "r15": {
+      "topic": "Faṣāḥa: tanāfur (artikel)",
+      "why": "Het kernartikel van het deelthema. Vergelijkt alle verklaringsmodellen voor klankbotsing (articulatieplaatsentheorie, gehoor, taalgevoel, context, moderne fonetiek) op één plek. Kan dienen als kern van het literatuuronderzoek voor een scriptie."
+    },
+    "r16": {
+      "topic": "Faṣāḥa: woordzuiverheid en de Koran (artikel)",
+      "why": "Een kritisch artikel uit al-Azhar dat de regels van de retorici voor woordzuiverheid toetst aan het feitelijke taalgebruik in de Koran, de hadith en de klassieke poëzie. De Arabische en kritische tegenstem binnen het deelthema."
+    },
+    "r17": {
+      "topic": "Deelthema: woordlengte en faṣāḥa (artikel)",
+      "why": "Een zeldzame studie die rechtstreeks aansluit op het deelthema en meetbare gegevens oplevert: zij toetst al-Ḫafājī’s voorwaarde dat “woorden met veel letters niet zuiver zijn” fonetisch aan lange woorden in de Koran. Een voorbeeldmodel als je een kwantitatieve methode wilt toepassen."
+    },
+    "r18": {
+      "topic": "Sleutelfiguren: al-Ḫafājī (zuiverheid van de uiting) (artikel)",
+      "why": "Op dag 13 bekeek je al-Ḫafājī’s opvatting over woordzuiverheid; dit artikel leest zijn ideeën op zinsniveau — omzetting, omkering en overbodige vulling — door de bril van de moderne stilistiek. De achtergrond van ta‘qīd lafẓī bij al-Ḫafājī."
+    },
+    "r19": {
+      "topic": "Koranretorica en i‘jāz: naẓm (artikel)",
+      "why": "Nu kun je overstappen naar al-Jurjānī: de brede basis (geschiedenis, scholen, faṣāḥa) staat. Dit artikel schematiseert de naẓm-theorie via vijf begrippen (naẓm, tartīb, mawqi‘, ṣiyāġa, ta‘līq); het schema is nuttig, en ook de bibliografische tekortkomingen van het artikel zijn leerzaam."
+    },
+    "r20": {
+      "topic": "Koranretorica en i‘jāz (scriptiedag) (scriptie)",
+      "why": "Om de structuur van een Engelstalig proefschrift te leren kennen en al-Bāqillānī’s i‘jāz-opvatting als taaltheorie te lezen. De begrippen helderheid (bayān) en verstaanbaarheid sluiten direct aan bij de helderheidsdimensie van faṣāḥa."
+    },
+    "r22": {
+      "topic": "Koranretorica en i‘jāz (artikel)",
+      "why": "Vergelijkt de drie verhandelingen uit Ṯalāṯ rasā’il fī i‘jāz al-Qur’ān (al-Rummānī, al-Ḫaṭṭābī, al-Jurjānī) aan de hand van één vraag: waartoe voert elke auteur een Koranische bewijsplaats aan? Verdiept de i‘jāz-literatuur van dag 2 en laat al-Jurjānī buiten de Dalā’il zien."
+    },
+    "r23": {
+      "topic": "Sleutelfiguren: al-‘Askarī (artikel)",
+      "why": "Je leert Abū Hilāl al-‘Askarī’s al-Ṣinā‘atayn kennen via het thema vergelijking (tašbīh); zijn positie in de keten van al-Rummānī naar al-Jurjānī en zijn eigen inconsistenties worden helder zichtbaar."
+    },
+    "r24": {
+      "topic": "Sleutelfiguren: lafẓ–ma‘nā van al-Jāḥiẓ tot al-Jurjānī (artikel)",
+      "why": "Een in Turkije geschreven Arabisch artikel dat de lafẓ–ma‘nā-opvattingen van al-Jāḥiẓ, Ibn Qutayba, Qudāma, al-‘Askarī, al-Rummānī, al-Ḫaṭṭābī en al-Qāḍī ‘Abd al-Jabbār verbindt met al-Jurjānī’s naẓm. Brengt dag 11 en 19 samen en verheldert de rol van al-Jāḥiẓ."
+    },
+    "r25": {
+      "topic": "Sleutelfiguren: al-Sakkākī (artikel)",
+      "why": "Op dag 1 las je Ṭāhā Ḥusayns oordeel over al-Sakkākī, op dag 5 dat van Fontana. Dit Arabische artikel brengt beide kampen in de Arabische wereld (critici en verdedigers) bijeen en onderbouwt een eigen positie vanuit de moderne stilistiek."
+    },
+    "r26": {
+      "topic": "Moderne benaderingen: retorica en pragmatiek (artikel)",
+      "why": "Het meest gangbare moderne kader voor de relatie tussen retorica en taalkunde: is balāgha “in wezen pragmatisch”? Zonder deze vraag te kennen kun je de moderne Arabische retoricaliteratuur niet goed lezen. De theoretische achtergrond bij de al-Sakkākī-lezingen van dag 5 en 25."
+    },
+    "r27": {
+      "topic": "Sleutelfiguren: al-Zamaḫšarī (scriptiedag) (scriptie)",
+      "why": "Je leert al-Zamaḫšarī kennen buiten al-Kaššāf, via zijn retorisch woordenboek Asās al-balāġa. Het thema van de scriptie (klankvraagstukken: articulatieplaatsen, stemhebbend/stemloos, assimilatie, klankwisseling) sluit rechtstreeks aan bij het fonetische fundament van tanāfur. Ook nuttig als model voor een beknopte masterscriptie."
+    },
+    "r29": {
+      "topic": "Moderne benaderingen: retorica en tekstlinguïstiek (artikel)",
+      "why": "De tweede grote as tussen retorica en taalkunde: van zinsgrammatica naar tekstgrammatica. Je ziet wat balāgha (vooral ma‘ānī) op tekstniveau kan betekenen en welke knelpunten er in het onderwijs spelen. Vult het pragmatische kader van dag 26 aan."
+    },
+    "r30": {
+      "topic": "Moderne benaderingen: naẓm en tekstanalyse (artikel)",
+      "why": "Afsluiting van de maand: al-Jurjānī’s naẓm-theorie toegepast op één ma‘ānī-verschijnsel (ellips / ḥaḏf) en de Korantekst. Brengt de ma‘ānī-thema's van dag 8, de naẓm-theorie van dag 19 en 24 en de tekstlinguïstiek van dag 29 samen. Omdat het in het Engels is geschreven, veranker je meteen de Engelse vaktermen (ellipsis = حذف, inimitability = إعجاز)."
+    }
+  }
+}

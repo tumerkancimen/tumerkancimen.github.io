@@ -1,0 +1,696 @@
+{
+  "ui": {
+    "_title": "Balogʻat & Adabiyot Ustaxonasi — Tushunchalar Lugʻati, 2 140 Bibliografiya & Mutolaa Yoʻli · Tümerkan Çimen",
+    "_desc": "Arab tili, balogʻati va adabiyoti boʻyicha 104 ta asosiy tushuncha lugʻati, 2 140 ta akademik maqola/dissertatsiya bibliografiyasi, 4 bosqichli mutolaa yoʻli, dissertatsiya takliflari va 281 ta asosiy kitob qoʻllanmasi.",
+    "back": "← Tümerkan Çimen",
+    "navHarita": "Xarita & Silsilalar",
+    "navLehce": "Lahja Lugʻati",
+    "navYds": "YDS Arabcha ↗",
+    "navIrab": "Iʼrob Dvigateli ↗",
+    "eyebrow": "Ochiq Tadqiqot Markazi",
+    "title": "Balogʻat &amp; Adabiyot <em>Ustaxonasi</em>",
+    "lead": "Arab tili, balogʻati va adabiyoti boʻyicha 104 ta asosiy tushuncha, 2 140 ta akademik maqola/dissertatsiya bazasi, 4 bosqichli mutolaa yoʻli, dissertatsiya takliflari va 281 ta mumtoz–zamonaviy asar qoʻllanmasi.",
+    "statConcept": "Tushuncha",
+    "statSource": "Manba",
+    "statReading": "Mutolaa & Dissertatsiya",
+    "statBooks": "Asosiy Kitob",
+    "tabsAria": "Ustaxona boʻlimlari",
+    "tabGlossary": "Tushunchalar Lugʻati",
+    "tabBib": "Akademik Bibliografiya",
+    "tabReading": "Mutolaa Yoʻli & Dissertatsiya",
+    "tabBooks": "Asosiy Kitoblar & Miftoh",
+    "footCopy": "© 2026 Tümerkan Çimen · Balogʻat & Adabiyot Ustaxonasi",
+    "footHome": "Bosh sahifa",
+    "footHarita": "Xarita",
+    "footLehce": "Lahja",
+    "footUpdates": "Yangiliklar",
+    "all": "Barchasi",
+    "quizDoneTitle": "Tushunchalar Testi Yakunlandi",
+    "quizCorrect": "toʻgʻri",
+    "tryAgain": "Qayta urinish",
+    "close": "Yopish",
+    "quizTitle": "Tushunchalar Testi",
+    "nextQ": "Keyingi →",
+    "seeResult": "Natijani koʻrish",
+    "glossarySearchPh": "Atama, arabcha yoki taʼrif qidiring...",
+    "startQuiz": "✦ Tushunchalar Testi",
+    "exampleLbl": "Shohid · ",
+    "loadingBib": "Bibliografiya arxivi yuklanmoqda…",
+    "bibSearchPh": "Muallif, sarlavha, asar yoki jurnal qidiring (2 140 yozuv)...",
+    "allTopics": "Barcha Mavzular",
+    "allKinds": "Barcha Turlar",
+    "allLangs": "Barcha Tillar",
+    "onlyLinks": "Faqat Havolali",
+    "recordsFound": "yozuv topildi",
+    "pageWord": "Sahifa",
+    "copyCite": "Manbani nusxalash",
+    "copiedCite": "Nusxalandi ✓",
+    "openSource": "Manbaga oʻtish ↗",
+    "prev": "← Oldingi",
+    "next": "Keyingi →",
+    "loadingReading": "Mutolaa dasturi yuklanmoqda…",
+    "suggestedThesis": "Tavsiya Etilgan Dissertatsiya Gʻoyasi",
+    "problemLbl": "Muammo:",
+    "questionLbl": "Tadqiqot Savoli:",
+    "corpusLbl": "Tadqiqot Obyekti:",
+    "methodLbl": "Metod:",
+    "readingProgress": "Mutolaa Jarayoni:",
+    "readingHint": "Yakunlagan mutolaalaringizni belgilang; jarayoningiz ushbu brauzerda saqlanadi.",
+    "randThesis": "✦ Tasodifiy Dissertatsiya Gʻoyasi",
+    "readingNum": "Mutolaa",
+    "doneBadge": "Oʻqildi ✓",
+    "markDone": "Oʻqildi deb belgilash",
+    "openText": "Matnni ochish ↗",
+    "whyRead": "Nega Aynan Shu Mutolaa?",
+    "recSection": "Tavsiya Etilgan Boʻlim",
+    "summaryLbl": "Qisqacha Mazmun",
+    "evalLbl": "Baholash & Cheklovlar",
+    "keyConcepts": "Kalit Tushunchalar",
+    "critQuestions": "Tanqidiy Mutolaa Savollari",
+    "thesisFromRead": "Ushbu Mutolaadan Kelib Chiqadigan Dissertatsiya Taklifi",
+    "shortQ": "Savol:",
+    "miftahTitle": "Miftoh Anʼanasi: Matn → Talxis → Sharh → Hoshiya",
+    "miftahSub": "Mumtoz madrasa balogʻatining 5 qatlamli uzatish zanjiri",
+    "layerLbl": "Qatlam",
+    "booksTitle": "Asosiy Kitoblar Qoʻllanmasi",
+    "booksSub": "Balogʻat, lugʻat, sheʼriyat/nasr mumtoz asarlari va arab romani",
+    "allSections": "Barcha Boʻlimlar",
+    "booksSearchPh": "Kitob, muallif yoki arabcha nom qidiring...",
+    "openAccess": "Ochiq Kirish ↗",
+    "searchShamela": "Shomiladan qidirish ↗",
+    "kind_makale": "maqola",
+    "kind_tez": "dissertatsiya",
+    "kind_kitap": "kitob",
+    "kind_bolum": "kitob bobi",
+    "kind_birincil": "birlamchi",
+    "topic_tarih": "Balogʻat Tarixi",
+    "topic_fesahat": "Fasohat",
+    "topic_meani": "Maoniy",
+    "topic_beyan": "Bayon",
+    "topic_badi": "Badiʼ",
+    "topic_icaz": "Eʼjozul-Qurʼon",
+    "topic_osmanli": "Usmonli & Sharh",
+    "topic_nahiv": "Nahv",
+    "topic_sarf": "Sarf",
+    "topic_nakd": "Sheʼr Tanqidi",
+    "topic_sahsiyet": "Shaxsiyatlar",
+    "topic_terim": "Terminologiya",
+    "topic_ekol": "Maktablar",
+    "topic_modern": "Zamonaviy & Tilshunoslik",
+    "topic_ogretim": "Oʻqitish"
+  },
+  "glossaryCats": {
+    "Bedî‘: lafzî sanatlar": "Badiʼ: lafziy sanʼatlar",
+    "Bedî‘: ma‘nevî sanatlar": "Badiʼ: maʼnaviy sanʼatlar",
+    "Beyân": "Bayon",
+    "Edebî tenkit ve şiir": "Adabiy tanqid va sheʼriyat",
+    "Fesâhat ve kusurları": "Fasohat va uning nuqsonlari",
+    "Meânî": "Maoniy",
+    "Nahiv ve sarf (temel)": "Nahv va sarf (asosiy)",
+    "Temel kavramlar": "Asosiy tushunchalar"
+  },
+  "glossary": [
+    {
+      "term": "balogʻat",
+      "desc": "Fasih kalomning muqtazoyi holga (vaziyat taqozosiga) muvofiq boʻlishi; maoniy, bayon va badiʼni qamrab oluvchi ilm."
+    },
+    {
+      "term": "fasohat",
+      "desc": "Kalom va soʻzning nuqsonlardan xoli, aniq va ravon boʻlishi; balogʻatning dastlabki sharti."
+    },
+    {
+      "term": "bayon",
+      "desc": "Johizda har qanday ifoda etish va anglashish; keyingi tizimda majoz, tashbeh va kinoyani oʻrganuvchi ilm."
+    },
+    {
+      "term": "muqtazoyi hol",
+      "desc": "Vaziyat va tinglovchi holati taqozo etadigan ifoda usuli; balogʻat mezoni."
+    },
+    {
+      "term": "maqom",
+      "desc": "Soʻz aytilayotgan vaziyat; “har maqomning oʻz maqoli bor” (لكل مقام مقال)."
+    },
+    {
+      "term": "nazm",
+      "desc": "Jurjoniyda soʻzlarning nahv maʼnolariga koʻra oʻzaro bogʻlanishi; kalom ustunligining manbai."
+    },
+    {
+      "term": "maoniy-un-nahv",
+      "desc": "Nahv tuzilmalari tashiydigan maʼno munosabatlari (taqdim, hazf, taʼrif va hokazo)."
+    },
+    {
+      "term": "lafz va maʼno",
+      "desc": "Kalom ustunligi lafzdami yoki maʼnodami degan mumtoz bahs."
+    },
+    {
+      "term": "eʼjoz",
+      "desc": "Qurʼonning oʻxshashini keltirish imkonsizligi; balogʻat ilmi vujudga kelishining asosiy sabablaridan."
+    },
+    {
+      "term": "tahaddiy",
+      "desc": "Qurʼonning oʻziga oʻxshash kalom keltirishga chaqirigʻi (Isro 17/88; Hud 11/13)."
+    },
+    {
+      "term": "sarfa",
+      "desc": "Arablar Qurʼonning oʻxshashini keltirishdan Alloh tomonidan toʻsilgan degan qarash (Nazzomga nisbat beriladi; Xafojiy ham qoʻllaydi)."
+    },
+    {
+      "term": "shohid",
+      "desc": "Biror qoidani isbotlash yoki namuna koʻrsatish uchun keltirilgan oyat, hadis, sheʼr yoki soʻz."
+    },
+    {
+      "term": "ehtijoj davri",
+      "desc": "Soʻzi til qoidasiga dalil sifatida qabul qilinadigan davr (odatda hijriy II / milodiy VIII asr oʻrtalarigacha)."
+    },
+    {
+      "term": "zavq",
+      "desc": "Fasohat va balogʻat hukmida soʻnggi hakam hisoblanadigan sogʻlom til sezgirligi."
+    },
+    {
+      "term": "kalimaning fasohati",
+      "desc": "Soʻzning tanofur, gʻarobat va qiyosga xilof boʻlishdan xoli boʻlishi (Qazviniy)."
+    },
+    {
+      "term": "tanofuri huruf",
+      "desc": "Harflarning yonma-yon kelishi talaffuzni ogʻirlashtirishi."
+    },
+    {
+      "term": "gʻarobat",
+      "desc": "Maʼnosi ravshan boʻlmagan, isteʼmolda notanish soʻz."
+    },
+    {
+      "term": "muxolafatul-qiyos",
+      "desc": "Soʻzning sarf qoidalariga xilof tuzilishi."
+    },
+    {
+      "term": "karohat fis-samʼ",
+      "desc": "Soʻzning quloqqa yoqimsiz eshitilishi; ayrim balogʻatchilarda alohida nuqson, Qazviniyda rad etiladi."
+    },
+    {
+      "term": "kalomning fasohati",
+      "desc": "Soʻzlar fasih boʻlishi bilan birga jumlaning zaʼfi taʼlif, tanofuri kalimot va taʼqiddan xoli boʻlishi."
+    },
+    {
+      "term": "zaʼfi taʼlif",
+      "desc": "Kalomning mashhur nahv qoidalariga xilof tuzilishi."
+    },
+    {
+      "term": "tanofuri kalimot",
+      "desc": "Soʻzlar alohida fasih boʻlsa-da, ketma-ket kelganda tilga ogʻir boʻlishi."
+    },
+    {
+      "term": "taʼqidi lafziy",
+      "desc": "Taqdim-taʼxir, fosila kabi sintaktik buzilishlar tufayli maʼnoning berkinib qolishi (Farazdaqning mashhur bayti)."
+    },
+    {
+      "term": "taʼqidi maʼnaviy",
+      "desc": "Koʻzlangan maʼnoga oʻtishning yopiq boʻlishi (uzoq lozimlar, gʻayrioddiy kinoyalar)."
+    },
+    {
+      "term": "mutakallimning fasohati",
+      "desc": "Maqsadni fasih kalom bilan ifoda eta olish malakasi."
+    },
+    {
+      "term": "taloum",
+      "desc": "Harflarning ohangdoshligi; Rummoniyda uch darajasi bor, tanofurning ziddi."
+    },
+    {
+      "term": "maxraj",
+      "desc": "Harfning talaffuz oʻrni; Xafojiyga koʻra maxrajlarning uzoqligi fasohat shartidir."
+    },
+    {
+      "term": "ilmi maoniy",
+      "desc": "Kalomning muqtazoyi holga muvofiqligini taʼminlovchi holatlarni oʻrganadigan ilm."
+    },
+    {
+      "term": "xabar",
+      "desc": "Rost yoki yolgʻon boʻlish ehtimolini tashiydigan kalom."
+    },
+    {
+      "term": "insho",
+      "desc": "Rost-yolgʻonlik ehtimolini tashimaydigan kalom (amr, nahy, istifhom, tamanniy, nido...)."
+    },
+    {
+      "term": "foidatul-xabar / lozimul-foida",
+      "desc": "Xabar orqali tinglovchiga maʼlumot yetkazish yoki soʻzlovchi oʻsha maʼlumotni bilishini bildirish."
+    },
+    {
+      "term": "xabarning qismlari",
+      "desc": "Ibtidoiy (taʼkidsiz), talabiy (bir taʼkidli), inkoriy (bir nechta taʼkidli)."
+    },
+    {
+      "term": "inshoyi talabiy",
+      "desc": "Amr, nahy, istifhom, tamanniy, nido."
+    },
+    {
+      "term": "isnod",
+      "desc": "Bir hukmni biror narsaga nisbat berish; haqiqiy va majoziy (aqliy) boʻladi."
+    },
+    {
+      "term": "musnadun ilayh / musnad",
+      "desc": "Hukm berilayotgan ega va berilgan hukm; zikr-hazf, taʼrif-tankir, taqdim-taʼxir holatlari maoniy mavzusidir."
+    },
+    {
+      "term": "taqdim va taʼxir",
+      "desc": "Jumla boʻlaklarining odatiy tartibini muayyan maqsad bilan oʻzgartirish."
+    },
+    {
+      "term": "zikr va hazf",
+      "desc": "Biror boʻlakni aytish yoki qarinaga tayanib tushirib qoldirish."
+    },
+    {
+      "term": "taʼrif va tankir",
+      "desc": "Aniqlik va noaniqlikning maʼno maqsadlari (taʼzim, tahqir, taksir...)."
+    },
+    {
+      "term": "qasr",
+      "desc": "Bir hukmni muayyan bir narsaga xoslash; usullari: nafy+illo, innamo, atf, taqdim."
+    },
+    {
+      "term": "fasl va vasl",
+      "desc": "Jumlalarni «va» bilan bogʻlash yoki bogʻlamaslik; kamoli ittisoli, kamoli inqitoʼ va boshqa holatlari."
+    },
+    {
+      "term": "ijoz",
+      "desc": "Maʼnoni kam soʻz bilan toʻliq ifodalash; ijozi qasr va ijozi hazf."
+    },
+    {
+      "term": "itnob",
+      "desc": "Muayyan foyda uchun maʼnodan ortiq soʻz keltirish: ibhomdan keyin izoh, takrir, eʼtiroz, tazyil..."
+    },
+    {
+      "term": "musovot",
+      "desc": "Lafzning maʼnoga aynan teng boʻlishi."
+    },
+    {
+      "term": "iltifot",
+      "desc": "Nutqda birinchi, ikkinchi va uchinchi shaxslar oʻrtasida oʻtish."
+    },
+    {
+      "term": "xilofi muqtazoyi zohir",
+      "desc": "Kalomni ongli ravishda tashqi koʻrinish taqozo qilgandan boshqacha aytish (iltifot, uslubi hakim, tagʻlib...)."
+    },
+    {
+      "term": "uslubi hakim",
+      "desc": "Savolga soʻralgandan koʻra muhimroq masalaga yoʻnaltirib javob berish."
+    },
+    {
+      "term": "ilmi bayon",
+      "desc": "Bir maʼnoni ravshanlik darajasi turlicha boʻlgan usullar bilan ifodalashni oʻrganuvchi ilm."
+    },
+    {
+      "term": "tashbeh",
+      "desc": "Ikki narsani umumiy sifatda bogʻlash; ruknlari: mushabbah, mushabbahun bih, vajhi shabah, adot."
+    },
+    {
+      "term": "vajhi shabah",
+      "desc": "Oʻxshatish asoslangan umumiy sifat."
+    },
+    {
+      "term": "tashbehi baligʻ",
+      "desc": "Adot va vajhi shabah aytilmaydigan tashbeh."
+    },
+    {
+      "term": "tashbehi tamsiliy",
+      "desc": "Vajhi shabah bir nechta unsurdan iborat manzara boʻlgan tashbeh."
+    },
+    {
+      "term": "tashbehi zimniy",
+      "desc": "Oʻxshatish ochiq tuzilmay, maʼnodan seziladigan tashbeh."
+    },
+    {
+      "term": "haqiqat",
+      "desc": "Soʻzning dastlab qoʻyilgan asl maʼnosida ishlatilishi."
+    },
+    {
+      "term": "majoz",
+      "desc": "Soʻzning aloqa va qarina bilan asl maʼnosidan boshqa maʼnoda ishlatilishi."
+    },
+    {
+      "term": "qarina",
+      "desc": "Haqiqiy maʼno koʻzlanmaganini bildiruvchi ishora."
+    },
+    {
+      "term": "aloqa",
+      "desc": "Haqiqiy va majoziy maʼno oʻrtasidagi bogʻliqlik (oʻxshashlik yoki boshqa munosabatlar)."
+    },
+    {
+      "term": "majozi mursal",
+      "desc": "Aloqasi oʻxshashlikdan boshqa boʻlgan majoz: sababiya, musabbabiya, kulliya, juzʼiya, mahalliya, holiya, eʼtiboru mo kona / mo yakun."
+    },
+    {
+      "term": "majozi aqliy",
+      "desc": "Feʼl yoki feʼl maʼnosidagi soʻzni haqiqiy bajaruvchisidan boshqasiga isnod qilish."
+    },
+    {
+      "term": "istiora",
+      "desc": "Aloqasi oʻxshashlik boʻlgan majoz; unsurlari: mustaor minh, mustaor lah, mustaor, jomeʼ."
+    },
+    {
+      "term": "istiorai tasrihiya",
+      "desc": "Mushabbahun bih ochiq zikr qilingan istiora."
+    },
+    {
+      "term": "istiorai makniya",
+      "desc": "Mushabbahun bih aytilmay, uning bir lozimi orqali ishora qilingan istiora."
+    },
+    {
+      "term": "asliya / tabaʼiya",
+      "desc": "Jomid ismda qilingan hamda feʼl, yasama ism va harfda qilingan istiora."
+    },
+    {
+      "term": "tarashshuh / tajrid / itloq",
+      "desc": "Istioraga mushabbahun bihga yoki mushabbahga mos unsur qoʻshilish-qoʻshilmasligiga koʻra turlari."
+    },
+    {
+      "term": "istiorai tamsiliya",
+      "desc": "Bir holat manzarasini unga oʻxshash boshqa holatga koʻchiradigan istiora; maqollarning aksariyati shunday."
+    },
+    {
+      "term": "kinoya",
+      "desc": "Lozimini aytib malzumini koʻzlash; haqiqiy maʼnoni koʻzlash ham joiz. Turlari: sifatdan, mavsufdan, nisbatdan."
+    },
+    {
+      "term": "taʼriz",
+      "desc": "Soʻzni bir tomonga qaratib aytib, boshqa tomonni koʻzlash."
+    },
+    {
+      "term": "ilmi badiʼ",
+      "desc": "Muvofiqlik va ravshanlik taʼminlangach, kalomni bezaydigan jihatlarni oʻrganuvchi ilm."
+    },
+    {
+      "term": "tiboq (mutobaqa)",
+      "desc": "Ikki zid maʼnoni bir joyda keltirish."
+    },
+    {
+      "term": "muqobala",
+      "desc": "Ikki yoki undan ortiq maʼnoni keltirib, soʻng ularning zidlarini tartib bilan keltirish."
+    },
+    {
+      "term": "tavriya",
+      "desc": "Yaqin va uzoq ikki maʼnoga ega soʻzni uzoq maʼnosini koʻzlab qoʻllash."
+    },
+    {
+      "term": "istixdom",
+      "desc": "Bir soʻzni bir maʼnoda, unga qaytuvchi olmoshni esa boshqa maʼnoda qoʻllash."
+    },
+    {
+      "term": "laff va nashr",
+      "desc": "Bir nechta narsani zikr qilib, soʻng har biriga tegishli xususiyatni moslashtirishni tinglovchiga qoldirib keltirish."
+    },
+    {
+      "term": "jamʼ, tafriq, taqsim",
+      "desc": "Bir nechta narsani bir hukmda jamlash, bir turdagi ikki shaxsni ajratish, qismlarga boʻlish."
+    },
+    {
+      "term": "mubolagʻa",
+      "desc": "Biror sifatni imkonsiz yoki uzoq darajaga yetkazish (tabligʻ, igʻroq, gʻuluv)."
+    },
+    {
+      "term": "husni taʼlil",
+      "desc": "Biror holatga haqiqiy boʻlmagan, ammo goʻzal badiiy sabab koʻrsatish."
+    },
+    {
+      "term": "taʼkidul-madh bimo yushbihuz-zamm",
+      "desc": "Goʻyo aybdek koʻringan ibora orqali maqtovni yanada kuchaytirish."
+    },
+    {
+      "term": "tajohuli orif",
+      "desc": "Bilgan narsasini biror nozik maqsad bilan bilmagandek soʻrash."
+    },
+    {
+      "term": "mushokala",
+      "desc": "Bir narsani unga hamroh kelgan boshqa bir narsaning lafzi bilan atash."
+    },
+    {
+      "term": "mazhabi kalomiy",
+      "desc": "Kalom ilmiga xos dalillash usulini badiiy nutqda qoʻllash."
+    },
+    {
+      "term": "husni ibtido / taxallus / intiho",
+      "desc": "Soʻzni goʻzal boshlash, mavzudan mavzuga goʻzal oʻtish va goʻzal yakunlash."
+    },
+    {
+      "term": "jinos (tajnis)",
+      "desc": "Talaffuzi oʻxshash, maʼnosi har xil ikki soʻz; tom va noqis turlari bor."
+    },
+    {
+      "term": "sajʼ",
+      "desc": "Nasrda fosilalarning oxirgi harfda uygʻunlashuvi (mutarraf, mutavoziy, murassaʼ)."
+    },
+    {
+      "term": "raddul-ajuz alas-sadr",
+      "desc": "Bayt yoki jumla oxirida boshidagi soʻzni takrorlash."
+    },
+    {
+      "term": "qalb (aks)",
+      "desc": "Teskari oʻqilganda ham oʻzgarmaydigan kalom."
+    },
+    {
+      "term": "tarsiʼ",
+      "desc": "Ikki fiqra soʻzlarining vazn va qofiyada bir-biriga teng kelishi."
+    },
+    {
+      "term": "iqtibos va tazmin",
+      "desc": "Kalomga oyat/hadis yoki boshqa shoir misrasini singdirish."
+    },
+    {
+      "term": "luzumu mo lo yalzam",
+      "desc": "Qofiyada shart boʻlmagan harfni ham majburiy unsurga aylantirish (Abul-Alo al-Maʼarriyning «Luzumiyot»i)."
+    },
+    {
+      "term": "naqd",
+      "desc": "Sheʼr va soʻz tanqidi; ilk davrda balogʻat bilan chambarchas bogʻliq boʻlgan."
+    },
+    {
+      "term": "matbuʼ va masnuʼ",
+      "desc": "Tabiiy isteʼdod bilan va badiiy mehnat/sanʼatkorlik bilan aytilgan soʻz."
+    },
+    {
+      "term": "amudush-sheʼr",
+      "desc": "Mumtoz arab sheʼriyatining meʼyorlari (Marzuqiy tasnifiga koʻra yetti band)."
+    },
+    {
+      "term": "sariqoti sheʼriya",
+      "desc": "Shoirlar oʻrtasida maʼno va lafz almashinuvi; axz, nasx, salx, masx turlari."
+    },
+    {
+      "term": "muvozana",
+      "desc": "Ikki shoirni qiyosiy baholash (Omidiy)."
+    },
+    {
+      "term": "nahv",
+      "desc": "Soʻzlarning jumladagi vazifalarini va iʼrobini oʻrganuvchi ilm."
+    },
+    {
+      "term": "sarf / tasrif",
+      "desc": "Soʻzning tuzilishi, qoliplari va oʻzgarishlarini oʻrganuvchi ilm."
+    },
+    {
+      "term": "iʼrob va bino",
+      "desc": "Soʻz oxirining omilga koʻra oʻzgarishi va oʻzgarmasligi."
+    },
+    {
+      "term": "omil",
+      "desc": "Iʼrobni belgilovchi unsur; omil nazariyasi arab nahvining tayanchidir."
+    },
+    {
+      "term": "marfuot / mansubot / majrurot",
+      "desc": "Nahv kitoblarining asosiy boʻlimlari."
+    },
+    {
+      "term": "mezoni sarfiy",
+      "desc": "ف ع ل qolipi bilan soʻz vaznini oʻlchash."
+    },
+    {
+      "term": "mujarrad va mazid",
+      "desc": "Faqat oʻzak harflaridan iborat hamda qoʻshimcha harf olgan feʼl/ism."
+    },
+    {
+      "term": "sahih va muʼtal",
+      "desc": "Oʻzagida illat harfi mavjud boʻlmagan va mavjud boʻlgan soʻz."
+    },
+    {
+      "term": "eʼlol, ibdol, idgʻom",
+      "desc": "Sarfning tovush oʻzgarishi bahslari; tanofur muhokamasi bilan bevosita bogʻliq."
+    },
+    {
+      "term": "ishtiqoq",
+      "desc": "Soʻzlarning bir-biridan yasalishi (sagʻir, kabir, akbar)."
+    },
+    {
+      "term": "samoʼ va qiyos",
+      "desc": "Nahv usulining ikki asosiy dalili."
+    },
+    {
+      "term": "illat",
+      "desc": "Biror qoidaning asosi (taʼlimiy, qiyosiy, jadaliy — Zajjojiy)."
+    }
+  ],
+  "miftah": [
+    {
+      "role": "Asoschi Tizim",
+      "note": "Nazm nazariyasi va bayon estetikasining poydevori; Faxriddin ar-Roziyning «Nihoyatul-ijoz» asari orqali jamlanib Sakkokiyga uzatiladi."
+    },
+    {
+      "role": "Tizim Asosiy Matni",
+      "note": "Maoniy, bayon va badiʼ uchlik tasnifining asoschisi. Asosiy sharhlari: Sayyid Sharif («al-Misboh») va Taftazoniy («Sharhul-Miftoh»)."
+    },
+    {
+      "role": "Madrasa Qisqartma Matni (Iqtisor)",
+      "note": "«Miftoh»ning balogʻat qismini darslik holiga keltirgan qisqartma va muallif sharhi; Suyutiy tomonidan «Uqudul-jumon» nomi bilan nazmga solingan."
+    },
+    {
+      "role": "Katta & Oʻrta Sharhlar (Iqtisod / Istiqso)",
+      "note": "Usmonli va islom madrasalarida oʻrta («Muxtasar») va yuqori («Mutavval» / «Atval») darajadagi darsliklar."
+    },
+    {
+      "role": "Hoshiyalar & Turkcha Moslashtirish",
+      "note": "Sharhlar ustidagi bahsli hoshiya anʼanasi hamda XIX asrda mumtoz balogʻatning usmonli turkchasiga moslashtirilishi."
+    }
+  ],
+  "bookCats": {
+    "Arap edebiyatı tarihi ve eleştirisi (kitaplar)": "Arab adabiyoti tarixi va tanqidi (kitoblar)",
+    "Batı dillerinde belâgat kitapları": "Gʻarb tillaridagi balogʻat kitoblari",
+    "Belâgatın kuruluşu: i‘câz, mecâz, beyân (II–V/VIII–XI. yy)": "Balogʻatning shakllanishi: eʼjoz, majoz, bayon (II–V/VIII–XI asrlar)",
+    "Corcî Zeydân ve tarihî roman (1891–1914)": "Jurjiy Zaydon va tarixiy roman (1891–1914)",
+    "Edep ve ahlak kitapları": "Adab va axloq kitoblari",
+    "Lügat ve fıkhü’l-luga": "Lugʻat va fiqhul-lugʻa",
+    "Mağrib ve Sudan (1966–1993)": "Magʻrib va Sudan (1966–1993)",
+    "Modern Arapça belâgat kitapları": "Zamonaviy arabcha balogʻat kitoblari",
+    "Mısır romanı (1926–2008)": "Misr romani (1926–2008)",
+    "Nahda öncüleri (1850–1945)": "Nahda peshqadamlari (1850–1945)",
+    "Necîb Mahfûz (1939–1988)": "Najib Mahfuz (1939–1988)",
+    "Nesir ve edeb klasikleri": "Nasr va adab mumtoz asarlari",
+    "Roman öncesi anlatı geleneği (Câhiliye–Memlük)": "Romangacha boʻlgan hikoyachilik anʼanasi (Johiliyat–Mamluk)",
+    "Sistemleşme: Miftâh–Telhîs geleneği ve şerhler": "Tizimlashuv: Miftoh–Talxis anʼanasi va sharhlar",
+    "Türkçe belâgat kitapları": "Turkcha balogʻat kitoblari",
+    "Şam, Irak, Filistin ve Körfez (1963–2013)": "Shom, Iroq, Falastin va Koʻrfaz (1963–2013)",
+    "Şiir eleştirisi (nakd) klasikleri": "Sheʼr tanqidi (naqd) mumtoz asarlari",
+    "Şiir: dîvânlar ve antolojiler": "Sheʼriyat: devonlar va antologiyalar"
+  },
+  "readingMods": {
+    "tarih": {
+      "title": "Balogʻat Tarixi va Shakllanishi",
+      "desc": "Johizdan Abdulqohirgacha balogʻat tafakkurining tugʻilishi, eʼjoz bahslari va tashqi taʼsir masalalari."
+    },
+    "ekol": {
+      "title": "Terminologiya va Maktablar",
+      "desc": "Atamalarning shakllanishi, Sakkokiy–Qazviniy qiyosi va zamonaviy adabiy/pragmatik talqinlar."
+    },
+    "alanlar": {
+      "title": "Fasohat, Maoniy, Bayon va Badiʼ",
+      "desc": "Kalima fasohati, tanofur, maoniy boblari, istiora-majoz farqi va badiʼ sanʼatlari boʻyicha asosiy tadqiqotlar."
+    },
+    "icaz": {
+      "title": "Eʼjoz, Buyuk Siymolar va Zamonaviy Yondashuvlar",
+      "desc": "Xafojiy, Askariy, Jurjoniy, Zamaxshariy, Sakkokiy hamda zamonaviy matn tilshunosligi istiqbollari."
+    }
+  },
+  "readingItems": {
+    "r1": {
+      "topic": "Balogʻat umumiy: tarix (maqola)",
+      "why": "Johizdan Jurjoniygacha balogʻat tarixiga umumiy nazar tashlovchi mumtoz matn. Yunon mantigʻi va falsafasi arab balogʻatiga qay darajada taʼsir qilgani haqidagi bahsning boshlangʻich nuqtasidir. Adabiyotda tez-tez uchraydigan “Johiz asoschi, Jurjoniy tizimlashtiruvchi, Sakkokiydan keyin turgʻunlik” sxemasining manbasini koʻrish uchun ilk mutolaa sifatida munosib."
+    },
+    "r2": {
+      "topic": "Balogʻat umumiy: tarix (maqola)",
+      "why": "Balogʻat Qurʼon eʼjozi bahslari ichida tugʻilgani haqidagi tezisni eʼjoz va maoniyul-Qurʼon adabiyotining ilk asarlari (Abu Ubayda, Farro, Ibn Qutayba, Rummoniy, Xattobiy, Boqilloniy) orqali arabcha matnda koʻrasiz. Shu bilan birga, manba va bibliografiya tekshiruvi uchun yaxshi mashqdir."
+    },
+    "r3": {
+      "topic": "Terminologiya va maktablar (maqola)",
+      "why": "Balogʻat atamalari qanday shakllanganini oʻrgangan 32 ta arabcha magistrlik dissertatsiyasining xaritasi. Ham terminologiya bosqichiga kirish, ham “bu sohada nimalar qilingan?” savoliga javob beradi. Dissertatsiya mavzusi izlayotganda originallik xavfini baholashda bevosita qoʻl keladi."
+    },
+    "r4": {
+      "topic": "Terminologiya va maktablar (maqola)",
+      "why": "Balogʻatning mumtoz uchlik taqsimotining ikki asosiy matnini — Sakkokiyning «Miftoh»i va Qazviniyning «Izoh»ini qiyoslaydi. «Maktab» tushunchasini aniq farqlar orqali koʻrasiz: bir xil mavzu ikki kitobda turlicha oʻrinlarga qoʻyilgan."
+    },
+    "r5": {
+      "topic": "Terminologiya va maktablar (maqola)",
+      "why": "Kecha oʻqigan arabcha qiyoslashning inglizcha va nazariy toʻldiruvchisi. Sakkokiyni “quruq va qoidaboz” deb baholovchi Gʻarb va arab tanqidlariga (Smyth, Marogʻiy, Shavqiy Zayf) qarshi muqobil talqin taklif qiladi. Maktablar bahsining bugungi holati."
+    },
+    "r6": {
+      "topic": "Badiʼ (dissertatsiya kuni) (dissertatsiya)",
+      "why": "Birinchi dissertatsiya kuni. Bir badiʼ sanʼatini (laff va nashr) Qurʼonda dissertatsiya miqyosida qanday tadqiq qilish mumkinligining modeli: taʼrif va tarix (tamhid), induktiv misol yigʻish, statistika va tahlil. Ushbu tuzilmani oʻz dissertatsiya rejangizda namuna sifatida qoʻllashingiz mumkin."
+    },
+    "r8": {
+      "topic": "Maoniy (maqola)",
+      "why": "Ilmi maoniyning (علم المعاني) asosiy mavzularini Qurʼon misollari bilan qisqa va inglizcha matnda jamlaydi. Gʻarb Qurʼon tadqiqotlari nima uchun balogʻatni nazardan qochirganini koʻrsatishi dissertatsiyangizda adabiyotlar tanqidini yozishda foydali boʻladi."
+    },
+    "r9": {
+      "topic": "Bayon (maqola)",
+      "why": "Bayon ilmining eng koʻp adashtiriladigan ikki tushunchasini — istiorai makniya va majozi aqliyni oʻqitish nuqtayi nazaridan ajratib beradi. Qisqa, arabchasi sodda va aniq misolli. Kecha maoniyda koʻrgan isnod mavzusi bu yerda bayon bilan kesishadi."
+    },
+    "r10": {
+      "topic": "Badiʼ (maqola)",
+      "why": "Badiʼ ilmining Ibnul-Muʼtazdan zamonaviy turkcha darsliklargacha boʻlgan taraqqiyotini va sanʼatlar soni qanday ortganini jadval koʻrinishida namoyish etadi. Shu bilan birga, maqoladagi ichki ziddiyatlarni ilgʻab olish mashqidir."
+    },
+    "r11": {
+      "topic": "Balogʻat–fasohat munosabati (maqola)",
+      "why": "Fasohat–balogʻat ajrimini lafz–maʼno bahsiga bogʻlaydigan qisqa va aniq xarita: toʻrt yoʻnalish, toʻrt olimlar guruhi. 4-bosqichni (balogʻat–fasohat munosabati) bir oʻtirishda mustahkamlaydi."
+    },
+    "r12": {
+      "topic": "Fasohat: kalima, kalom, mutakallim (maqola)",
+      "why": "Fasohat mavzusining turkcha va ixcham xaritasi: kalima, kalom va mutakallim fasohati; tanofur, gʻarobat, qiyosga xiloflik, zaʼfi taʼlif va taʼqid. Tor mavzuga (5-bosqich) kirish darvozasi."
+    },
+    "r13": {
+      "topic": "Buyuk siymolar: Xafojiy (dissertatsiya kuni) (dissertatsiya)",
+      "why": "Tor mavzuning (fasohat) eng asosiy mumtoz matni «Sirrul-fasoha» boʻlib, ushbu dissertatsiya uning turkcha tanishtiruvidir. Xafojiy kalima fasohati uchun qoʻygan sakkiz shart Qazviniydagi uch shartning manbaidir."
+    },
+    "r15": {
+      "topic": "Fasohat: tanofur (maqola)",
+      "why": "Tor mavzuning markazidagi maqola. Tanofur sababiga oid barcha tushuntirish turlarini (maxraj nazariyasi, eshitish, zavq, kontekst, zamonaviy fonetika) bir joyda qiyoslaydi. Dissertatsiya uchun adabiyotlar sharhining oʻzagi boʻlishi mumkin."
+    },
+    "r16": {
+      "topic": "Fasohat: kalima fasohati va Qurʼon (maqola)",
+      "why": "Balogʻatchilarning kalima fasohati shartlarini Qurʼon, hadis va mumtoz sheʼriyatning amaliy qoʻllanishi bilan sinab, qoidani tanqid qiluvchi Azhar maqolasi. Tor mavzuning arabcha va tanqidiy jihati."
+    },
+    "r17": {
+      "topic": "Tor sarlavha: soʻz uzunligi va fasohat (maqola)",
+      "why": "Tor mavzuga bevosita mos keladigan, oʻlchanadigan maʼlumot beruvchi noyob tadqiqot: Xafojiyning “harf soni koʻp soʻz fasih emas” shartini Qurʼondagi uzun soʻzlar asosida fonetik jihatdan sinaydi. Dissertatsiyada miqdoriy metod qoʻllamoqchi boʻlsangiz, ayni namunadir."
+    },
+    "r18": {
+      "topic": "Buyuk siymolar: Xafojiy (kalom fasohati) (maqola)",
+      "why": "13-kunda Xafojiyning kalima fasohatini koʻrdingiz; ushbu maqola uning kalom (tarkib) darajasidagi qarashlarini — taqdim-taʼxir, qalb va hashvni — zamonaviy uslubshunoslik nuqtayi nazaridan oʻqiydi. Taʼqidi lafziyning Xafojiydagi zamini."
+    },
+    "r19": {
+      "topic": "Qurʼon balogʻati va eʼjoz: nazm (maqola)",
+      "why": "Endi Jurjoniyga oʻtishingiz mumkin: keng poydevorni (tarix, maktablar, fasohat) qurdingiz. Ushbu maqola nazm nazariyasini besh tushuncha (nazm, tartib, mavqeʼ, siyogʻa, taʼliq) orqali sxemalashtiradi; sxema foydali, biroq maqolaning manba va bibliografiya kamchiliklari ham saboq boʻlarli."
+    },
+    "r20": {
+      "topic": "Qurʼon balogʻati va eʼjoz (dissertatsiya kuni) (dissertatsiya)",
+      "why": "Ingliz tilidagi doktorlik dissertatsiyasining tuzilishini koʻrish va Boqilloniyning eʼjoz tushunchasini til nazariyasi sifatida oʻqish uchun. Ravshanlik (bayon) va tushunarlilik tushunchalari fasohatning «aniqlik» jihati bilan bevosita bogʻliq."
+    },
+    "r22": {
+      "topic": "Qurʼon balogʻati va eʼjoz (maqola)",
+      "why": "«Salosu rasoil fi eʼjozil-Qurʼon»dagi uch risolani (Rummoniy, Xattobiy, Jurjoniy) yagona savol asosida qiyoslaydi: har bir muallif Qurʼon shohidini nima maqsadda qoʻllaydi? 2-kundagi eʼjoz adabiyotini chuqurlashtiradi va Jurjoniyni «Daloil»dan tashqarida tanishtiradi."
+    },
+    "r23": {
+      "topic": "Buyuk siymolar: Askariy (maqola)",
+      "why": "Abu Hilol al-Askariyning «as-Sinoatayn» asarini tashbeh mavzusi orqali tanib olasiz; Rummoniydan Jurjoniygacha boʻlgan zanjirda Askariyning oʻrni va oʻziga xos nomuvofiqliklari koʻrinadi."
+    },
+    "r24": {
+      "topic": "Buyuk siymolar: Johizdan Jurjoniygacha lafz–maʼno (maqola)",
+      "why": "Johiz, Ibn Qutayba, Qudoma, Askariy, Rummoniy, Xattobiy va Qozi Abduljabborning lafz–maʼno qarashlarini Jurjoniyning nazmiga bogʻlovchi, Turkiyada yozilgan arabcha maqola. 11- va 19-kunlarning uygʻunlashuvi va Johizning oʻrnini aniqlashtirish jihatidan muhim."
+    },
+    "r25": {
+      "topic": "Buyuk siymolar: Sakkokiy (maqola)",
+      "why": "1-kunda Toho Husaynning, 5-kunda Fontananing Sakkokiy haqidagi bahosini koʻrdingiz. Ushbu arabcha maqola bahsning arab dunyosidagi har ikki tomonini (tanqidchilar va himoyachilar) jamlab beradi va oʻz pozitsiyasini zamonaviy uslubshunoslikka tayantiradi."
+    },
+    "r26": {
+      "topic": "Zamonaviy yondashuvlar: balogʻat va pragmatika (maqola)",
+      "why": "Balogʻat–tilshunoslik munosabatining eng keng tarqalgan zamonaviy doirasi: balogʻat «mohiyatan pragmatik»mi? Ushbu savolni bilmay turib zamonaviy arabcha balogʻat adabiyotini oʻqib boʻlmaydi. 5- va 25-kunlardagi Sakkokiy mutolaalarining nazariy zamini."
+    },
+    "r27": {
+      "topic": "Buyuk siymolar: Zamaxshariy (dissertatsiya kuni) (dissertatsiya)",
+      "why": "Zamaxshariyni «al-Kashshof»dan tashqari, balogʻat lugʻati «Asosul-balogʻa» orqali tanib olasiz. Dissertatsiya mavzusi (fonetik masalalar: maxraj, jahr-hams, idgʻom, ibdol) bevosita tanofur bahsining fonetik asosiga ulanadi. Qisqa magistrlik dissertatsiyasi modeli sifatida ham foydali."
+    },
+    "r29": {
+      "topic": "Zamonaviy yondashuvlar: balogʻat va matn tilshunosligi (maqola)",
+      "why": "Balogʻat–tilshunoslik munosabatining ikkinchi katta oʻqi: jumla grammatikasidan matn grammatikasiga. Balogʻat (ayniqsa maoniy) matn darajasida qanday vazifa bajarishi va oʻqitishdagi muammolarni koʻrasiz. 26-kunning pragmatika doirasini toʻldiradi."
+    },
+    "r30": {
+      "topic": "Zamonaviy yondashuvlar: nazm va matn tahlili (maqola)",
+      "why": "Oyning yakuni: Jurjoniyning nazm nazariyasi yagona maoniy mavzusiga (hazf) va Qurʼon matniga tatbiq etiladi. 8-kundagi maoniy mavzularini, 19- va 24-kundagi nazm nazariyasini hamda 29-kundagi matn tilshunosligini birlashtiradi. Ingliz tilida yozilgani atamalarning inglizcha muqobillarini (ellipsis = حذف, inimitability = إعجاز) mustahkamlaydi."
+    }
+  }
+}

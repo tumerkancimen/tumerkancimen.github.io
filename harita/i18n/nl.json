@@ -1,0 +1,885 @@
+{
+  "ui": {
+    "_title": "Geografie van Arabische Poëzie & Retorica — Tümerkan Çimen",
+    "back": "← Tümerkan Çimen",
+    "navBelagat": "Retorica-atelier",
+    "navLehce": "Dialectwoordenboek",
+    "navYds": "YDS Arabisch ↗",
+    "navIrab": "İ'râb Motoru ↗",
+    "eyebrow": "Interactieve Historische Kaart & Retorica-atlas",
+    "title": "Geografie van Arabische Poëzie <em>&amp; Retorica</em>",
+    "lead": "De steden van 101 dichters en retorici van de pre-islamitische tot de moderne tijd (incl. de 10 Mu‘allaqāt en pioniers van de Nahda/Modern), 6 traditieroutes, 115 academische scripties/artikelen en het spel Wie schreef welk werk.",
+    "figures": "Figuren",
+    "cities": "Steden",
+    "papers": "Scripties & Artikelen",
+    "tabMap": "Kaart & Tradities",
+    "tabQuiz": "Wie schreef welk werk?",
+    "tabQuizBadge": "Spel",
+    "tabLit": "Literatuurindex",
+    "all": "Alles",
+    "poets": "Dichters",
+    "scholars": "Retorici & Taalgeleerden",
+    "poetOne": "Dichter",
+    "scholarOne": "Retoricus & Taalgeleerde",
+    "trailsLbl": "Traditieroutes:",
+    "tagsLbl": "Deelgebied:",
+    "clearTrail": "Route sluiten",
+    "routeLeg": "┅ Route / Traditie",
+    "searchPh": "Zoek dichter, geleerde, stad of werk...",
+    "play": "Eeuwen afspelen",
+    "pause": "Pauzeren",
+    "allEras": "Alle tijdperken",
+    "until": "500 n.Chr. — ",
+    "listTitle": "Sleutelfiguren",
+    "showAll": "← Volledige lijst",
+    "cityFigures": "Figuren in deze stad",
+    "bioLabel": "Levensloop",
+    "routeLabel": "Steden en Wetenschapsroute",
+    "worksLabel": "Hoofdwerken",
+    "quoteLabel": "Gekozen versregel / uitspraak",
+    "summaryLabel": "Literaire & Wetenschappelijke Bijdrage",
+    "papersLabel": "Scripties & Artikelen in de bibliotheek",
+    "refsLabel": "Primaire Bronnen",
+    "tdv": "TDV İslâm Ansiklopedisi ↗",
+    "shamela": "Zoeken in Shamela ↗",
+    "arWiki": "Arabische Wikipedia ↗",
+    "linksLabel": "Traditie & Invloed",
+    "noMatch": "Geen figuren gevonden voor dit filter.",
+    "seas": [
+      "MIDDELLANDSE ZEE",
+      "RODE ZEE",
+      "PERZISCHE GOLF",
+      "KASPISCHE ZEE"
+    ],
+    "note": "<strong>Bronvermelding:</strong> De biografische samenvattingen en 115 scriptie-/artikellinks zijn gekoppeld aan de collectie van het <em>Atelier voor Retorica &amp; Literatuur</em>. Gebruik voor academische verwijzingen steeds de primaire bronnen via de TDV İslâm Ansiklopedisi- en Shamela-links op elke kaart.",
+    "footHome": "Startpagina",
+    "footUpdates": "Updates",
+    "quizDaily": "10 vragen van de dag",
+    "quizFree": "Vrije oefening",
+    "quizPrompt": "Van wie is dit werk?",
+    "quizRight": "Juist!",
+    "quizWrong": "Fout — Juiste antwoord:",
+    "quizNext": "Volgende vraag →",
+    "quizFinish": "Resultaat bekijken",
+    "quizDoneTitle": "Ronde voltooid!",
+    "quizShare": "Score delen",
+    "quizCopied": "Score gekopieerd naar klembord!",
+    "quizAgain": "Nieuwe vrije ronde",
+    "quizSeeMap": "Bekijk op kaart →",
+    "litSearchPh": "Zoek op scriptie, artikel of geleerde...",
+    "litAll": "Alles",
+    "litTez": "Scriptie",
+    "litMakale": "Artikel",
+    "litKitap": "Boek",
+    "litOpen": "Studie openen ↗",
+    "litEmpty": "Geen overeenkomende studies gevonden."
+  },
+  "eras": {
+    "cahiliye": "Pre-islamitisch",
+    "emevi": "Vroege Islam & Omajjaden",
+    "abbasi": "Abbasidische Bloeitijd",
+    "endulus": "Al-Andalus & Hoogtepunt Retorica",
+    "memluk": "Mammeloeken & Commentaartijdperk",
+    "modern": "Nahda & Modern"
+  },
+  "cities": {
+    "kurtuba": "Córdoba",
+    "isbiliye": "Sevilla",
+    "kayrevan": "Kairouan",
+    "kahire": "Caïro",
+    "mekke": "Mekka",
+    "medine": "Medina",
+    "necid": "Nadjd",
+    "sam": "Damascus",
+    "halep": "Aleppo",
+    "maarra": "Ma‘arrat al-Nu‘mān",
+    "beyrut": "Beiroet",
+    "lazkiye": "Latakia",
+    "ankara": "Ankara",
+    "istanbul": "Istanboel",
+    "cizre": "Jazīrat Ibn ‘Umar",
+    "musul": "Mosoel",
+    "hire": "Al-Ḥīra",
+    "kufe": "Koefa",
+    "bagdat": "Bagdad",
+    "samerra": "Samarra",
+    "basra": "Basra",
+    "ahvaz": "Ahvaz",
+    "siraz": "Shiraz",
+    "kazvin": "Qazvin",
+    "curcan": "Jurjān",
+    "nisabur": "Nisjapoer",
+    "harizm": "Chorasmië",
+    "semerkant": "Samarkand",
+    "kartaca": "Cartagena",
+    "tunus": "Tunis",
+    "lofca": "Lovetsj",
+    "edirne": "Edirne",
+    "bursa": "Bursa",
+    "desuk": "Desouk",
+    "dimyat": "Damietta",
+    "tokat": "Tokat",
+    "sivas": "Sivas",
+    "sana": "Sanaa",
+    "rey": "Rayy",
+    "isferayin": "Esfarayen",
+    "umman": "Oman",
+    "herat": "Herat",
+    "bust": "Bust",
+    "belh": "Balkh",
+    "bahreyn": "Al-Baḥrayn (Hajar)",
+    "yemame": "Al-Yamāma",
+    "kudus": "Jeruzalem",
+    "amman": "Amman",
+    "asvan": "Aswan",
+    "iskenderiye": "Alexandrië",
+    "tuzer": "Tozeur",
+    "hartum": "Khartoem"
+  },
+  "tagMeta": {
+    "siir": "Poëzie",
+    "nahiv": "Grammatica",
+    "belagat": "Ma‘ānī & Bayān",
+    "bedi": "Badī‘",
+    "icaz": "Koranische I‘jāz",
+    "nakd": "Poëziekritiek",
+    "osmanli": "Osmaans & Commentaren",
+    "misir": "Al-Azhar & Egypte",
+    "endulus": "Al-Andalus & Maghreb"
+  },
+  "trails": {
+    "muallakat": {
+      "title": "De Tien Mu‘allaqāt",
+      "desc": "De geografie van de dichters van de Zeven Mu‘allaqāt plus de drie klassieke aanvullingen (al-Nābiġa, al-A‘šā en ‘Abīd ibn al-Abraṣ) over Nadjd, al-Ḥīra, al-Baḥrayn, al-Yamāma en de Hidjaz."
+    },
+    "icaz-nazm": {
+      "title": "I‘jāz- & Naẓm-traditie",
+      "desc": "Acht grondleggende denkers die de onnavolgbaarheid van de Koran traceren via naẓm, van al-Jāḥiẓ tot al-Jurjānī, al-Zamaḫšarī en al-Rāzī."
+    },
+    "telhis-osmanli": {
+      "title": "Talḫīṣ & Osmaanse Retorica",
+      "desc": "Hoe de driedelige retorica van al-Sakkākī en al-Qazwīnī van Chorasmië en Damascus naar Samarkand, Bursa, Istanboel en al-Azhar reisde."
+    },
+    "fesahat-tenafur": {
+      "title": "Debat over Klankharmonie & Faṣāḥa",
+      "desc": "Wat maakt taal welluidend? Van al-Ḫalīls fonetiek en al-Ḫafājī’s acht criteria tot het oordeel van het gehoor en verfijnd taalgevoel (ḏawq)."
+    },
+    "siir-tenkidi": {
+      "title": "Klassieke Poëziekritiek",
+      "desc": "Oude versus nieuwe stijl, muwāzana en poëtische verbeelding (taḫyīl) tussen Bagdad, Aleppo, Kairouan en al-Andalus."
+    },
+    "nahda-modern": {
+      "title": "Nahda & Moderne Poëzie",
+      "desc": "Van de heropleving door al-Bārūdī en Šawqī en de romantiek van Muṭrān & al-Šābbī via Gibrans Mahjar en de revolutie van het vrije vers door al-Sayyāb & al-Malā’ika tot al-Jawāhirī, Qabbānī, Darwīš en Adonis."
+    }
+  },
+  "figures": {
+    "imruulkays": {
+      "hijri": "ov. ca. 540 n.Chr.",
+      "name": "Imru’ al-Qays",
+      "epithet": "Pre-islamitisch Mu‘allaqa-dichter",
+      "works": "De Mu‘allaqa · Dīwān",
+      "quote": "Houd stil, jullie beiden, laten wij wenen bij de herinnering aan een geliefde en een woonplaats, aan de rand van het golvende zand tussen al-Daḫūl en Ḥawmal."
+    },
+    "abid-ebras": {
+      "hijri": "ov. ca. 555 n.Chr.",
+      "name": "‘Abīd ibn al-Abraṣ",
+      "epithet": "Pre-islamitisch dichter van de Tien Mu‘allaqāt",
+      "works": "De Mu‘allaqa · Dīwān",
+      "quote": "Verlaten van zijn bewoners ligt Malḥūb, en zo ook al-Quṭabiyyāt en al-Ḏanūb."
+    },
+    "tarafe": {
+      "hijri": "ov. ca. 564 n.Chr.",
+      "name": "Ṭarafa ibn al-‘Abd",
+      "epithet": "Mu‘allaqa-dichter van Bakr ibn Wā’il",
+      "works": "De Mu‘allaqa · Dīwān",
+      "quote": "Van Ḫawla liggen er sporen van kampementen op de steenachtige vlakte van Ṯahmad, glinsterend als de resten van een tatoeage op de rug van een hand."
+    },
+    "haris-hillize": {
+      "hijri": "ov. ca. 570 n.Chr.",
+      "name": "Al-Ḥāriṯ ibn Ḥilliza",
+      "epithet": "Mu‘allaqa-dichter van Bakr ibn Wā’il",
+      "works": "De Mu‘allaqa · Dīwān",
+      "quote": "Asmā’ heeft ons haar vertrek aangekondigd; menig gast blijft zo lang dat zijn aanwezigheid vermoeiend wordt."
+    },
+    "amr-kulsum": {
+      "hijri": "ov. ca. 584 n.Chr.",
+      "name": "‘Amr ibn Kulṯūm",
+      "epithet": "Mu‘allaqa-dichter en stamhoofd van Taġlib",
+      "works": "De Mu‘allaqa · Dīwān",
+      "quote": "Op dan met je schaal en schenk ons onze ochtenddrank, en spaar niets van de wijnen van al-Andarīn."
+    },
+    "nabiga": {
+      "hijri": "ov. ca. 604 n.Chr.",
+      "name": "Al-Nābiġa al-Ḏubyānī",
+      "epithet": "Scheidsrechter van de poëziemarkt van ‘Ukāẓ",
+      "works": "Dīwān · Verontschuldigingsodes (I‘tiḏāriyyāt)",
+      "quote": "Want gij zijt een zon en andere koningen zijn sterren; wanneer de zon opkomt, blijft geen enkele ster nog zichtbaar."
+    },
+    "antere": {
+      "hijri": "ov. ca. 608 n.Chr.",
+      "name": "‘Antara ibn Šaddād",
+      "epithet": "Krijger-dichter van de Mu‘allaqāt",
+      "works": "De Mu‘allaqa · Dīwān",
+      "quote": "Hebben de dichters nog een plek onhersteld gelaten? Of herkende je de kampplaats na al je aarzeling?"
+    },
+    "zuheyr": {
+      "hijri": "ov. ca. 609 n.Chr.",
+      "name": "Zuhayr ibn Abī Sulmā",
+      "epithet": "Mu‘allaqa-dichter van wijsheid en vrede",
+      "works": "De Mu‘allaqa · Ḥawliyyāt",
+      "quote": "Zijn deze zwijgende sporen op de steenachtige vlakten van al-Darrāj en al-Mutaṯallam wat rest van Umm Awfā?"
+    },
+    "asa": {
+      "hijri": "ov. ca. 629 n.Chr.",
+      "name": "Al-A‘šā (Maymūn ibn Qays)",
+      "epithet": "Dichter van de Tien Mu‘allaqāt · Cimbaal der Arabieren",
+      "works": "De Mu‘allaqa · Dīwān",
+      "quote": "Neem afscheid van Hurayra, want de karavaan staat op vertrekken; maar kun jij werkelijk een afscheid verdragen, o man?"
+    },
+    "lebid": {
+      "hijri": "ov. 41/661",
+      "name": "Labīd ibn Rabī‘a",
+      "epithet": "Mu‘allaqa-dichter en Metgezel (Muḫaḍram)",
+      "works": "De Mu‘allaqa · Dīwān",
+      "quote": "Uitgewist zijn de verblijfplaatsen, zowel de vluchtige kampen als de vaste nederzettingen; in Minā zijn Ġawl en Rijām verwilderd."
+    },
+    "hutaya": {
+      "hijri": "ov. ca. 45/665",
+      "name": "Al-Ḥuṭay’a",
+      "epithet": "Muḫaḍram-meester van de satire",
+      "works": "Dīwān al-Ḥuṭay’a",
+      "quote": "Wie het goede doet, zal nooit zijn loon mislopen; weldadigheid gaat tussen God en de mens nooit verloren."
+    },
+    "hassan": {
+      "hijri": "ov. 54/674",
+      "name": "Ḥassān ibn Ṯābit",
+      "epithet": "Dichter van de Profeet",
+      "works": "Dīwān Ḥassān ibn Ṯābit",
+      "quote": "Mijn ogen hebben nooit iemand schoner aanschouwd dan u, noch heeft enige vrouw een edeler mens gebaard."
+    },
+    "cerir": {
+      "hijri": "ov. 110/728",
+      "name": "Jarīr ibn ‘Aṭiyya",
+      "epithet": "Omajjadisch meester van naqā’iḍ & ġazal",
+      "works": "Dīwān · De Naqā’iḍ",
+      "quote": "Die ogen met hun diepe donkere glans hebben ons geveld, en brachten hun gevallenen nooit weer tot leven."
+    },
+    "ferezdak": {
+      "hijri": "ov. 114/732",
+      "name": "Al-Farazdaq",
+      "epithet": "Omajjadisch dichter van trots (faḫr) en hekeldicht",
+      "works": "Dīwān · Ode aan Zayn al-‘Ābidīn",
+      "quote": "Dit is hij wiens voetstappen de vallei van Mekka kent, gekend door het Heilige Huis, binnen en buiten het heiligdom."
+    },
+    "halil": {
+      "hijri": "ov. 175/791",
+      "name": "Al-Ḫalīl ibn Aḥmad",
+      "epithet": "Grondlegger van de Arabische prosodie & lexicografie",
+      "works": "Kitāb al-‘Ayn · Prosodische cirkels",
+      "quote": "Mensen zijn van vier soorten: hij die weet en weet dat hij weet, is een geleerde — volg hem."
+    },
+    "sibeveyhi": {
+      "hijri": "ov. 180/796",
+      "name": "Sībawayh",
+      "epithet": "Imam van de Arabische grammatica",
+      "works": "Al-Kitāb (Het Boek der Grammatica)",
+      "quote": "Dit is het hoofdstuk over wat woorden zijn in het Arabisch: een woord is een naamwoord, een werkwoord of een partikel dat betekenis draagt."
+    },
+    "ebu-nuvas": {
+      "hijri": "ov. 198/813",
+      "name": "Abū Nuwās",
+      "epithet": "Pionier van de Abbasidische vernieuwende poëzie",
+      "works": "Dīwān · Zuhdiyyāt",
+      "quote": "O Heer, al zijn mijn zonden talloos groot, ik weet wel dat Uw vergeving nog groter is."
+    },
+    "ferra": {
+      "hijri": "ov. 207/822",
+      "name": "Al-Farrā’",
+      "epithet": "Leidend meester van de Koefische grammaticaschool",
+      "works": "Ma‘ānī l-Qur’ān",
+      "quote": "Pijler van de Koefische grammatica; onderzocht beknoptheid, uitbreiding, vraagvormen en beeldspraak in zijn Ma‘ānī l-Qur’ān."
+    },
+    "ebu-ubeyde": {
+      "hijri": "ov. 210/825",
+      "name": "Abū ‘Ubayda Ma‘mar ibn al-Muṯannā",
+      "epithet": "Filoloog uit Basra & pionier van majāz",
+      "works": "Majāz al-Qur’ān",
+      "quote": "Verklaarde Koranische wendingen vanuit het vroege Arabische taalgebruik; behoorde tot de eersten die de term majāz gebruikten voor expressieve taalvormen."
+    },
+    "ebul-atahiye": {
+      "hijri": "ov. 211/826",
+      "name": "Abū l-‘Atāhiya",
+      "epithet": "Meester van de ascetische & wijsheidspoëzie",
+      "works": "Dīwān · Ḏāt al-Amṯāl",
+      "quote": "Ach, mocht de jeugd maar voor één enkele dag terugkeren, zodat ik haar kon vertellen wat het grijze haar mij heeft aangedaan."
+    },
+    "ebu-temmam": {
+      "hijri": "ov. 231/846",
+      "name": "Abū Tammām",
+      "epithet": "Meester van de badī‘-stijl & samensteller van al-Ḥamāsa",
+      "works": "Dīwān · Bloemlezing al-Ḥamāsa",
+      "quote": "Het zwaard brengt waarachtiger tijding dan de boeken der sterrenwichelaars; op zijn snede ligt de grens tussen ernst en spel."
+    },
+    "cahiz": {
+      "hijri": "ov. 255/869",
+      "name": "Al-Jāḥiẓ",
+      "epithet": "Meester van het Arabische proza & grondleggende retorica",
+      "works": "Al-Bayān wa-l-tabyīn · Kitāb al-Ḥayawān",
+      "quote": "De betekenissen liggen langs de weg verspreid, bekend bij Arabier en niet-Arabier; meesterschap schuilt in de woordkeuze en de vormgeving."
+    },
+    "ibn-kuteybe": {
+      "hijri": "ov. 276/889",
+      "name": "Ibn Qutayba",
+      "epithet": "Bagdadse geleerde in adab, exegese & kritiek",
+      "works": "Ta’wīl muškil al-Qur’ān; al-Ši‘r wa-l-šu‘arā’; Adab al-kātib",
+      "quote": "Verdedigde de Koranretorica via figuurlijke analyse en stelde een vierdeling van poëzie voor op basis van vorm en betekenis."
+    },
+    "buhturi": {
+      "hijri": "ov. 284/897",
+      "name": "Al-Buḥturī",
+      "epithet": "Voorvechter van natuurlijke lyriek (‘amūd al-ši‘r)",
+      "works": "Dīwān · De Sīniyya-ode",
+      "quote": "Ik heb mijn ziel behoed voor al wat haar zou bezoedelen, en mij verheven boven de gunsten van iedere onedele."
+    },
+    "muberred": {
+      "hijri": "ov. 285/898",
+      "name": "Al-Mubarrad",
+      "epithet": "Laatste grote meester van de Basrische grammatica",
+      "works": "Al-Kāmil; al-Muqtaḍab",
+      "quote": "Zijn al-Kāmil — door Ibn Ḫaldūn gerekend tot de vier pijlers van de adab — bevat vroege hoofdstukken over vergelijking en stijl."
+    },
+    "ibnul-mutez": {
+      "hijri": "ov. 296/908",
+      "name": "Ibn al-Mu‘tazz",
+      "epithet": "Auteur van het eerste traktaat over Badī‘",
+      "works": "Kitāb al-Badī‘ · Ṭabaqāt al-šu‘arā’",
+      "quote": "Verzamelde in Kitāb al-Badī‘ voor het eerst metafoor, paronomasie en antithese in een zelfstandig traktaat, onderbouwd met de Koran en vroege Arabische poëzie."
+    },
+    "kudame": {
+      "hijri": "ov. 337/948",
+      "name": "Qudāma ibn Ja‘far",
+      "epithet": "Pionier van de systematische poëziekritiek",
+      "works": "Naqd al-ši‘r (Kritiek van de Poëzie)",
+      "quote": "Poëzie is metrische, rijmende spraak die een betekenis uitdrukt."
+    },
+    "mutenebbi": {
+      "hijri": "ov. 354/965",
+      "name": "Al-Mutanabbī",
+      "epithet": "Hoogtepunt van de klassieke Arabische poëzie",
+      "works": "Dīwān · De Sayfiyyāt",
+      "quote": "Grote voornemens komen naar maat van de vastberadenen, en edele daden naar maat van de edelen."
+    },
+    "amidi": {
+      "hijri": "ov. 370/981",
+      "name": "Al-Āmidī",
+      "epithet": "Meester van de vergelijkende poëziekritiek (muwāzana)",
+      "works": "Al-Muwāzana bayna Abī Tammām wa-l-Buḥturī",
+      "quote": "Schreef de klassieke vergelijkende kritiek waarin hij de kunstrijke stijl van Abū Tammām afwoog tegen de natuurlijke lyriek van al-Buḥturī."
+    },
+    "rummani": {
+      "hijri": "ov. 384/994",
+      "name": "Al-Rummānī",
+      "epithet": "Theoreticus van Koranische i‘jāz & klankharmonie",
+      "works": "Al-Nukat fī i‘jāz al-Qur’ān",
+      "quote": "Verdeelde welsprekendheid in drie treden en tien categorieën en wees klankharmonie (talā’um) aan als tegendeel van dissonantie."
+    },
+    "hattabi": {
+      "hijri": "ov. 388/998",
+      "name": "Al-Ḫaṭṭābī",
+      "epithet": "Hadith- & i‘jāz-geleerde · voorloper van de naẓm-theorie",
+      "works": "Bayān i‘jāz al-Qur’ān",
+      "quote": "Localiseerde de onnavolgbaarheid van de Koran in de eenheid van woord, betekenis en syntactische ordening (naẓm) en bereidde zo de weg voor al-Jurjānī."
+    },
+    "kadi-curcani": {
+      "hijri": "ov. 392/1002",
+      "name": "Al-Qāḍī al-Jurjānī",
+      "epithet": "Evenwichtig bemiddelaar in het al-Mutanabbī-debat",
+      "works": "Al-Wasāṭa bayna l-Mutanabbī wa-ḫuṣūmih",
+      "quote": "Bood een afgewogen, billijk kader voor de beoordeling van al-Mutanabbī en voor het onderscheiden van poëtische ontleningen (sariqāt)."
+    },
+    "askeri": {
+      "hijri": "ov. ca. 400/1009",
+      "name": "Abū Hilāl al-‘Askarī",
+      "epithet": "Meester van retorica & semantische onderscheidingen",
+      "works": "Kitāb al-Ṣinā‘atayn · Al-Furūq al-luġawiyya",
+      "quote": "Na de kennis van God is de wetenschap die het meest waardig is om bestudeerd en beheerst te worden, de leer van welsprekendheid en retorica."
+    },
+    "bakillani": {
+      "hijri": "ov. 403/1013",
+      "name": "Al-Bāqillānī",
+      "epithet": "Ash‘aritisch theoloog & auteur van I‘jāz al-Qur’ān",
+      "works": "I‘jāz al-Qur’ān; al-Taqrīb wa-l-iršād",
+      "quote": "Betoogde dat stijlfiguren alleen de i‘jāz niet kunnen verklaren; die ligt veeleer in de onnavolgbare totaliteit van de Koranische compositie."
+    },
+    "kadi-abdulcebbar": {
+      "hijri": "ov. 415/1025",
+      "name": "Al-Qāḍī ‘Abd al-Jabbār",
+      "epithet": "Mu‘tazilitisch theoloog & voorloper van syntactische naẓm",
+      "works": "Al-Muġnī (deel XVI: i‘jāz)",
+      "quote": "Verbond welsprekendheid niet aan losse woorden maar aan hun geordende syntactische aaneenschakeling — een rechtstreekse grondslag voor al-Jurjānī’s naẓm."
+    },
+    "sealibi": {
+      "hijri": "ov. 429/1038",
+      "name": "Al-Ṯa‘ālibī",
+      "epithet": "Filoloog & literair bloemlezer",
+      "works": "Fiqh al-luġa · Yatīmat al-dahr",
+      "quote": "Wie God liefheeft, heeft Zijn Gezant lief; en wie de Gezant liefheeft, heeft de Arabische taal lief waarin het Boek is geopenbaard."
+    },
+    "maarri": {
+      "hijri": "ov. 449/1057",
+      "name": "Abū l-‘Alā’ al-Ma‘arrī",
+      "epithet": "Filosoof-dichter van Ma‘arra",
+      "works": "Luzūmiyyāt · Brief van de Vergeving (Risālat al-ġufrān)",
+      "quote": "Treed zachtjes, want ik geloof dat het aardoppervlak uit niets anders bestaat dan uit deze lichamen."
+    },
+    "ibn-resik": {
+      "hijri": "ov. 456/1064",
+      "name": "Ibn Rašīq al-Qayrawānī",
+      "epithet": "Maghrebijnse theoreticus van de poëtica",
+      "works": "Al-‘Umda (De Pijler van de Poëtica)",
+      "quote": "De uitdrukking is een lichaam en de betekenis is haar geest; hun verbondenheid is als die van geest en lichaam."
+    },
+    "ibn-zeydun": {
+      "hijri": "ov. 463/1071",
+      "name": "Ibn Zaydūn",
+      "epithet": "Andalusisch lyricus van de Nūniyya",
+      "works": "Dīwān · De Nūniyya-ode",
+      "quote": "Afstand heeft de plaats ingenomen van onze nabijheid, en vervreemding is getreden in plaats van onze zoete ontmoetingen."
+    },
+    "hafaci": {
+      "hijri": "ov. 466/1073",
+      "name": "Ibn Sinān al-Ḫafājī",
+      "epithet": "Criticus uit Aleppo & auteur van Sirr al-faṣāḥa",
+      "works": "Sirr al-faṣāḥa (454/1062)",
+      "quote": "Formuleerde acht fonetische en lexicale voorwaarden voor de welluidendheid van afzonderlijke woorden in Sirr al-faṣāḥa."
+    },
+    "curcani": {
+      "hijri": "ov. 471/1078",
+      "name": "‘Abd al-Qāhir al-Jurjānī",
+      "epithet": "Grondlegger van de klassieke Arabische retorica & naẓm-theorie",
+      "works": "Dalā’il al-i‘jāz · Asrār al-balāġa",
+      "quote": "Literaire compositie (naẓm) is niets anders dan je taal ordenen volgens de betekenisrelaties die de grammatica vereist."
+    },
+    "zemahseri": {
+      "hijri": "ov. 538/1144",
+      "name": "Al-Zamaḫšarī",
+      "epithet": "Retorisch exegeet & lexicograaf",
+      "works": "Al-Kaššāf · Asās al-balāġa",
+      "quote": "Paste ma‘ānī en bayān systematisch toe in al-Kaššāf en onderscheidde in Asās al-balāġa letterlijk van figuurlijk gebruik door het hele lexicon."
+    },
+    "vatvat": {
+      "hijri": "ov. 573/1177",
+      "name": "Rašīd al-Dīn Waṭwāṭ",
+      "epithet": "Brug tussen Arabische & Perzische badī‘-tradities",
+      "works": "Ḥadā’iq al-siḥr fī daqā’iq al-ši‘r",
+      "quote": "Synthetiseerde Arabische en Perzische stijlfiguren in Ḥadā’iq al-siḥr en beïnvloedde de poëtica in Iran en de Turkse wereld."
+    },
+    "fahreddin-razi": {
+      "hijri": "ov. 606/1210",
+      "name": "Faḫr al-Dīn al-Rāzī",
+      "epithet": "Exegeet & brug van al-Jurjānī naar al-Sakkākī",
+      "works": "Nihāyat al-ījāz fī dirāyat al-i‘jāz; Mafātīḥ al-ġayb",
+      "quote": "Herordende al-Jurjānī’s twee meesterwerken in Nihāyat al-ījāz tot een logische taxonomie en sloeg zo de directe brug naar al-Sakkākī."
+    },
+    "sekkaki": {
+      "hijri": "ov. 626/1229",
+      "name": "Al-Sakkākī",
+      "epithet": "Systematisator van de driedelige retorica",
+      "works": "Miftāḥ al-‘ulūm (Sleutel der Wetenschappen)",
+      "quote": "Verenigde morfologie, syntaxis en retorica in Miftāḥ al-‘ulūm en legde de blijvende driedeling vast: Ma‘ānī, Bayān en Badī‘."
+    },
+    "ibnul-esir": {
+      "hijri": "ov. 637/1239",
+      "name": "Ḍiyā’ al-Dīn Ibn al-Aṯīr",
+      "epithet": "Literair criticus van proza & poëzie",
+      "works": "Al-Maṯal al-sā’ir",
+      "quote": "De wetenschap van de welsprekendheid verhoudt zich tot proza en poëzie zoals de rechtstheorie tot de rechtsgeleerdheid."
+    },
+    "ibn-ebil-isba": {
+      "hijri": "ov. 654/1256",
+      "name": "Ibn Abī l-Iṣba‘ al-Miṣrī",
+      "epithet": "Egyptisch catalogiseerder van badī‘-figuren",
+      "works": "Taḥrīr al-taḥbīr; Badī‘ al-Qur’ān",
+      "quote": "Breidde de badī‘-figuren uit en documenteerde ze met Koranische en poëtische bewijsplaatsen, waarmee hij de basis legde voor het badī‘iyya-genre."
+    },
+    "kartacenni": {
+      "hijri": "ov. 684/1285",
+      "name": "Ḥāzim al-Qarṭājannī",
+      "epithet": "Andalusisch theoreticus van de poëtische verbeelding (taḫyīl)",
+      "works": "Minhāj al-bulaġā’ wa-sirāj al-udabā’",
+      "quote": "Verbond de klassieke Arabische poëtica in Minhāj al-bulaġā’ met de verbeeldingstheorieën (taḫyīl) van Avicenna en al-Fārābī."
+    },
+    "kazvini": {
+      "hijri": "ov. 739/1338",
+      "name": "Al-Ḫaṭīb al-Qazwīnī",
+      "epithet": "Architect van het standaardcurriculum voor retorica",
+      "works": "Talḫīṣ al-Miftāḥ · Al-Īḍāḥ",
+      "quote": "Welsprekendheid in de spraak is haar overeenstemming met de eisen van de situatie, gepaard met taalzuiverheid."
+    },
+    "yahya-alevi": {
+      "hijri": "ov. 749/1348",
+      "name": "Yaḥyā ibn Ḥamza al-‘Alawī",
+      "epithet": "Jemenitisch auteur van het encyclopedische al-Ṭirāz",
+      "works": "Al-Ṭirāz al-mutaḍammin li-asrār al-balāġa",
+      "quote": "Combineerde al-Jurjānī en Ibn al-Aṯīr in het uitgebreide al-Ṭirāz en verhief esthetisch taalgevoel (ḏawq) tot hoogste rechter over welluidendheid."
+    },
+    "ibnul-verdi": {
+      "hijri": "ov. 749/1349",
+      "name": "Ibn al-Wardī",
+      "epithet": "Dichter van het beroemde leerdicht Lāmiyya",
+      "works": "Lāmiyyat Ibn al-Wardī · Dīwān",
+      "quote": "Keer je af van ijdele gezangen en lichtzinnige verzen; spreek wat ernstig en beslissend is en houd je verre van scherts."
+    },
+    "subki": {
+      "hijri": "ov. 773/1372",
+      "name": "Bahā’ al-Dīn al-Subkī",
+      "epithet": "Auteur van het grote Talḫīṣ-commentaar ‘Arūs al-afrāḥ",
+      "works": "‘Arūs al-afrāḥ fī šarḥ Talḫīṣ al-Miftāḥ",
+      "quote": "Zijn ‘Arūs al-afrāḥ werd een van de fundamentele commentaren in de klassieke verzamelband Šurūḥ al-Talḫīṣ."
+    },
+    "teftazani": {
+      "hijri": "ov. 792/1390",
+      "name": "Sa‘d al-Dīn al-Taftāzānī",
+      "epithet": "Meestercommentator op al-Qazwīnī’s Talḫīṣ",
+      "works": "Al-Muṭawwal · Muḫtaṣar al-ma‘ānī",
+      "quote": "Zijn twee commentaren op al-Qazwīnī’s Talḫīṣ — al-Muṭawwal en Muḫtaṣar al-ma‘ānī — dienden eeuwenlang als kernleerboeken voor retorica in madrasa's."
+    },
+    "seyyid-serif": {
+      "hijri": "ov. 816/1413",
+      "name": "Al-Sayyid al-Šarīf al-Jurjānī",
+      "epithet": "Auteur van al-Miṣbāḥ, al-Ta‘rīfāt & rivaal van al-Taftāzānī",
+      "works": "Al-Miṣbāḥ fī šarḥ al-Miftāḥ; Ḥāšiya ‘alā l-Muṭawwal; al-Ta‘rīfāt",
+      "quote": "Beroemd om zijn geleerde debatten met al-Taftāzānī; zijn glosse op al-Muṭawwal en zijn commentaar op al-Miftāḥ vormden ankers in het Osmaanse curriculum."
+    },
+    "molla-husrev": {
+      "hijri": "ov. 885/1480",
+      "name": "Molla Hüsrev",
+      "epithet": "Osmaans Šayḫ al-Islām & glossator van al-Muṭawwal",
+      "works": "Ḥāšiya ‘alā l-Muṭawwal",
+      "quote": "Behoorde tot de eerste Osmaanse geleerden die glossen schreven op al-Muṭawwal naast zijn gezaghebbende werken in de rechtsgeleerdheid."
+    },
+    "hasan-celebi": {
+      "hijri": "ov. 886/1481",
+      "name": "Hasan Çelebi al-Fanārī",
+      "epithet": "Kleinzoon van Molla Fenârî & vooraanstaand Osmaans glossator",
+      "works": "Ḥāšiya ‘alā l-Muṭawwal",
+      "quote": "Zijn glosse op al-Muṭawwal behoorde tot de meest bestudeerde supercommentaren op de retorica in Osmaanse madrasa's."
+    },
+    "semerkandi": {
+      "hijri": "ov. na 888/1483",
+      "name": "Abū l-Qāsim al-Samarqandī",
+      "epithet": "Auteur van het klassieke traktaat over de metafoor",
+      "works": "Al-Risāla al-Samarqandiyya (Risālat al-isti‘ārāt)",
+      "quote": "Zijn beknopte traktaat over de metafoor (al-Risāla al-Samarqandiyya) werd een zelfstandig standaardleerboek in Osmaanse scholen."
+    },
+    "suyuti": {
+      "hijri": "ov. 911/1505",
+      "name": "Jalāl al-Dīn al-Suyūṭī",
+      "epithet": "Encyclopedisch Mammeluks geleerde in taal- & Koranwetenschappen",
+      "works": "Al-Muzhir; al-Itqān; Mu‘tarak al-aqrān; ‘Uqūd al-jumān (berijming van al-Talḫīṣ)",
+      "quote": "Berijmde al-Talḫīṣ in ‘Uqūd al-jumān en bewaarde eeuwen van taalkundige en retorische kennis in al-Muzhir en al-Itqān."
+    },
+    "kemalpasazade": {
+      "hijri": "ov. 940/1534",
+      "name": "Kemalpaşazade (Ibn Kamāl)",
+      "epithet": "Osmaans polyhistor & auteur van taalkundige traktaten",
+      "works": "Retoricatraktaten; Falāḥ šarḥ al-Marāḥ (morfologie)",
+      "quote": "Schreef honderden traktaten in het Arabisch, Perzisch en Turks en gaf mede vorm aan de Osmaanse filologie, syntaxis en retorica."
+    },
+    "isferayini": {
+      "hijri": "ov. 945/1538",
+      "name": "‘Iṣām al-Dīn al-Isfarāyīnī",
+      "epithet": "Auteur van al-Aṭwal & commentator op al-Samarqandiyya",
+      "works": "Al-Aṭwal (Talḫīṣ-commentaar); Šarḥ al-Risāla al-Samarqandiyya",
+      "quote": "Schreef al-Aṭwal — nog uitvoeriger dan al-Muṭawwal — naast een veelbestudeerd commentaar op al-Samarqandiyya."
+    },
+    "desuki": {
+      "hijri": "ov. 1230/1815",
+      "name": "Muḥammad al-Dasūqī",
+      "epithet": "Azhar-glossator van al-Taftāzānī’s Muḫtaṣar",
+      "works": "Ḥāšiya ‘alā Muḫtaṣar al-Sa‘d",
+      "quote": "Zijn glosse op al-Taftāzānī’s Muḫtaṣar groeide uit tot een pijler van het retorica-onderwijs aan al-Azhar."
+    },
+    "yazici": {
+      "hijri": "1800–1871",
+      "name": "Nāṣīf al-Yāzijī",
+      "epithet": "Nahda-grammaticus & herlever van de retorica",
+      "works": "Faṣl al-ḫiṭāb · Majma‘ al-baḥrayn",
+      "quote": "Blies in het 19e-eeuwse Beiroet de klassieke Arabische grammatica, retorica en de maqāma-traditie nieuw leven in met Faṣl al-ḫiṭāb en Majma‘ al-baḥrayn."
+    },
+    "sidyak": {
+      "hijri": "1804–1887",
+      "name": "Aḥmad Fāris al-Šidyāq",
+      "epithet": "Nahda-lexicograaf, satiricus & uitgever",
+      "works": "Ġunyat al-ṭālib · Al-Sāq ‘alā l-sāq (Been over been)",
+      "quote": "Vormde in Libanon, Caïro en Istanboel het moderne Arabische proza door lexicografische kritiek, grammatica (Ġunyat al-ṭālib) en het dagblad al-Jawā’ib."
+    },
+    "cevdet-pasa": {
+      "hijri": "ov. 1312/1895",
+      "name": "Ahmed Cevdet Pasja",
+      "epithet": "Auteur van Belâgat-ı Osmâniyye & voorzitter van de Mecelle-commissie",
+      "works": "Belâgat-ı Osmâniyye (1299/1882)",
+      "quote": "Bewerkte de klassieke Arabische retorica voor het Osmaans-Turks met systematische voorbeelden in Belâgat-ı Osmâniyye (1882)."
+    },
+    "barudi": {
+      "hijri": "ov. 1904",
+      "name": "Maḥmūd Sāmī al-Bārūdī",
+      "epithet": "Grondlegger van de neoklassieke herleving (Iḥyā’)",
+      "works": "Dīwān al-Bārūdī · Muḫtārāt",
+      "quote": "Wie de hand van de tirannie niet terugduwt wanneer zij toeslaat, moet niet treuren wanneer zijn waardigheid verloren gaat."
+    },
+    "menfeluti": {
+      "hijri": "ov. 1924",
+      "name": "Muṣṭafā Luṭfī al-Manfalūṭī",
+      "epithet": "Meester van de Nahda-prozastijl",
+      "works": "Al-Naẓarāt · Al-‘Abarāt",
+      "quote": "Ware eer wordt verworven door het leven te wijden aan de dienst van de menselijke samenleving."
+    },
+    "cibran": {
+      "hijri": "ov. 1931",
+      "name": "Khalil Gibran",
+      "epithet": "Leider van de Pennenbond (Mahjar-literatuur)",
+      "works": "De Profeet · Al-Mawākib · Gebroken Vleugels",
+      "quote": "Geef mij de rietfluit en zing, want het gezang is het geheim van het bestaan."
+    },
+    "sevki": {
+      "hijri": "1868–1932",
+      "name": "Aḥmad Šawqī",
+      "epithet": "Vorst der Dichters (Amīr al-šu‘arā’)",
+      "works": "Al-Šawqiyyāt · Nahj al-Burda",
+      "quote": "Sta op voor de leraar en bewijs hem volle eerbied; de leraar is bijna een gezant."
+    },
+    "hafiz-ibrahim": {
+      "hijri": "ov. 1932",
+      "name": "Ḥāfiẓ Ibrāhīm",
+      "epithet": "Dichter van de Nijl",
+      "works": "Dīwān · Ode aan de Arabische Taal",
+      "quote": "Ik ben de zee in wier diepten parels verborgen liggen; hebben zij de duiker al naar mijn schelpen gevraagd?"
+    },
+    "sabbi": {
+      "hijri": "ov. 1934",
+      "name": "Abū l-Qāsim al-Šābbī",
+      "epithet": "Tunesisch romantisch dichter",
+      "works": "Zangen van het Leven · Poëtische Verbeelding bij de Arabieren",
+      "quote": "Als het volk op een dag het leven wil, dan moet het lot wel antwoorden."
+    },
+    "rafii": {
+      "hijri": "ov. 1937",
+      "name": "Muṣṭafā Ṣādiq al-Rāfi‘ī",
+      "epithet": "Meester van moderne Arabische retorica & proza",
+      "works": "Waḥy al-qalam · I‘jāz al-Qur’ān",
+      "quote": "Nooit wordt de taal van een volk vernederd zonder dat het volk zelf wordt vernederd, noch raakt zij in verval zonder dat zijn lot terugwijkt."
+    },
+    "ibrahim-tukan": {
+      "hijri": "ov. 1941",
+      "name": "Ibrāhīm Ṭūqān",
+      "epithet": "Pionier van de Palestijnse verzetspoëzie",
+      "works": "Dīwān · Mawṭinī",
+      "quote": "Mijn vaderland, mijn vaderland! Majesteit, schoonheid, glorie en pracht wonen op uw heuvels."
+    },
+    "hasimi": {
+      "hijri": "ov. 1362/1943",
+      "name": "Aḥmad al-Hāšimī",
+      "epithet": "Auteur van het wijdverbreide Jawāhir al-balāġa",
+      "works": "Jawāhir al-balāġa fī l-ma‘ānī wa-l-bayān wa-l-badī‘",
+      "quote": "Presenteerde al-Qazwīnī’s systeem in toegankelijke vorm met rijke voorbeelden in Jawāhir al-balāġa, dat nog altijd wereldwijd wordt onderwezen."
+    },
+    "rusafi": {
+      "hijri": "ov. 1945",
+      "name": "Ma‘rūf al-Ruṣāfī",
+      "epithet": "Irakees Nahda-dichter van maatschappijkritiek",
+      "works": "Dīwān al-Ruṣāfī · Daf‘ al-hujna",
+      "quote": "O mensen, spreek niet — want het spreken zelf is verboden!"
+    },
+    "carim-emin": {
+      "hijri": "ov. 1368/1949",
+      "name": "‘Alī al-Jārim & Muṣṭafā Amīn",
+      "epithet": "Auteurs van al-Balāġa al-wāḍiḥa",
+      "works": "Al-Balāġa al-wāḍiḥa",
+      "quote": "Schreven al-Balāġa al-wāḍiḥa met een heldere didactiek van regel–voorbeeld–oefening, wijd gebruikt in Egypte en Turkije."
+    },
+    "mutran": {
+      "hijri": "ov. 1949",
+      "name": "Ḫalīl Muṭrān",
+      "epithet": "Dichter van de Twee Landen · Pionier van de Arabische romantiek",
+      "works": "Dīwān al-Ḫalīl · Al-Masā’ (De Avond)",
+      "quote": "Een kwaal trof mij en ik waande dat zij mijn verlangen zou genezen, maar mijn kwelling verdubbelde slechts."
+    },
+    "arar": {
+      "hijri": "ov. 1949",
+      "name": "Muṣṭafā Wahbī al-Tall (‘Arār)",
+      "epithet": "Nationaal dichter van Jordanië",
+      "works": "‘Ašiyyāt Wādī l-Yābis",
+      "quote": "Onder de tenten der nomaden is er slaaf noch slavin, noch knechten gehuld in het gewaad der vrijen."
+    },
+    "meragi": {
+      "hijri": "ov. 1371/1952",
+      "name": "Aḥmad Muṣṭafā al-Marāġī",
+      "epithet": "Azhar-exegeet & historicus van de Arabische retorica",
+      "works": "‘Ulūm al-balāġa; Tārīḫ ‘ulūm al-balāġa",
+      "quote": "Schreef ‘Ulūm al-balāġa en een geschiedenis van de retorica en bepleitte zuiver taalgevoel (ḏawq salīm) in stilistische beoordeling."
+    },
+    "ebu-madi": {
+      "hijri": "ov. 1957",
+      "name": "Īliyyā Abū Māḍī",
+      "epithet": "Mahjar-dichter van bezinning & optimisme",
+      "works": "Al-Jadāwil · Al-Ḫamā’il · De Talismans",
+      "quote": "Ik kwam zonder te weten vanwaar, en toch kwam ik; en toen ik een weg voor mij zag, ging ik verder."
+    },
+    "akkad": {
+      "hijri": "ov. 1964",
+      "name": "‘Abbās Maḥmūd al-‘Aqqād",
+      "epithet": "Medeoprichter van de Dīwān-school · Criticus & denker",
+      "works": "Al-Dīwān · Al-‘Abqariyyāt",
+      "quote": "Bepleitte de organische eenheid van het Arabische gedicht en definieerde poëzie als waarachtige zelfexpressie in plaats van gelegenheidskunst."
+    },
+    "seyyab": {
+      "hijri": "ov. 1964",
+      "name": "Badr Šākir al-Sayyāb",
+      "epithet": "Pionier van het moderne Arabische vrije vers",
+      "works": "Regenlied (Unšūdat al-maṭar)",
+      "quote": "Je ogen zijn twee palmbossen bij het ochtendgloren, of twee balkons waarvandaan de maan zich terugtrekt."
+    },
+    "emin-huli": {
+      "hijri": "ov. 1385/1966",
+      "name": "Amīn al-Ḫūlī",
+      "epithet": "Pionier van literaire exegese & vernieuwing van de retorica",
+      "works": "Manāhij tajdīd fī l-naḥw wa-l-balāġa wa-l-tafsīr wa-l-adab",
+      "quote": "Riep in Manāhij tajdīd op tot vernieuwing van de Arabische retorica via stilistiek en literaire gevoeligheid."
+    },
+    "taha-huseyin": {
+      "hijri": "ov. 1973",
+      "name": "Ṭāhā Ḥusayn",
+      "epithet": "Deken van de Arabische Literatuur",
+      "works": "De Dagen (al-Ayyām) · Woensdaggesprekken",
+      "quote": "Hij kan zich de naam van die dag niet herinneren, noch hem plaatsen waar God hem zette binnen de maand en het jaar."
+    },
+    "emel-dunkul": {
+      "hijri": "ov. 1983",
+      "name": "Amal Dunqul",
+      "epithet": "Iconische stem van de Egyptische modernistische poëzie",
+      "works": "Papieren uit Kamer 8 · Sluit geen vrede",
+      "quote": "Sluit geen vrede, zelfs niet al geven zij je goud! Als ik je ogen uitsteek en twee edelstenen in hun plaats zet, zul je dan zien?"
+    },
+    "nuayme": {
+      "hijri": "ov. 1988",
+      "name": "Mīḫā’īl Nu‘ayma",
+      "epithet": "Theoreticus van de Mahjar-literatuurkritiek",
+      "works": "De Zeef (al-Ġirbāl) · Het Boek van Mirdad",
+      "quote": "Omschreef literaire kritiek als een zeef die levende, waarachtige kunst scheidt van starre formele navolging."
+    },
+    "ebu-rise": {
+      "hijri": "ov. 1990",
+      "name": "‘Umar Abū Rīša",
+      "epithet": "Syrisch neoklassiek & episch dichter",
+      "works": "Dīwān · Na de Nakba",
+      "quote": "O mijn natie, heb je onder de volken nog een kansel voor het zwaard of voor de pen?"
+    },
+    "cevahiri": {
+      "hijri": "ov. 1997",
+      "name": "Muḥammad Mahdī al-Jawāhirī",
+      "epithet": "Grootste klassieke Arabische dichter van de 20e eeuw",
+      "works": "Dīwān · O Tigris van Overvloed",
+      "quote": "Van verre heb ik uw oevers gegroet — groet mij terug, o Tigris van overvloed, o moeder der tuinen!"
+    },
+    "nizar-kabbani": {
+      "hijri": "ov. 1998",
+      "name": "Nizār Qabbānī",
+      "epithet": "Syriës beroemde dichter van liefde, Damascus & politiek",
+      "works": "Damasceens Gedicht · Kanttekeningen bij het Boek van de Nederlaag",
+      "quote": "Hier is Damascus, hier zijn de beker en de wijn; ik heb lief, en sommige liefdes snijden tot op het bot."
+    },
+    "beyati": {
+      "hijri": "ov. 1999",
+      "name": "‘Abd al-Wahhāb al-Bayātī",
+      "epithet": "Pionier van het Irakese vrije vers & ballingschapspoëzie",
+      "works": "Gebroken Kruiken · Woorden die niet sterven",
+      "quote": "De zon, de magere ezels en de vliegen — en de oude laars van een soldaat die van hand tot hand gaat."
+    },
+    "fedva-tukan": {
+      "hijri": "ov. 2003",
+      "name": "Fadwā Ṭūqān",
+      "epithet": "Vooraanstaande Palestijnse dichteres",
+      "works": "Alleen met de Dagen · Een Bergachtige Reis",
+      "quote": "Het volstaat mij te blijven in de omhelzing van mijn vaderland — als aarde, gras en één enkele bloem."
+    },
+    "sevki-dayf": {
+      "hijri": "ov. 1426/2005",
+      "name": "Šawqī Ḍayf",
+      "epithet": "Vooraanstaand modern historicus van Arabische literatuur & retorica",
+      "works": "Al-Balāġa: taṭawwur wa-tārīḫ (1965)",
+      "quote": "Schreef de moderne standaardgeschiedenis van de retorica (al-Balāġa: taṭawwur wa-tārīḫ) en een tiendelige geschiedenis van de Arabische literatuur."
+    },
+    "necib-mahfuz": {
+      "hijri": "ov. 2006",
+      "name": "Nagieb Mahfoez",
+      "epithet": "Nobelprijswinnaar (1988) · Auteur van de Caïro-trilogie",
+      "works": "De Caïro-trilogie · Kinderen van Gebelawi · De Midaksteeg",
+      "quote": "Maakte de Caïrese steeg tot een universele spiegel van menselijkheid, tijd en maatschappelijke verandering."
+    },
+    "magut": {
+      "hijri": "ov. 2006",
+      "name": "Muḥammad al-Māġūṭ",
+      "epithet": "Pionier van het Arabische prozagedicht",
+      "works": "Verdriet in Maanlicht · Vreugde is niet mijn beroep",
+      "quote": "Gaf vorm aan het moderne Arabische prozagedicht met scherpe alledaagse taal waarin zwarte ironie en diep menselijk verdriet samenvloeien."
+    },
+    "nazik-melaike": {
+      "hijri": "ov. 2007",
+      "name": "Nāzik al-Malā’ika",
+      "epithet": "Pionier en theoretica van het Arabische vrije vers",
+      "works": "Geliefde van de Nacht · Vraagstukken van de Hedendaagse Poëzie",
+      "quote": "De nacht is verstomd; luister naar de echo van het gekreun — in de diepten der duisternis, onder de stilte, over de doden."
+    },
+    "mahmud-dervis": {
+      "hijri": "ov. 2008",
+      "name": "Mahmoed Darwiesj",
+      "epithet": "Nationaal dichter van Palestina & icoon van de moderne Arabische poëzie",
+      "works": "Olijfbladeren · Muurschildering (Jidāriyya)",
+      "quote": "Op deze aarde is er wat het leven de moeite waard maakt: de aarzeling van april, de geur van brood bij dageraad."
+    },
+    "tayyib-salih": {
+      "hijri": "ov. 2009",
+      "name": "Tayeb Salih",
+      "epithet": "Soedanees romanschrijver · Auteur van Het seizoen van de trek naar het noorden",
+      "works": "Het seizoen van de trek naar het noorden · De bruiloft van Zein",
+      "quote": "Het seizoen van de trek naar het noorden behoort tot de mijlpalen van de twintigste-eeuwse romankunst over de ontmoeting tussen Oost en West en identiteit."
+    },
+    "suleyman-isa": {
+      "hijri": "1921–2013",
+      "name": "Sulaymān al-‘Īsā",
+      "epithet": "Syrisch dichter & pionier van de Arabische kinderpoëzie",
+      "works": "Dīwān al-aṭfāl (Kinderdīwān)",
+      "quote": "Een toonaangevende stem in de moderne Syrische poëzie die met Dīwān al-aṭfāl een rijke, ritmische traditie van Arabische kinderpoëzie hielp vestigen."
+    },
+    "semih-kasim": {
+      "hijri": "ov. 2014",
+      "name": "Samīḥ al-Qāsim",
+      "epithet": "Palestijns verzetsdichter",
+      "works": "Liederen van de Stegen · Rechtop ga ik",
+      "quote": "Rechtop ga ik, opgeheven hoofd ga ik; in mijn handpalm een olijftak, en op mijn schouder mijn baar."
+    },
+    "adonis": {
+      "hijri": "geb. 1930",
+      "name": "Adonis (‘Alī Aḥmad Sa‘īd)",
+      "epithet": "Toonaangevende stem van de moderne Arabische poëzie & poëtica",
+      "works": "Enkelvoud in meervoudsvorm · Het Statische en het Dynamische",
+      "quote": "Herlas de Arabische literaire canon in Het Statische en het Dynamische en baande de weg voor experimentele moderne poëtica in werken als Enkelvoud in meervoudsvorm."
+    },
+    "ebu-dib": {
+      "hijri": "Hedendaags",
+      "name": "Kamal Abu-Deeb",
+      "epithet": "Modern theoreticus van al-Jurjānī’s poëtische beeldspraak",
+      "works": "Al-Jurjānī’s Theory of Poetic Imagery (1979)",
+      "quote": "Sloeg in zijn baanbrekende studie uit 1979 (Oxford / SOAS) een brug tussen al-Jurjānī’s theorie van de poëtische beeldspraak en de moderne literatuurtheorie."
+    },
+    "ebu-musa": {
+      "hijri": "Hedendaags",
+      "name": "Muḥammad Muḥammad Abū Mūsā",
+      "epithet": "Toonaangevend hedendaags Azhar-meester van de retorica",
+      "works": "Al-Balāġa al-Qur’āniyya fī tafsīr al-Zamaḫšarī; al-I‘jāz al-balāġī; Dalālāt al-tarākīb",
+      "quote": "Blies diepgaande analytische lezingen van al-Jurjānī en al-Zamaḫšarī nieuw leven in met Dalālāt al-tarākīb en al-Balāġa al-Qur’āniyya."
+    }
+  }
+}
