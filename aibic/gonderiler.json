@@ -1,5 +1,19 @@
 [
   {
+    "tarih": "2026-12-14",
+    "tur": "Reels",
+    "kategori": "arac",
+    "baslik": "Arapça araştırma için 5 MCP",
+    "aciklama": "Yapay zekâyı kütüphaneye bağla, cevabı ezberinden değil kaynaktan versin: Hizânetü'l-Me'ârif, Aljam3, Tafsir.net, quran.ai ve hadith-mcp. Alıntıyı yine de kitabın kendisinden kontrol et.",
+    "baglantilar": [
+      {
+        "ad": "İslami ilim MCP'leri",
+        "url": "../araclar.html"
+      }
+    ],
+    "instagram": "https://www.instagram.com/reel/Dg6319oJ3vt/"
+  },
+  {
     "tarih": "2026-12-13",
     "tur": "Reels",
     "kategori": "arac",
