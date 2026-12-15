@@ -3,8 +3,8 @@
     "_title": "Oficina de Retórica & Literatura — Glossário de Conceitos, 2.140 Referências & Percurso de Leitura · Tümerkan Çimen",
     "_desc": "Glossário de 104 conceitos fundamentais de língua, retórica e literatura árabe, bibliografia de 2.140 artigos e teses acadêmicas, percurso de leitura em 4 etapas, propostas de tese e guia de 281 obras essenciais.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Mapa & Linhagens",
-    "navLehce": "Dicionário de Dialeto",
+    "navHarita": "Mapa & Linhagens ↗",
+    "navLehce": "Dicionário de Dialeto ↗",
     "navYds": "YDS Árabe ↗",
     "navIrab": "Motor de Iʿrāb ↗",
     "eyebrow": "Centro de Pesquisa Aberto",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminologia",
     "topic_ekol": "Escolas",
     "topic_modern": "Contemporâneo & Linguística",
-    "topic_ogretim": "Ensino"
+    "topic_ogretim": "Ensino",
+    "navSite": "Início ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badīʿ: figuras de dicção (lafẓī)",

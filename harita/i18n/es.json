@@ -2,8 +2,8 @@
   "ui": {
     "_title": "Geografía de la Poesía y Retórica Árabes — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Taller de Retórica",
-    "navLehce": "Diccionario Dialectal",
+    "navBelagat": "Taller de Retórica ↗",
+    "navLehce": "Diccionario Dialectal ↗",
     "navYds": "YDS Árabe ↗",
     "navIrab": "Motor de I‘rāb ↗",
     "eyebrow": "Mapa Histórico Interactivo y Atlas de Retórica",
@@ -72,7 +72,8 @@
     "litMakale": "Artículo",
     "litKitap": "Libro",
     "litOpen": "Abrir estudio ↗",
-    "litEmpty": "No se encontraron estudios coincidentes."
+    "litEmpty": "No se encontraron estudios coincidentes.",
+    "navSite": "Inicio ↗"
   },
   "eras": {
     "cahiliye": "Preislámico (Ŷāhiliyya)",

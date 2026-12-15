@@ -3,8 +3,8 @@
     "_title": "修辞与文学工坊 — 术语词典、2,140 篇文献索引与阅读路线 · Tümerkan Çimen",
     "_desc": "涵盖阿拉伯语语言、修辞学与文学的 104 个核心术语词典、2,140 篇学术论文/学位论文索引、4 阶段阅读路线、论文选题建议及 281 部核心著作指南。",
     "back": "← Tümerkan Çimen",
-    "navHarita": "地图与传承谱系",
-    "navLehce": "方言词典",
+    "navHarita": "地图与传承谱系 ↗",
+    "navLehce": "方言词典 ↗",
     "navYds": "YDS 阿拉伯语 ↗",
     "navIrab": "语法分析引擎 ↗",
     "eyebrow": "开放研究中心",
@@ -97,7 +97,8 @@
     "topic_terim": "术语学",
     "topic_ekol": "学派流派",
     "topic_modern": "现代与语言学",
-    "topic_ogretim": "教学法"
+    "topic_ogretim": "教学法",
+    "navSite": "首页 ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "藻饰学：辞藻修辞格",

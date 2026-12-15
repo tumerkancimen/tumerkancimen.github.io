@@ -3,8 +3,8 @@
     "_title": "Atelier voor Retorica & Literatuur — Begrippenwoordenboek, 2.140 Bronnen & Leesplan · Tümerkan Çimen",
     "_desc": "104 kernbegrippen over Arabische taal, retorica en literatuur, een academische bibliografie van 2.140 artikelen en scripties, een 4-fasen leesplan, scriptievoorstellen en een gids met 281 basiswerken.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Kaart & Tradities",
-    "navLehce": "Dialectwoordenboek",
+    "navHarita": "Kaart & Tradities ↗",
+    "navLehce": "Dialectwoordenboek ↗",
     "navYds": "YDS Arabisch ↗",
     "navIrab": "İ'râb Motoru ↗",
     "eyebrow": "Open Onderzoekscentrum",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminologie",
     "topic_ekol": "Scholen",
     "topic_modern": "Hedendaags & Taalkunde",
-    "topic_ogretim": "Onderwijs"
+    "topic_ogretim": "Onderwijs",
+    "navSite": "Startpagina ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: klank- en woordfiguren",

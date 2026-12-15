@@ -3,8 +3,8 @@
     "_title": "Taller de Retórica y Literatura Árabe — Glosario, 2.140 Referencias y Ruta de Lectura · Tümerkan Çimen",
     "_desc": "Glosario de 104 conceptos esenciales de lengua, retórica (balāga) y literatura árabes, bibliografía de 2.140 artículos y tesis académicas, ruta de lectura en 4 etapas, propuestas de tesis y guía de 281 obras fundamentales.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Atlas y Linajes",
-    "navLehce": "Diccionario Dialectal",
+    "navHarita": "Atlas y Linajes ↗",
+    "navLehce": "Diccionario Dialectal ↗",
     "navYds": "YDS Árabe ↗",
     "navIrab": "Motor de I‘rāb ↗",
     "eyebrow": "Centro Abierto de Investigación",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminología",
     "topic_ekol": "Escuelas",
     "topic_modern": "Contemporáneo y Lingüística",
-    "topic_ogretim": "Enseñanza"
+    "topic_ogretim": "Enseñanza",
+    "navSite": "Inicio ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: figuras de dicción (lafẓī)",

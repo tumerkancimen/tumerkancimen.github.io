@@ -3,8 +3,8 @@
     "_title": "일상 아랍어 방언 사전 (요르단 & 레반트) — Tümerkan Çimen",
     "_desc": "요르단과 레반트 일상 구어 아랍어 800단어 및 표현: 실시간 검색, 발음 듣기, 플래시카드 및 일일 6쌍 짝맞추기.",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "수사학 연구실",
-    "navHarita": "지도 & 계보",
+    "navBelagat": "수사학 연구실 ↗",
+    "navHarita": "지도 & 계보 ↗",
     "navYds": "YDS 아랍어 ↗",
     "navIrab": "이으랍 엔진 ↗",
     "eyebrow": "일상 구어 아랍어 · 요르단 & 레반트",
@@ -50,7 +50,8 @@
     "shareScore": "점수 공유",
     "copiedScore": "점수가 클립보드에 복사되었습니다!",
     "newFreeRound": "새 자유 라운드",
-    "shareTitle": "오늘의 방언 짝맞추기"
+    "shareTitle": "오늘의 방언 짝맞추기",
+    "navSite": "홈 ↗"
   },
   "w": {
     "Telefon": "전화기",

@@ -2,8 +2,8 @@
   "ui": {
     "_title": "Arabialaisen runouden & retoriikan maantiede — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Retoriikan työpaja",
-    "navLehce": "Murresanakirja",
+    "navBelagat": "Retoriikan työpaja ↗",
+    "navLehce": "Murresanakirja ↗",
     "navYds": "YDS-arabia ↗",
     "navIrab": "I‘rāb-moottori ↗",
     "eyebrow": "Interaktiivinen historiallinen kartta & retoriikan atlas",
@@ -72,7 +72,8 @@
     "litMakale": "Artikkeli",
     "litKitap": "Kirja",
     "litOpen": "Avaa tutkimus ↗",
-    "litEmpty": "Vastaavia tutkimuksia ei löytynyt."
+    "litEmpty": "Vastaavia tutkimuksia ei löytynyt.",
+    "navSite": "Etusivu ↗"
   },
   "eras": {
     "cahiliye": "Esi-islamilainen kausi (jāhiliyya)",

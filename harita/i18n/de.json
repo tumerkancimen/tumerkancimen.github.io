@@ -2,8 +2,8 @@
   "ui": {
     "_title": "Geografie der arabischen Dichtung & Rhetorik — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Rhetorik-Werkstatt",
-    "navLehce": "Dialektwörterbuch",
+    "navBelagat": "Rhetorik-Werkstatt ↗",
+    "navLehce": "Dialektwörterbuch ↗",
     "navYds": "YDS Arabisch ↗",
     "navIrab": "Iʿrāb-Engine ↗",
     "eyebrow": "Interaktive historische Karte & Rhetorik-Atlas",
@@ -72,7 +72,8 @@
     "litMakale": "Aufsatz",
     "litKitap": "Buch",
     "litOpen": "Studie öffnen ↗",
-    "litEmpty": "Keine passenden Studien gefunden."
+    "litEmpty": "Keine passenden Studien gefunden.",
+    "navSite": "Startseite ↗"
   },
   "eras": {
     "cahiliye": "Vorislamisch (Dschāhiliyya)",

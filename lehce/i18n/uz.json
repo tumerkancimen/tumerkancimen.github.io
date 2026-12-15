@@ -3,8 +3,8 @@
     "_title": "Kundalik Arabcha Lahja Lugʻati (Iordaniya & Shom) — Tümerkan Çimen",
     "_desc": "Iordaniya va Shom kundalik soʻzlashuv arabchasidan 800 soʻz va ibora: tezkor qidiruv, talaffuzni tinglash, mashq kartochkalari va kunlik 6 talik juftlash.",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Balogʻat Ustaxonasi",
-    "navHarita": "Xarita & Silsilalar",
+    "navBelagat": "Balogʻat Ustaxonasi ↗",
+    "navHarita": "Xarita & Silsilalar ↗",
     "navYds": "YDS Arabcha ↗",
     "navIrab": "Iʼrob Dvigateli ↗",
     "eyebrow": "Kundalik Soʻzlashuv Arabchasi · Iordaniya & Shom",
@@ -50,7 +50,8 @@
     "shareScore": "Natijani ulashish",
     "copiedScore": "Natija xotiraga nusxalandi!",
     "newFreeRound": "Yangi erkin bosqich",
-    "shareTitle": "Kunlik Lahja Juftlash"
+    "shareTitle": "Kunlik Lahja Juftlash",
+    "navSite": "Bosh sahifa ↗"
   },
   "w": {
     "Telefon": "Telefon",

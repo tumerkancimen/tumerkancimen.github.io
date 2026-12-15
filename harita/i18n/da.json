@@ -2,8 +2,8 @@
   "ui": {
     "_title": "Arabisk poesi & retorikkens geografi — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Retorikværksted",
-    "navLehce": "Dialektordbog",
+    "navBelagat": "Retorikværksted ↗",
+    "navLehce": "Dialektordbog ↗",
     "navYds": "YDS Arabisk ↗",
     "navIrab": "I‘rāb-motor ↗",
     "eyebrow": "Interaktivt historisk kort & retorisk atlas",
@@ -72,7 +72,8 @@
     "litMakale": "Artikel",
     "litKitap": "Bog",
     "litOpen": "Åbn studie ↗",
-    "litEmpty": "Ingen matchende studier fundet."
+    "litEmpty": "Ingen matchende studier fundet.",
+    "navSite": "Forside ↗"
   },
   "eras": {
     "cahiliye": "Førislamisk tid (jāhiliyya)",

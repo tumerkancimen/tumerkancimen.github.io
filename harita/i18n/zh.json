@@ -2,8 +2,8 @@
   "ui": {
     "_title": "阿拉伯诗歌与修辞地理图谱 — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "修辞工坊",
-    "navLehce": "方言词典",
+    "navBelagat": "修辞工坊 ↗",
+    "navLehce": "方言词典 ↗",
     "navYds": "YDS 阿拉伯语 ↗",
     "navIrab": "语法分析引擎 ↗",
     "eyebrow": "交互式历史地图与修辞学图谱",
@@ -72,7 +72,8 @@
     "litMakale": "期刊论文",
     "litKitap": "专著",
     "litOpen": "查看文献 ↗",
-    "litEmpty": "未找到匹配的文献。"
+    "litEmpty": "未找到匹配的文献。",
+    "navSite": "首页 ↗"
   },
   "eras": {
     "cahiliye": "蒙昧时期",

@@ -3,8 +3,8 @@
     "_title": "Diccionario Dialectal de Árabe Cotidiano (Jordania y Levante) — Tümerkan Çimen",
     "_desc": "800 palabras y expresiones del árabe coloquial jordano y levantino: búsqueda instantánea, pronunciación en audio, tarjetas de estudio y emparejamiento diario de 6 parejas.",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Taller de Retórica",
-    "navHarita": "Atlas y Linajes",
+    "navBelagat": "Taller de Retórica ↗",
+    "navHarita": "Atlas y Linajes ↗",
     "navYds": "YDS Árabe ↗",
     "navIrab": "Motor de I‘rāb ↗",
     "eyebrow": "Árabe Coloquial Cotidiano · Jordania y Levante",
@@ -50,7 +50,8 @@
     "shareScore": "Compartir puntuación",
     "copiedScore": "¡Puntuación copiada al portapapeles!",
     "newFreeRound": "Nueva ronda libre",
-    "shareTitle": "Emparejamiento Dialectal del Día"
+    "shareTitle": "Emparejamiento Dialectal del Día",
+    "navSite": "Inicio ↗"
   },
   "w": {
     "Telefon": "Teléfono",

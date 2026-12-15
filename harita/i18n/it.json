@@ -2,8 +2,8 @@
   "ui": {
     "_title": "Geografia della Poesia & Retorica Araba — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Laboratorio di Retorica",
-    "navLehce": "Lessico Dialettale",
+    "navBelagat": "Laboratorio di Retorica ↗",
+    "navLehce": "Lessico Dialettale ↗",
     "navYds": "YDS Arabo ↗",
     "navIrab": "Motore di I‘rāb ↗",
     "eyebrow": "Mappa Storica Interattiva & Atlante di Retorica",
@@ -72,7 +72,8 @@
     "litMakale": "Articolo",
     "litKitap": "Monografia",
     "litOpen": "Apri lo studio ↗",
-    "litEmpty": "Nessuno studio corrispondente trovato."
+    "litEmpty": "Nessuno studio corrispondente trovato.",
+    "navSite": "Home ↗"
   },
   "eras": {
     "cahiliye": "Epoca preislamica",

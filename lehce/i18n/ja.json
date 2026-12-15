@@ -3,8 +3,8 @@
     "_title": "日常アラビア語方言辞典（ヨルダン＆レバント） — Tümerkan Çimen",
     "_desc": "ヨルダン・レバントの日常会話アラビア語から厳選した800語・表現：即時検索、発音再生、学習カード、デイリー6語マッチング。",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "修辞学ワークショップ",
-    "navHarita": "地図＆系譜",
+    "navBelagat": "修辞学ワークショップ ↗",
+    "navHarita": "地図＆系譜 ↗",
     "navYds": "YDS アラビア語 ↗",
     "navIrab": "イゥラーブ・エンジン ↗",
     "eyebrow": "日常会話アラビア語 · ヨルダン＆レバント",
@@ -50,7 +50,8 @@
     "shareScore": "スコアを共有",
     "copiedScore": "スコアをクリップボードにコピーしました！",
     "newFreeRound": "新しいフリーラウンド",
-    "shareTitle": "今日の方言マッチング"
+    "shareTitle": "今日の方言マッチング",
+    "navSite": "ホーム ↗"
   },
   "w": {
     "Telefon": "電話",

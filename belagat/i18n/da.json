@@ -3,8 +3,8 @@
     "_title": "Retorik- & Litteraturværksted — Begrebsordbog, 2.140 kilder & Læseplan · Tümerkan Çimen",
     "_desc": "Begrebsordbog med 104 centrale termer i arabisk sprog, retorik og litteratur, akademisk bibliografi med 2.140 artikler og afhandlinger, læseplan i 4 trin, specialeforslag og guide til 281 hovedværker.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Kort & Traditionslinjer",
-    "navLehce": "Dialektordbog",
+    "navHarita": "Kort & Traditionslinjer ↗",
+    "navLehce": "Dialektordbog ↗",
     "navYds": "YDS Arabisk ↗",
     "navIrab": "Iʿrāb-motor ↗",
     "eyebrow": "Åbent Forskningscenter",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminologi",
     "topic_ekol": "Skoler",
     "topic_modern": "Moderne & Lingvistik",
-    "topic_ogretim": "Didaktik"
+    "topic_ogretim": "Didaktik",
+    "navSite": "Forside ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badīʿ: lydlige og ordlige figurer",

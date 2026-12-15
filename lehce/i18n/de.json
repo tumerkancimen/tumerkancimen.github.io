@@ -3,8 +3,8 @@
     "_title": "Wörterbuch des Alltagsarabischen (Jordanien & Levante) — Tümerkan Çimen",
     "_desc": "800 Wörter und Redewendungen aus dem jordanischen und levantinischen Alltagsarabisch: Sofortsuche, Aussprache, Lernkarten und tägliche 6er-Zuordnung.",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Rhetorik-Werkstatt",
-    "navHarita": "Atlas & Traditionslinien",
+    "navBelagat": "Rhetorik-Werkstatt ↗",
+    "navHarita": "Atlas & Traditionslinien ↗",
     "navYds": "YDS Arabisch ↗",
     "navIrab": "Iʿrāb-Engine ↗",
     "eyebrow": "Alltagsarabisch · Jordanien & Levante",
@@ -50,7 +50,8 @@
     "shareScore": "Ergebnis teilen",
     "copiedScore": "Ergebnis in die Zwischenablage kopiert!",
     "newFreeRound": "Neue freie Runde",
-    "shareTitle": "Tägliche Dialekt-Zuordnung"
+    "shareTitle": "Tägliche Dialekt-Zuordnung",
+    "navSite": "Startseite ↗"
   },
   "w": {
     "Telefon": "Telefon",

@@ -2,8 +2,8 @@
   "ui": {
     "_title": "Arab Sheʼriyati & Balogʻat Geografiyasi — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Balogʻat Ustaxonasi",
-    "navLehce": "Lahja Lugʻati",
+    "navBelagat": "Balogʻat Ustaxonasi ↗",
+    "navLehce": "Lahja Lugʻati ↗",
     "navYds": "YDS Arabcha ↗",
     "navIrab": "Iʼrob Dvigateli ↗",
     "eyebrow": "Interaktiv Tarixiy Xarita & Balogʻat Atlasi",
@@ -72,7 +72,8 @@
     "litMakale": "Maqola",
     "litKitap": "Kitob",
     "litOpen": "Tadqiqotni ochish ↗",
-    "litEmpty": "Mos tadqiqot topilmadi."
+    "litEmpty": "Mos tadqiqot topilmadi.",
+    "navSite": "Bosh sahifa ↗"
   },
   "eras": {
     "cahiliye": "Johiliyat davri",

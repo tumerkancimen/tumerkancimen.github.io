@@ -2,8 +2,8 @@
   "ui": {
     "_title": "アラブ詩・修辞学地理アトラス — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "修辞学ワークショップ",
-    "navLehce": "方言辞典",
+    "navBelagat": "修辞学ワークショップ ↗",
+    "navLehce": "方言辞典 ↗",
     "navYds": "YDS アラビア語 ↗",
     "navIrab": "イゥラーブ・エンジン ↗",
     "eyebrow": "インタラクティブ歴史地図＆修辞学アトラス",
@@ -72,7 +72,8 @@
     "litMakale": "論文",
     "litKitap": "書籍",
     "litOpen": "文献を開く ↗",
-    "litEmpty": "一致する研究文献は見つかりませんでした。"
+    "litEmpty": "一致する研究文献は見つかりませんでした。",
+    "navSite": "ホーム ↗"
   },
   "eras": {
     "cahiliye": "ジャーヒリーヤ時代",

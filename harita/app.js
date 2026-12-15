@@ -8,7 +8,7 @@
 
   const UI = {
     tr: {
-      back: '← Tümerkan Çimen', backHref: '../index.html',
+      back: 'Site ↗', backHref: '../index.html',
       eyebrow: 'Etkileşimli Tarihî Harita & Belâgat Atlası',
       title: 'Arap Şiiri <em>&amp; Belâgat Coğrafyası</em>',
       lead: 'Câhiliye’den modern döneme 101 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 6 silsile rotası, 115 akademik tez/makale ve Hangi Eser Kimin oyunu.',
@@ -49,7 +49,7 @@
       litOpen: 'Çalışmayı aç ↗', litEmpty: 'Eşleşen çalışma bulunamadı.'
     },
     ar: {
-      back: '→ تمركان تشيمن', backHref: '../ar/index.html',
+      back: 'الموقع ↗', backHref: '../ar/index.html',
       eyebrow: 'خريطة تاريخية وأطلس للبلاغة العربية',
       title: 'جغرافية الشعر العربي <em>والبلاغة</em>',
       lead: 'حواضر 101 شاعر وعالم في البلاغة والأدب عبر 52 مدينة (من المعلّقات العشر إلى النهضة والشعر الحديث)، و6 مسارات فكرية، وفهرس لـ 115 بحثًا ورسالة جامعية، ولعبة «لمن هذا الكتاب؟».',
@@ -90,7 +90,7 @@
       litOpen: 'فتح الدراسة ↗', litEmpty: 'لا توجد دراسات مطابقة.'
     },
     en: {
-      back: '← Tümerkan Çimen', backHref: '../en/index.html',
+      back: 'Site ↗', backHref: '../en/index.html',
       eyebrow: 'Interactive Historical Map & Balaghah Atlas',
       title: 'Geography of Arabic Poetry <em>&amp; Rhetoric</em>',
       lead: '101 poets and rhetoricians across 52 cities (from the Ten Mu‘allaqat to Nahda & Modern pioneers), 6 lineages, 115 theses & articles, and the "Who Wrote It?" game.',
@@ -133,14 +133,14 @@
   };
 
   const I18N = window.AIBIC_I18N;
-  const loadHaritaPack = I18N ? I18N.createLoader('i18n', '20261226') : () => Promise.resolve(null);
+  const loadHaritaPack = I18N ? I18N.createLoader('i18n', '20261228') : () => Promise.resolve(null);
   const qs = new URLSearchParams(location.search);
   let lang = I18N ? I18N.getLang('tr') : (['tr', 'ar', 'en'].includes(qs.get('lang')) ? qs.get('lang') : 'tr');
 
   const NAV_EXTRA = {
-    tr: { navBelagat: 'Belâgat Atölyesi', navLehce: 'Lehçe Sözlüğü', navYds: 'YDS Arapça ↗', navIrab: "İ'râb Motoru ↗" },
-    ar: { navBelagat: 'مختبر البلاغة', navLehce: 'معجم اللهجة', navYds: 'مكتبة YDS ↗', navIrab: 'محرّك الإعراب ↗' },
-    en: { navBelagat: 'Rhetoric Workshop', navLehce: 'Dialect Dictionary', navYds: 'YDS Arabic ↗', navIrab: "I'rab Engine ↗" }
+    tr: { navBelagat: 'Belâgat Atölyesi ↗', navLehce: 'Lehçe Sözlüğü ↗', navYds: 'YDS Arapça ↗', navIrab: "İ'râb Motoru ↗" },
+    ar: { navBelagat: 'مختبر البلاغة ↗', navLehce: 'معجم اللهجة ↗', navYds: 'مكتبة YDS ↗', navIrab: 'محرّك الإعراب ↗' },
+    en: { navBelagat: 'Rhetoric Workshop ↗', navLehce: 'Dialect Dictionary ↗', navYds: 'YDS Arabic ↗', navIrab: "I'rab Engine ↗" }
   };
 
   async function ensureLangLoaded(code) {

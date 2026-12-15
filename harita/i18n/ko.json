@@ -2,8 +2,8 @@
   "ui": {
     "_title": "아랍 시가 & 수사학 지리 — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "수사학 연구실",
-    "navLehce": "방언 사전",
+    "navBelagat": "수사학 연구실 ↗",
+    "navLehce": "방언 사전 ↗",
     "navYds": "YDS 아랍어 ↗",
     "navIrab": "이으랍 엔진 ↗",
     "eyebrow": "인터랙티브 역사 지도 & 수사학 아틀라스",
@@ -72,7 +72,8 @@
     "litMakale": "논문",
     "litKitap": "단행본",
     "litOpen": "연구 열기 ↗",
-    "litEmpty": "일치하는 연구가 없습니다."
+    "litEmpty": "일치하는 연구가 없습니다.",
+    "navSite": "홈 ↗"
   },
   "eras": {
     "cahiliye": "자힐리야 시대 (이슬람 이전)",

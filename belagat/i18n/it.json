@@ -3,8 +3,8 @@
     "_title": "Laboratorio di Retorica & Letteratura — Glossario dei concetti, 2.140 voci bibliografiche & Percorso di lettura · Tümerkan Çimen",
     "_desc": "Glossario di 104 concetti fondamentali di lingua, retorica e letteratura araba, bibliografia accademica di 2.140 articoli e tesi, percorso di lettura in 4 tappe, proposte di tesi e guida a 281 opere fondamentali.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Atlante & Genealogie",
-    "navLehce": "Lessico Dialettale",
+    "navHarita": "Atlante & Genealogie ↗",
+    "navLehce": "Lessico Dialettale ↗",
     "navYds": "YDS Arabo ↗",
     "navIrab": "Motore di I‘rāb ↗",
     "eyebrow": "Centro di Ricerca Aperto",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminologia",
     "topic_ekol": "Scuole",
     "topic_modern": "Approcci moderni & Linguistica",
-    "topic_ogretim": "Didattica"
+    "topic_ogretim": "Didattica",
+    "navSite": "Home ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: figure di parola",

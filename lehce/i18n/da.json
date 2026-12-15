@@ -3,8 +3,8 @@
     "_title": "Arabisk hverdagsdialektordbog (Jordan & Levanten) — Tümerkan Çimen",
     "_desc": "800 ord og udtryk fra jordansk og levantinsk hverdagsarabisk: øjeblikkelig søgning, udtalelytning, studiekort og dagens 6-ordsmatch.",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Retorikværksted",
-    "navHarita": "Kort & traditionslinjer",
+    "navBelagat": "Retorikværksted ↗",
+    "navHarita": "Kort & traditionslinjer ↗",
     "navYds": "YDS Arabisk ↗",
     "navIrab": "I‘rāb-motor ↗",
     "eyebrow": "Arabisk talesprog · Jordan & Levanten",
@@ -50,7 +50,8 @@
     "shareScore": "Del resultat",
     "copiedScore": "Resultat kopieret til udklipsholder!",
     "newFreeRound": "Ny fri runde",
-    "shareTitle": "Dagens dialektmatch"
+    "shareTitle": "Dagens dialektmatch",
+    "navSite": "Forside ↗"
   },
   "w": {
     "Telefon": "Telefon",

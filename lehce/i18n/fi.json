@@ -3,8 +3,8 @@
     "_title": "Arkipäivän arabian murresanakirja (Jordania & Damaskos) — Tümerkan Çimen",
     "_desc": "800 sanaa ja ilmausta Jordanian ja Damaskoksen arkipäivän puhutusta arabiasta: välitön haku, ääntämisen kuuntelu, opiskelukortit ja päivittäinen 6 parin yhdistäminen.",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Retoriikkapaja",
-    "navHarita": "Kartta & Ketjut",
+    "navBelagat": "Retoriikkapaja ↗",
+    "navHarita": "Kartta & Ketjut ↗",
     "navYds": "YDS Arabia ↗",
     "navIrab": "I'rāb-moottori ↗",
     "eyebrow": "Arkipäivän puhuttu arabia · Jordania & Damaskos",
@@ -50,7 +50,8 @@
     "shareScore": "Jaa tulos",
     "copiedScore": "Tulos kopioitu leikepöydälle!",
     "newFreeRound": "Uusi vapaa kierros",
-    "shareTitle": "Päivän murreyhdistäminen"
+    "shareTitle": "Päivän murreyhdistäminen",
+    "navSite": "Etusivu ↗"
   },
   "w": {
     "Telefon": "Puhelin",

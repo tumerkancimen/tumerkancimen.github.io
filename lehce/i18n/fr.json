@@ -3,8 +3,8 @@
     "_title": "Dictionnaire d’Arabe Parlé (Jordanie & Levant) — Tümerkan Çimen",
     "_desc": "800 mots et expressions d’arabe parlé de Jordanie et du Levant : recherche instantanée, prononciation audio, cartes de révision et jeu d’association quotidien de 6 paires.",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Atelier de Rhétorique",
-    "navHarita": "Carte & Filiations",
+    "navBelagat": "Atelier de Rhétorique ↗",
+    "navHarita": "Carte & Filiations ↗",
     "navYds": "YDS Arabe ↗",
     "navIrab": "Moteur d’I‘râb ↗",
     "eyebrow": "Arabe parlé quotidien · Jordanie & Levant",
@@ -50,7 +50,8 @@
     "shareScore": "Partager le score",
     "copiedScore": "Score copié dans le presse-papiers !",
     "newFreeRound": "Nouvelle manche libre",
-    "shareTitle": "Association dialectale du jour"
+    "shareTitle": "Association dialectale du jour",
+    "navSite": "Accueil ↗"
   },
   "w": {
     "Telefon": "Téléphone",

@@ -3,8 +3,8 @@
     "_title": "Lessico del Dialetto Arabo Quotidiano (Giordania & Levante) — Tümerkan Çimen",
     "_desc": "800 parole ed espressioni dell'arabo colloquiale di Giordania e del Levante: ricerca istantanea, ascolto della pronuncia, schede di studio e abbinamento quotidiano di 6 parole.",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Laboratorio di Retorica",
-    "navHarita": "Atlante & Genealogie",
+    "navBelagat": "Laboratorio di Retorica ↗",
+    "navHarita": "Atlante & Genealogie ↗",
     "navYds": "YDS Arabo ↗",
     "navIrab": "Motore di I‘rāb ↗",
     "eyebrow": "Arabo Parlato Quotidiano · Giordania & Levante",
@@ -50,7 +50,8 @@
     "shareScore": "Condividi punteggio",
     "copiedScore": "Punteggio copiato negli appunti!",
     "newFreeRound": "Nuovo turno libero",
-    "shareTitle": "Abbinamento Dialettale del Giorno"
+    "shareTitle": "Abbinamento Dialettale del Giorno",
+    "navSite": "Home ↗"
   },
   "w": {
     "Telefon": "Telefono",

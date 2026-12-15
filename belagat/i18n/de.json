@@ -3,8 +3,8 @@
     "_title": "Rhetorik- & Literaturwerkstatt — Begriffsglossar, 2.140 Literaturangaben & Lektüreplan · Tümerkan Çimen",
     "_desc": "Glossar mit 104 Grundbegriffen der arabischen Sprache, Rhetorik (Balāgha) und Literatur, Bibliografie mit 2.140 wissenschaftlichen Aufsätzen und Dissertationen, 4-stufiger Lektüreplan, Themenvorschläge und Leitfaden zu 281 Grundwerken.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Atlas & Traditionslinien",
-    "navLehce": "Dialektwörterbuch",
+    "navHarita": "Atlas & Traditionslinien ↗",
+    "navLehce": "Dialektwörterbuch ↗",
     "navYds": "YDS Arabisch ↗",
     "navIrab": "Iʿrāb-Engine ↗",
     "eyebrow": "Offenes Forschungszentrum",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminologie",
     "topic_ekol": "Schulen",
     "topic_modern": "Moderne & Linguistik",
-    "topic_ogretim": "Didaktik"
+    "topic_ogretim": "Didaktik",
+    "navSite": "Startseite ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badīʿ: Wortfiguren (lafẓī)",

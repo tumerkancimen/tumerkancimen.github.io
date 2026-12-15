@@ -3,8 +3,8 @@
     "_title": "Atelier de Rhétorique & Littérature — Glossaire, 2 140 références & Parcours de lecture · Tümerkan Çimen",
     "_desc": "Glossaire de 104 notions clés de la langue, de la rhétorique (balâgha) et de la littérature arabes, bibliographie de 2 140 articles et thèses, parcours de lecture en 4 étapes, pistes de mémoire et guide de 281 ouvrages de référence.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Carte & Filiations",
-    "navLehce": "Dictionnaire Dialectal",
+    "navHarita": "Carte & Filiations ↗",
+    "navLehce": "Dictionnaire Dialectal ↗",
     "navYds": "YDS Arabe ↗",
     "navIrab": "Moteur d’I‘râb ↗",
     "eyebrow": "Centre de recherche ouvert",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminologie",
     "topic_ekol": "Écoles",
     "topic_modern": "Approches modernes & Linguistique",
-    "topic_ogretim": "Didactique"
+    "topic_ogretim": "Didactique",
+    "navSite": "Accueil ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badî‘ : figures de diction (lafzî)",

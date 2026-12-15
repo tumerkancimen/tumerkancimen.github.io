@@ -3,8 +3,8 @@
     "_title": "Balogʻat & Adabiyot Ustaxonasi — Tushunchalar Lugʻati, 2 140 Bibliografiya & Mutolaa Yoʻli · Tümerkan Çimen",
     "_desc": "Arab tili, balogʻati va adabiyoti boʻyicha 104 ta asosiy tushuncha lugʻati, 2 140 ta akademik maqola/dissertatsiya bibliografiyasi, 4 bosqichli mutolaa yoʻli, dissertatsiya takliflari va 281 ta asosiy kitob qoʻllanmasi.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Xarita & Silsilalar",
-    "navLehce": "Lahja Lugʻati",
+    "navHarita": "Xarita & Silsilalar ↗",
+    "navLehce": "Lahja Lugʻati ↗",
     "navYds": "YDS Arabcha ↗",
     "navIrab": "Iʼrob Dvigateli ↗",
     "eyebrow": "Ochiq Tadqiqot Markazi",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminologiya",
     "topic_ekol": "Maktablar",
     "topic_modern": "Zamonaviy & Tilshunoslik",
-    "topic_ogretim": "Oʻqitish"
+    "topic_ogretim": "Oʻqitish",
+    "navSite": "Bosh sahifa ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badiʼ: lafziy sanʼatlar",

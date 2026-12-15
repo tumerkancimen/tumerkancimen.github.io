@@ -3,8 +3,8 @@
     "_title": "修辞学・文学ワークショップ — 用語辞典・2,140件の文献目録・読書ロードマップ · Tümerkan Çimen",
     "_desc": "アラビア語学・修辞学（バラーガ）・アラブ文学に関する104の基本用語辞典、2,140件の学術論文・学位論文目録、4段階の読書ロードマップ、論文テーマ提案、281冊の基本文献ガイド。",
     "back": "← Tümerkan Çimen",
-    "navHarita": "地図＆系譜",
-    "navLehce": "方言辞典",
+    "navHarita": "地図＆系譜 ↗",
+    "navLehce": "方言辞典 ↗",
     "navYds": "YDS アラビア語 ↗",
     "navIrab": "イゥラーブ・エンジン ↗",
     "eyebrow": "オープン研究センター",
@@ -97,7 +97,8 @@
     "topic_terim": "術語論",
     "topic_ekol": "学派",
     "topic_modern": "現代＆言語学",
-    "topic_ogretim": "教育法"
+    "topic_ogretim": "教育法",
+    "navSite": "ホーム ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "バディーウ学：語形上の修辞技巧",

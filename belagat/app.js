@@ -12,10 +12,11 @@
     _title: 'Belâgat & Edebiyat Atölyesi — Kavram Sözlüğü, 2.140 Kaynakça & Okuma Yolu · Tümerkan Çimen',
     _desc: 'Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram sözlüğü, 2.140 akademik makale/tez kaynakçası, 4 aşamalı okuma yolu, tez önerileri ve 281 temel kitap rehberi.',
     back: '← Tümerkan Çimen',
-    navHarita: 'Harita & Silsileler',
-    navLehce: 'Lehçe Sözlüğü',
+    navHarita: 'Harita & Silsileler ↗',
+    navLehce: 'Lehçe Sözlüğü ↗',
     navYds: 'YDS Arapça ↗',
     navIrab: "İ'râb Motoru ↗",
+    navSite: 'Site ↗',
     eyebrow: 'Açık Araştırma Merkezi',
     title: 'Belâgat &amp; Edebiyat <em>Atölyesi</em>',
     lead: 'Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, tez önerileri ve 281 klasik–modern eser rehberi.',
@@ -29,10 +30,10 @@
     tabReading: 'Okuma Yolu & Tez',
     tabBooks: 'Temel Kitaplar & Miftâh',
     footCopy: '© 2026 Tümerkan Çimen · Belâgat & Edebiyat Atölyesi',
-    footHome: 'Ana sayfa',
-    footHarita: 'Harita',
-    footLehce: 'Lehçe',
-    footUpdates: 'Yenilikler',
+    footHome: 'Ana sayfa ↗',
+    footHarita: 'Harita ↗',
+    footLehce: 'Lehçe ↗',
+    footUpdates: 'Yenilikler ↗',
     all: 'Tümü',
     quizDoneTitle: 'Kavram Testi Tamamlandı',
     quizCorrect: 'doğru',
@@ -114,7 +115,7 @@
 
   let pack = null;
   let lang = I18N ? I18N.getLang('tr') : 'tr';
-  const loadPack = I18N ? I18N.createLoader('i18n', '20261226') : () => Promise.resolve(null);
+  const loadPack = I18N ? I18N.createLoader('i18n', '20261228') : () => Promise.resolve(null);
 
   function T(k) {
     return (pack && pack.ui && pack.ui[k]) || UI_TR[k] || k;

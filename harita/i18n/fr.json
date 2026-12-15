@@ -2,8 +2,8 @@
   "ui": {
     "_title": "Géographie de la Poésie & Rhétorique Arabes — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Atelier de Rhétorique",
-    "navLehce": "Dictionnaire Dialectal",
+    "navBelagat": "Atelier de Rhétorique ↗",
+    "navLehce": "Dictionnaire Dialectal ↗",
     "navYds": "YDS Arabe ↗",
     "navIrab": "Moteur d’I‘râb ↗",
     "eyebrow": "Carte historique interactive & Atlas de rhétorique",
@@ -72,7 +72,8 @@
     "litMakale": "Article",
     "litKitap": "Livre",
     "litOpen": "Ouvrir l’étude ↗",
-    "litEmpty": "Aucune étude correspondante trouvée."
+    "litEmpty": "Aucune étude correspondante trouvée.",
+    "navSite": "Accueil ↗"
   },
   "eras": {
     "cahiliye": "Époque préislamique (Jâhiliyya)",

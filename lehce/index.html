@@ -2,8 +2,8 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ürdün &amp; Şam Günlük Arapçası Sözlüğü — Tümerkan Çimen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aibic Lehçe Sözlüğü — Ürdün &amp; Şam Günlük Arapçası</title>
 <meta name="description" content="800 günlük Arapça ve Ürdün lehçesi sözcüğü: anlık arama, okunuş ipuçları, çalışma kartları (flashcard) ve günlük 6'lı eşleştirme oyunu.">
 <meta property="og:title" content="Ürdün &amp; Şam Günlük Arapçası Sözlüğü — Tümerkan Çimen">
 <meta property="og:description" content="800 günlük Arapça ve Ürdün lehçesi kelimesi, çalışma kartları ve günlük eşleştirme oyunu.">
@@ -12,175 +12,133 @@
 <meta property="og:url" content="https://tumerkancimen.com/lehce/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0C0906">
+<meta name="theme-color" content="#081a13">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261227">
-<link rel="stylesheet" href="../assets/amiri.css?v=20261217">
+<link rel="preload" as="image" href="../img/magara.webp" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261228">
+<script>(function(){try{var t=localStorage.getItem('aibic-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <style>
-  :root {
-    --emerald: #5CC4A1;
-    --emerald-soft: rgba(92, 196, 161, 0.12);
-    --bad: #E06C65;
-  }
-  body { background: var(--bg); min-height: 100vh; }
-
-  .l-top {
-    padding: 22px 0 18px;
-    border-bottom: 1px solid var(--border);
-    background: radial-gradient(circle at 18% 12%, rgba(92, 196, 161, 0.07), transparent 45%),
-                linear-gradient(180deg, rgba(20, 14, 10, 0.94), rgba(12, 9, 6, 0.72));
-  }
-  .l-topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
-  .l-chip-link {
-    font-size: 0.82rem; padding: 6px 13px; border-radius: var(--radius-pill);
-    border: 1px solid var(--border); background: var(--surface); color: var(--ink-soft);
-  }
-  .l-chip-link:hover { border-color: var(--border-gold); color: var(--gold-bright); }
-
-  .l-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-  .l-title { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.8rem, 3.5vw, 2.65rem); line-height: 1.1; }
-  .l-title em { color: var(--gold-bright); font-style: italic; }
-  .l-lead { margin: 10px 0 0; color: var(--ink-muted); font-size: 0.95rem; max-width: 64ch; }
-
-  .l-stats { display: flex; gap: 10px; flex-wrap: wrap; }
-  .l-stat { padding: 8px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); min-width: 88px; }
-  .l-stat b { display: block; font-family: var(--font-display); font-size: 1.35rem; font-weight: 500; color: var(--gold-bright); line-height: 1.1; }
-  .l-stat span { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); }
-
-  .l-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px; }
-  .l-tab {
-    cursor: pointer; padding: 10px 17px; border-radius: var(--radius-pill);
-    border: 1px solid var(--border); background: var(--surface); color: var(--ink-soft);
-    font-size: 0.88rem; font-weight: 500; display: inline-flex; align-items: center; gap: 8px;
-  }
-  .l-tab[aria-selected="true"] { border-color: var(--border-gold); background: var(--gold-soft); color: var(--gold-bright); }
-
-  .bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 18px 0 12px; }
-  .row-g { display: flex; gap: 7px; flex-wrap: wrap; align-items: center; }
-  .pill-btn {
-    cursor: pointer; padding: 6px 12px; border-radius: var(--radius-pill);
-    border: 1px solid var(--border); background: var(--surface); color: var(--ink-soft); font-size: 0.82rem;
-  }
-  .pill-btn[aria-pressed="true"] { border-color: var(--border-gold); background: var(--gold-soft); color: var(--gold-bright); }
-  .pill-btn.is-accent { border-color: var(--border-gold); background: rgba(227, 161, 91, 0.16); color: var(--gold-bright); }
-  .pill-btn.is-emerald { border-color: rgba(92, 196, 161, 0.45); background: var(--emerald-soft); color: var(--emerald); }
-
-  .inp {
-    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-pill);
-    padding: 8px 15px; color: var(--ink); font: inherit; font-size: 0.87rem; min-width: 240px; outline: none;
-  }
-  .inp:focus { border-color: var(--gold); }
-
   /* Dictionary grid */
-  .w-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding-bottom: 24px; }
-  @media (max-width: 960px) { .w-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 600px) { .w-grid { grid-template-columns: 1fr; } }
+  .w-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:24px}
+  @media (max-width:960px){.w-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:600px){.w-grid{grid-template-columns:1fr}}
 
-  .w-card {
-    padding: 15px 17px; border-radius: var(--radius-sm);
-    border: 1px solid var(--border); background: var(--panel-bg);
-    display: flex; flex-direction: column; gap: 6px;
-    transition: border-color 0.2s ease;
+  .w-card{
+    padding:16px 18px;border-radius:var(--radius);
+    border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);
+    display:flex;flex-direction:column;gap:6px;
+    transition:border-color .2s ease;
   }
-  .w-card:hover { border-color: var(--border-gold); }
-  .w-ar { font-family: var(--font-ar); font-size: 1.48rem; color: var(--gold-bright); direction: rtl; text-align: right; line-height: 1.5; }
-  .w-tr { font-size: 0.96rem; color: var(--ink); font-weight: 500; }
-  .w-foot { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: auto; padding-top: 4px; }
-  .w-pron { font-size: 0.76rem; color: var(--emerald); font-style: italic; }
-  .w-mini-btn {
-    cursor: pointer; border: 1px solid var(--border-strong); background: rgba(245, 237, 226, 0.05); color: var(--ink-soft);
-    border-radius: 8px; padding: 4px 9px; font-size: 0.78rem; display: inline-flex; align-items: center; gap: 4px;
-    transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+  .w-card:hover{border-color:var(--accent)}
+  .w-ar{font-family:var(--ar);font-size:1.58rem;color:var(--accent);direction:rtl;text-align:right;line-height:1.55}
+  .w-tr{font-size:.98rem;color:var(--ink);font-weight:600}
+  .w-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:auto;padding-top:6px}
+  .w-pron{font-size:.8rem;color:var(--ok);font-style:italic}
+  .w-mini-btn{
+    cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+    border-radius:999px;padding:4px 10px;min-height:30px;font-size:.78rem;font-weight:600;
+    display:inline-flex;align-items:center;gap:4px;
+    transition:border-color .18s ease,color .18s ease,background .18s ease;
   }
-  .w-mini-btn svg, .pill-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-  .w-mini-btn:hover { border-color: var(--border-gold); color: var(--gold-bright); background: var(--gold-soft); }
+  .w-mini-btn svg,.pill-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .w-mini-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 
   /* Flashcard */
-  .fc-wrap { max-width: 580px; margin: 20px auto 40px; text-align: center; }
-  .fc-card {
-    cursor: pointer; min-height: 240px; padding: 34px 26px;
-    border-radius: var(--radius-lg); border: 1px solid var(--border-gold);
-    background: var(--panel-bg); box-shadow: var(--shadow-glass);
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
-    user-select: none;
+  .fc-wrap{max-width:580px;margin:20px auto 40px;text-align:center}
+  .fc-card{
+    cursor:pointer;min-height:240px;padding:34px 26px;
+    border-radius:var(--radius-lg);border:1px solid var(--border-gold);
+    background:var(--paper);box-shadow:var(--shadow);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+    user-select:none;
   }
-  .fc-ar { font-family: var(--font-ar); font-size: clamp(2rem, 5vw, 2.8rem); color: var(--gold-bright); direction: rtl; }
-  .fc-tr { font-family: var(--font-display); font-size: clamp(1.35rem, 3vw, 1.85rem); color: var(--ink); }
+  .fc-ar{font-family:var(--ar);font-size:clamp(2rem,5vw,2.85rem);color:var(--accent);direction:rtl}
+  .fc-tr{font-family:var(--serif);font-size:clamp(1.35rem,3vw,1.85rem);color:var(--ink);font-weight:700}
 
   /* Match game */
-  .m-wrap { max-width: 720px; margin: 18px auto 40px; }
-  .m-box { padding: 22px; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--panel-bg); box-shadow: var(--shadow-glass); }
-  .m-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
-  .m-btn {
-    cursor: pointer; width: 100%; min-height: 56px; padding: 10px 12px; margin-bottom: 8px;
-    border-radius: 12px; border: 1px solid var(--border); background: rgba(243, 233, 219, 0.03);
-    color: var(--ink); display: flex; align-items: center; justify-content: center; text-align: center;
-    transition: all 0.2s ease;
+  .m-wrap{max-width:720px;margin:18px auto 40px}
+  .m-box{padding:22px;border-radius:var(--radius);border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow)}
+  .m-cols{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  .m-btn{
+    cursor:pointer;width:100%;min-height:56px;padding:10px 12px;margin-bottom:8px;
+    border-radius:12px;border:1px solid var(--line);background:var(--bg);
+    color:var(--ink);font-weight:500;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    transition:border-color .18s ease,background .18s ease;
   }
-  .m-btn:hover:not(:disabled) { border-color: var(--border-gold); }
-  .m-btn.is-sel { border-color: var(--gold-bright); background: var(--gold-soft); }
-  .m-btn.is-ok { border-color: var(--emerald); background: rgba(92, 196, 161, 0.16); opacity: 0.72; }
-  .m-btn.is-bad { border-color: var(--bad); background: rgba(224, 108, 101, 0.18); }
-
-  [hidden] { display: none !important; }
+  .m-btn:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+  .m-btn.is-sel{border-color:var(--gold);background:var(--gold-soft)}
+  .m-btn.is-ok{border-color:var(--ok);background:var(--ok-soft);opacity:.78}
+  .m-btn.is-bad{border-color:var(--bad);background:var(--bad-soft)}
 </style>
 </head>
 <body>
 
-<header class="l-top">
-  <div class="container">
-    <div class="l-topbar">
-      <a class="back-pill" href="../index.html" data-i18n="back">← Tümerkan Çimen</a>
-      <div class="row-g">
-        <a class="l-chip-link" href="../belagat/" data-i18n="navBelagat">Belâgat Atölyesi</a>
-        <a class="l-chip-link" href="../harita/" data-i18n="navHarita">Harita &amp; Silsileler</a>
-        <a class="l-chip-link" href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" data-i18n="navYds">YDS Arapça ↗</a>
-        <a class="l-chip-link" href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" data-i18n="navIrab">İ'râb Motoru ↗</a>
+<header>
+  <div class="brandbar">
+    <div class="in">
+      <a class="brand" href="./">
+        <img class="brandlogo" src="../img/aibic-logo.png" alt="Aibic" width="42" height="42">
+        <span><b>Aibic Lehçe Sözlüğü</b><small>Ürdün · Şam · Günlük Arapça</small></span>
+      </a>
+      <nav class="eco-links" aria-label="Aibic ekosistemi">
         <span id="langSlot"></span>
-      </div>
-    </div>
-
-    <div class="l-hero">
-      <div>
-        <p class="eyebrow" data-i18n="eyebrow">Günlük Konuşma Arapçası · Ürdün &amp; Şam</p>
-        <h1 class="l-title" data-i18n-html="title">Günlük Arapça <em>Lehçe Sözlüğü</em></h1>
-        <p class="l-lead" data-i18n="lead">Ürdün’de geçen beş yılın saha notlarından derlenen 800 günlük kelime, deyim ve sokak ifadesi — anlık arama, çalışma kartları ve günlük eşleştirme oyunuyla.</p>
-      </div>
-      <div class="l-stats">
-        <div class="l-stat"><b id="stTotal">800</b><span data-i18n="statWord">Kelime</span></div>
-        <div class="l-stat"><b id="stKnown">0</b><span data-i18n="statKnown">Öğrenilen</span></div>
-      </div>
-    </div>
-
-    <div class="l-tabs" role="tablist" aria-label="Sözlük modları" data-i18n-aria="tabsAria">
-      <button type="button" class="l-tab" role="tab" data-ltab="sozluk" aria-selected="true" data-i18n="tabDict">Sözlük &amp; Arama</button>
-      <button type="button" class="l-tab" role="tab" data-ltab="kart" aria-selected="false" data-i18n="tabCards">Çalışma Kartları</button>
-      <button type="button" class="l-tab" role="tab" data-ltab="oyun" aria-selected="false" data-i18n="tabMatch">Günün Eşleştirmesi</button>
+        <button type="button" id="themeBtn" class="theme-btn" aria-label="Karanlık moda geç" title="Tema değiştir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" data-i18n="navYds">YDS Arapça ↗</a>
+        <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" data-i18n="navIrab">İ'râb Motoru ↗</a>
+        <a href="../belagat/" data-i18n="navBelagat">Belâgat Atölyesi ↗</a>
+        <a href="../harita/" data-i18n="navHarita">Harita &amp; Silsileler ↗</a>
+        <a href="../index.html" data-i18n="navSite">Site ↗</a>
+      </nav>
     </div>
   </div>
+
+  <div class="hero">
+    <h1 data-i18n-html="title">Günlük Arapça <em>Lehçe Sözlüğü</em></h1>
+    <span class="ar-sub" lang="ar" dir="rtl">مُعْجَمُ اللَّهْجَةِ الأُرْدُنِيَّةِ وَالشَّامِيَّة</span>
+    <span class="hero-eyebrow" data-i18n="eyebrow">Günlük Konuşma Arapçası · Ürdün &amp; Şam</span>
+    <div class="orn"><svg viewBox="0 0 40 16" aria-hidden="true"><path d="M20 1l7 7-7 7-7-7z"/><path d="M20 5l3 3-3 3-3-3z" fill="#07140f"/><path d="M8 5l3 3-3 3-3-3zM32 5l3 3-3 3-3-3z"/></svg></div>
+    <p class="sub" data-i18n="lead">Ürdün’de geçen beş yılın saha notlarından derlenen 800 günlük kelime, deyim ve sokak ifadesi — anlık arama, çalışma kartları ve günlük eşleştirme oyunuyla.</p>
+    <p class="by">Hazırlayan: Tümerkan Çimen</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><b id="stTotal">800</b><span data-i18n="statWord">Kelime</span></div>
+      <div class="hero-stat"><b id="stKnown">0</b><span data-i18n="statKnown">Öğrenilen</span></div>
+    </div>
+    <img class="hs hs-pill" src="../img/ay-isigi.webp" alt="" aria-hidden="true" width="736" height="1308" loading="lazy">
+    <img class="hs hs-dot" src="../img/palmiye.webp" alt="" aria-hidden="true" width="736" height="1307" loading="lazy">
+  </div>
 </header>
+
+<nav class="tabs-bar" aria-label="Sözlük modları" data-i18n-aria="tabsAria">
+  <div class="tabs-inner" role="tablist">
+    <button type="button" class="l-tab tool-tab" role="tab" data-ltab="sozluk" aria-selected="true" data-i18n="tabDict">Sözlük &amp; Arama</button>
+    <button type="button" class="l-tab tool-tab" role="tab" data-ltab="kart" aria-selected="false" data-i18n="tabCards">Çalışma Kartları</button>
+    <button type="button" class="l-tab tool-tab" role="tab" data-ltab="oyun" aria-selected="false" data-i18n="tabMatch">Günün Eşleştirmesi</button>
+  </div>
+</nav>
 
 <main class="container">
   <section id="lSozluk"></section>
   <section id="lKart" hidden></section>
   <section id="lOyun" hidden></section>
 
-  <footer class="site-footer" style="margin: 36px 0 40px">
+  <footer class="site-footer">
     <span data-i18n="footCopy">© 2026 Tümerkan Çimen · Ürdün &amp; Şam Lehçesi · Tüm hakları saklıdır. Kaynak gösterilerek alıntı yapılabilir; içeriğin ve verinin toplu olarak kopyalanması ve yeniden yayımlanması yazılı izne tabidir.</span>
     <div class="footer-right">
-      <a href="../index.html" data-i18n="footHome">Ana sayfa</a>
-      <a href="../belagat/" data-i18n="footBelagat">Belâgat</a>
-      <a href="../harita/" data-i18n="footHarita">Harita</a>
+      <a href="../index.html" data-i18n="footHome">Ana sayfa ↗</a>
+      <a href="../belagat/" data-i18n="navBelagat">Belâgat Atölyesi ↗</a>
+      <a href="../harita/" data-i18n="navHarita">Harita &amp; Silsileler ↗</a>
       <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" data-i18n="navYds">YDS Arapça ↗</a>
       <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" data-i18n="navIrab">İ'râb Motoru ↗</a>
-      <a href="../yenilikler.html" data-i18n="footUpdates">Yenilikler</a>
+      <a href="../yenilikler.html" data-i18n="footUpdates">Yenilikler ↗</a>
     </div>
   </footer>
 </main>
 
+<script src="../assets/aibic-theme.js?v=20261228"></script>
 <script src="../assets/i18n-core.js?v=20261227"></script>
 <script src="data.js?v=20261225"></script>
-<script src="app.js?v=20261226"></script>
+<script src="app.js?v=20261228"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

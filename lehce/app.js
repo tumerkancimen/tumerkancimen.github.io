@@ -12,10 +12,11 @@
     _title: 'Günlük Arapça Lehçe Sözlüğü (Ürdün & Şam) — Tümerkan Çimen',
     _desc: 'Ürdün ve Şam günlük konuşma Arapçasından 800 kelime ve ifade: anlık arama, telaffuz dinleme, çalışma kartları ve günlük 6\'lı eşleştirme.',
     back: '← Tümerkan Çimen',
-    navBelagat: 'Belâgat Atölyesi',
-    navHarita: 'Harita & Silsileler',
+    navBelagat: 'Belâgat Atölyesi ↗',
+    navHarita: 'Harita & Silsileler ↗',
     navYds: 'YDS Arapça ↗',
     navIrab: "İ'râb Motoru ↗",
+    navSite: 'Site ↗',
     eyebrow: 'Günlük Konuşma Arapçası · Ürdün & Şam',
     title: 'Günlük Arapça <em>Lehçe Sözlüğü</em>',
     lead: 'Ürdün’de geçen beş yılın saha notlarından derlenen 800 günlük kelime, deyim ve sokak ifadesi — anlık arama, çalışma kartları ve günlük eşleştirme oyunuyla.',
@@ -26,10 +27,10 @@
     tabCards: 'Çalışma Kartları',
     tabMatch: 'Günün Eşleştirmesi',
     footCopy: '© 2026 Tümerkan Çimen · Ürdün & Şam Lehçesi',
-    footHome: 'Ana sayfa',
-    footBelagat: 'Belâgat',
-    footHarita: 'Harita',
-    footUpdates: 'Yenilikler',
+    footHome: 'Ana sayfa ↗',
+    footBelagat: 'Belâgat ↗',
+    footHarita: 'Harita ↗',
+    footUpdates: 'Yenilikler ↗',
     cat_all: 'Tümü',
     cat_mutfak: 'Mutfak & Yiyecek',
     cat_ev: 'Ev & Eşya',
@@ -65,7 +66,7 @@
   const CAT_KEYS = ['all', 'mutfak', 'ev', 'sehir', 'ifade', 'fiil', 'duygu'];
   let pack = null;
   let lang = I18N ? I18N.getLang('tr') : 'tr';
-  const loadPack = I18N ? I18N.createLoader('i18n', '20261226') : () => Promise.resolve(null);
+  const loadPack = I18N ? I18N.createLoader('i18n', '20261228') : () => Promise.resolve(null);
 
   function T(k) {
     return (pack && pack.ui && pack.ui[k]) || UI_TR[k] || k;

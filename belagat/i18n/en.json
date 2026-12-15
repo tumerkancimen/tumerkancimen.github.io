@@ -3,8 +3,8 @@
     "_title": "Rhetoric & Literature Workshop — Glossary, 2,140 Bibliography & Reading Path · Tümerkan Çimen",
     "_desc": "A 104-concept glossary of Arabic language, rhetoric (balāgha), and literature, a 2,140-entry scholarly bibliography, a 4-stage reading path, thesis proposals, and a guide to 281 core books.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Atlas & Lineages",
-    "navLehce": "Dialect Dictionary",
+    "navHarita": "Atlas & Lineages ↗",
+    "navLehce": "Dialect Dictionary ↗",
     "navYds": "YDS Arabic ↗",
     "navIrab": "I‘rāb Engine ↗",
     "eyebrow": "Open Research Hub",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminology",
     "topic_ekol": "Schools",
     "topic_modern": "Modern & Linguistics",
-    "topic_ogretim": "Pedagogy"
+    "topic_ogretim": "Pedagogy",
+    "navSite": "Home ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: Verbal Figures",

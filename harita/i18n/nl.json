@@ -2,8 +2,8 @@
   "ui": {
     "_title": "Geografie van Arabische Poëzie & Retorica — Tümerkan Çimen",
     "back": "← Tümerkan Çimen",
-    "navBelagat": "Retorica-atelier",
-    "navLehce": "Dialectwoordenboek",
+    "navBelagat": "Retorica-atelier ↗",
+    "navLehce": "Dialectwoordenboek ↗",
     "navYds": "YDS Arabisch ↗",
     "navIrab": "İ'râb Motoru ↗",
     "eyebrow": "Interactieve Historische Kaart & Retorica-atlas",
@@ -72,7 +72,8 @@
     "litMakale": "Artikel",
     "litKitap": "Boek",
     "litOpen": "Studie openen ↗",
-    "litEmpty": "Geen overeenkomende studies gevonden."
+    "litEmpty": "Geen overeenkomende studies gevonden.",
+    "navSite": "Startpagina ↗"
   },
   "eras": {
     "cahiliye": "Pre-islamitisch",

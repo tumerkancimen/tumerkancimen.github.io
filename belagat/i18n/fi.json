@@ -3,8 +3,8 @@
     "_title": "Retoriikan ja kirjallisuuden työpaja — Käsitesanakirja, 2 140 lähdettä ja lukuohjelma · Tümerkan Çimen",
     "_desc": "104 keskeisen käsitteen sanakirja arabian kielestä, retoriikasta (balāgha) ja kirjallisuudesta, 2 140 akateemisen artikkelin ja opinnäytteen bibliografia, 4-vaiheinen lukuohjelma, tutkielmaehdotukset sekä 281 perusteoksen opas.",
     "back": "← Tümerkan Çimen",
-    "navHarita": "Kartta & perinnekehät",
-    "navLehce": "Murresanakirja",
+    "navHarita": "Kartta & perinnekehät ↗",
+    "navLehce": "Murresanakirja ↗",
     "navYds": "YDS-arabia ↗",
     "navIrab": "I‘rāb-moottori ↗",
     "eyebrow": "Avoin tutkimuskeskus",
@@ -97,7 +97,8 @@
     "topic_terim": "Terminologia",
     "topic_ekol": "Koulukunnat",
     "topic_modern": "Nykytutkimus & kielitiede",
-    "topic_ogretim": "Opetus"
+    "topic_ogretim": "Opetus",
+    "navSite": "Etusivu ↗"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: sanalliset tyylikeinot",
