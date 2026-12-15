@@ -2,135 +2,244 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>aibic — uygulamalar, araçlar ve gönderi bağlantıları · Tümerkan Çimen</title>
-<meta name="description" content="aibic'in tek merkezi: YDS Arapça uygulaması, İ'râb Motoru, Claude skill'leri, araç seçkisi ve @aibic.tr Instagram gönderilerinin bütün bağlantıları. En yeni gönderi en üstte.">
-<meta property="og:title" content="aibic — her şey tek yerde">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aibic — Uygulamalar, Araçlar ve Gönderi Bağlantıları · Tümerkan Çimen</title>
+<meta name="description" content="aibic'in tek merkezi: YDS Arapça uygulaması, İ'râb Motoru, Belâgat Atölyesi, Harita, Lehçe Sözlüğü, Claude skill'leri ve @aibic.tr Instagram gönderilerinin bütün bağlantıları.">
+<meta property="og:title" content="Aibic — Her şey tek yerde">
 <meta property="og:description" content="Uygulamalar, araçlar ve aibic.tr gönderilerinin bütün bağlantıları, en yenisi en üstte.">
 <meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
 <link rel="canonical" href="https://tumerkancimen.com/aibic/">
 <meta property="og:url" content="https://tumerkancimen.com/aibic/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0C0906">
+<meta name="theme-color" content="#081a13">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261227">
-<link rel="stylesheet" href="../assets/amiri.css?v=20261217">
+<link rel="preload" as="image" href="../img/magara.webp" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261228">
+<script>(function(){try{var t=localStorage.getItem('aibic-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <!--
   BU SAYFAYI ELLE DÜZENLEME: gönderi listesi, "son gönderi" ve bütün sayaçlar
   aibic/gonderiler.json'dan üretilir. Yeni gönderi için:
     1) gonderiler.json dizisinin en üstüne kaydı ekle
     2) depo kökünde: python3 aibic/uret.py
-  İşaretli bölgelerin (<!- - …:BASLA - -> / BITIR) dışındaki her şey elle düzenlenebilir.
+  İşaretli bölgelerin (SON / GONDERILER) dışındaki her şey elle düzenlenebilir.
 -->
 <style>
-  html { scroll-behavior: smooth; }
-  .ab-hero { display: grid; grid-template-columns: auto 1fr; gap: 22px 28px; align-items: center; }
-  .ab-hero-emblem { width: 92px; height: 92px; padding: 16px; border-radius: 26px; border: 1px solid var(--border-gold); background: var(--panel-bg); box-shadow: var(--shadow-glass); }
-  .ab-hero-emblem img { width: 100%; height: 100%; display: block; }
-  .ab-hero h1 { margin: 6px 0 0; }
-  .ab-hero .tools-intro { grid-column: 1 / -1; margin: 0; max-width: 660px; }
-  .ab-cta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px; }
-  .ab-jump { position: sticky; top: 0; z-index: 20; margin: 34px -20px 0; padding: 10px 20px; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; background: rgba(12, 9, 6, 0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
-  .ab-jump::-webkit-scrollbar { display: none; }
-  .ab-jump a { flex: 0 0 auto; padding: 7px 14px; border-radius: var(--radius-pill); border: 1px solid var(--border); font-size: 13.5px; color: var(--ink-soft); white-space: nowrap; transition: all 0.25s var(--ease); }
-  .ab-jump a:hover, .ab-jump a.is-active { border-color: var(--border-gold); color: var(--gold-bright); background: var(--gold-soft); }
-  .ab-sec { padding-top: 56px; scroll-margin-top: 64px; }
-  .ab-sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; margin-bottom: 18px; }
-  .ab-sec-head h2 { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(26px, 4vw, 34px); line-height: 1.15; color: var(--ink); }
-  .ab-sec-head h2 em { color: var(--gold); }
-  .ab-sec-head .ab-sec-note { font-size: 13px; letter-spacing: 0.06em; color: var(--ink-muted); }
-  .ab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-  .ab-grid .tool-card { padding: 18px 20px; justify-content: flex-start; gap: 0; }
-  .ab-grid .ab-card-tag, .ab-grid .ab-langs { margin-top: auto; padding-top: 12px; }
-  .ab-grid .tool-desc { margin: 6px 0 0; }
-  .ab-card-tag { display: inline-block; font-size: 12.5px; letter-spacing: 0.04em; color: var(--gold); }
-  .ab-langs { display: flex; gap: 6px; }
-  .ab-langs a { padding: 4px 10px; border-radius: var(--radius-pill); border: 1px solid var(--border); font-size: 12px; color: var(--ink-soft); }
-  .ab-langs a:hover { border-color: var(--border-gold); color: var(--gold-bright); }
-  .ab-latest { list-style: none; margin: 0; padding: 0 22px; border: 1px solid var(--border-gold); border-radius: var(--radius-md); background: var(--panel-bg); box-shadow: var(--shadow-glass); }
-  .ab-latest .ab-post:last-child { border-bottom: 0; }
-  .ab-tools-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 4px; }
-  .ab-search { flex: 1 1 260px; min-height: 44px; padding: 10px 16px; border-radius: var(--radius-pill); border: 1px solid var(--border-strong); background: rgba(243, 233, 219, 0.04); color: var(--ink); font: inherit; font-size: 15px; }
-  .ab-search::placeholder { color: var(--ink-muted); }
-  .ab-search:focus { outline: none; border-color: var(--border-gold); }
-  .ab-empty { margin: 22px 0 0; color: var(--ink-muted); font-size: 15px; }
-  .ab-list { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--border); }
-  .ab-post { padding: 20px 0 22px; border-bottom: 1px solid var(--border); }
-  .ab-post[hidden] { display: none; }
-  .ab-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-bottom: 6px; font-size: 12.5px; letter-spacing: 0.06em; color: var(--ink-muted); }
-  .ab-meta .tool-cat { font-size: 11px; }
-  .ab-title { margin: 0; font-family: inherit; font-size: 19px; line-height: 1.35; font-weight: 500; color: var(--ink); }
-  .ab-title .ar, .ab-desc .ar { font-family: var(--font-ar); font-size: 1.25em; color: var(--gold-bright); font-weight: 400; }
-  .ab-desc { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink-soft); max-width: 680px; }
-  .ab-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-  .ab-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 16px; border-radius: var(--radius-pill); font-size: 14px; line-height: 1.2; transition: all 0.25s var(--ease); }
-  .ab-btn-main { background: var(--gold); border: 1px solid var(--gold); color: var(--bg); font-weight: 500; }
-  .ab-btn-main:hover { background: var(--gold-bright); border-color: var(--gold-bright); }
-  .ab-btn-ig { border: 1px solid var(--border-strong); color: var(--ink-soft); }
-  .ab-btn-ig:hover { border-color: var(--border-gold); color: var(--ink); }
-  .ab-writings { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
-  .ab-writings a { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); color: var(--ink-soft); font-size: 16px; }
-  .ab-writings a:hover { color: var(--gold-bright); }
-  .ab-writings span:last-child { color: var(--ink-muted); font-size: 13px; white-space: nowrap; }
-  .ab-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 14px; }
-  .ab-mail a { font-family: var(--font-display); font-size: clamp(20px, 3.4vw, 26px); color: var(--gold-bright); word-break: break-all; }
-  @media (max-width: 560px) {
-    .ab-hero { gap: 18px 16px; }
-    .ab-hero-emblem { width: 64px; height: 64px; padding: 11px; border-radius: 18px; }
-    .ab-hero h1 { font-size: 36px; }
-    .ab-cta .ab-btn { flex: 0 1 auto; }
-    .ab-sec { padding-top: 44px; }
-    .ab-grid { grid-template-columns: 1fr; gap: 10px; }
-    .ab-title { font-size: 17.5px; }
-    .ab-btn { flex: 1 1 auto; justify-content: center; }
-    .ab-latest { padding: 0 16px; }
+  html{scroll-behavior:smooth}
+  .ab-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+  .ab-cta-main{
+    display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 18px;
+    border-radius:999px;background:var(--hero-gold);border:1px solid var(--hero-gold);
+    color:#07140f;font-weight:700;font-size:.9rem;transition:opacity .18s ease;
+  }
+  .ab-cta-main:hover{opacity:.92}
+  .ab-cta-ghost{
+    display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 18px;
+    border-radius:999px;background:rgba(216,177,95,.14);border:1px solid rgba(216,177,95,.48);
+    color:#f3d992;font-weight:600;font-size:.9rem;transition:background .18s ease,border-color .18s ease,color .18s ease;
+  }
+  .ab-cta-ghost:hover{background:rgba(216,177,95,.26);border-color:#f3d992;color:#fff}
+
+  .ab-jump a.is-active{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+
+  .ab-sec{padding-top:42px;scroll-margin-top:68px}
+  .ab-sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin-bottom:16px}
+  .ab-sec-head h2{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(1.45rem,3vw,1.85rem);line-height:1.18;color:var(--ink)}
+  .ab-sec-head h2 em{color:var(--accent);font-style:italic}
+  .ab-sec-head .ab-sec-note{font-size:.84rem;font-weight:600;letter-spacing:.05em;color:var(--muted)}
+
+  /* Uygulama & Araç kartları */
+  .ab-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  @media (max-width:960px){.ab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:600px){.ab-grid{grid-template-columns:1fr}}
+
+  .tool-card{
+    padding:18px 20px;border-radius:var(--radius);
+    border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);
+    display:flex;flex-direction:column;gap:6px;color:var(--ink);
+    transition:border-color .18s ease,transform .18s ease;
+  }
+  .tool-card:hover{border-color:var(--accent)}
+  .tool-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .tool-name{font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--ink)}
+  .tool-ext{color:var(--accent);font-weight:700;font-size:1rem;flex:none}
+  .tool-desc{margin:4px 0 0;font-size:.91rem;color:var(--ink-soft);line-height:1.58}
+  .ab-card-tag{
+    display:inline-block;margin-top:auto;padding-top:10px;
+    font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);
+  }
+  .ab-langs{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:12px}
+  .ab-langs a{
+    padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);
+    font-size:.78rem;font-weight:600;color:var(--ink-soft);
+  }
+  .ab-langs a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+
+  /* Son gönderi & Gönderi listesi */
+  .ab-latest{
+    list-style:none;margin:0;padding:4px 20px;
+    border:1px solid var(--border-gold);border-inline-start:4px solid var(--gold);
+    border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow);
+  }
+  .ab-latest .ab-post:last-child{border-bottom:0}
+
+  .ab-tools-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+  .ab-search{
+    flex:1 1 280px;min-height:42px;padding:9px 16px;border-radius:999px;
+    border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:.93rem;
+  }
+  .ab-search::placeholder{color:var(--muted)}
+  .ab-search:focus{outline:none;border-color:var(--accent)}
+
+  .filter-bar{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
+  .filter-btn{
+    cursor:pointer;min-height:36px;padding:6px 14px;border-radius:999px;
+    border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+    font:600 .84rem var(--ui);display:inline-flex;align-items:center;gap:7px;
+    transition:background .18s ease,border-color .18s ease,color .18s ease;
+  }
+  .filter-btn:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--ink)}
+  .filter-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+  .filter-count{
+    font-size:.74rem;font-weight:700;padding:1px 7px;border-radius:999px;
+    background:rgba(11,50,38,.09);color:inherit;
+  }
+  :root[data-theme="dark"] .filter-count{background:rgba(255,255,255,.10)}
+  .filter-btn[aria-pressed="true"] .filter-count{background:rgba(255,255,255,.22)}
+  :root[data-theme="dark"] .filter-btn[aria-pressed="true"] .filter-count{background:rgba(7,20,15,.22)}
+
+  .ab-empty{margin:20px 0 0;color:var(--muted);font-size:.95rem}
+  .ab-list{
+    list-style:none;margin:12px 0 0;padding:0;
+    display:flex;flex-direction:column;gap:10px;
+  }
+  .ab-list .ab-post{
+    padding:18px 20px;border-radius:var(--radius);
+    border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);
+  }
+  .ab-latest .ab-post{padding:16px 0;border-bottom:1px solid var(--line)}
+  .ab-post[hidden]{display:none}
+  .ab-meta{
+    display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:6px;
+    font-size:.8rem;font-weight:600;letter-spacing:.04em;color:var(--muted);
+  }
+  .ab-meta .tool-cat{
+    font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding:2px 9px;border-radius:999px;background:var(--gold-soft);color:var(--gold);
+    border:1px solid var(--border-gold);
+  }
+  .ab-title{margin:0;font-family:var(--serif);font-size:1.2rem;line-height:1.35;font-weight:700;color:var(--ink)}
+  .ab-title .ar,.ab-desc .ar{font-family:var(--ar);font-size:1.28em;color:var(--accent);font-weight:400}
+  .ab-desc{margin:6px 0 0;font-size:.94rem;line-height:1.6;color:var(--ink-soft);max-width:74ch}
+  .ab-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ab-btn{
+    display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:7px 15px;
+    border-radius:999px;font-size:.86rem;font-weight:600;line-height:1.2;
+    transition:background .18s ease,border-color .18s ease,color .18s ease,opacity .18s ease;
+  }
+  .ab-btn-main{background:var(--accent);border:1px solid var(--accent);color:var(--on-accent)}
+  .ab-btn-main:hover{opacity:.92}
+  .ab-btn-ig{border:1px solid var(--line);background:var(--bg);color:var(--ink-soft)}
+  .ab-btn-ig:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+
+  /* Yazılar & İletişim */
+  .ab-writings{
+    list-style:none;margin:0;padding:0;
+    border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .ab-writings li+li{border-top:1px solid var(--line)}
+  .ab-writings a{
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    padding:14px 18px;color:var(--ink);font-size:.96rem;font-weight:500;
+    transition:background .18s ease,color .18s ease;
+  }
+  .ab-writings a:hover{background:var(--accent-soft);color:var(--accent)}
+  .ab-writings span:last-child{color:var(--muted);font-size:.8rem;white-space:nowrap}
+
+  .ab-contact-card{
+    padding:20px 22px;border-radius:var(--radius);
+    border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);
+  }
+  .ab-mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:10px 0 14px}
+  .ab-mail a{font-family:var(--serif);font-size:clamp(1.15rem,3vw,1.5rem);font-weight:700;color:var(--accent);word-break:break-all}
+  .copy-btn{
+    cursor:pointer;min-height:36px;padding:6px 14px;border-radius:999px;
+    border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);font:600 .84rem var(--ui);
+  }
+  .copy-btn:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+
+  @media (max-width:560px){
+    .ab-sec{padding-top:34px}
+    .ab-title{font-size:1.1rem}
+    .ab-btn{flex:1 1 auto;justify-content:center}
+    .ab-latest{padding:4px 14px}
+    .ab-list .ab-post{padding:15px 16px}
   }
 </style>
 </head>
 <body>
 
-<header class="subpage-header" style="padding-bottom: 8px">
-  <div class="container subpage-hero-content">
-    <div class="subpage-topbar" style="margin-bottom: 40px">
-      <a class="back-pill" href="../">← Tümerkan Çimen</a>
-      <span class="subpage-meta-chip"><span data-sayac="toplam">35</span> gönderi</span>
+<header>
+  <div class="brandbar">
+    <div class="in">
+      <a class="brand" href="./">
+        <img class="brandlogo" src="../img/aibic-logo.png" alt="Aibic" width="42" height="42">
+        <span><b>Aibic · @aibic.tr</b><small>Arapça · Yapay Zekâ · Akademi</small></span>
+      </a>
+      <nav class="eco-links" aria-label="Aibic ekosistemi">
+        <button type="button" id="themeBtn" class="theme-btn" aria-label="Karanlık moda geç" title="Tema değiştir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">YDS Arapça ↗</a>
+        <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer">İ'râb Motoru ↗</a>
+        <a href="../belagat/">Belâgat Atölyesi ↗</a>
+        <a href="../harita/">Harita &amp; Silsileler ↗</a>
+        <a href="../lehce/">Lehçe Sözlüğü ↗</a>
+        <a href="../index.html">Site ↗</a>
+      </nav>
     </div>
+  </div>
+
+  <div class="hero">
+    <h1>Aibic <em>Her Şey Tek Yerde</em></h1>
+    <span class="ar-sub" lang="ar" dir="rtl">آيبِيك · لِلعَرَبِيَّةِ وَالذَّكَاءِ الاصْطِنَاعِي</span>
+    <span class="hero-eyebrow">@aibic.tr · Uygulamalar, Araçlar ve Günlük Paylaşımlar</span>
+    <div class="orn"><svg viewBox="0 0 40 16" aria-hidden="true"><path d="M20 1l7 7-7 7-7-7z"/><path d="M20 5l3 3-3 3-3-3z" fill="#07140f"/><path d="M8 5l3 3-3 3-3-3zM32 5l3 3-3 3-3-3z"/></svg></div>
+    <p class="sub">Arapça öğrenenlere, akademide çalışanlara yapay zekâ araçları. Uygulamalar, açık kaynak skill'ler ve Instagram'da "bağlantı biyografide" dediğim her paylaşım burada.</p>
+    <p class="by">Hazırlayan: Tümerkan Çimen</p>
+    <div class="ab-cta">
+      <a class="ab-cta-main" href="#gonderiler">Gönderi bağlantıları ↓</a>
+      <a class="ab-cta-ghost" href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener noreferrer">Instagram'da takip et ↗</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><b data-sayac="toplam">35</b><span>Gönderi</span></div>
+      <div class="hero-stat"><b data-sayac="araclar">32</b><span>Araç Seçkisi</span></div>
+      <div class="hero-stat"><b data-sayac="son-tarih">14 Aralık 2026</b><span>Son Paylaşım</span></div>
+    </div>
+    <img class="hs hs-pill" src="../img/ay-isigi.webp" alt="" aria-hidden="true" width="736" height="1308" loading="lazy">
+    <img class="hs hs-dot" src="../img/palmiye.webp" alt="" aria-hidden="true" width="736" height="1307" loading="lazy">
   </div>
 </header>
 
-<main class="tools-section" style="padding-top: 0">
-  <div class="container">
+<nav class="tabs-bar ab-jump" aria-label="Sayfa bölümleri">
+  <div class="tabs-inner">
+    <a class="tool-tab is-active" href="#son">Son gönderi</a>
+    <a class="tool-tab" href="#uygulamalar">Uygulamalar</a>
+    <a class="tool-tab" href="#araclar">Araçlar</a>
+    <a class="tool-tab" href="#gonderiler">Bütün gönderiler</a>
+    <a class="tool-tab" href="#yazilar">Yazılar</a>
+    <a class="tool-tab" href="#iletisim">İletişim</a>
+  </div>
+</nav>
 
-    <div class="ab-hero">
-      <div class="ab-hero-emblem"><img src="../img/aibic-emblem.svg" alt="aibic amblemi"></div>
-      <div>
-        <p class="eyebrow" style="margin: 0" lang="en">aibic · @aibic.tr</p>
-        <h1 class="section-heading" style="margin-bottom: 0">Her şey <em>tek yerde</em></h1>
-      </div>
-      <p class="tools-intro">Arapça öğrenenlere, akademide çalışanlara yapay zekâ araçları. Uygulamalar, araçlar ve Instagram'da "bağlantı biyografide" dediğim her şey burada.</p>
-      <div class="ab-cta">
-        <a class="ab-btn ab-btn-main" href="#gonderiler">Gönderi bağlantıları ↓</a>
-        <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener noreferrer">Instagram'da takip et ↗</a>
-      </div>
+<main class="container">
+
+  <section id="son" class="ab-sec">
+    <div class="ab-sec-head">
+      <h2>Son <em>gönderi</em></h2>
+      <span class="ab-sec-note" data-sayac="son-tarih">14 Aralık 2026</span>
     </div>
-
-    <nav class="ab-jump" aria-label="Sayfa bölümleri">
-      <a href="#son">Son gönderi</a>
-      <a href="#uygulamalar">Uygulamalar</a>
-      <a href="#araclar">Araçlar</a>
-      <a href="#gonderiler">Bütün gönderiler</a>
-      <a href="#yazilar">Yazılar</a>
-      <a href="#iletisim">İletişim</a>
-    </nav>
-
-    <section id="son" class="ab-sec">
-      <div class="ab-sec-head">
-        <h2>Son <em>gönderi</em></h2>
-        <span class="ab-sec-note" data-sayac="son-tarih">14 Aralık 2026</span>
-      </div>
-      <ul class="ab-latest">
-      <!-- SON:BASLA -->
+    <ul class="ab-latest">
+    <!-- SON:BASLA -->
       <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-14">14 Aralık</time><span class="tool-cat">Reels</span></div>
         <h3 class="ab-title">Arapça araştırma için 5 MCP</h3>
@@ -140,92 +249,94 @@
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Dg6319oJ3vt/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
-      <!-- SON:BITIR -->
-      </ul>
-    </section>
+    <!-- SON:BITIR -->
+    </ul>
+  </section>
 
-    <section id="uygulamalar" class="ab-sec">
-      <div class="ab-sec-head">
-        <h2>Uygulamalar</h2>
-        <span class="ab-sec-note">web · Android</span>
-      </div>
-      <div class="ab-grid">
-        <a class="tool-card" href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">
-          <div class="tool-head"><span class="tool-name">Aibic YDS Arapça</span><span class="tool-ext" aria-hidden="true">↗</span></div>
-          <p class="tool-desc">YDS ve YÖKDİL Arapça için 1.000'i aşkın soru, süreli deneme, kelime kartları, okuma parçaları ve yanlış defteri.</p>
-          <span class="ab-card-tag">Web · iPhone'da "Ana Ekrana Ekle"</span>
-        </a>
-        <a class="tool-card" href="https://github.com/tumerkancimen/yds-yokdil-arapca/releases/latest/download/aibic-yds-arapca.apk" rel="noopener noreferrer">
-          <div class="tool-head"><span class="tool-name">Aibic YDS Arapça · Android</span><span class="tool-ext" aria-hidden="true">↓</span></div>
-          <p class="tool-desc">Aynı uygulamanın çevrimdışı çalışan Android sürümü. APK dosyası olarak iner.</p>
-          <span class="ab-card-tag">Android · APK</span>
-        </a>
-        <a class="tool-card" href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer">
-          <div class="tool-head"><span class="tool-name">İ'râb Motoru</span><span class="tool-ext" aria-hidden="true">↗</span></div>
-          <p class="tool-desc">Arapça kelime ve cümleyi sarf, nahiv, anlam ve belâgat katmanlarında çözümler.</p>
-          <span class="ab-card-tag">Web</span>
-        </a>
-        <a class="tool-card" href="../belagat/">
-          <div class="tool-head"><span class="tool-name">Belâgat &amp; Edebiyat Atölyesi</span><span class="tool-ext" aria-hidden="true">→</span></div>
-          <p class="tool-desc">104 kavramlık sözlük, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, 26 tez önerisi ve 281 temel eser.</p>
-          <span class="ab-card-tag">Araştırma Merkezi</span>
-        </a>
-        <a class="tool-card" href="../harita/">
-          <div class="tool-head"><span class="tool-name">Arap Şiiri &amp; Belâgat Haritası</span><span class="tool-ext" aria-hidden="true">→</span></div>
-          <p class="tool-desc">67 Arap şairi ve belâgat âlimi, 44 şehir, 4 kuramsal silsile rotası, 115 çalışma ve Hangi Eser Kimin oyunu.</p>
-          <span class="ab-card-tag">Etkileşimli Atlas</span>
-        </a>
-        <a class="tool-card" href="../lehce/">
-          <div class="tool-head"><span class="tool-name">Ürdün &amp; Şam Lehçe Sözlüğü</span><span class="tool-ext" aria-hidden="true">→</span></div>
-          <p class="tool-desc">800 günlük Arapça kelime ve sokak ifadesi: anlık arama, telaffuz, çalışma kartları ve günlük 6'lı eşleştirme.</p>
-          <span class="ab-card-tag">Sözlük · Kartlar</span>
-        </a>
-      </div>
-    </section>
+  <section id="uygulamalar" class="ab-sec">
+    <div class="ab-sec-head">
+      <h2>Uygulamalar</h2>
+      <span class="ab-sec-note">Web · Android · Ücretsiz</span>
+    </div>
+    <div class="ab-grid">
+      <a class="tool-card" href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">
+        <div class="tool-head"><span class="tool-name">Aibic YDS Arapça</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+        <p class="tool-desc">YDS ve YÖKDİL Arapça için 1.000'i aşkın soru, süreli deneme, kelime kartları, okuma parçaları ve yanlış defteri.</p>
+        <span class="ab-card-tag">Web · iPhone'da "Ana Ekrana Ekle"</span>
+      </a>
+      <a class="tool-card" href="https://github.com/tumerkancimen/yds-yokdil-arapca/releases/latest/download/aibic-yds-arapca.apk" rel="noopener noreferrer">
+        <div class="tool-head"><span class="tool-name">Aibic YDS Arapça · Android</span><span class="tool-ext" aria-hidden="true">↓</span></div>
+        <p class="tool-desc">Aynı uygulamanın çevrimdışı çalışan Android sürümü. APK dosyası olarak iner.</p>
+        <span class="ab-card-tag">Android · APK</span>
+      </a>
+      <a class="tool-card" href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer">
+        <div class="tool-head"><span class="tool-name">İ'râb Motoru</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+        <p class="tool-desc">Arapça kelime ve cümleyi sarf, nahiv, anlam ve belâgat katmanlarında çözümler.</p>
+        <span class="ab-card-tag">Web</span>
+      </a>
+      <a class="tool-card" href="../belagat/">
+        <div class="tool-head"><span class="tool-name">Belâgat &amp; Edebiyat Atölyesi</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+        <p class="tool-desc">104 kavramlık sözlük, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, 26 tez önerisi ve 281 temel eser.</p>
+        <span class="ab-card-tag">Araştırma Merkezi</span>
+      </a>
+      <a class="tool-card" href="../harita/">
+        <div class="tool-head"><span class="tool-name">Arap Şiiri &amp; Belâgat Haritası</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+        <p class="tool-desc">101 Arap şairi ve belâgat âlimi, 52 şehir, 6 silsile rotası, 115 akademik çalışma ve Hangi Eser Kimin oyunu.</p>
+        <span class="ab-card-tag">Etkileşimli Atlas</span>
+      </a>
+      <a class="tool-card" href="../lehce/">
+        <div class="tool-head"><span class="tool-name">Ürdün &amp; Şam Lehçe Sözlüğü</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+        <p class="tool-desc">800 günlük Arapça kelime ve sokak ifadesi: anlık arama, telaffuz, çalışma kartları ve günlük 6'lı eşleştirme.</p>
+        <span class="ab-card-tag">Sözlük · Kartlar</span>
+      </a>
+    </div>
+  </section>
 
-    <section id="araclar" class="ab-sec">
-      <div class="ab-sec-head">
-        <h2>Araçlar ve <em>skill'ler</em></h2>
-      </div>
-      <div class="ab-grid">
-        <a class="tool-card" href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">
-          <div class="tool-head"><span class="tool-name">Claude skill'lerim</span><span class="tool-ext" aria-hidden="true">↗</span></div>
-          <p class="tool-desc">Akademik araştırma asistanı, YDS çalışma asistanı, soru bankası ve diğerleri. Hepsi GitHub'da, herkese açık ve MIT lisanslı.</p>
+  <section id="araclar" class="ab-sec">
+    <div class="ab-sec-head">
+      <h2>Araçlar ve <em>skill'ler</em></h2>
+    </div>
+    <div class="ab-grid">
+      <a class="tool-card" href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">
+        <div class="tool-head"><span class="tool-name">Claude skill'lerim</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+        <p class="tool-desc">Akademik araştırma asistanı, YDS çalışma asistanı, soru bankası ve diğerleri. Hepsi GitHub'da, herkese açık ve MIT lisanslı.</p>
+        <span class="ab-card-tag">GitHub · Açık Kaynak</span>
+      </a>
+      <a class="tool-card" href="../araclar/kitap-ceviri/">
+        <div class="tool-head"><span class="tool-name">Kitap Çevirisi skill'i</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+        <p class="tool-desc">Uzun metni dipnotları ve içindekiler tablosuyla eksiksiz bir Word dosyasına çevirir.</p>
+        <span class="ab-card-tag">Skill Rehberi</span>
+      </a>
+      <div class="tool-card">
+        <a href="../araclar.html" style="display:block;color:inherit">
+          <div class="tool-head"><span class="tool-name">Araç seçkisi</span><span class="tool-ext" aria-hidden="true">↗</span></div>
+          <p class="tool-desc">Kullandığım ve tanıttığım <span data-sayac="araclar">32</span> araç: başkalarının skill'leri, İslami ilim MCP'leri, akademik araçlar.</p>
         </a>
-        <a class="tool-card" href="../araclar/kitap-ceviri/">
-          <div class="tool-head"><span class="tool-name">Kitap Çevirisi skill'i</span><span class="tool-ext" aria-hidden="true">→</span></div>
-          <p class="tool-desc">Uzun metni dipnotları ve içindekiler tablosuyla eksiksiz bir Word dosyasına çevirir.</p>
-        </a>
-        <div class="tool-card">
-          <a href="../araclar.html" style="display: block">
-            <div class="tool-head"><span class="tool-name">Araç seçkisi</span><span class="tool-ext" aria-hidden="true">→</span></div>
-            <p class="tool-desc">Kullandığım ve tanıttığım <span data-sayac="araclar">32</span> araç: başkalarının skill'leri, İslami ilim MCP'leri, akademik araçlar.</p>
-          </a>
-          <div class="ab-langs" aria-label="Araç seçkisinin dilleri">
-            <a href="../araclar.html" hreflang="tr">Türkçe</a>
-            <a href="../en/araclar.html" hreflang="en">English</a>
-            <a href="../ar/araclar.html" hreflang="ar" lang="ar">العربية</a>
-          </div>
+        <div class="ab-langs" aria-label="Araç seçkisinin dilleri">
+          <a href="../araclar.html" hreflang="tr">Türkçe</a>
+          <a href="../en/araclar.html" hreflang="en">English</a>
+          <a href="../ar/araclar.html" hreflang="ar" lang="ar">العربية</a>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="gonderiler" class="ab-sec">
-      <div class="ab-sec-head">
-        <h2>Bütün <em>gönderiler</em></h2>
-        <span class="ab-sec-note">en yeni en üstte</span>
-      </div>
-      <div class="ab-tools-row">
-        <input class="ab-search" type="search" placeholder="Gönderilerde ara: Rubâiyyât, MCP, kıssa…" aria-label="Gönderilerde ara" data-ab-search>
-      </div>
-      <div class="filter-bar" role="group" aria-label="Gönderi türleri">
-        <button type="button" class="filter-btn" data-ab-filter="all" aria-pressed="true">Tümü <span class="filter-count" data-sayac="toplam">35</span></button>
-        <button type="button" class="filter-btn" data-ab-filter="arac" aria-pressed="false">Araçlar ve yapay zekâ <span class="filter-count" data-sayac="arac">16</span></button>
-        <button type="button" class="filter-btn" data-ab-filter="yds" aria-pressed="false">YDS · Rubâiyyât <span class="filter-count" data-sayac="yds">11</span></button>
-        <button type="button" class="filter-btn" data-ab-filter="edebiyat" aria-pressed="false">Kıssa, şiir, yazı <span class="filter-count" data-sayac="edebiyat">8</span></button>
-      </div>
-      <ol class="ab-list" reversed data-ab-list>
-      <!-- GONDERILER:BASLA -->
+  <section id="gonderiler" class="ab-sec">
+    <div class="ab-sec-head">
+      <h2>Bütün <em>gönderiler</em></h2>
+      <span class="ab-sec-note">en yeni en üstte</span>
+    </div>
+    <div class="ab-tools-row">
+      <input class="ab-search" type="search" placeholder="Gönderilerde ara: Rubâiyyât, MCP, kıssa…" aria-label="Gönderilerde ara" data-ab-search>
+    </div>
+    <div class="filter-bar" role="group" aria-label="Gönderi türleri">
+      <button type="button" class="filter-btn" data-ab-filter="all" aria-pressed="true">Tümü <span class="filter-count" data-sayac="toplam">35</span></button>
+      <button type="button" class="filter-btn" data-ab-filter="arac" aria-pressed="false">Araçlar ve yapay zekâ <span class="filter-count" data-sayac="arac">16</span></button>
+      <button type="button" class="filter-btn" data-ab-filter="yds" aria-pressed="false">YDS · Rubâiyyât <span class="filter-count" data-sayac="yds">11</span></button>
+      <button type="button" class="filter-btn" data-ab-filter="edebiyat" aria-pressed="false">Kıssa, şiir, yazı <span class="filter-count" data-sayac="edebiyat">8</span></button>
+    </div>
+    <ol class="ab-list" reversed data-ab-list>
+    <!-- GONDERILER:BASLA -->
       <li class="ab-post" data-ab-cat="arac">
         <div class="ab-meta"><time datetime="2026-12-14">14 Aralık</time><span class="tool-cat">Reels</span></div>
         <h3 class="ab-title">Arapça araştırma için 5 MCP</h3>
@@ -562,29 +673,30 @@
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/p/Df6gBHQDbLk/" target="_blank" rel="noopener noreferrer">Gönderi ↗</a>
         </div>
       </li>
-      <!-- GONDERILER:BITIR -->
-      </ol>
-      <p class="ab-empty" data-ab-empty hidden>Bu aramaya uyan gönderi yok. Başka bir kelime dene ya da bana yaz.</p>
-    </section>
+    <!-- GONDERILER:BITIR -->
+    </ol>
+    <p class="ab-empty" data-ab-empty hidden>Bu aramaya uyan gönderi yok. Başka bir kelime dene ya da bana yaz.</p>
+  </section>
 
-    <section id="yazilar" class="ab-sec">
-      <div class="ab-sec-head">
-        <h2>Yazılar</h2>
-        <a class="ab-sec-note" href="../#yazilar" style="color: var(--gold)">Hepsi ana sayfada →</a>
-      </div>
-      <ul class="ab-writings">
-        <li><a href="../yazilar/ashabul-karye.html"><span>Yâsîn Sûresinde Ashâbu'l-Karye Kıssası</span><span>makale · Arapça</span></a></li>
-        <li><a href="../yazilar/tekit-edatlari.html"><span>Kur'ân Meâllerinde Yâsîn Sûresi'ndeki Tekit Edatları</span><span>makale</span></a></li>
-        <li><a href="../yazilar/el-mivan.html"><span>el-Mi'vân: seslerin adları ve cetvel</span><span>tercüme</span></a></li>
-        <li><a href="../yazilar/siirler.html"><span>Şiirler</span><span>edebî</span></a></li>
-      </ul>
-    </section>
+  <section id="yazilar" class="ab-sec">
+    <div class="ab-sec-head">
+      <h2>Yazılar</h2>
+      <a class="ab-sec-note" href="../#yazilar" style="color:var(--accent)">Hepsi ana sayfada ↗</a>
+    </div>
+    <ul class="ab-writings">
+      <li><a href="../yazilar/ashabul-karye.html"><span>Yâsîn Sûresinde Ashâbu'l-Karye Kıssası</span><span>makale · Arapça</span></a></li>
+      <li><a href="../yazilar/tekit-edatlari.html"><span>Kur'ân Meâllerinde Yâsîn Sûresi'ndeki Tekit Edatları</span><span>makale</span></a></li>
+      <li><a href="../yazilar/el-mivan.html"><span>el-Mi'vân: seslerin adları ve cetvel</span><span>tercüme</span></a></li>
+      <li><a href="../yazilar/siirler.html"><span>Şiirler</span><span>edebî</span></a></li>
+    </ul>
+  </section>
 
-    <section id="iletisim" class="ab-sec">
-      <div class="ab-sec-head">
-        <h2>İletişim</h2>
-      </div>
-      <p class="tools-intro" style="margin-top: 0">Bir bağlantı çalışmıyorsa, aradığın gönderi burada yoksa ya da bir sorun varsa yaz.</p>
+  <section id="iletisim" class="ab-sec">
+    <div class="ab-sec-head">
+      <h2>İletişim</h2>
+    </div>
+    <div class="ab-contact-card">
+      <p style="margin:0;color:var(--ink-soft)">Bir bağlantı çalışmıyorsa, aradığın gönderi burada yoksa ya da bir sorun varsa yaz.</p>
       <div class="ab-mail">
         <a href="mailto:iletisim@tumerkancimen.com">iletisim@tumerkancimen.com</a>
         <button type="button" class="copy-btn" data-copy-text="iletisim@tumerkancimen.com" data-copied="Kopyalandı ✓">Kopyala</button>
@@ -592,48 +704,59 @@
       <div class="ab-links">
         <a class="ab-btn ab-btn-ig" href="https://ig.me/m/aibic.tr" target="_blank" rel="noopener noreferrer">Instagram'dan mesaj ↗</a>
         <a class="ab-btn ab-btn-ig" href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a class="ab-btn ab-btn-ig" href="../#iletisim">Tümerkan Çimen · ana site →</a>
+        <a class="ab-btn ab-btn-ig" href="../#iletisim">Tümerkan Çimen · ana site ↗</a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <footer class="subpage-footer" style="margin-top: 64px">
-      <a href="../">← Ana sayfa</a>
-      <a href="../araclar.html" style="color: var(--gold)">Araç seçkisi →</a>
-    </footer>
-  </div>
+  <footer class="site-footer">
+    <span>© 2026 Tümerkan Çimen · Aibic (@aibic.tr)</span>
+    <div class="footer-right">
+      <a href="../index.html">Ana sayfa ↗</a>
+      <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">YDS Arapça ↗</a>
+      <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer">İ'râb Motoru ↗</a>
+      <a href="../belagat/">Belâgat Atölyesi ↗</a>
+      <a href="../harita/">Harita &amp; Silsileler ↗</a>
+      <a href="../lehce/">Lehçe Sözlüğü ↗</a>
+      <a href="../araclar.html">Araç seçkisi ↗</a>
+    </div>
+  </footer>
+
 </main>
 
+<script src="../assets/aibic-theme.js?v=20261228"></script>
 <script>
 (function () {
   var list = document.querySelector('[data-ab-list]');
-  if (!list) return;
-  var posts = Array.prototype.slice.call(list.querySelectorAll('.ab-post'));
-  var btns = document.querySelectorAll('[data-ab-filter]');
-  var search = document.querySelector('[data-ab-search]');
-  var empty = document.querySelector('[data-ab-empty]');
-  var cat = 'all';
-  var fold = function (s) {
-    return s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ًͯ-ْٰ]/g, '').replace(/ı/g, 'i');
-  };
-  posts.forEach(function (p) { p._text = fold(p.textContent); });
-  var apply = function () {
-    var q = search ? fold(search.value.trim()) : '';
-    var shown = 0;
-    posts.forEach(function (p) {
-      var ok = (cat === 'all' || p.getAttribute('data-ab-cat') === cat) && (!q || p._text.indexOf(q) !== -1);
-      p.hidden = !ok;
-      if (ok) shown++;
+  if (list) {
+    var posts = Array.prototype.slice.call(list.querySelectorAll('.ab-post'));
+    var btns = document.querySelectorAll('[data-ab-filter]');
+    var search = document.querySelector('[data-ab-search]');
+    var empty = document.querySelector('[data-ab-empty]');
+    var cat = 'all';
+    var fold = function (s) {
+      return s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652\u0670]/g, '').replace(/ı/g, 'i');
+    };
+    posts.forEach(function (p) { p._text = fold(p.textContent); });
+    var apply = function () {
+      var q = search ? fold(search.value.trim()) : '';
+      var shown = 0;
+      posts.forEach(function (p) {
+        var ok = (cat === 'all' || p.getAttribute('data-ab-cat') === cat) && (!q || p._text.indexOf(q) !== -1);
+        p.hidden = !ok;
+        if (ok) shown++;
+      });
+      if (empty) empty.hidden = shown !== 0;
+    };
+    btns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        cat = btn.getAttribute('data-ab-filter');
+        btns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+        apply();
+      });
     });
-    if (empty) empty.hidden = shown !== 0;
-  };
-  btns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      cat = btn.getAttribute('data-ab-filter');
-      btns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-      apply();
-    });
-  });
-  if (search) search.addEventListener('input', apply);
+    if (search) search.addEventListener('input', apply);
+  }
   if ('IntersectionObserver' in window) {
     var links = {};
     document.querySelectorAll('.ab-jump a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
@@ -645,11 +768,20 @@
     }, { rootMargin: '-40% 0px -55% 0px' });
     document.querySelectorAll('.ab-sec').forEach(function (s) { io.observe(s); });
   }
+  document.querySelectorAll('[data-copy-text]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-copy-text');
+      var orig = btn.textContent;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(function () {
+          btn.textContent = btn.getAttribute('data-copied') || 'Kopyalandı ✓';
+          setTimeout(function () { btn.textContent = orig; }, 1800);
+        });
+      }
+    });
+  });
 })();
 </script>
-<script src="../assets/site.js?v=20261211"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="../assets/i18n-core.js?v=20261227"></script>
-<script src="../assets/site-i18n.js?v=20261227"></script>
 </body>
 </html>
