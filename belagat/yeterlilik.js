@@ -268,6 +268,159 @@
       opts: ['İbn Sinân el-Hafâcî (ö. 466/1074)', 'Rummânî (ö. 384/994)', 'Hattâbî (ö. 388/998)', 'Âmidî (ö. 370/981)'],
       ans: 0,
       note: 'Hafâcî, Halîl b. Ahmed’in mahreç sistemini geliştirerek kelimenin fesâhati için sekiz şart ortaya koymuştur.'
+    },
+    {
+      track: 'meani',
+      prompt: 'Cürcânî’nin «Delâilü’l-İ‘câz»ı ile Sekkâkî’nin «Miftâhu’l-Ulûm»u arasındaki temel yöntem farkı nedir?',
+      ar: 'المُقَارَنَةُ بَيْنَ الجُرْجَانِيّ وَالسَّكَّاكِيّ',
+      opts: ['Cürcânî tahlîlî/zevkî bir nazm kuramı sunar; Sekkâkî mantıkî-pedagojik tasnif kurar', 'Sekkâkî yalnızca şiirle ilgilenir; Cürcânî yalnız nesirle', 'Cürcânî bedî‘i reddeder; Sekkâkî sadece bedî‘ yazar', 'Her ikisi de sarfe teorisini savunur'],
+      ans: 0,
+      note: 'Belâgat tarihinde Cürcânî “edebî/tahlîlî mektep”, Sekkâkî-Kazvînî ise “kelâmî/mantıkî ders mektebi” olarak ayrılır.'
+    },
+    {
+      track: 'meani',
+      prompt: 'İki cümle arasında tam anlam birliği (bedel, atf-ı beyân, te’kîd) bulunduğunda «vâv» harfinin terk edilmesine ne ad verilir?',
+      ar: 'كَمَالُ الِاتِّصَال',
+      opts: ['Kemâl-i ittisâl (fasl vaciptir)', 'Kemâl-i inkıtâ (vasl vaciptir)', 'Tevassut beyne’l-kemâleyn', 'İsti’nâf-ı lafzî'],
+      ans: 0,
+      note: 'Fasl ve vasl bahsi belâgatın en ince konusudur; kemâl-i ittisâlde iki cümle tek cümle hükmünde olduğundan vâv getirilmez.'
+    },
+    {
+      track: 'beyan',
+      prompt: 'Teşbîh-i temsîlî ile istiâre-i temsîliyye arasındaki kesin fark nedir?',
+      ar: 'الفَرْقُ بَيْنَ التَّشْبِيهِ التَّمْثِيلِيِّ وَالِاسْتِعَارَةِ التَّمْثِيلِيَّة',
+      opts: ['Teşbîh-i temsîlîde iki tablo da zikredilir; istiâre-i temsîliyyede yalnız müşebbehün bih tablosu anılır', 'İstiâre-i temsîliyyede teşbih edatı zorunludur', 'Teşbîh-i temsîlî yalnız atasözlerinde olur', 'Aralarında fark yoktur'],
+      ans: 0,
+      note: '«أَرَاكَ تُقَدِّمُ رِجْلًا وَتُؤَخِّرُ أُخْرَى» tereddüt eden kişi için kullanıldığında istiâre-i temsîliyyedir.'
+    },
+    {
+      track: 'beyan',
+      prompt: 'İstiârede müşebbehün bihe uygun bir vasıf eklenmesine (terşîh) karşılık müşebbehe uygun vasıf eklenmesine ne denir?',
+      ar: 'التَّرْشِيحُ وَالتَّجْرِيد',
+      opts: ['Tecrîd (istiâre-i mücerrede)', 'Itlâk (istiâre-i mutlaka)', 'Tahyîl (istiâre-i tahyîliyye)', 'Tebe‘iyye'],
+      ans: 0,
+      note: 'Terşîh istiâreyi güçlendirdiği için belâgat açısından tecrîd ve ıtlâktan daha belîğ kabul edilir.'
+    },
+    {
+      track: 'bedi',
+      prompt: 'Bûsîrî’nin Kaside-i Bürde’sine nazîre olarak 145 beyitte 151 bedî‘ sanatını toplayan «el-Kâfiyetü’l-bedî‘iyye»nin müellifi kimdir?',
+      ar: 'الكَافِيَةُ البَدِيعِيَّة',
+      opts: ['Safiyyüddîn el-Hillî (ö. 750/1349)', 'İbn Hicce el-Hamevî (ö. 837/1434)', 'İbnü’l-Mu‘tez (ö. 296/908)', 'İbn Ma‘sûm (ö. 1119/1707)'],
+      ans: 0,
+      note: 'Safiyyüddîn el-Hillî bedîiyyât türünün resmî kurucusudur; ardından İbn Câbir el-Endelüsî ve İbn Hicce bu geleneği büyütmüştür.'
+    },
+    {
+      track: 'bedi',
+      prompt: 'Ebû Temmâm ile Buhtürî’nin şiirlerini «tab‘» (doğallık) ve «san‘at» (tasannu‘) ekseninde karşılaştıran «el-Muvâzene» kime aittir?',
+      ar: 'المُوَازَنَةُ بَيْنَ شِعْرِ أَبِي تَمَّامٍ وَالبُحْتُرِيّ',
+      opts: ['Ebü’l-Kāsım el-Âmidî (ö. 370/981)', 'Kādî Ali b. Abdülazîz el-Cürcânî', 'İbn Reşîk el-Kayrevânî', 'Kudâme b. Ca‘fer'],
+      ans: 0,
+      note: 'Âmidî, «el-Muvâzene»de Buhtürî’yi klasik amûdü’ş-şi‘re daha yakın bulur; Kādî el-Cürcânî ise Mütenebbî için «el-Vesâta»yı yazmıştır.'
+    },
+    {
+      track: 'miftah',
+      prompt: 'Teftâzânî’nin «el-Mutavvel»i üzerine yazdığı hâşiye ile Osmanlı medreselerinde yüzyıllarca süren «Teftâzânî–Seyyid Şerîf» tartışmasını başlatan âlim kimdir?',
+      ar: 'حَاشِيَةُ السَّيِّدِ الشَّرِيفِ عَلَى المُطَوَّل',
+      opts: ['Seyyid Şerîf el-Cürcânî (ö. 816/1413)', 'Bahâüddîn es-Sübkî (ö. 773/1372)', 'İsâmüddîn el-İsferâyînî (ö. 945/1538)', 'Ahmed Cevdet Paşa (ö. 1895)'],
+      ans: 0,
+      note: 'Molla Hüsrev ve Hasan Çelebi’nin hâşiyeleri de büyük ölçüde Teftâzânî ile Seyyid Şerîf arasındaki bu ince belâgat tartışmalarını hakemlik ederek sürdürür.'
+    },
+    {
+      track: 'miftah',
+      prompt: 'Felsefî poetika (tahyîl ve muhâkât) yaklaşımını Arap belâgatıyla birleştiren «Minhâcü’l-Bülegâ ve Sirâcü’l-Üdebâ» kime aittir?',
+      ar: 'مِنْهَاجُ البُلَغَاءِ وَسِرَاجُ الأُدَبَاء',
+      opts: ['Hâzim el-Kartâcennî (ö. 684/1285)', 'Ziyâüddîn İbnü’l-Esîr (ö. 637/1239)', 'Yahya b. Hamza el-Alevî (ö. 749/1348)', 'Celâleddîn es-Suyûtî (ö. 911/1505)'],
+      ans: 0,
+      note: 'Kartâcennî, İbn Sînâ’nın Poetik şerhindeki tahyîl kavramını Arap şiir tenkidine özgün biçimde uyarlamıştır.'
+    },
+    {
+      track: 'icaz',
+      prompt: 'Belâgatı «îcâz, teşbîh, istiâre, telâüm, fevâsıl, tecânüs, tasrîf, tazmîn, mübalağa, hüsn-i beyân» şeklinde on başlıkta inceleyen i‘câz risâlesi hangisidir?',
+      ar: 'النُّكَتُ فِي إِعْجَازِ القُرْآن',
+      opts: ['Rummânî — en-Nüket fî İ‘câzi’l-Kur’ân', 'Hattâbî — Beyânu İ‘câzi’l-Kur’ân', 'Bâkıllânî — İ‘câzü’l-Kur’ân', 'Zemahşerî — el-Keşşâf'],
+      ans: 0,
+      note: 'Rummânî, Hattâbî ve Abdülkāhir el-Cürcânî’nin risâleleri «Selâsü resâil fî i‘câzi’l-Kur’ân» adıyla birlikte neşredilmiştir.'
+    },
+    /* Uygulamalı Şâhid Tahlili Soruları (Doktora Yeterlilik) */
+    {
+      track: 'sahid',
+      prompt: '«وَلَكُمْ فِي القِصَاصِ حَيَاةٌ يَا أُولِي الأَلْبَابِ» (Bakara 2/179) âyeti belâgatta hangi sanatın en meşhur Kur’ân şâhididir?',
+      ar: 'وَلَكُمْ فِي القِصَاصِ حَيَاةٌ ﴿البقرة: ١٧٩﴾',
+      opts: ['Îcâz-ı kasr (ve aynı zamanda tıbâk-ı hafî)', 'Itnâb bi’t-tekrîr', 'Ta‘kîd-i ma‘nevî', 'İstiâre-i temsîliyye'],
+      ans: 0,
+      note: 'Câhiliye’deki «القتلُ أنفى للقتل» sözüne kıyasla daha az harfle daha derin ve olumlu bir anlam (“hayat”) verdiği için îcâz-ı kasrın zirve örneğidir.'
+    },
+    {
+      track: 'sahid',
+      prompt: '«وَيَوْمَ تَقُومُ السَّاعَةُ يُقْسِمُ المُجْرِمُونَ مَا لَبِثُوا غَيْرَ سَاعَةٍ» (Rûm 30/55) âyetinde «السَّاعَةُ» ve «سَاعَةٍ» kelimeleri arasındaki sanat nedir?',
+      ar: 'وَيَوْمَ تَقُومُ السَّاعَةُ ... غَيْرَ سَاعَةٍ ﴿الروم: ٥٥﴾',
+      opts: ['Cinâs-ı tâm (mümâsil)', 'Cinâs-ı nâkıs', 'Tevriye-i mücerrede', 'Müşâkele'],
+      ans: 0,
+      note: 'İlk “es-sâ‘a” kıyamet vakti, ikinci “sâ‘a” kısa bir zaman dilimi anlamındadır; harf sayısı, türü, harekesi ve sırası aynı olduğundan cinâs-ı tâmdır.'
+    },
+    {
+      track: 'sahid',
+      prompt: '«وَاشْتَعَلَ الرَّأْسُ شَيْبًا» (Meryem 19/4) âyetinde beyazlığın başta yayılışının ateşin tutuşmasına benzetilmesi ve isnadın başa çevrilmesi hangi belâgî derinliği taşır?',
+      ar: 'وَاشْتَعَلَ الرَّأْسُ شَيْبًا ﴿مريم: ٤﴾',
+      opts: ['İstiâre-i tebe‘iyye + isnadın başa çevrilmesiyle şümûl (her yanı kaplama)', 'Mecâz-ı mürsel (cüz’iyye)', 'Hüsn-i ta‘lîl', 'Üslûb-i hakîm'],
+      ans: 0,
+      note: 'Abdülkāhir el-Cürcânî, Delâilü’l-İ‘câz’da «اشتعل شيبُ الرأس» yerine «اشتعل الرأس شيبًا» denmesinin tüm başı kapsama (şümûl) anlamı kattığını tahlil eder.'
+    },
+    {
+      track: 'sahid',
+      prompt: '«فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا» (Tevbe 9/82) âyetinde iki anlamın ardından karşıtlarının sırayla getirilmesi hangi bedî‘ sanatıdır?',
+      ar: 'فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا ﴿التوبة: ٨٢﴾',
+      opts: ['Mukâbele (ikiye iki mukâbele)', 'Leff ü neşr-i müşevveş', 'Reddü’l-acüz ale’s-sadr', 'Tecâhül-i ârif'],
+      ans: 0,
+      note: 'Gülmek–az karşısında ağlamak–çok sırayla getirildiği için ma‘nevî bedî‘ sanatlarından mukâbeledir.'
+    },
+    {
+      track: 'sahid',
+      prompt: '«يَسْأَلُونَكَ عَنِ الأَهِلَّةِ قُلْ هِيَ مَوَاقِيتُ لِلنَّاسِ وَالحَجِّ» (Bakara 2/189) âyeti meânîde hangi üslubun klasik örneğidir?',
+      ar: 'يَسْأَلُونَكَ عَنِ الأَهِلَّةِ قُلْ هِيَ مَوَاقِيتُ لِلنَّاسِ ﴿البقرة: ١٨٩﴾',
+      opts: ['Üslûb-i hakîm (hilâf-ı muktezâ-yı zâhir)', 'İltifât (muhataptan gaibe)', 'Kasr-ı izâfî', 'Fasl bi-kemâli’l-inkıtâ'],
+      ans: 0,
+      note: 'Hilâlin astronomik sebebini soranlara, kendileri için daha faydalı olan “vakit ölçüsü” hikmetiyle cevap verilmesi üslûb-i hakîmdir.'
+    },
+    {
+      track: 'sahid',
+      prompt: 'Ebû Züeyb el-Hüzelî’nin «وَإِذَا المَنِيَّةُ أَنْشَبَتْ أَظْفَارَهَا ۞ أَلْفَيْتَ كُلَّ تَمِيمَةٍ لَا تَنْفَعُ» (Kâmil bahri) beytindeki temel beyân sanatı nedir?',
+      ar: 'وَإِذَا المَنِيَّةُ أَنْشَبَتْ أَظْفَارَهَا ۞ أَلْفَيْتَ كُلَّ تَمِيمَةٍ لَا تَنْفَعُ',
+      opts: ['İstiâre-i mekniyye (ölüm yırtıcı hayvana benzetilip “pençe” lâzımıyla anılmış)', 'Teşbîh-i belîğ', 'Kinâye-i mevsûf', 'Mecâz-ı mürsel'],
+      ans: 0,
+      note: 'Müşebbehün bih (yırtıcı hayvan) hazfedilmiş, ona ait olan «أَظْفَار» (pençeler) zikredilerek tahyîlî istiâre ile pekiştirilmiştir.'
+    },
+    {
+      track: 'sahid',
+      prompt: '«وَلَيْسَ قُرْبَ قَبْرِ حَرْبٍ قَبْرُ» beyti fesâhat bahsinde hangi kusurun klasik şâhididir?',
+      ar: 'وَلَيْسَ قُرْبَ قَبْرِ حَرْبٍ قَبْرُ',
+      opts: ['Tenâfür-i kelimât (kelimelerin ardışık telaffuz ağırlığı)', 'Za‘f-ı te’lîf', 'Muhâlefetü’l-kıyâs', 'Ta‘kîd-i ma‘nevî'],
+      ans: 0,
+      note: 'Her kelime tek başına fasih olmakla birlikte «قرب قبر حرب قبر» dizimi art arda üç kez okunduğunda dile ağır geldiği için kelâmın fesâhatini bozar.'
+    },
+    {
+      track: 'sahid',
+      prompt: '«تَعْلَمُ مَا فِي نَفْسِي وَلَا أَعْلَمُ مَا فِي نَفْسِكَ» (Mâide 5/116) âyetinde ikinci «نَفْسِكَ» kelimesinin ilkine eşlik ettiği için aynı lafızla zikredilmesi hangi sanattır?',
+      ar: 'تَعْلَمُ مَا فِي نَفْسِي وَلَا أَعْلَمُ مَا فِي نَفْسِكَ ﴿المائدة: ١١٦﴾',
+      opts: ['Müşâkele', 'Tevriye', 'İstihdâm', 'Tarsî‘'],
+      ans: 0,
+      note: 'Bir anlamı gerçek lafzı yerine, sözde ona eşlik eden başka bir kelimenin lafzıyla ifade etmeye müşâkele denir.'
+    },
+    {
+      track: 'sahid',
+      prompt: '«إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ بِغَيْرِ حِسَابٍ» (Zümer 39/10) âyetinde «إِنَّمَا» edatının meânîdeki temel görevi nedir?',
+      ar: 'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ ﴿الزمر: ١٠﴾',
+      opts: ['Kasr (hükmü sabredenlere özgüleme)', 'İstifhâm-ı inkârî', 'Temennî', 'Fasl-ı mutlak'],
+      ans: 0,
+      note: 'Kasrın dört meşhur yolundan biri olan «إِنَّمَا» muhatabın bildiği veya biliyor sayıldığı bir hükümde tahsis ifade eder.'
+    },
+    {
+      track: 'sahid',
+      prompt: '«وَمَنْ رَحْمَتِهِ جَعَلَ لَكُمُ اللَّيْلَ وَالنَّهَارَ لِتَسْكُنُوا فِيهِ وَلِتَبْتَغُوا مِنْ فَضْلِهِ» (Kasas 28/73) âyetinde gece ve gündüzü anıp ardından her birine ait hikmeti sırayla zikretmek hangi bedî‘ sanatıdır?',
+      ar: 'جَعَلَ لَكُمُ اللَّيْلَ وَالنَّهَارَ لِتَسْكُنُوا فِيهِ وَلِتَبْتَغُوا مِنْ فَضْلِهِ ﴿القصص: ٧٣﴾',
+      opts: ['Leff ü neşr-i müretteb', 'Cem‘ maa’t-tefrîk', 'Teksîm', 'Tecdîd-i istiare'],
+      ans: 0,
+      note: 'Gece → sükûnet, gündüz → fazl-ı ilâhîyi arama şeklinde aynı sırayla açıldığı için leff ü neşr-i mürettebtir.'
     }
   ];
 
@@ -318,6 +471,15 @@
       sub:   { tr: 'Âmil, illet, i‘lâl-ibdâl, nazm teorisi, sarfe ve ihticâc dönemi', ar: 'العامل والعلة والإعلال ونظرية النظم والصرفة وعصر الاحتجاج', en: 'Governance, causes, weak-letter shifts, naẓm, and i‘jāz debates', fa: 'عامل، علت، اعلال، نظریه نظم، صرفه و عصر احتجاج' }
     },
     {
+      id: 'sahid',
+      level: 'DR UYGULAMA',
+      qCount: 10,
+      medalId: 'icaz_madalya',
+      onlyTrackExtra: true,
+      title: { tr: 'Şâhid Tahlili Atölyesi (Âyet & Beyit)', ar: 'ورشة تحليل الشواهد القرآنية والشعرية', en: 'Proof-Text (Shāhid) Analysis Lab', fa: 'کارگاه تحلیل شواهد قرآنی و شعری' },
+      sub:   { tr: 'Tam harekeli 10 klasik âyet ve beyitte adım adım belâgat tahlili (Doktora yeterlilik)', ar: 'تحليل بلاغي تطبيقي لعشرة شواهد قرآنية وشعرية مشكولة', en: 'Applied rhetorical analysis on 10 vocalized verses & poetic couplets', fa: 'تحلیل بلاغی کاربردی ده شاهد قرآنی و شعری با اعراب کامل' }
+    },
+    {
       id: 'doktora',
       level: 'DR SİMÜLASYON',
       qCount: 15,
@@ -327,6 +489,84 @@
       sub:   { tr: 'Tüm alanlardan 15 ileri düzey soru · %70 başarı barajı · Büyük Nişan ödülü', ar: '15 سؤالًا متقدمًا من جميع الفروع · حدّ النجاح 70% · الوسام الأكبر', en: '15 advanced mixed questions · 70% pass threshold · Grand Order', fa: '۱۵ پرسش پیشرفته از همه حوزه‌ها · حد نصاب ۷۰٪ · نشان عالی' }
     }
   ];
+
+  /* Web Audio API — Hafif ve Kapatılabilir Sesli Geri Bildirim */
+  const SOUND_KEY = 'aibic_sfx_muted';
+  let audioCtx = null;
+  function isMuted() { try { return localStorage.getItem(SOUND_KEY) === '1'; } catch (_) { return false; } }
+  function setMuted(v) { try { localStorage.setItem(SOUND_KEY, v ? '1' : '0'); } catch (_) {} }
+  function playTone(kind) {
+    if (isMuted()) return;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const now = audioCtx.currentTime;
+      const playNote = (freq, start, dur, vol) => {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = kind === 'bad' ? 'triangle' : 'sine';
+        osc.frequency.setValueAtTime(freq, now + start);
+        g.gain.setValueAtTime(0.001, now + start);
+        g.gain.exponentialRampToValueAtTime(vol, now + start + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + start + dur);
+        osc.connect(g); g.connect(audioCtx.destination);
+        osc.start(now + start); osc.stop(now + start + dur + 0.02);
+      };
+      if (kind === 'ok') { playNote(587.3, 0, 0.14, 0.09); playNote(880, 0.08, 0.22, 0.08); }
+      else if (kind === 'bad') { playNote(220, 0, 0.16, 0.07); playNote(185, 0.09, 0.18, 0.06); }
+      else if (kind === 'win') { [523.2, 659.2, 783.9, 1046.5].forEach((f, i) => playNote(f, i * 0.08, 0.32, 0.09)); }
+    } catch (_) {}
+  }
+
+  /* Madalya / Berat Kartını 1080x1080 PNG olarak indir */
+  function downloadMedalPng(medal, rankName, xp, lang) {
+    const W = 1080, H = 1080;
+    const canvas = document.createElement('canvas');
+    canvas.width = W; canvas.height = H;
+    const ctx = canvas.getContext('2d');
+    const grad = ctx.createRadialGradient(W / 2, H * 0.38, 60, W / 2, H / 2, 760);
+    grad.addColorStop(0, '#12382b');
+    grad.addColorStop(0.65, '#071b14');
+    grad.addColorStop(1, '#040e0a');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = '#d6b05e'; ctx.lineWidth = 5;
+    ctx.strokeRect(42, 42, W - 84, H - 84);
+    ctx.strokeStyle = 'rgba(243,217,146,0.38)'; ctx.lineWidth = 1.5;
+    ctx.strokeRect(58, 58, W - 116, H - 116);
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#d6b05e';
+    ctx.font = '600 24px Georgia, serif';
+    ctx.fillText('AIBIC BELÂGAT & EDEBİYAT ATÖLYESİ · YETERLİLİK BERATI', W / 2, 128);
+
+    const svgBlob = new Blob([medal.svg.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" ')], { type: 'image/svg+xml;charset=utf-8' });
+    const url = URL.createObjectURL(svgBlob);
+    const img = new Image();
+    img.onload = () => {
+      ctx.drawImage(img, (W - 420) / 2, 175, 420, 420);
+      URL.revokeObjectURL(url);
+      ctx.fillStyle = '#f8f2e2';
+      ctx.font = 'bold 46px Georgia, serif';
+      ctx.fillText(pickLoc(medal.title, lang), W / 2, 680);
+      ctx.fillStyle = '#e2be6c';
+      ctx.font = '600 28px Georgia, serif';
+      ctx.fillText(`${rankName} · ${xp} XP`, W / 2, 745);
+      ctx.fillStyle = 'rgba(243,239,228,0.78)';
+      ctx.font = '400 24px system-ui, sans-serif';
+      ctx.fillText(pickLoc(medal.desc, lang), W / 2, 808);
+      ctx.fillStyle = '#72d9a8';
+      ctx.font = '600 22px system-ui, sans-serif';
+      ctx.fillText('Tümerkan Çimen · tumerkancimen.com/belagat · @aibic.tr', W / 2, 975);
+      const a = document.createElement('a');
+      a.download = `aibic-berat-${medal.id}.png`;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+    };
+    img.src = url;
+  }
 
   function loadState() {
     try {
@@ -407,6 +647,10 @@
       }
     }
 
+    if (track.onlyTrackExtra) {
+      return shuffle(qs).slice(0, track.qCount);
+    }
+
     const needGlossary = Math.max(0, track.qCount - qs.length);
     if (needGlossary > 0) {
       const indexedAll = CORE.glossary.map((item, idx) => ({ item, idx }));
@@ -453,6 +697,7 @@
 
   window.BELAGAT_YETERLILIK = {
     spawnConfetti,
+    playTone,
     render: function (host, ctx) {
       const { CORE, lang, esc, T, gEntry } = ctx;
       const st = loadState();
@@ -483,7 +728,7 @@
               <button type="button" class="pill-btn" id="yetBack">${esc(T('yetBackHub'))}</button>
             </div>
           </div>`;
-          if (passed || newlyUnlocked.length) spawnConfetti($('#yetDoneBox'));
+          if (passed || newlyUnlocked.length) { spawnConfetti($('#yetDoneBox')); playTone('win'); }
           host.querySelector('#yetRetry').onclick = () => {
             activeExam = { track: ex.track, qs: buildTrackQuestions(ex.track, CORE, gEntry), idx: 0, ok: 0, streak: 0, done: false, earnedXp: 0, newMedals: [] };
             window.BELAGAT_YETERLILIK.render(host, ctx);
@@ -531,7 +776,7 @@
             if (q.picked !== null) return;
             const pick = Number(btn.dataset.yopt);
             q.picked = pick;
-            if (pick === q.ansIdx) { ex.ok++; ex.streak++; } else { ex.streak = 0; }
+            if (pick === q.ansIdx) { ex.ok++; ex.streak++; playTone('ok'); } else { ex.streak = 0; playTone('bad'); }
             window.BELAGAT_YETERLILIK.render(host, ctx);
           };
         });
@@ -586,6 +831,11 @@
             <div class="yet-kpi"><b>${st.passed.length}/${TRACKS.length}</b><span>${esc(T('yetPassedLbl'))}</span></div>
           </div>
         </div>
+        <div class="row-g" style="justify-content:flex-end;gap:8px;margin:-8px 0 14px;flex-wrap:wrap">
+          <button type="button" class="pill-btn" id="yetMuteBtn" style="font-size:.8rem;min-height:32px">${isMuted() ? '🔇 Ses Kapalı' : '🔊 Ses Efektleri Açık'}</button>
+          <button type="button" class="pill-btn" id="yetExportBtn" style="font-size:.8rem;min-height:32px">⬇ İlerlemeyi Yedekle (JSON)</button>
+          <label class="pill-btn" style="font-size:.8rem;min-height:32px;cursor:pointer">⬆ Yedeği Yükle<input type="file" id="yetImportInp" accept=".json" hidden></label>
+        </div>
 
         <div class="mod-heading">
           <h2>${esc(T('yetTracksTitle'))}</h2>
@@ -627,10 +877,49 @@
               <h3>${esc(pickLoc(m.title, lang))}</h3>
               <p>${esc(pickLoc(m.desc, lang))}</p>
               <span class="medal-state">${unlocked ? '✦ ' + esc(T('yetEarned')) : esc(T('yetLocked'))}</span>
+              ${unlocked ? `<button type="button" class="pill-btn" data-medal-png="${m.id}" style="margin-top:6px;font-size:.74rem;min-height:28px;padding:3px 10px">PNG Berat İndir ↓</button>` : ''}
             </article>`;
           }).join('')}
         </div>
       `;
+
+      const muteBtn = host.querySelector('#yetMuteBtn');
+      if (muteBtn) muteBtn.onclick = () => { setMuted(!isMuted()); muteBtn.textContent = isMuted() ? '🔇 Ses Kapalı' : '🔊 Ses Efektleri Açık'; if (!isMuted()) playTone('ok'); };
+      const expBtn = host.querySelector('#yetExportBtn');
+      if (expBtn) expBtn.onclick = () => {
+        const payload = {
+          yeterlilik: loadState(),
+          belagatRead: JSON.parse(localStorage.getItem('belagat_reading_done_v1') || '[]'),
+          belagatGlossary: JSON.parse(localStorage.getItem('belagat_glossary_known_v1') || '[]'),
+          lehceKnown: JSON.parse(localStorage.getItem('lehce_known_v1') || '[]'),
+          exportedAt: new Date().toISOString()
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'aibic-ilerleme-yedek.json'; a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+      };
+      const impInp = host.querySelector('#yetImportInp');
+      if (impInp) impInp.onchange = (e) => {
+        const file = e.target.files && e.target.files[0]; if (!file) return;
+        const fr = new FileReader();
+        fr.onload = () => {
+          try {
+            const p = JSON.parse(fr.result);
+            if (p.yeterlilik) saveState(p.yeterlilik);
+            if (Array.isArray(p.belagatRead)) localStorage.setItem('belagat_reading_done_v1', JSON.stringify(p.belagatRead));
+            if (Array.isArray(p.belagatGlossary)) localStorage.setItem('belagat_glossary_known_v1', JSON.stringify(p.belagatGlossary));
+            if (Array.isArray(p.lehceKnown)) localStorage.setItem('lehce_known_v1', JSON.stringify(p.lehceKnown));
+            window.BELAGAT_YETERLILIK.render(host, ctx);
+          } catch (_) {}
+        };
+        fr.readAsText(file);
+      };
+      host.querySelectorAll('[data-medal-png]').forEach((btn) => {
+        btn.onclick = () => {
+          const m = MEDALS.find((x) => x.id === btn.dataset.medalPng);
+          if (m) downloadMedalPng(m, pickLoc(rankCur, lang), st.xp, lang);
+        };
+      });
 
       host.querySelectorAll('[data-ytrack]').forEach((btn) => {
         btn.onclick = () => {

@@ -1,5 +1,5 @@
 /* Klasik Arap Şiiri & Belâgat Coğrafyası — Zenginleştirilmiş Veri Seti (TR / AR / EN)
- * 54 tarihî şehir · 102 şahsiyet · 6 silsile rotası · 115 akademik çalışma
+ * 56 tarihî şehir · 105 şahsiyet · 7 silsile rotası · 115 akademik çalışma
  */
 window.HARITA_DATA = {
   "eras": [
@@ -430,6 +430,20 @@ window.HARITA_DATA = {
       "tr": "Hartum",
       "ar": "الخرطوم",
       "en": "Khartoum"
+    },
+    "hille": {
+      "lat": 32.46,
+      "lon": 44.42,
+      "tr": "Hille",
+      "ar": "الحلّة",
+      "en": "al-Hillah"
+    },
+    "hama": {
+      "lat": 35.13,
+      "lon": 36.75,
+      "tr": "Hama",
+      "ar": "حماة",
+      "en": "Hama"
     }
   },
   "figures": [
@@ -3248,6 +3262,59 @@ window.HARITA_DATA = {
       "papers": []
     },
     {
+      "id": "safiyyuddin-hilli",
+      "type": "scholar",
+      "era": "memluk",
+      "year": 1349,
+      "hijri": {
+        "tr": "ö. 750/1349",
+        "ar": "ت. 750هـ / 1349م",
+        "en": "d. 750/1349"
+      },
+      "name": {
+        "tr": "Safiyyüddîn el-Hillî",
+        "ar": "صفيّ الدين الحلّي",
+        "en": "Safi al-Din al-Hilli"
+      },
+      "epithet": {
+        "tr": "Bedîiyyât türünün kurucu şair-âlimi",
+        "ar": "مؤسّس فنّ البديعيات وصاحب «الكافية البديعية»",
+        "en": "Founder of the badi‘iyyah poetic genre"
+      },
+      "cities": [
+        "hille",
+        "kahire",
+        "bagdat"
+      ],
+      "tags": [
+        "bedi",
+        "siir"
+      ],
+      "works": {
+        "tr": "el-Kâfiyetü’l-bedî‘iyye · Şerhu’l-Kâfiyeti’l-bedî‘iyye",
+        "ar": "الكافية البديعية · شرح الكافية البديعية",
+        "en": "al-Kafiyah al-Badi‘iyyah · Sharh al-Kafiyah"
+      },
+      "worksList": [
+        "el-Kâfiyetü'l-bedî'iyye",
+        "Şerhu'l-Kâfiyeti'l-bedî'iyye"
+      ],
+      "bio": "Irak’ın Hille şehrinde doğdu; Mardin Artuklu sarayında ve Memlük başkenti Kahire’de büyük itibar gördü, Bağdat’ta vefat etti. Bûsîrî’nin Kaside-i Bürde’sine nazîre olarak kaleme aldığı 145 beyitlik «el-Kâfiyetü’l-bedî‘iyye»de 151 bedî‘ sanatını bir araya getirerek Bedîiyyât geleneğini resmen başlattı.",
+      "keyNote": "Her beytinde bir bedî‘ sanatını örnekleyen Bedîiyye türünün kurucu metni: 145 beyitte 151 sanat ve müellif şerhi.",
+      "quote": {
+        "ar": "إِنْ جِئْتَ سَلْعًا فَسَلْ عَنْ جِيرَةِ العَلَمِ ۞ وَاقْرَ السَّلَامَ عَلَى عُرْبٍ بِذِي سَلَمِ",
+        "tr": "145 beyitte 151 bedî‘ sanatını toplayan «el-Kâfiyetü’l-bedî‘iyye», klasik belâgat tarihinde bedîiyyât geleneğinin ilk kurucu halkasıdır.",
+        "en": "His 145-verse al-Kafiyah al-Badi‘iyyah showcases 151 rhetorical figures, formally inaugurating the badi‘iyyah tradition."
+      },
+      "isSummary": false,
+      "links": [
+        "ibn-ebil-isba",
+        "ibn-cabir",
+        "ibn-hicce"
+      ],
+      "papers": []
+    },
+    {
       "id": "subki",
       "type": "scholar",
       "era": "memluk",
@@ -3354,8 +3421,9 @@ window.HARITA_DATA = {
       },
       "isSummary": false,
       "links": [
-        "ibnul-mutez",
+        "safiyyuddin-hilli",
         "ibn-ebil-isba",
+        "ibn-hicce",
         "ibnul-verdi"
       ],
       "papers": []
@@ -3491,6 +3559,60 @@ window.HARITA_DATA = {
           "u": "https://tezara.org/theses/950789"
         }
       ]
+    },
+    {
+      "id": "ibn-hicce",
+      "type": "scholar",
+      "era": "memluk",
+      "year": 1434,
+      "hijri": {
+        "tr": "ö. 837/1434",
+        "ar": "ت. 837هـ / 1434م",
+        "en": "d. 837/1434"
+      },
+      "name": {
+        "tr": "İbn Hicce el-Hamevî",
+        "ar": "ابن حجّة الحموي",
+        "en": "Ibn Hijjah al-Hamawi"
+      },
+      "epithet": {
+        "tr": "Hizânetü’l-edeb ile bedî‘ ansiklopedisinin müellifi",
+        "ar": "صاحب «خزانة الأدب وغاية الأرب» في البديع",
+        "en": "Encyclopedic master of badi‘ and author of Khizanat al-Adab"
+      },
+      "cities": [
+        "hama",
+        "sam",
+        "kahire"
+      ],
+      "tags": [
+        "bedi",
+        "misir",
+        "siir"
+      ],
+      "works": {
+        "tr": "Hizânetü’l-edeb ve gâyetü’l-ereb · Takdîmü Ebî Bekr",
+        "ar": "خزانة الأدب وغاية الأرب · تقديم أبي بكر",
+        "en": "Khizanat al-Adab · Taqdim Abi Bakr"
+      },
+      "worksList": [
+        "Hizânetü'l-edeb ve gâyetü'l-ereb",
+        "Takdîmü Ebî Bekr"
+      ],
+      "bio": "Suriye’nin Hama şehrinde doğdu; Şam ve Kahire’de Memlük inşâ dîvânında kâtip olarak görev yaptı. Kendi bedîiyyesine yazdığı kapsamlı şerh olan «Hizânetü’l-edeb», Hillî ve İbn Câbir’den devraldığı bedî‘ birikimini tevriye merkezli zengin örneklerle ansiklopedik düzeye taşıdı.",
+      "keyNote": "Kendi bedîiyyesini şerh ettiği «Hizânetü’l-edeb», özellikle tevriye ve bedî‘ sanatlarının en zengin klasik başvuru kaynaklarındandır.",
+      "quote": {
+        "ar": "لِي فِي ابْتِدَا مَدْحِكُمْ يَا عُرْبَ ذِي سَلَمِ ۞ بَرَاعَةٌ تَسْتَهِلُّ الدَّمْعَ فِي العَلَمِ",
+        "tr": "Bedîiyye şerhi «Hizânetü’l-edeb», Memlük devri belâgat ve edebî tenkidinin en hacimli bedî‘ ansiklopedisidir.",
+        "en": "His monumental commentary Khizanat al-Adab elevated the badi‘iyyah tradition into an encyclopedia of rhetoric and double entendre (tawriyah)."
+      },
+      "isSummary": false,
+      "links": [
+        "safiyyuddin-hilli",
+        "ibn-cabir",
+        "ibn-masum"
+      ],
+      "papers": []
     },
     {
       "id": "molla-husrev",
@@ -3849,6 +3971,58 @@ window.HARITA_DATA = {
           "u": "https://tezara.org/theses/756804"
         }
       ]
+    },
+    {
+      "id": "ibn-masum",
+      "type": "scholar",
+      "era": "osmanli",
+      "year": 1707,
+      "hijri": {
+        "tr": "ö. 1119/1707",
+        "ar": "ت. 1119هـ / 1707م",
+        "en": "d. 1119/1707"
+      },
+      "name": {
+        "tr": "İbn Ma‘sûm el-Medenî",
+        "ar": "ابن معصوم المدني",
+        "en": "Ibn Ma‘sum al-Madani"
+      },
+      "epithet": {
+        "tr": "Yedi ciltlik Envârü’r-rebî‘ ile bedî‘ külliyatının zirvesi",
+        "ar": "صاحب «أنوار الربيع في أنواع البديع»",
+        "en": "Author of the seven-volume badi‘ compendium Anwar al-Rabi‘"
+      },
+      "cities": [
+        "medine",
+        "siraz"
+      ],
+      "tags": [
+        "bedi",
+        "osmanli"
+      ],
+      "works": {
+        "tr": "Envârü’r-rebî‘ fî envâ‘i’l-bedî‘ · Sülâfetü’l-asr",
+        "ar": "أنوار الربيع في أنواع البديع · سلافة العصر",
+        "en": "Anwar al-Rabi‘ fi Anwa‘ al-Badi‘ · Sulafat al-‘Asr"
+      },
+      "worksList": [
+        "Envârü'r-rebî' fî envâ'i'l-bedî'",
+        "Sülâfetü'l-asr"
+      ],
+      "bio": "Medine’de doğdu; Hindistan’da Haydarâbâd’da yüksek devlet görevlerinde bulundu, ömrünün son yıllarını Şîrâz’da geçirdi. Kendi bedîiyyesini şerh ettiği yedi ciltlik «Envârü’r-rebî‘», İbnü’l-Mu‘tez’den İbn Hicce’ye kadar bütün bedî‘ geleneğini toplayan en kapsamlı eserlerden biridir.",
+      "keyNote": "Yedi ciltlik «Envârü’r-rebî‘» ile klasik bedî‘ ve bedîiyyât literatürünü en geniş tarihî perspektifle derleyen son büyük halka.",
+      "quote": {
+        "ar": "حَسُنَ ابْتِدَائِي بِذِكْرِ السَّادَةِ الكُرَمَا ۞ وَطَابَ مَدْحُهُمُ فِي البَدْءِ وَالخَتَمِ",
+        "tr": "«Envârü’r-rebî‘ fî envâ‘i’l-bedî‘», klasik bedî‘ sanatlarını yedi ciltte toplayan bedîiyyât geleneğinin zirve külliyatıdır.",
+        "en": "His seven-volume Anwar al-Rabi‘ stands as the grand synthesis of the entire classical badi‘ and badi‘iyyah corpus."
+      },
+      "isSummary": false,
+      "links": [
+        "ibn-hicce",
+        "ibn-cabir",
+        "safiyyuddin-hilli"
+      ],
+      "papers": []
     },
     {
       "id": "desuki",
@@ -5948,6 +6122,27 @@ window.HARITA_DATA = {
         "nizar-kabbani",
         "mahmud-dervis",
         "adonis"
+      ]
+    },
+    {
+      "id": "bedi-bediiyyat",
+      "tr": "Bedî‘ & Bedîiyyât Silsilesi",
+      "ar": "سلسلة البديع والبديعيات",
+      "en": "Badi‘ & Badi‘iyyat Lineage",
+      "desc": {
+        "tr": "İbnü’l-Mu‘tez’in Kitâbü’l-Bedî‘inden Askerî, Vatvât ve İbn Ebi’l-İsba‘a; oradan Safiyyüddîn el-Hillî, İbn Câbir el-Endelüsî, İbn Hicce ve İbn Ma‘sûm’a uzanan bedî‘ ve bedîiyyât hattı.",
+        "ar": "من «كتاب البديع» لابن المعتز وأبي هلال العسكري والوطواط وابن أبي الإصبع، إلى صفي الدين الحلي وابن جابر الأندلسي وابن حجة الحموي وابن معصوم المدني.",
+        "en": "Tracing the science of badi‘ from Ibn al-Mu‘tazz, al-‘Askari, Vatvat, and Ibn Abi al-Isba‘ to the badi‘iyyah masters al-Hilli, Ibn Jabir al-Andalusi, Ibn Hijjah, and Ibn Ma‘sum."
+      },
+      "ids": [
+        "ibnul-mutez",
+        "askeri",
+        "vatvat",
+        "ibn-ebil-isba",
+        "safiyyuddin-hilli",
+        "ibn-cabir",
+        "ibn-hicce",
+        "ibn-masum"
       ]
     }
   ]

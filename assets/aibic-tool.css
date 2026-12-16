@@ -1,4 +1,6 @@
 /* Aibic Araçları — Birleşik Yeşil-Altın Marka Sistemi (Aibic YDS Arapça & İ'râb Motoru ile birebir uyumlu) */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap');
+:root[data-lang="fa"],html[lang="fa"]{--ui:"Vazirmatn","Noto Naskh Arabic","Source Sans 3",system-ui,sans-serif;--serif:"Vazirmatn","Amiri",Georgia,serif}
 @font-face{
   font-family:"Amiri";font-style:normal;font-weight:400;font-display:swap;
   src:url("fonts/amiri-arabic-400-normal.woff2") format("woff2");

@@ -100,14 +100,20 @@
   }
 
   function speakAr(text) {
+    if (window.AIBIC_TTS) {
+      window.AIBIC_TTS.speak(text, { dialect: true, firstOnly: true });
+      return;
+    }
     if (!('speechSynthesis' in window)) return;
     try {
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text.split('/')[0].trim());
-      u.lang = 'ar-JO';
+      u.lang = 'ar-SA';
+      u.rate = 0.86;
       window.speechSynthesis.speak(u);
     } catch (_) {}
   }
+  function playSfx(kind) { if (window.AIBIC_TTS) window.AIBIC_TTS.sfx(kind); }
 
   let activeTab = new URLSearchParams(location.search).get('tab') || 'sozluk';
   if (!['sozluk', 'kart', 'oyun'].includes(activeTab)) activeTab = 'sozluk';
@@ -446,12 +452,26 @@
     };
     $('#fcBox').onclick = flip;
     $('#fcBox').onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };
+    let fcTouchX = 0;
+    $('#fcBox').ontouchstart = (e) => { fcTouchX = e.touches[0].clientX; };
+    $('#fcBox').ontouchend = (e) => {
+      const dx = e.changedTouches[0].clientX - fcTouchX;
+      if (dx < -55) nextFcCard(false);
+      else if (dx > 55) { playSfx('ok'); nextFcCard(true); }
+    };
     $('#fcSpk').onclick = () => speakAr(w.ar);
-    $('#fcKnow').onclick = () => nextFcCard(true);
+    $('#fcKnow').onclick = () => { playSfx('ok'); nextFcCard(true); };
     $('#fcNext').onclick = () => nextFcCard(false);
 
     startFcTimer();
   }
+
+  document.addEventListener('keydown', (e) => {
+    if (activeTab !== 'kart' || fcFasikul === null || e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+    if (e.key === ' ') { e.preventDefault(); const b = $('#fcBox'); if (b) b.click(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); const n = $('#fcNext'); if (n) n.click(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); const k = $('#fcKnow'); if (k) k.click(); }
+  });
 
   /* =================== 3. GÜNÜN 6'LI LEHÇE EŞLEŞTİRMESİ =================== */
   function todayYmd() {
@@ -535,7 +555,7 @@
         }
         if (sel.dataset.key === b.dataset.key) {
           [sel, b].forEach((x) => { x.disabled = true; x.classList.remove('is-sel'); x.classList.add('is-ok'); });
-          done++; streak++; sel = null;
+          done++; streak++; sel = null; playSfx('ok');
           if ($('#mStreakSlot') && streak >= 2) {
             $('#mStreakSlot').innerHTML = `<span class="m-streak">✦ ${esc(T('streakLbl'))} ×${streak}</span>`;
           }
@@ -556,12 +576,13 @@
                 <p id="mMsg" style="font-size:0.84rem;color:var(--emerald);margin:10px 0 0"></p>
               </div>`;
               spawnConfetti($('#mBox'));
+              playSfx('win');
               $('#mShare').onclick = async () => { try { await navigator.clipboard.writeText(shareTxt); $('#mMsg').textContent = T('copiedScore'); } catch (_) {} };
               $('#mAgain').onclick = () => startMatch('free');
             }, 350);
           }
         } else {
-          errs++; streak = 0; $('#mErrs').textContent = errs;
+          errs++; streak = 0; $('#mErrs').textContent = errs; playSfx('bad');
           if ($('#mStreakSlot')) $('#mStreakSlot').innerHTML = '';
           const prev = sel;
           [prev, b].forEach((x) => { x.classList.remove('is-sel'); x.classList.add('is-bad'); });
@@ -600,6 +621,9 @@
     I18N.onChange(applyLanguage);
   }
 
+  if (window.AIBIC_TTS && $('#ttsVoiceBar')) {
+    window.AIBIC_TTS.mountVoiceBar($('#ttsVoiceBar'), true);
+  }
   document.querySelectorAll('[data-ltab]').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.ltab)));
   updateStats();
   applyLanguage(lang);

@@ -67,6 +67,18 @@
     seeResult: 'Sonucu gör',
     glossarySearchPh: 'Terim, Arapça veya tanım ara...',
     startQuiz: '✦ Kavram Testi',
+    startCards: '▤ Fasikül Kartları',
+    backToList: '← Sözlük Listesi',
+    starter20: '✦ Başlangıç (20 Temel)',
+    fasikulWord: 'Fasikül',
+    backToFasikuls: '← Fasiküller',
+    allYears: 'Tüm Yıllar',
+    yr2020: '2020–2026 (Güncel)',
+    yr2010: '2010–2019',
+    yr2000: '2000–2009',
+    yrPre: '1999 ve Öncesi',
+    copyIsnad: 'İSNAD 2 Kopyala',
+    exportBib: 'BibTeX (.bib) İndir',
     exampleLbl: 'Şâhid · ',
     loadingBib: 'Kaynakça arşivi yükleniyor…',
     bibSearchPh: 'Yazar, başlık, eser veya dergi ara (2.140 kayıt)...',
@@ -172,9 +184,15 @@
   let activeTab = new URLSearchParams(location.search).get('tab') || 'sozluk';
   if (!['sozluk', 'kaynakca', 'okuma', 'kitaplar', 'yeterlilik'].includes(activeTab)) activeTab = 'sozluk';
 
-  /* =================== 1. KAVRAM SÖZLÜĞÜ & HIZLI TEST =================== */
-  let gCat = 'all', gQuery = '', gQuiz = null;
+  /* =================== 1. KAVRAM SÖZLÜĞÜ, FASİKÜL KARTLARI & HIZLI TEST =================== */
+  let gCat = 'all', gQuery = '', gQuiz = null, gCardMode = false;
+  let gFasIdx = null, gCardPos = 0, gCardFlip = false, gCardTimer = null, gCardMs = 10000, gCardPaused = false;
   const gCats = [...new Set(CORE.glossary.map((x) => x.cat))];
+  const G_KNOWN_KEY = 'belagat_glossary_known_v1';
+  function getGKnown() { try { return new Set(JSON.parse(localStorage.getItem(G_KNOWN_KEY) || '[]')); } catch (_) { return new Set(); } }
+  function saveGKnown(s) { try { localStorage.setItem(G_KNOWN_KEY, JSON.stringify([...s])); } catch (_) {} }
+  function stopGCardTimer() { if (gCardTimer) { clearInterval(gCardTimer); gCardTimer = null; } }
+  const STARTER_TERMS = new Set(['belâgat','fesâhat','beyân','muktezâ-yı hâl','nazm','i‘câz','ilm-i meânî','haber','inşâ','haberin kısımları','takdim ve tehir','kasr','îcâz','ilm-i beyân','teşbih','mecâz-ı mürsel','istiâre','kinâye','ilm-i bedî‘','tıbâk (mutâbaka)','cinas (tecnîs)','tevriye']);
 
   function startTermQuiz() {
     const indexed = CORE.glossary.map((item, idx) => ({ item, idx }));
@@ -189,13 +207,125 @@
   }
 
   function renderGlossary() {
+    stopGCardTimer();
     const host = $('#secSozluk');
     const q = gQuery.trim().toLowerCase();
     const list = CORE.glossary.map((x, idx) => ({ x, idx, loc: gEntry(x, idx) })).filter(({ x, loc }) => {
-      if (gCat !== 'all' && x.cat !== gCat) return false;
+      if (gCat === 'starter20') { if (!STARTER_TERMS.has(x.tr)) return false; }
+      else if (gCat !== 'all' && x.cat !== gCat) return false;
       if (q && !`${x.ar} ${x.tr} ${x.en} ${loc.term} ${loc.desc} ${x.desc} ${x.ex}`.toLowerCase().includes(q)) return false;
       return true;
     });
+
+    if (gCardMode) {
+      const known = getGKnown();
+      const FAS_SIZE = 20;
+      const fasikuls = [];
+      for (let i = 0; i < list.length; i += FAS_SIZE) fasikuls.push(list.slice(i, i + FAS_SIZE));
+
+      if (gFasIdx === null || !fasikuls[gFasIdx]) {
+        gFasIdx = null;
+        host.innerHTML = `<div class="bar">
+          <div class="row-g">
+            <button type="button" class="pill-btn" id="gExitCards">${esc(T('backToList'))}</button>
+            <button type="button" class="pill-btn" data-gcat="all" aria-pressed="${gCat === 'all'}">${esc(T('all'))} (${CORE.glossary.length})</button>
+            <button type="button" class="pill-btn" data-gcat="starter20" aria-pressed="${gCat === 'starter20'}">${esc(T('starter20'))}</button>
+          </div>
+          <span class="mini-tag is-gold">${fasikuls.length} ${esc(T('fasikulWord'))} · 10 sn</span>
+        </div>
+        <div class="fas-grid">
+          ${fasikuls.map((deck, fi) => {
+            const dn = deck.filter((it) => known.has(it.x.ar)).length;
+            const pct = Math.round((dn / deck.length) * 100);
+            return `<button type="button" class="fas-book${dn === deck.length ? ' is-done' : ''}" data-gfas="${fi}">
+              <span class="fas-num">${esc(T('fasikulWord'))} ${fi + 1}</span>
+              <span class="fas-title">${fi * FAS_SIZE + 1}–${fi * FAS_SIZE + deck.length}</span>
+              <span class="fas-meta"><span>${deck.length} ${esc(T('statConcept'))}</span><b>${dn}/${deck.length}</b></span>
+              <span class="fas-bar"><i style="width:${pct}%"></i></span>
+            </button>`;
+          }).join('')}
+        </div>`;
+        $('#gExitCards').onclick = () => { gCardMode = false; gFasIdx = null; renderGlossary(); };
+        host.querySelectorAll('[data-gcat]').forEach((b) => { b.onclick = () => { gCat = b.dataset.gcat; gFasIdx = null; renderGlossary(); }; });
+        host.querySelectorAll('[data-gfas]').forEach((b) => { b.onclick = () => { gFasIdx = Number(b.dataset.gfas); gCardPos = 0; gCardFlip = false; gCardPaused = false; gCardMs = 10000; renderGlossary(); }; });
+        return;
+      }
+
+      const deck = fasikuls[gFasIdx];
+      if (gCardPos >= deck.length) {
+        host.innerHTML = `<div class="fc-wrap"><div class="quiz-box" id="gFasDone" style="text-align:center">
+          <div style="font-size:2.2rem">🏆</div>
+          <h2 style="font-family:var(--serif);margin:6px 0">${esc(T('fasikulWord'))} ${gFasIdx + 1} Tamamlandı!</h2>
+          <div class="row-g" style="justify-content:center;gap:10px;margin-top:14px">
+            <button type="button" class="pill-btn" id="gfBack">${esc(T('backToFasikuls'))}</button>
+            ${gFasIdx + 1 < fasikuls.length ? `<button type="button" class="pill-btn is-accent" id="gfNextFas">Sonraki Fasikül →</button>` : ''}
+          </div>
+        </div></div>`;
+        if (window.BELAGAT_YETERLILIK) window.BELAGAT_YETERLILIK.spawnConfetti($('#gFasDone'));
+        $('#gfBack').onclick = () => { gFasIdx = null; renderGlossary(); };
+        if ($('#gfNextFas')) $('#gfNextFas').onclick = () => { gFasIdx++; gCardPos = 0; gCardFlip = false; gCardMs = 10000; renderGlossary(); };
+        return;
+      }
+
+      const item = deck[gCardPos];
+      const secNow = Math.max(0, Math.ceil(gCardMs / 1000));
+      host.innerHTML = `<div class="fc-wrap">
+        <div class="fc-topbar">
+          <button type="button" class="pill-btn" id="gfBack">${esc(T('backToFasikuls'))}</button>
+          <span style="font-weight:700;color:var(--gold)">${esc(T('fasikulWord'))} ${gFasIdx + 1} · ${gCardPos + 1}/${deck.length}</span>
+          <div class="row-g" style="gap:6px">
+            <span class="fc-timer-pill${secNow <= 2 ? ' is-low' : ''}" id="gfTPill">⏱ ${secNow} sn</span>
+            <button type="button" class="pill-btn" style="padding:4px 10px;min-height:30px;font-size:.78rem" id="gfPause">${gCardPaused ? 'Devam' : 'Duraklat'}</button>
+          </div>
+        </div>
+        <div class="fc-timer-bar"><div class="fc-timer-fill" id="gfTFill" style="width:${(gCardMs / 100)}%"></div></div>
+        <div class="fc-stage">
+          <div class="fc-card${gCardFlip ? ' is-flipped' : ''}" id="gfBox" role="button" tabindex="0">
+            <div class="fc-face">
+              <span class="g-cat-tag">${esc(item.loc.cat)}</span>
+              <div class="g-term-ar" style="font-size:2.1rem" lang="ar" dir="rtl">${esc(item.x.ar)}</div>
+              <div style="font-family:var(--serif);font-size:1.35rem;font-weight:700">${esc(item.loc.term)}</div>
+              <div style="font-size:.82rem;color:var(--muted)">Tanımı görmek için dokun (Boşluk)</div>
+            </div>
+            <div class="fc-face fc-back">
+              <div style="font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--accent)">${esc(item.loc.term)} · <span class="ar" lang="ar" dir="rtl">${esc(item.x.ar)}</span></div>
+              <p style="margin:4px 0;font-size:.95rem;line-height:1.6;color:var(--ink)">${esc(item.loc.desc)}</p>
+              ${item.x.ex ? `<div class="g-ex" style="width:100%;font-size:.86rem">${esc(item.x.ex)}</div>` : ''}
+            </div>
+          </div>
+        </div>
+        <div class="fc-dots">${deck.map((it, di) => `<span class="fc-dot${di === gCardPos ? ' is-cur' : known.has(it.x.ar) ? ' is-ok' : ''}"></span>`).join('')}</div>
+        <div class="row-g" style="justify-content:center;gap:10px;margin-top:14px">
+          <button type="button" class="pill-btn is-emerald" id="gfKnow">${known.has(item.x.ar) ? 'Öğrenildi ✓' : 'Öğrendim ✓'}</button>
+          <button type="button" class="pill-btn is-accent" id="gfNext">Sonraki →</button>
+        </div>
+      </div>`;
+
+      const flip = () => { gCardFlip = !gCardFlip; $('#gfBox').classList.toggle('is-flipped', gCardFlip); if (gCardFlip) stopGCardTimer(); else startGCardTimer(); };
+      const startGCardTimer = () => {
+        stopGCardTimer();
+        if (gCardFlip || gCardPaused) return;
+        let last = Date.now();
+        gCardTimer = setInterval(() => {
+          if (gCardFlip || gCardPaused || !gCardMode || activeTab !== 'sozluk') { stopGCardTimer(); return; }
+          const now = Date.now(); gCardMs = Math.max(0, gCardMs - (now - last)); last = now;
+          const s = Math.max(0, Math.ceil(gCardMs / 1000));
+          if ($('#gfTFill')) { $('#gfTFill').style.width = (gCardMs / 100) + '%'; $('#gfTFill').classList.toggle('is-low', s <= 2); $('#gfTFill').classList.toggle('is-warn', s <= 5 && s > 2); }
+          if ($('#gfTPill')) { $('#gfTPill').textContent = `⏱ ${s} sn`; $('#gfTPill').classList.toggle('is-low', s <= 2); }
+          if (gCardMs <= 0) { stopGCardTimer(); gCardFlip = true; if ($('#gfBox')) $('#gfBox').classList.add('is-flipped'); }
+        }, 100);
+      };
+      $('#gfBack').onclick = () => { stopGCardTimer(); gFasIdx = null; renderGlossary(); };
+      $('#gfPause').onclick = () => { gCardPaused = !gCardPaused; $('#gfPause').textContent = gCardPaused ? 'Devam' : 'Duraklat'; if (gCardPaused) stopGCardTimer(); else startGCardTimer(); };
+      $('#gfBox').onclick = flip;
+      $('#gfKnow').onclick = () => { const k = getGKnown(); k.add(item.x.ar); saveGKnown(k); gCardPos++; gCardFlip = false; gCardMs = 10000; renderGlossary(); };
+      $('#gfNext').onclick = () => { gCardPos++; gCardFlip = false; gCardMs = 10000; renderGlossary(); };
+      let tx = 0;
+      $('#gfBox').ontouchstart = (e) => { tx = e.touches[0].clientX; };
+      $('#gfBox').ontouchend = (e) => { const dx = e.changedTouches[0].clientX - tx; if (dx < -55) $('#gfNext').click(); else if (dx > 55) $('#gfKnow').click(); };
+      startGCardTimer();
+      return;
+    }
 
     let quizHtml = '';
     if (gQuiz) {
@@ -241,10 +371,12 @@
       <div class="bar">
         <div class="row-g">
           <button type="button" class="pill-btn" data-gcat="all" aria-pressed="${gCat === 'all'}">${esc(T('all'))} (${CORE.glossary.length})</button>
+          <button type="button" class="pill-btn" data-gcat="starter20" aria-pressed="${gCat === 'starter20'}">${esc(T('starter20'))}</button>
           ${gCats.map((c) => `<button type="button" class="pill-btn" data-gcat="${esc(c)}" aria-pressed="${gCat === c}">${esc(gCatLabel(c))}</button>`).join('')}
         </div>
         <div class="row-g">
           <input type="search" id="gSearch" class="inp" value="${esc(gQuery)}" placeholder="${esc(T('glossarySearchPh'))}">
+          <button type="button" class="pill-btn" id="gStartCards">${esc(T('startCards'))}</button>
           <button type="button" class="pill-btn is-accent" id="gStartQuiz">${esc(T('startQuiz'))}</button>
         </div>
       </div>
@@ -264,6 +396,7 @@
     `;
 
     host.querySelectorAll('[data-gcat]').forEach((b) => { b.onclick = () => { gCat = b.dataset.gcat; renderGlossary(); }; });
+    $('#gStartCards').onclick = () => { gCardMode = true; gFasIdx = null; renderGlossary(); };
     $('#gStartQuiz').onclick = startTermQuiz;
     const gs = $('#gSearch');
     gs.oninput = (e) => {
@@ -292,8 +425,21 @@
     };
   }
 
-  /* =================== 2. AKADEMİK KAYNAKÇA (2.140 ÇALIŞMA) =================== */
-  let cKind = 'all', cTopic = 'all', cLang = 'all', cOnlyUrl = false, cQuery = '', cPage = 1;
+  /* =================== 2. AKADEMİK KAYNAKÇA (2.140 ÇALIŞMA + YIL FİLTRESİ + İSNAD 2 / BIBTEX) =================== */
+  let cKind = 'all', cTopic = 'all', cLang = 'all', cYear = 'all', cOnlyUrl = false, cQuery = '', cPage = 1;
+
+  function extractYear(cite) {
+    const m = String(cite || '').match(/\b(19\d\d|20[0-2]\d)\b/);
+    return m ? Number(m[1]) : 0;
+  }
+
+  function toBibtex(r, idx) {
+    const yr = extractYear(r[3]) || 2020;
+    const type = r[0] === 'makale' ? 'article' : r[0] === 'tez' ? 'phdthesis' : 'book';
+    const key = `aibic_${yr}_${idx + 1}`;
+    const clean = String(r[3] || '').replace(/[{}]/g, '');
+    return `@${type}{${key},\n  title = {${clean}},\n  year = {${yr}},\n  language = {${r[2] || 'tr'}}${r[4] ? `,\n  url = {${r[4]}}` : ''}\n}`;
+  }
 
   async function renderCatalog() {
     const host = $('#secKaynakca');
@@ -307,6 +453,13 @@
       if (cKind !== 'all' && r[0] !== cKind) return false;
       if (cTopic !== 'all' && r[1] !== cTopic) return false;
       if (cLang !== 'all' && r[2] !== cLang) return false;
+      if (cYear !== 'all') {
+        const y = extractYear(r[3]);
+        if (cYear === '2020' && (y < 2020 || y > 2026)) return false;
+        if (cYear === '2010' && (y < 2010 || y > 2019)) return false;
+        if (cYear === '2000' && (y < 2000 || y > 2009)) return false;
+        if (cYear === 'pre' && (!y || y >= 2000)) return false;
+      }
       if (cOnlyUrl && !r[4]) return false;
       if (q && !r[3].toLowerCase().includes(q) && !r[1].includes(q)) return false;
       return true;
@@ -323,7 +476,7 @@
     host.innerHTML = `
       <div class="bar">
         <div class="row-g">
-          <input type="search" id="cSearch" class="inp" style="min-width:270px" value="${esc(cQuery)}" placeholder="${esc(T('bibSearchPh'))}">
+          <input type="search" id="cSearch" class="inp" style="min-width:250px" value="${esc(cQuery)}" placeholder="${esc(T('bibSearchPh'))}">
           <select id="cTopicSel" class="inp">
             <option value="all">${esc(T('allTopics'))}</option>
             ${TOPIC_KEYS.map((k) => `<option value="${k}" ${cTopic === k ? 'selected' : ''}>${esc(T('topic_' + k))}</option>`).join('')}
@@ -332,11 +485,19 @@
             <option value="all">${esc(T('allKinds'))}</option>
             ${kinds.map((k) => `<option value="${k}" ${cKind === k ? 'selected' : ''}>${esc(T(KIND_KEY_MAP[k] || k))}</option>`).join('')}
           </select>
-          <select id="cLangSel" class="inp" style="min-width:110px">
+          <select id="cLangSel" class="inp" style="min-width:105px">
             <option value="all">${esc(T('allLangs'))}</option>
             ${langs.map((l) => `<option value="${l}" ${cLang === l ? 'selected' : ''}>${l.toUpperCase()}</option>`).join('')}
           </select>
+          <select id="cYearSel" class="inp">
+            <option value="all" ${cYear === 'all' ? 'selected' : ''}>${esc(T('allYears'))}</option>
+            <option value="2020" ${cYear === '2020' ? 'selected' : ''}>${esc(T('yr2020'))}</option>
+            <option value="2010" ${cYear === '2010' ? 'selected' : ''}>${esc(T('yr2010'))}</option>
+            <option value="2000" ${cYear === '2000' ? 'selected' : ''}>${esc(T('yr2000'))}</option>
+            <option value="pre" ${cYear === 'pre' ? 'selected' : ''}>${esc(T('yrPre'))}</option>
+          </select>
           <button type="button" class="pill-btn" id="cUrlToggle" aria-pressed="${cOnlyUrl}">${esc(T('onlyLinks'))}</button>
+          <button type="button" class="pill-btn is-accent" id="cExportBib">${esc(T('exportBib'))}</button>
         </div>
         <span style="font-size:0.84rem;color:var(--ink-muted)"><b>${filtered.length}</b> ${esc(T('recordsFound'))} · ${esc(T('pageWord'))} ${cPage}/${totalPages}</span>
       </div>
@@ -351,7 +512,7 @@
               <span class="mini-tag">${esc(r[2])}</span>
             </div>
             <div class="row-g">
-              <button type="button" class="pill-btn" data-copy-cite="${i}">${esc(T('copyCite'))}</button>
+              <button type="button" class="pill-btn" data-copy-cite="${i}">${esc(T('copyIsnad'))}</button>
               ${r[4] ? `<a class="pill-btn is-accent" href="${esc(r[4])}" target="_blank" rel="noopener noreferrer">${esc(T('openSource'))}</a>` : ''}
             </div>
           </div>
@@ -375,12 +536,23 @@
     $('#cTopicSel').onchange = (e) => { cTopic = e.target.value; cPage = 1; renderCatalog(); };
     $('#cKindSel').onchange = (e) => { cKind = e.target.value; cPage = 1; renderCatalog(); };
     $('#cLangSel').onchange = (e) => { cLang = e.target.value; cPage = 1; renderCatalog(); };
+    $('#cYearSel').onchange = (e) => { cYear = e.target.value; cPage = 1; renderCatalog(); };
     $('#cUrlToggle').onclick = () => { cOnlyUrl = !cOnlyUrl; cPage = 1; renderCatalog(); };
+    $('#cExportBib').onclick = () => {
+      const bib = filtered.slice(0, 200).map((r, idx) => toBibtex(r, idx)).join('\n\n');
+      const blob = new Blob([bib], { type: 'application/x-bibtex;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `aibic-belagat-kaynakca-${filtered.length}.bib`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    };
     host.querySelectorAll('[data-copy-cite]').forEach((b) => {
       b.onclick = async () => {
         const item = slice[Number(b.dataset.copyCite)];
         if (!item) return;
-        try { await navigator.clipboard.writeText(item[3] + (item[4] ? ' ' + item[4] : '')); b.textContent = T('copiedCite'); setTimeout(() => { b.textContent = T('copyCite'); }, 1500); } catch (_) {}
+        const isnad = item[3].replace(/\.?\s*$/, '') + (item[4] ? ` (Erişim: ${item[4]}).` : '.');
+        try { await navigator.clipboard.writeText(isnad); b.textContent = T('copiedCite'); setTimeout(() => { b.textContent = T('copyIsnad'); }, 1500); } catch (_) {}
       };
     });
     if ($('#cPrev')) $('#cPrev').onclick = () => { cPage--; renderCatalog(); scrollTo({ top: 0, behavior: 'smooth' }); };

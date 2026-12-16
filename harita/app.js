@@ -11,7 +11,7 @@
       back: 'Site ↗', backHref: '../index.html',
       eyebrow: 'Etkileşimli Tarihî Harita & Belâgat Atlası',
       title: 'Arap Şiiri <em>&amp; Belâgat Coğrafyası</em>',
-      lead: 'Câhiliye’den modern döneme 102 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 6 silsile rotası, 115 akademik tez/makale ve Hangi Eser Kimin oyunu.',
+      lead: 'Câhiliye’den modern döneme 105 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 7 silsile rotası, 115 akademik tez/makale ve Hangi Eser Kimin oyunu.',
       figures: 'Şahsiyet', cities: 'Şehir', papers: 'Tez & Makale',
       tabMap: 'Harita & Silsileler', tabQuiz: 'Hangi Eser Kimin?', tabQuizBadge: 'Oyun', tabLit: 'Literatür Dizini',
       all: 'Tümü', poets: 'Şairler', scholars: 'Belâgat & Dil Âlimleri',
@@ -52,7 +52,7 @@
       back: 'الموقع ↗', backHref: '../ar/index.html',
       eyebrow: 'خريطة تاريخية وأطلس للبلاغة العربية',
       title: 'جغرافية الشعر العربي <em>والبلاغة</em>',
-      lead: 'حواضر 102 شاعر وعالم في البلاغة والأدب عبر 54 مدينة (من المعلّقات العشر إلى النهضة والشعر الحديث)، و6 مسارات فكرية، وفهرس لـ 115 بحثًا ورسالة جامعية، ولعبة «لمن هذا الكتاب؟».',
+      lead: 'حواضر 105 شاعر وعالم في البلاغة والأدب عبر 56 مدينة (من المعلّقات العشر إلى النهضة والشعر الحديث)، و7 مسارات فكرية، وفهرس لـ 115 بحثًا ورسالة جامعية، ولعبة «لمن هذا الكتاب؟».',
       figures: 'شخصية', cities: 'مدينة', papers: 'بحث ورسالة',
       tabMap: 'الخريطة والسلاسل', tabQuiz: 'لمن هذا الكتاب؟', tabQuizBadge: 'لعبة', tabLit: 'فهرس الدراسات',
       all: 'الكل', poets: 'الشعراء', scholars: 'علماء البلاغة واللغة',
@@ -93,7 +93,7 @@
       back: 'Site ↗', backHref: '../en/index.html',
       eyebrow: 'Interactive Historical Map & Balaghah Atlas',
       title: 'Geography of Arabic Poetry <em>&amp; Rhetoric</em>',
-      lead: '102 poets and rhetoricians across 54 cities (from the Ten Mu‘allaqat to Nahda & Modern pioneers), 6 lineages, 115 theses & articles, and the "Who Wrote It?" game.',
+      lead: '105 poets and rhetoricians across 56 cities (from the Ten Mu‘allaqat to Nahda & Modern pioneers), 7 lineages, 115 theses & articles, and the "Who Wrote It?" game.',
       figures: 'Figures', cities: 'Cities', papers: 'Papers & Theses',
       tabMap: 'Map & Lineages', tabQuiz: 'Who Wrote It?', tabQuizBadge: 'Game', tabLit: 'Literature Index',
       all: 'All', poets: 'Poets', scholars: 'Rhetoricians & Linguists',
@@ -325,14 +325,26 @@
     });
   }
 
+  const TRAIL_COLORS = {
+    'muallakat': '#e2be6c',
+    'icaz-nazm': '#60a5fa',
+    'telhis-osmanli': '#52d1a0',
+    'fesahat-tenafur': '#2dd4bf',
+    'siir-tenkidi': '#c084fc',
+    'nahda-modern': '#fb923c',
+    'bedi-bediiyyat': '#f43f5e'
+  };
+
   function renderFilterBars() {
     const t = UI[lang];
     // Trails bar
     $('#trailBar').innerHTML = `<span class="ctrl-label">${esc(t.trailsLbl)}</span>` +
-      (DATA.trails || []).map((tr) => `
-        <button type="button" class="m-pill is-trail" data-trail="${tr.id}" aria-pressed="${activeTrailId === tr.id ? 'true' : 'false'}">
-          ✦ ${esc(tr[lang])}
-        </button>`).join('');
+      (DATA.trails || []).map((tr) => {
+        const col = TRAIL_COLORS[tr.id] || '#e2be6c';
+        return `<button type="button" class="m-pill is-trail" data-trail="${tr.id}" aria-pressed="${activeTrailId === tr.id ? 'true' : 'false'}" style="border-color:${col}66">
+          <span style="width:8px;height:8px;border-radius:50%;background:${col};display:inline-block;flex-shrink:0"></span> ${esc(tr[lang])}
+        </button>`;
+      }).join('');
 
     $('#trailBar').querySelectorAll('[data-trail]').forEach((b) => {
       b.onclick = () => {
@@ -502,12 +514,13 @@
     updateViewBox();
   }
 
-  function drawArc(x1, y1, x2, y2, cls) {
+  function drawArc(x1, y1, x2, y2, cls, strokeColor) {
     const dist = Math.hypot(x2 - x1, y2 - y1);
     if (dist < 4) return '';
     const mx = (x1 + x2) / 2;
     const my = (y1 + y2) / 2 - Math.min(48, dist * 0.22);
-    return `<path class="route-arc ${cls}" d="M${x1.toFixed(1)},${y1.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}"/>`;
+    const st = strokeColor ? ` style="stroke:${strokeColor}"` : '';
+    return `<path class="route-arc ${cls}"${st} d="M${x1.toFixed(1)},${y1.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}"/>`;
   }
 
   function renderMap() {
@@ -549,13 +562,14 @@
 
     // Trail chain arcs when a lineage tour is active
     if (activeTrailId && !selFig) {
+      const trCol = TRAIL_COLORS[activeTrailId] || '#72d9a8';
       for (let i = 0; i < figs.length - 1; i++) {
         const c1 = DATA.cities[figs[i].cities[figs[i].cities.length - 1] || figs[i].cities[0]];
         const c2 = DATA.cities[figs[i + 1].cities[0]];
         if (c1 && c2) {
           const [x1, y1] = proj(c1.lon, c1.lat);
           const [x2, y2] = proj(c2.lon, c2.lat);
-          out += drawArc(x1, y1, x2, y2, 'is-scholar');
+          out += drawArc(x1, y1, x2, y2, 'is-scholar', trCol);
         }
       }
     }

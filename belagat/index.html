@@ -243,6 +243,47 @@
   @keyframes aibicFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
   @keyframes aibicPulse{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.6;transform:scale(1.06)}}
   @keyframes aibicConfettiFall{0%{opacity:1;transform:translateY(0) rotate(0deg)}100%{opacity:0;transform:translateY(340px) rotate(540deg)}}
+
+  /* Belâgat Fasikül Çalışma Kartları (10 sn + 3D Flip) */
+  .fas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 28px}
+  @media (max-width:780px){.fas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .fas-book{
+    position:relative;cursor:pointer;text-align:start;
+    padding:16px 16px 14px;border-radius:6px 14px 14px 6px;
+    border:1px solid var(--line);border-inline-start:5px solid var(--gold);
+    background:linear-gradient(145deg,var(--paper) 0%,color-mix(in srgb,var(--gold) 6%,var(--paper)) 100%);
+    box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px;
+    transition:transform .22s ease,border-color .2s ease;animation:aibicFadeUp .35s ease both;
+  }
+  .fas-book:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .fas-book.is-done{border-inline-start-color:var(--ok)}
+  .fas-num{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+  .fas-title{font-family:var(--serif);font-size:1.05rem;font-weight:700;color:var(--ink)}
+  .fas-meta{font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between}
+  .fas-bar{height:5px;border-radius:999px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden}
+  .fas-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--ok));transition:width .35s ease}
+  .fc-wrap{max-width:620px;margin:12px auto 34px;text-align:center}
+  .fc-topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .fc-timer-bar{width:100%;height:7px;border-radius:999px;margin-bottom:14px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden}
+  .fc-timer-fill{height:100%;width:100%;border-radius:999px;background:linear-gradient(90deg,var(--ok),var(--gold));transition:width .18s linear}
+  .fc-timer-fill.is-warn{background:linear-gradient(90deg,#e6a23c,#d97706)}
+  .fc-timer-fill.is-low{background:linear-gradient(90deg,#ef4444,#b91c1c)}
+  .fc-timer-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;border:1px solid var(--border-gold);background:var(--gold-soft);color:var(--gold);font-weight:700;font-size:.84rem;font-variant-numeric:tabular-nums}
+  .fc-timer-pill.is-low{color:#ef4444;border-color:rgba(239,68,68,.55);background:rgba(239,68,68,.12)}
+  .fc-stage{perspective:1200px}
+  .fc-card{position:relative;cursor:pointer;min-height:270px;transform-style:preserve-3d;transition:transform .56s cubic-bezier(.22,1,.36,1);user-select:none}
+  .fc-card.is-flipped{transform:rotateY(180deg)}
+  .fc-face{
+    position:absolute;inset:0;padding:26px 24px;border-radius:var(--radius-lg);border:1px solid var(--border-gold);
+    background:linear-gradient(160deg,var(--paper) 0%,color-mix(in srgb,var(--gold) 5%,var(--paper)) 100%);
+    box-shadow:var(--shadow);backface-visibility:hidden;-webkit-backface-visibility:hidden;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  }
+  .fc-back{transform:rotateY(180deg);border-color:var(--accent);background:linear-gradient(160deg,var(--paper) 0%,color-mix(in srgb,var(--ok) 8%,var(--paper)) 100%)}
+  .fc-dots{display:flex;justify-content:center;gap:5px;flex-wrap:wrap;margin-top:12px}
+  .fc-dot{width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--ink) 18%,transparent)}
+  .fc-dot.is-cur{background:var(--gold);transform:scale(1.35)}
+  .fc-dot.is-ok{background:var(--ok)}
 </style>
 </head>
 <body>
