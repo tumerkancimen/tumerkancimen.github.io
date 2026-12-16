@@ -13,6 +13,14 @@
   let voices = [];
   let speakToken = 0;
   let audioCtx = null;
+  let activeAudio = null;
+  let audioBase = '';
+  let audioMap = null;
+
+  function setAudioPack(baseUrl, mapObj) {
+    audioBase = baseUrl || '';
+    audioMap = mapObj || null;
+  }
 
   function loadVoices() {
     try { voices = SS ? (SS.getVoices() || []) : []; } catch (_) { voices = []; }
@@ -112,6 +120,10 @@
 
   function stop() {
     speakToken++;
+    if (activeAudio) {
+      try { activeAudio.pause(); activeAudio.currentTime = 0; } catch (_) {}
+      activeAudio = null;
+    }
     if (SS) {
       try { SS.cancel(); } catch (_) {}
     }
@@ -121,14 +133,37 @@
     opts = opts || {};
     const text = cleanArabic(rawText, opts.firstOnly !== false);
     if (!text) return;
+    stop();
+    const myToken = speakToken;
+    const rate = opts.rate || getRate();
+
+    // 1. Öncelik: Stüdyo kalitesinde önceden üretilmiş ar-SA-HamedNeural MP3 sesi!
+    if (audioMap && audioBase) {
+      const altText = cleanArabic(rawText, false);
+      const fn = audioMap[text] || audioMap[altText];
+      if (fn) {
+        try {
+          const a = new Audio(audioBase + fn);
+          a.playbackRate = Math.max(0.7, Math.min(1.25, rate / 0.86));
+          activeAudio = a;
+          a.onplay = () => { if (myToken === speakToken && opts.onStart) opts.onStart({ name: 'Hamed Neural (MP3)' }); };
+          a.onended = () => { if (myToken === speakToken) { activeAudio = null; if (opts.onEnd) opts.onEnd(); } };
+          a.onerror = () => { if (myToken === speakToken) { activeAudio = null; speakFallback(text, myToken, rate, opts); } };
+          a.play().catch(() => { if (myToken === speakToken) { activeAudio = null; speakFallback(text, myToken, rate, opts); } });
+          return;
+        } catch (_) {}
+      }
+    }
+
+    speakFallback(text, myToken, rate, opts);
+  }
+
+  function speakFallback(text, myToken, rate, opts) {
     if (!SS || !UT) {
       if (opts.onError) opts.onError('Bu tarayıcı sesli okumayı desteklemiyor.');
       return;
     }
-    stop();
-    const myToken = speakToken;
     const voice = pickBestVoice(!!opts.dialect);
-    const rate = opts.rate || getRate();
     const chunks = splitChunks(text);
 
     // Chrome/Safari cancel-sonrası takılma hatasını önlemek için kısa bekleme
@@ -164,11 +199,26 @@
 
   /* Kompakt Ses & Hız Seçici Çubuğu (İsteğe bağlı slot içine yerleşir) */
   function mountVoiceBar(el, preferDialect) {
-    if (!el || !SS) return;
+    if (!el) return;
     const render = () => {
+      const rate = getRate();
+      const hasMp3 = !!(audioMap && Object.keys(audioMap).length);
+      if (hasMp3) {
+        el.innerHTML = `<div class="aibic-tts-bar" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;font-size:.82rem;color:var(--muted);margin:6px 0">
+          <span style="color:var(--ok);font-weight:600">🔊 Hamed Neural (ar-SA) · Doğal Stüdyo Sesi</span>
+          <select class="inp" data-tts-rate style="min-height:30px;padding:3px 8px;font-size:.8rem">
+            <option value="0.72" ${rate <= 0.76 ? 'selected' : ''}>0.85× Yavaş</option>
+            <option value="0.86" ${rate > 0.76 && rate <= 0.92 ? 'selected' : ''}>1.0× Doğal</option>
+            <option value="1.0" ${rate > 0.92 ? 'selected' : ''}>1.15× Hızlı</option>
+          </select>
+        </div>`;
+        const rs = el.querySelector('[data-tts-rate]');
+        if (rs) rs.onchange = () => { setRate(parseFloat(rs.value)); };
+        return;
+      }
+      if (!SS) return;
       const list = getArabicVoices(preferDialect);
       const cur = pickBestVoice(preferDialect);
-      const rate = getRate();
       const hasNatural = list.some((v) => /natural|neural|online|premium|enhanced|google/i.test(v.name || ''));
       el.innerHTML = `<div class="aibic-tts-bar" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;font-size:.8rem;color:var(--muted);margin:6px 0">
         <span>🔊 Ses:</span>
@@ -218,5 +268,5 @@
     } catch (_) {}
   }
 
-  global.AIBIC_TTS = { speak, stop, cleanArabic, getArabicVoices, pickBestVoice, mountVoiceBar, sfx };
+  global.AIBIC_TTS = { speak, stop, cleanArabic, getArabicVoices, pickBestVoice, mountVoiceBar, setAudioPack, sfx };
 })(window);

@@ -621,8 +621,9 @@
     I18N.onChange(applyLanguage);
   }
 
-  if (window.AIBIC_TTS && $('#ttsVoiceBar')) {
-    window.AIBIC_TTS.mountVoiceBar($('#ttsVoiceBar'), true);
+  if (window.AIBIC_TTS) {
+    if (window.LEHCE_AUDIO_MAP) window.AIBIC_TTS.setAudioPack('audio/', window.LEHCE_AUDIO_MAP);
+    if ($('#ttsVoiceBar')) window.AIBIC_TTS.mountVoiceBar($('#ttsVoiceBar'), true);
   }
   document.querySelectorAll('[data-ltab]').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.ltab)));
   updateStats();
