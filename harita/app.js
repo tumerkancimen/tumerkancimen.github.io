@@ -11,7 +11,7 @@
       back: 'Site ↗', backHref: '../index.html',
       eyebrow: 'Etkileşimli Tarihî Harita & Belâgat Atlası',
       title: 'Arap Şiiri <em>&amp; Belâgat Coğrafyası</em>',
-      lead: 'Câhiliye’den modern döneme 101 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 6 silsile rotası, 115 akademik tez/makale ve Hangi Eser Kimin oyunu.',
+      lead: 'Câhiliye’den modern döneme 102 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 6 silsile rotası, 115 akademik tez/makale ve Hangi Eser Kimin oyunu.',
       figures: 'Şahsiyet', cities: 'Şehir', papers: 'Tez & Makale',
       tabMap: 'Harita & Silsileler', tabQuiz: 'Hangi Eser Kimin?', tabQuizBadge: 'Oyun', tabLit: 'Literatür Dizini',
       all: 'Tümü', poets: 'Şairler', scholars: 'Belâgat & Dil Âlimleri',
@@ -52,7 +52,7 @@
       back: 'الموقع ↗', backHref: '../ar/index.html',
       eyebrow: 'خريطة تاريخية وأطلس للبلاغة العربية',
       title: 'جغرافية الشعر العربي <em>والبلاغة</em>',
-      lead: 'حواضر 101 شاعر وعالم في البلاغة والأدب عبر 52 مدينة (من المعلّقات العشر إلى النهضة والشعر الحديث)، و6 مسارات فكرية، وفهرس لـ 115 بحثًا ورسالة جامعية، ولعبة «لمن هذا الكتاب؟».',
+      lead: 'حواضر 102 شاعر وعالم في البلاغة والأدب عبر 54 مدينة (من المعلّقات العشر إلى النهضة والشعر الحديث)، و6 مسارات فكرية، وفهرس لـ 115 بحثًا ورسالة جامعية، ولعبة «لمن هذا الكتاب؟».',
       figures: 'شخصية', cities: 'مدينة', papers: 'بحث ورسالة',
       tabMap: 'الخريطة والسلاسل', tabQuiz: 'لمن هذا الكتاب؟', tabQuizBadge: 'لعبة', tabLit: 'فهرس الدراسات',
       all: 'الكل', poets: 'الشعراء', scholars: 'علماء البلاغة واللغة',
@@ -93,7 +93,7 @@
       back: 'Site ↗', backHref: '../en/index.html',
       eyebrow: 'Interactive Historical Map & Balaghah Atlas',
       title: 'Geography of Arabic Poetry <em>&amp; Rhetoric</em>',
-      lead: '101 poets and rhetoricians across 52 cities (from the Ten Mu‘allaqat to Nahda & Modern pioneers), 6 lineages, 115 theses & articles, and the "Who Wrote It?" game.',
+      lead: '102 poets and rhetoricians across 54 cities (from the Ten Mu‘allaqat to Nahda & Modern pioneers), 6 lineages, 115 theses & articles, and the "Who Wrote It?" game.',
       figures: 'Figures', cities: 'Cities', papers: 'Papers & Theses',
       tabMap: 'Map & Lineages', tabQuiz: 'Who Wrote It?', tabQuizBadge: 'Game', tabLit: 'Literature Index',
       all: 'All', poets: 'Poets', scholars: 'Rhetoricians & Linguists',
@@ -284,7 +284,7 @@
     if (I18N) I18N.applyHtmlAttrs(lang);
     else {
       document.documentElement.lang = lang;
-      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.documentElement.dir = (lang === 'ar' || lang === 'fa') ? 'rtl' : 'ltr';
     }
     const navEx = NAV_EXTRA[lang] || NAV_EXTRA.en;
     if ($('#navBelagat')) $('#navBelagat').textContent = navEx.navBelagat;
@@ -690,7 +690,7 @@
             <div class="route-chips">
               ${f.cities.map((cid, idx) => {
                 const c = DATA.cities[cid];
-                const arrow = idx < f.cities.length - 1 ? `<span style="color:var(--ink-muted)">${lang === 'ar' ? '←' : '→'}</span>` : '';
+                const arrow = idx < f.cities.length - 1 ? `<span style="color:var(--ink-muted)">${(lang === 'ar' || lang === 'fa') ? '←' : '→'}</span>` : '';
                 return `<button type="button" class="route-chip" data-jump-city="${cid}">${esc(c ? c[lang] : cid)}</button>${arrow}`;
               }).join('')}
             </div>
@@ -840,7 +840,7 @@
       const okN = qsObj.res.filter(Boolean).length;
       const squares = qsObj.res.map((ok) => ok ? '🟩' : '🟥').join('');
       const shareTxt = `tumerkancimen.com/harita · Hangi Eser Kimin? (${qsObj.ymd})\n${squares}  ${okN}/${qsObj.questions.length} · ⏱ ${qsObj.sec} sn\nhttps://tumerkancimen.com/harita/?tab=quiz`;
-      host.innerHTML = `${headerBar}<div class="quiz-card" style="text-align:center">
+      host.innerHTML = `${headerBar}<div class="quiz-card" id="hQuizDone" style="text-align:center">
         <p class="eyebrow" style="justify-content:center">${esc(qsObj.mode === 'daily' ? t.quizDaily : t.quizFree)}</p>
         <h2 class="quiz-work-title">${esc(t.quizDoneTitle)} ${okN} / ${qsObj.questions.length}</h2>
         <div style="font-size:1.35rem;letter-spacing:3px;margin:12px 0">${squares}</div>
@@ -851,6 +851,23 @@
         </div>
         <p id="qShareMsg" style="color:var(--scholar);font-size:0.84rem;margin:10px 0 0"></p>
       </div>`;
+      if (okN >= 6) {
+        const box = $('#hQuizDone');
+        if (box) {
+          const layer = document.createElement('div');
+          layer.className = 'aibic-confetti';
+          const colors = ['#e2be6c', '#72d9a8', '#f3d992', '#0f5c43', '#d97706', '#ffffff'];
+          for (let ci = 0; ci < 36; ci++) {
+            const p = document.createElement('i');
+            p.style.left = (Math.random() * 96 + 2) + '%';
+            p.style.background = colors[ci % colors.length];
+            p.style.animationDelay = (Math.random() * 0.45) + 's';
+            layer.appendChild(p);
+          }
+          box.appendChild(layer);
+          setTimeout(() => { if (layer.parentNode) layer.remove(); }, 2200);
+        }
+      }
       $('#qShareBtn').onclick = async () => {
         try { await navigator.clipboard.writeText(shareTxt); $('#qShareMsg').textContent = t.quizCopied; } catch (_) {}
       };
@@ -859,17 +876,19 @@
       const q = qsObj.questions[qsObj.idx];
       const answered = q.picked !== null;
       const isRight = answered && q.picked === q.ans.id;
+      const qPct = Math.round(((qsObj.idx + (answered ? 1 : 0)) / qsObj.questions.length) * 100);
       host.innerHTML = `${headerBar}<div class="quiz-card">
+        <div class="quiz-prog"><i style="width:${qPct}%"></i></div>
         <p class="detail-label" style="margin-bottom:4px">${esc(t.quizPrompt)}</p>
         <h2 class="quiz-work-title">«${esc(q.work)}»</h2>
         <div class="quiz-opts">
-          ${q.opts.map((o) => {
+          ${q.opts.map((o, oi) => {
             let cls = '';
             if (answered) {
               if (o.id === q.ans.id) cls = ' is-right';
               else if (o.id === q.picked) cls = ' is-wrong';
             }
-            return `<button type="button" class="quiz-opt${cls}" data-qopt="${o.id}" ${answered ? 'disabled' : ''}>
+            return `<button type="button" class="quiz-opt${cls}" data-qopt="${o.id}" style="animation-delay:${oi * 45}ms" ${answered ? 'disabled' : ''}>
               <span>${esc(o.name[lang])}</span>
               ${lang !== 'ar' ? `<span class="quiz-opt-ar" lang="ar" dir="rtl">${esc(o.name.ar)}</span>` : ''}
             </button>`;

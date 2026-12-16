@@ -106,21 +106,143 @@
   }
   .miftah-step h3{margin:4px 0;font-family:var(--serif);font-weight:700;font-size:1.22rem;color:var(--ink)}
 
-  /* Glossary quiz box */
+  /* Glossary quiz box & Animations */
   .quiz-box{
     margin:12px 0 20px;padding:20px 22px;border-radius:var(--radius);
     border:1px solid var(--border-gold);background:var(--paper);box-shadow:var(--shadow);
+    position:relative;overflow:hidden;
+    animation:aibicFadeUp .34s cubic-bezier(.22,1,.36,1) both;
   }
   .q-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
   @media (max-width:640px){.q-opts{grid-template-columns:1fr}}
   .q-opt{
     cursor:pointer;text-align:start;padding:12px 15px;border-radius:12px;
     border:1px solid var(--line);background:var(--bg);color:var(--ink);
-    transition:border-color .18s ease,background .18s ease;
+    transition:transform .18s cubic-bezier(.22,1,.36,1),border-color .18s ease,background .18s ease,box-shadow .18s ease;
+    animation:aibicFadeUp .32s cubic-bezier(.22,1,.36,1) both;
   }
-  .q-opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
-  .q-opt.ok{border-color:var(--ok);background:var(--ok-soft)}
-  .q-opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+  .q-opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft);transform:translateY(-2px)}
+  .q-opt.ok{border-color:var(--ok);background:var(--ok-soft);animation:aibicMatchPop .38s ease}
+  .q-opt.bad{border-color:var(--bad);background:var(--bad-soft);animation:aibicShake .36s ease}
+
+  /* YL & Doktora Yeterlilik + Süslü Madalyalar */
+  .yet-hero-card{
+    margin:16px 0 20px;padding:22px 24px;border-radius:var(--radius-lg);
+    border:1px solid var(--border-gold);
+    background:linear-gradient(135deg,var(--paper) 0%,color-mix(in srgb,var(--gold) 10%,var(--paper)) 100%);
+    box-shadow:var(--shadow);
+    display:grid;grid-template-columns:86px 1fr auto;gap:18px;align-items:center;
+    animation:aibicFadeUp .4s ease both;
+  }
+  @media (max-width:780px){.yet-hero-card{grid-template-columns:1fr;text-align:center}}
+  .yet-rank-crest{width:86px;height:86px;margin:0 auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25));animation:aibicFloat 4s ease-in-out infinite}
+  .yet-xp-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+  @media (max-width:780px){.yet-xp-row{justify-content:center}}
+  .yet-kpis{display:flex;gap:12px;justify-content:center}
+  .yet-kpi{
+    padding:10px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);text-align:center;min-width:92px;
+  }
+  .yet-kpi b{display:block;font-family:var(--serif);font-size:1.3rem;color:var(--accent)}
+  .yet-kpi span{font-size:.74rem;color:var(--muted)}
+
+  .yet-track-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:26px}
+  @media (max-width:980px){.yet-track-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){.yet-track-grid{grid-template-columns:1fr}}
+  .yet-track-card{
+    position:relative;padding:18px 20px;border-radius:var(--radius);
+    border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);
+    display:flex;flex-direction:column;gap:8px;overflow:hidden;
+    transition:transform .22s cubic-bezier(.22,1,.36,1),border-color .2s ease,box-shadow .22s ease;
+    animation:aibicFadeUp .38s cubic-bezier(.22,1,.36,1) both;
+  }
+  .yet-track-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 26px rgba(0,0,0,.16)}
+  .yet-track-card.is-pass{border-color:color-mix(in srgb,var(--ok) 55%,var(--line))}
+  .yet-track-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .yet-track-card h3{margin:2px 0 0;font-family:var(--serif);font-size:1.15rem;color:var(--ink);padding-inline-end:44px}
+  .yet-track-card p{margin:0;font-size:.87rem;color:var(--ink-soft);line-height:1.58}
+  .yet-track-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px}
+  .yet-best{font-size:.8rem;color:var(--muted);font-weight:600}
+  .yet-track-medal-mini{position:absolute;top:44px;inset-inline-end:12px;width:44px;height:44px;opacity:.25;filter:grayscale(1);transition:opacity .25s ease,filter .25s ease,transform .25s ease}
+  .yet-track-medal-mini.is-earned{opacity:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.22))}
+  .yet-track-card:hover .yet-track-medal-mini.is-earned{transform:scale(1.1) rotate(5deg)}
+
+  .medal-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-bottom:34px}
+  @media (max-width:980px){.medal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:520px){.medal-grid{grid-template-columns:1fr}}
+  .medal-card{
+    position:relative;padding:20px 16px 18px;border-radius:var(--radius-lg);
+    border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);
+    text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;overflow:hidden;
+    transition:transform .24s cubic-bezier(.22,1,.36,1),border-color .2s ease,box-shadow .24s ease;
+    animation:aibicFadeUp .42s cubic-bezier(.22,1,.36,1) both;
+  }
+  .medal-card.is-unlocked{
+    border-color:var(--border-gold);
+    background:linear-gradient(160deg,var(--paper) 0%,color-mix(in srgb,var(--gold) 10%,var(--paper)) 100%);
+  }
+  .medal-card.is-unlocked:hover{transform:translateY(-5px) scale(1.02);box-shadow:0 14px 30px rgba(0,0,0,.22)}
+  .medal-card.is-locked .medal-svg{filter:grayscale(1) opacity(.38)}
+  .medal-art-wrap{position:relative;width:104px;height:104px;display:grid;place-items:center;margin-bottom:4px}
+  .medal-svg{width:100%;height:100%;display:block;filter:drop-shadow(0 8px 14px rgba(0,0,0,.28));transition:transform .3s ease}
+  .medal-card.is-unlocked:hover .medal-svg{transform:scale(1.08) rotate(-3deg)}
+  .medal-shine{
+    position:absolute;inset:-8px;border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle at 35% 28%,rgba(255,244,200,.42) 0%,transparent 62%);
+    animation:aibicPulse 3.2s ease-in-out infinite;
+  }
+  .medal-lock-badge{
+    position:absolute;bottom:4px;inset-inline-end:6px;width:28px;height:28px;border-radius:50%;
+    background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font-size:.82rem;
+  }
+  .medal-card h3{margin:0;font-family:var(--serif);font-size:1.03rem;color:var(--ink)}
+  .medal-card p{margin:0;font-size:.81rem;color:var(--muted);line-height:1.48}
+  .medal-state{
+    margin-top:auto;padding:3px 11px;border-radius:999px;font-size:.73rem;font-weight:700;letter-spacing:.05em;
+    border:1px solid var(--line);background:var(--bg);color:var(--muted);
+  }
+  .medal-card.is-unlocked .medal-state{border-color:var(--border-gold);background:var(--gold-soft);color:var(--gold)}
+
+  .yet-exam-box{
+    margin:18px auto 34px;max-width:740px;padding:24px 26px;border-radius:var(--radius-lg);
+    border:1px solid var(--border-gold);background:var(--paper);box-shadow:var(--shadow);
+    position:relative;overflow:hidden;
+  }
+  .yet-prog{height:7px;border-radius:999px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden;margin-bottom:16px}
+  .yet-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--ok));transition:width .35s ease}
+  .yet-q-prompt{font-size:1.05rem;font-weight:600;color:var(--ink);margin:6px 0 8px;line-height:1.58}
+  .yet-q-ar{
+    font-family:var(--ar);font-size:1.35rem;color:var(--accent);padding:10px 14px;border-radius:12px;
+    background:var(--gold-soft);border:1px solid var(--border-gold);margin-bottom:10px;text-align:center;
+  }
+  .yet-explain{
+    margin-top:16px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);
+    display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.9rem;
+    animation:aibicFadeUp .28s ease;
+  }
+  .yet-score-big{font-family:var(--serif);font-size:2.3rem;font-weight:700;color:var(--accent);margin:6px 0}
+  .yet-score-big span{font-size:1.1rem;color:var(--gold)}
+  .yet-unlock-banner{
+    margin:16px auto 4px;padding:16px;border-radius:16px;
+    border:1px solid var(--border-gold);background:var(--gold-soft);
+    animation:aibicPopIn .45s cubic-bezier(.22,1,.36,1);
+  }
+  .yet-unlock-row{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+  .yet-unlock-item{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:150px}
+  .yet-unlock-item .medal-svg{width:82px;height:82px}
+  .yet-streak{
+    display:inline-flex;align-items:center;gap:4px;padding:4px 11px;border-radius:999px;
+    background:var(--gold-soft);border:1px solid var(--border-gold);color:var(--gold);
+    font-size:.78rem;font-weight:700;animation:aibicPopIn .3s ease;
+  }
+  .aibic-confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+  .aibic-confetti i{position:absolute;top:-12px;width:9px;height:14px;border-radius:2px;animation:aibicConfettiFall 1.4s cubic-bezier(.2,.7,.3,1) forwards}
+  @keyframes aibicFadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes aibicMatchPop{0%{transform:scale(1)}45%{transform:scale(1.06)}100%{transform:scale(1)}}
+  @keyframes aibicShake{0%,100%{transform:translateX(0)}22%{transform:translateX(-7px)}46%{transform:translateX(7px)}70%{transform:translateX(-4px)}}
+  @keyframes aibicPopIn{0%{opacity:0;transform:scale(.82)}70%{transform:scale(1.05)}100%{opacity:1;transform:scale(1)}}
+  @keyframes aibicFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  @keyframes aibicPulse{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.6;transform:scale(1.06)}}
+  @keyframes aibicConfettiFall{0%{opacity:1;transform:translateY(0) rotate(0deg)}100%{opacity:0;transform:translateY(340px) rotate(540deg)}}
 </style>
 </head>
 <body>
@@ -168,6 +290,7 @@
     <button type="button" class="hub-tab tool-tab" role="tab" data-tab="kaynakca" aria-selected="false"><span data-i18n="tabBib">Akademik Kaynakça</span> <span class="cnt">2.140</span></button>
     <button type="button" class="hub-tab tool-tab" role="tab" data-tab="okuma" aria-selected="false"><span data-i18n="tabReading">Okuma Yolu &amp; Tez</span> <span class="cnt">26</span></button>
     <button type="button" class="hub-tab tool-tab" role="tab" data-tab="kitaplar" aria-selected="false"><span data-i18n="tabBooks">Temel Kitaplar &amp; Miftâh</span> <span class="cnt">281</span></button>
+    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="yeterlilik" aria-selected="false"><span data-i18n="tabYeterlilik">YL &amp; Doktora Yeterlilik</span> <span class="cnt">✦</span></button>
   </div>
 </nav>
 
@@ -176,6 +299,7 @@
   <section id="secKaynakca" hidden></section>
   <section id="secOkuma" hidden></section>
   <section id="secKitaplar" hidden></section>
+  <section id="secYeterlilik" hidden></section>
 
   <footer class="site-footer">
     <span data-i18n="footCopy">© 2026 Tümerkan Çimen · Belâgat &amp; Edebiyat Atölyesi · Tüm hakları saklıdır. Kaynak gösterilerek alıntı yapılabilir; içeriğin ve verinin toplu olarak kopyalanması ve yeniden yayımlanması yazılı izne tabidir.</span>
@@ -191,9 +315,10 @@
 </main>
 
 <script src="../assets/aibic-theme.js?v=20261228"></script>
-<script src="../assets/i18n-core.js?v=20261227"></script>
+<script src="../assets/i18n-core.js?v=20261229"></script>
 <script src="data-core.js"></script>
-<script src="app.js?v=20261228"></script>
+<script src="yeterlilik.js?v=20261229"></script>
+<script src="app.js?v=20261229"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

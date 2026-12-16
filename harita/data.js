@@ -1,5 +1,5 @@
 /* Klasik Arap Şiiri & Belâgat Coğrafyası — Zenginleştirilmiş Veri Seti (TR / AR / EN)
- * 52 tarihî şehir · 101 şahsiyet · 6 silsile rotası · 115 akademik çalışma
+ * 54 tarihî şehir · 102 şahsiyet · 6 silsile rotası · 115 akademik çalışma
  */
 window.HARITA_DATA = {
   "eras": [
@@ -66,6 +66,20 @@ window.HARITA_DATA = {
       "tr": "İşbîliye",
       "ar": "إشبيلية",
       "en": "Seville"
+    },
+    "meriye": {
+      "lat": 36.84,
+      "lon": -2.46,
+      "tr": "Meriye (Almería)",
+      "ar": "المَرِيّة",
+      "en": "Almería"
+    },
+    "birecik": {
+      "lat": 37.03,
+      "lon": 37.98,
+      "tr": "Bîrecik (el-Bîre)",
+      "ar": "البِيرة",
+      "en": "Birecik (al-Birah)"
     },
     "kayrevan": {
       "lat": 35.68,
@@ -3002,7 +3016,8 @@ window.HARITA_DATA = {
       "isSummary": true,
       "links": [
         "ibnul-mutez",
-        "kazvini"
+        "kazvini",
+        "ibn-cabir"
       ],
       "papers": []
     },
@@ -3288,6 +3303,62 @@ window.HARITA_DATA = {
           "u": "http://hdl.handle.net/11452/1908"
         }
       ]
+    },
+    {
+      "id": "ibn-cabir",
+      "type": "scholar",
+      "era": "memluk",
+      "year": 1378,
+      "hijri": {
+        "tr": "ö. 780/1378",
+        "ar": "ت. 780هـ / 1378م",
+        "en": "d. 780/1378"
+      },
+      "name": {
+        "tr": "İbn Câbir el-Endelüsî",
+        "ar": "ابن جابر الأندلسي",
+        "en": "Ibn Jabir al-Andalusi"
+      },
+      "epithet": {
+        "tr": "Bedîiyyât geleneğinin öncü Endülüslü edip ve şairi",
+        "ar": "رائد البديعيات وصاحب «الحلّة السيرا في مدح خير الورى»",
+        "en": "Pioneering Andalusian master of the badi‘iyyah genre"
+      },
+      "cities": [
+        "meriye",
+        "kahire",
+        "sam",
+        "halep",
+        "birecik"
+      ],
+      "tags": [
+        "bedi",
+        "endulus",
+        "siir"
+      ],
+      "works": {
+        "tr": "el-Hulletü’s-siyerâ fî medhi hayri’l-verâ (Bedîiyyetü’l-A‘mâ) · Şerhu Elfiyyeti İbn Mâlik",
+        "ar": "الحلّة السيرا في مدح خير الورى (بديعية العميان) · شرح ألفية ابن مالك",
+        "en": "al-Hullah al-Siyara (Badi‘iyyat al-‘Umyan) · Sharh Alfiyyat Ibn Malik"
+      },
+      "worksList": [
+        "el-Hulletü's-siyerâ (Bedîiyyetü'l-A'mâ)",
+        "Şerhu Elfiyyeti İbn Mâlik"
+      ],
+      "bio": "Endülüs'ün Meriye (Almería) şehrinde doğdu; beş yaşında görme yetisini kaybetti. Kadim dostu Ebû Ca‘fer er-Ruaynî ile Doğu'ya yolculuk edip Kahire, Dımaşk ve Halep'te ilim halkalarına katıldı; son yıllarını Fırat kıyısındaki Bîrecik'te (el-Bîre) geçirdi. Bedîiyye türünün en erken ve en etkili örneklerinden olan «el-Hulletü's-siyerâ» (Bedîiyyetü'l-A‘mâ) kasidesinde her beyitte bir bedî‘ sanatını Hz. Peygamber'in medhiyle birleştirmiş, Ruaynî'nin «Tırâzü'l-hulle» şerhiyle bedî‘ literatüründe kalıcı bir iz bırakmıştır.",
+      "keyNote": "Bedî‘ sanatlarını na‘t-ı nebî kasidesinde toplayan Bedîiyye geleneğinin Safiyyüddîn el-Hillî ile birlikte kurucu sütunlarından; her beyti bir bedî‘ sanatına şâhid olacak şekilde kurgular.",
+      "quote": {
+        "ar": "في كلِّ حَيٍّ لِسَلْمى باللِّوى طَلَلُ ۞ يَشْكُو الصَّبابةَ مِمَّا صابَهُ الخَلَلُ",
+        "tr": "Bedî‘ sanatlarını Hz. Peygamber'in medhiyle birleştiren «el-Hulletü's-siyerâ» (Bedîiyyetü'l-A‘mâ), Endülüs'ten Halep ve Bîrecik'e uzanan bedîiyyât geleneğinin başyapıtlarındandır.",
+        "en": "His prophetic ode al-Hullah al-Siyara (Badi‘iyyat al-‘Umyan) weaves classical badi‘ figures into every verse, anchoring the badi‘iyyah tradition from al-Andalus to Aleppo and Birecik."
+      },
+      "isSummary": false,
+      "links": [
+        "ibnul-mutez",
+        "ibn-ebil-isba",
+        "ibnul-verdi"
+      ],
+      "papers": []
     },
     {
       "id": "teftazani",

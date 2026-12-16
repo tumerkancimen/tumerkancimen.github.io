@@ -29,6 +29,29 @@
     tabBib: 'Akademik Kaynakça',
     tabReading: 'Okuma Yolu & Tez',
     tabBooks: 'Temel Kitaplar & Miftâh',
+    tabYeterlilik: 'YL & Doktora Yeterlilik',
+    yetTitle: 'Yüksek Lisans & Doktora Yeterlilik Merkezi',
+    yetSub: 'Belâgat, meânî, beyân, bedî‘, klasik şerh geleneği ve i‘câz alanında akademik yeterlilik sınavları; başardıkça süslü madalya ve nişanlar kazan.',
+    yetMedalsLbl: 'Madalya & Rozet',
+    yetPassedLbl: 'Geçilen Modül',
+    yetTracksTitle: 'Yeterlilik Sınav & Antrenman Modülleri',
+    yetPassRule: 'Başarı barajı: %70 · İlerleme tarayıcıda saklanır',
+    yetQWord: 'soru',
+    yetBestLbl: 'En iyi',
+    yetNotTried: 'Henüz çözülmedi',
+    yetStartBtn: 'Sınava başla →',
+    yetGalleryTitle: 'Madalyalar, Rozetler & Akademik Nişanlar',
+    yetUnlocked: 'kazanıldı',
+    yetEarned: 'Kazanıldı',
+    yetLocked: 'Kilitli',
+    yetPassed: 'Yeterlilik Başarıldı!',
+    yetKeepGoing: 'Antrenman Tamamlandı',
+    yetNewMedal: 'Yeni Madalya / Nişan Kazandın!',
+    yetBackHub: 'Yeterlilik Merkezine Dön',
+    yetStreak: 'Seri',
+    yetRight: 'Doğru!',
+    yetWrong: 'Yanlış.',
+    yetMaxRank: 'En Yüksek Rütbe',
     footCopy: '© 2026 Tümerkan Çimen · Belâgat & Edebiyat Atölyesi',
     footHome: 'Ana sayfa ↗',
     footHarita: 'Harita ↗',
@@ -147,7 +170,7 @@
   }
 
   let activeTab = new URLSearchParams(location.search).get('tab') || 'sozluk';
-  if (!['sozluk', 'kaynakca', 'okuma', 'kitaplar'].includes(activeTab)) activeTab = 'sozluk';
+  if (!['sozluk', 'kaynakca', 'okuma', 'kitaplar', 'yeterlilik'].includes(activeTab)) activeTab = 'sozluk';
 
   /* =================== 1. KAVRAM SÖZLÜĞÜ & HIZLI TEST =================== */
   let gCat = 'all', gQuery = '', gQuiz = null;
@@ -177,7 +200,7 @@
     let quizHtml = '';
     if (gQuiz) {
       if (gQuiz.done) {
-        quizHtml = `<div class="quiz-box" style="text-align:center">
+        quizHtml = `<div class="quiz-box" id="gQuizDoneBox" style="text-align:center;animation:aibicPopIn .4s ease">
           <p class="eyebrow" style="justify-content:center">${esc(T('quizDoneTitle'))}</p>
           <h2 style="font-family:var(--font-display);margin:4px 0 12px">${gQuiz.ok} / ${gQuiz.qs.length} ${esc(T('quizCorrect'))}</h2>
           <div class="row-g" style="justify-content:center">
@@ -251,6 +274,9 @@
     };
     if ($('#gqClose')) $('#gqClose').onclick = () => { gQuiz = null; renderGlossary(); };
     if ($('#gqAgain')) $('#gqAgain').onclick = startTermQuiz;
+    if (gQuiz && gQuiz.done && gQuiz.ok >= 6 && window.BELAGAT_YETERLILIK) {
+      window.BELAGAT_YETERLILIK.spawnConfetti($('#gQuizDoneBox'));
+    }
     host.querySelectorAll('[data-gq]').forEach((b) => {
       b.onclick = () => {
         const cur = gQuiz.qs[gQuiz.idx];
@@ -531,6 +557,12 @@
     };
   }
 
+  function renderYeterlilik() {
+    if (window.BELAGAT_YETERLILIK) {
+      window.BELAGAT_YETERLILIK.render($('#secYeterlilik'), { CORE, lang, esc, T, gEntry });
+    }
+  }
+
   function switchTab(tab) {
     activeTab = tab;
     document.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', b.dataset.tab === tab ? 'true' : 'false'));
@@ -538,10 +570,12 @@
     $('#secKaynakca').hidden = tab !== 'kaynakca';
     $('#secOkuma').hidden = tab !== 'okuma';
     $('#secKitaplar').hidden = tab !== 'kitaplar';
+    $('#secYeterlilik').hidden = tab !== 'yeterlilik';
     if (tab === 'sozluk') renderGlossary();
     else if (tab === 'kaynakca') renderCatalog();
     else if (tab === 'okuma') renderReading();
     else if (tab === 'kitaplar') renderBooks();
+    else if (tab === 'yeterlilik') renderYeterlilik();
   }
 
   async function applyLanguage(newLang) {

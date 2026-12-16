@@ -60,7 +60,17 @@
     shareScore: 'Skoru paylaş',
     copiedScore: 'Skor panoya kopyalandı!',
     newFreeRound: 'Yeni serbest tur',
-    shareTitle: 'Günün Lehçe Eşleştirmesi'
+    shareTitle: 'Günün Lehçe Eşleştirmesi',
+    fasikulWord: 'Fasikül',
+    backToFasikuls: '← Fasiküller',
+    fasikulHint: 'Her fasikül 20 karttan oluşur · Kart başına 10 saniye süre',
+    fasikulDone: 'Fasikül Tamamlandı!',
+    nextFasikul: 'Sonraki fasikül →',
+    replayFasikul: 'Bu fasikülü tekrarla',
+    timeUp: 'Süre doldu!',
+    pauseTimer: 'Duraklat',
+    resumeTimer: 'Devam et',
+    streakLbl: 'Seri'
   };
 
   const CAT_KEYS = ['all', 'mutfak', 'ev', 'sehir', 'ifade', 'fiil', 'duygu'];
@@ -196,39 +206,224 @@
     if ($('#dNext')) $('#dNext').onclick = () => { dPage++; renderDict(); scrollTo({ top: 0, behavior: 'smooth' }); };
   }
 
-  /* =================== 2. ÇALIŞMA KARTLARI =================== */
-  let fcCat = 'all', fcDeck = [], fcIdx = 0, fcFlipped = false;
-  function buildDeck() {
-    const known = getKnown();
-    let pool = DATA.filter((w) => fcCat === 'all' || w.c === fcCat);
-    const unknown = pool.filter((w) => !known.has(w.ar));
-    if (unknown.length >= 5) pool = unknown;
-    fcDeck = [...pool].sort(() => Math.random() - 0.5);
-    fcIdx = 0; fcFlipped = false;
+  /* =================== 2. ÇALIŞMA KARTLARI (FASİKÜL + 10 SN SAYAÇ) =================== */
+  const FASIKUL_SIZE = 20;
+  const CARD_SECONDS = 10;
+  let fcCat = 'all';
+  let fcFasikul = null; // null = fasikül rafı, number (0-based) = açık fasikül
+  let fcIdx = 0;
+  let fcFlipped = false;
+  let fcTimedOut = false;
+  let fcPaused = false;
+  let fcRemainMs = CARD_SECONDS * 1000;
+  let fcTimerId = null;
+
+  function stopFcTimer() {
+    if (fcTimerId) { clearInterval(fcTimerId); fcTimerId = null; }
+  }
+
+  function spawnConfetti(container) {
+    if (!container) return;
+    const layer = document.createElement('div');
+    layer.className = 'aibic-confetti';
+    const colors = ['#e2be6c', '#72d9a8', '#f3d992', '#0f5c43', '#d97706', '#fcfcf9'];
+    for (let i = 0; i < 34; i++) {
+      const piece = document.createElement('i');
+      piece.style.left = (Math.random() * 96 + 2) + '%';
+      piece.style.background = colors[i % colors.length];
+      piece.style.animationDelay = (Math.random() * 0.45) + 's';
+      piece.style.animationDuration = (1.05 + Math.random() * 0.7) + 's';
+      layer.appendChild(piece);
+    }
+    container.appendChild(layer);
+    setTimeout(() => { if (layer.parentNode) layer.remove(); }, 2200);
+  }
+
+  function getCategoryPool() {
+    if (fcCat === 'all') return INTERLEAVED;
+    return DATA.filter((w) => w.c === fcCat);
+  }
+
+  function getFasikuls() {
+    const pool = getCategoryPool();
+    const out = [];
+    for (let i = 0; i < pool.length; i += FASIKUL_SIZE) {
+      out.push(pool.slice(i, i + FASIKUL_SIZE));
+    }
+    return out;
+  }
+
+  function updateFcTimerDom() {
+    const sec = Math.max(0, Math.ceil(fcRemainMs / 1000));
+    const pct = Math.max(0, Math.min(100, (fcRemainMs / (CARD_SECONDS * 1000)) * 100));
+    const fill = $('#fcTimerFill');
+    const pill = $('#fcTimerPill');
+    if (fill) {
+      fill.style.width = pct + '%';
+      fill.classList.toggle('is-warn', sec <= 5 && sec > 2);
+      fill.classList.toggle('is-low', sec <= 2);
+    }
+    if (pill) {
+      pill.textContent = `⏱ ${sec} ${T('secUnit')}`;
+      pill.classList.toggle('is-low', sec <= 2);
+    }
+  }
+
+  function startFcTimer() {
+    stopFcTimer();
+    if (fcFlipped || fcPaused) return;
+    let last = Date.now();
+    fcTimerId = setInterval(() => {
+      if (fcFlipped || fcPaused || activeTab !== 'kart' || fcFasikul === null) {
+        stopFcTimer();
+        return;
+      }
+      const now = Date.now();
+      fcRemainMs = Math.max(0, fcRemainMs - (now - last));
+      last = now;
+      updateFcTimerDom();
+      if (fcRemainMs <= 0) {
+        stopFcTimer();
+        fcTimedOut = true;
+        fcFlipped = true;
+        const card = $('#fcBox');
+        if (card) {
+          card.classList.add('is-flipped');
+          const backTag = $('#fcTimeoutSlot');
+          if (backTag) backTag.innerHTML = `<span class="fc-timeout-tag">⏱ ${esc(T('timeUp'))}</span>`;
+        }
+      }
+    }, 100);
+  }
+
+  function openFasikul(idx) {
+    stopFcTimer();
+    fcFasikul = idx;
+    fcIdx = 0;
+    fcFlipped = false;
+    fcTimedOut = false;
+    fcPaused = false;
+    fcRemainMs = CARD_SECONDS * 1000;
+    renderCards();
+  }
+
+  function nextFcCard(markCurrentKnown) {
+    stopFcTimer();
+    const fasikuls = getFasikuls();
+    const deck = fasikuls[fcFasikul] || [];
+    if (markCurrentKnown && deck[fcIdx]) {
+      const k = getKnown();
+      k.add(deck[fcIdx].ar);
+      saveKnown(k);
+    }
+    fcIdx++;
+    fcFlipped = false;
+    fcTimedOut = false;
+    fcPaused = false;
+    fcRemainMs = CARD_SECONDS * 1000;
     renderCards();
   }
 
   function renderCards() {
+    stopFcTimer();
     const host = $('#lKart');
-    if (!fcDeck.length) buildDeck();
-    const w = fcDeck[fcIdx % fcDeck.length];
+    const fasikuls = getFasikuls();
     const known = getKnown();
-    const isKnown = known.has(w.ar);
 
-    host.innerHTML = `
-      <div class="bar" style="justify-content:center">
-        ${CAT_KEYS.map((k) => `<button type="button" class="pill-btn" data-fcat="${k}" aria-pressed="${fcCat === k}">${esc(catName(k))}</button>`).join('')}
-      </div>
-      <div class="fc-wrap">
-        <div class="fc-card" id="fcBox" role="button" tabindex="0">
-          <span style="font-size:0.74rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-muted)">${esc(catName(w.c))} · ${esc(T('cardLabel'))} ${(fcIdx % fcDeck.length) + 1} / ${fcDeck.length}</span>
-          <div class="fc-ar" lang="ar" dir="rtl">${esc(w.ar)}</div>
-          ${w.p ? `<div class="w-pron" style="font-size:0.9rem">${esc(w.p)}</div>` : ''}
-          ${fcFlipped
-            ? `<div class="fc-tr" style="margin-top:8px">${esc(meaning(w))}</div>`
-            : `<div style="font-size:0.86rem;color:var(--ink-muted);margin-top:10px">${esc(T('tapToReveal'))}</div>`}
+    const catBar = `<div class="bar" style="justify-content:center">
+      ${CAT_KEYS.map((k) => `<button type="button" class="pill-btn" data-fcat="${k}" aria-pressed="${fcCat === k}">${esc(catName(k))}</button>`).join('')}
+    </div>`;
+
+    if (fcFasikul === null || !fasikuls[fcFasikul]) {
+      fcFasikul = null;
+      host.innerHTML = `${catBar}
+        <div class="fas-head">
+          <span style="font-size:0.88rem;color:var(--muted)">${esc(T('fasikulHint'))}</span>
+          <span class="mini-tag is-gold">${fasikuls.length} ${esc(T('fasikulWord'))}</span>
         </div>
-        <div class="row-g" style="justify-content:center;margin-top:14px;gap:10px">
+        <div class="fas-grid">
+          ${fasikuls.map((deck, i) => {
+            const doneCnt = deck.filter((w) => known.has(w.ar)).length;
+            const pct = Math.round((doneCnt / deck.length) * 100);
+            const isComplete = doneCnt === deck.length;
+            const startN = i * FASIKUL_SIZE + 1;
+            const endN = startN + deck.length - 1;
+            return `<button type="button" class="fas-book${isComplete ? ' is-done' : ''}" data-fas="${i}" style="animation-delay:${Math.min(i, 12) * 28}ms">
+              ${isComplete ? '<span class="fas-stamp" aria-hidden="true">✓</span>' : ''}
+              <span class="fas-num">${esc(T('fasikulWord'))} ${i + 1}</span>
+              <span class="fas-title">${startN}–${endN}</span>
+              <span class="fas-meta"><span>${deck.length} ${esc(T('wordsUnit'))}</span><b>${doneCnt}/${deck.length}</b></span>
+              <span class="fas-bar"><i style="width:${pct}%"></i></span>
+            </button>`;
+          }).join('')}
+        </div>`;
+      host.querySelectorAll('[data-fcat]').forEach((b) => { b.onclick = () => { fcCat = b.dataset.fcat; fcFasikul = null; renderCards(); }; });
+      host.querySelectorAll('[data-fas]').forEach((b) => { b.onclick = () => openFasikul(Number(b.dataset.fas)); });
+      return;
+    }
+
+    const deck = fasikuls[fcFasikul];
+    if (fcIdx >= deck.length) {
+      const doneCnt = deck.filter((w) => known.has(w.ar)).length;
+      const hasNext = fcFasikul + 1 < fasikuls.length;
+      host.innerHTML = `${catBar}
+        <div class="fc-wrap">
+          <div class="m-box" id="fcDoneBox" style="text-align:center;padding:30px 22px;animation:aibicPopIn .4s ease">
+            <div style="font-size:2.4rem;margin-bottom:6px">🏆</div>
+            <p class="eyebrow" style="justify-content:center">${esc(T('fasikulWord'))} ${fcFasikul + 1}</p>
+            <h2 style="font-family:var(--serif);margin:6px 0 8px">${esc(T('fasikulDone'))}</h2>
+            <p style="color:var(--muted);margin:0 0 18px">${doneCnt} / ${deck.length} ${esc(T('knownDone'))}</p>
+            <div class="row-g" style="justify-content:center;gap:10px;flex-wrap:wrap">
+              <button type="button" class="pill-btn" id="fcBackShelf">${esc(T('backToFasikuls'))}</button>
+              <button type="button" class="pill-btn" id="fcReplay">${esc(T('replayFasikul'))}</button>
+              ${hasNext ? `<button type="button" class="pill-btn is-accent" id="fcNextFas">${esc(T('nextFasikul'))}</button>` : ''}
+            </div>
+          </div>
+        </div>`;
+      spawnConfetti($('#fcDoneBox'));
+      host.querySelectorAll('[data-fcat]').forEach((b) => { b.onclick = () => { fcCat = b.dataset.fcat; fcFasikul = null; renderCards(); }; });
+      $('#fcBackShelf').onclick = () => { fcFasikul = null; renderCards(); };
+      $('#fcReplay').onclick = () => openFasikul(fcFasikul);
+      if (hasNext) $('#fcNextFas').onclick = () => openFasikul(fcFasikul + 1);
+      return;
+    }
+
+    const w = deck[fcIdx];
+    const isKnown = known.has(w.ar);
+    const secNow = Math.max(0, Math.ceil(fcRemainMs / 1000));
+    const pctNow = Math.max(0, Math.min(100, (fcRemainMs / (CARD_SECONDS * 1000)) * 100));
+
+    host.innerHTML = `${catBar}
+      <div class="fc-wrap">
+        <div class="fc-topbar">
+          <button type="button" class="pill-btn" id="fcBackShelf">${esc(T('backToFasikuls'))}</button>
+          <span style="font-weight:700;color:var(--gold);font-size:.9rem">${esc(T('fasikulWord'))} ${fcFasikul + 1} · ${fcIdx + 1} / ${deck.length}</span>
+          <div class="row-g" style="gap:6px">
+            <span class="fc-timer-pill${secNow <= 2 ? ' is-low' : ''}" id="fcTimerPill">⏱ ${secNow} ${esc(T('secUnit'))}</span>
+            <button type="button" class="w-mini-btn" id="fcPauseBtn">${esc(fcPaused ? T('resumeTimer') : T('pauseTimer'))}</button>
+          </div>
+        </div>
+        <div class="fc-timer-bar"><div class="fc-timer-fill${secNow <= 2 ? ' is-low' : secNow <= 5 ? ' is-warn' : ''}" id="fcTimerFill" style="width:${pctNow}%"></div></div>
+        <div class="fc-stage">
+          <div class="fc-card${fcFlipped ? ' is-flipped' : ''}" id="fcBox" role="button" tabindex="0">
+            <div class="fc-face fc-front">
+              <span style="font-size:0.74rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted)">${esc(catName(w.c))} · ${esc(T('cardLabel'))} ${fcIdx + 1} / ${deck.length}</span>
+              <div class="fc-ar" lang="ar" dir="rtl">${esc(w.ar)}</div>
+              ${w.p ? `<div class="w-pron" style="font-size:0.92rem">${esc(w.p)}</div>` : ''}
+              <div style="font-size:0.84rem;color:var(--muted);margin-top:8px">${esc(T('tapToReveal'))}</div>
+            </div>
+            <div class="fc-face fc-back">
+              <div id="fcTimeoutSlot">${fcTimedOut ? `<span class="fc-timeout-tag">⏱ ${esc(T('timeUp'))}</span>` : ''}</div>
+              <div class="fc-ar" lang="ar" dir="rtl" style="font-size:1.7rem;opacity:.85">${esc(w.ar)}</div>
+              <div class="fc-tr">${esc(meaning(w))}</div>
+              ${w.p ? `<div class="w-pron" style="font-size:0.88rem">${esc(w.p)}</div>` : ''}
+            </div>
+          </div>
+        </div>
+        <div class="fc-dots" aria-hidden="true">
+          ${deck.map((item, di) => `<span class="fc-dot${di === fcIdx ? ' is-cur' : known.has(item.ar) ? ' is-ok' : ''}"></span>`).join('')}
+        </div>
+        <div class="row-g" style="justify-content:center;margin-top:16px;gap:10px;flex-wrap:wrap">
           <button type="button" class="pill-btn" id="fcSpk" style="display:inline-flex;align-items:center;gap:6px">${SPK_SVG} ${esc(T('listen'))}</button>
           <button type="button" class="pill-btn is-emerald" id="fcKnow">${esc(isKnown ? T('knownDone') : T('markKnown'))}</button>
           <button type="button" class="pill-btn is-accent" id="fcNext">${esc(T('nextCard'))}</button>
@@ -236,13 +431,26 @@
       </div>
     `;
 
-    host.querySelectorAll('[data-fcat]').forEach((b) => { b.onclick = () => { fcCat = b.dataset.fcat; buildDeck(); }; });
-    const flip = () => { fcFlipped = !fcFlipped; renderCards(); };
+    host.querySelectorAll('[data-fcat]').forEach((b) => { b.onclick = () => { fcCat = b.dataset.fcat; fcFasikul = null; renderCards(); }; });
+    $('#fcBackShelf').onclick = () => { stopFcTimer(); fcFasikul = null; renderCards(); };
+    $('#fcPauseBtn').onclick = () => {
+      fcPaused = !fcPaused;
+      $('#fcPauseBtn').textContent = fcPaused ? T('resumeTimer') : T('pauseTimer');
+      if (fcPaused) stopFcTimer(); else startFcTimer();
+    };
+    const flip = () => {
+      fcFlipped = !fcFlipped;
+      const box = $('#fcBox');
+      if (box) box.classList.toggle('is-flipped', fcFlipped);
+      if (fcFlipped) stopFcTimer(); else startFcTimer();
+    };
     $('#fcBox').onclick = flip;
     $('#fcBox').onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };
     $('#fcSpk').onclick = () => speakAr(w.ar);
-    $('#fcKnow').onclick = () => { const k = getKnown(); k.add(w.ar); saveKnown(k); fcIdx++; fcFlipped = false; renderCards(); };
-    $('#fcNext').onclick = () => { fcIdx++; fcFlipped = false; renderCards(); };
+    $('#fcKnow').onclick = () => nextFcCard(true);
+    $('#fcNext').onclick = () => nextFcCard(false);
+
+    startFcTimer();
   }
 
   /* =================== 3. GÜNÜN 6'LI LEHÇE EŞLEŞTİRMESİ =================== */
@@ -285,7 +493,7 @@
     }
     const left = [...chosen].sort(() => rnd() - 0.5);
     const right = [...chosen].sort(() => rnd() - 0.5);
-    let sel = null, done = 0, errs = 0;
+    let sel = null, done = 0, errs = 0, streak = 0;
     const t0 = Date.now();
 
     host.innerHTML = `<div class="m-wrap">
@@ -294,7 +502,10 @@
           <button type="button" class="pill-btn" id="mDailyBtn" aria-pressed="${mode === 'daily'}">${esc(T('daily6'))}</button>
           <button type="button" class="pill-btn" id="mFreeBtn" aria-pressed="${mode === 'free'}">${esc(T('freeRound'))}</button>
         </div>
-        <span style="font-size:0.86rem;color:var(--gold-bright)" id="mClock">⏱ 0 ${esc(T('secUnit'))}</span>
+        <div class="row-g" style="gap:8px">
+          <span id="mStreakSlot"></span>
+          <span style="font-size:0.86rem;color:var(--gold-bright)" id="mClock">⏱ 0 ${esc(T('secUnit'))}</span>
+        </div>
       </div>
       <div class="m-box" id="mBox">
         <div class="row-g" style="justify-content:space-between">
@@ -302,8 +513,8 @@
           <span style="font-size:0.84rem;color:var(--ink-muted)">${esc(T('errorsLabel'))} <b id="mErrs">0</b></span>
         </div>
         <div class="m-cols">
-          <div>${left.map((w) => `<button type="button" class="m-btn" data-side="L" data-key="${esc(w.ar)}"><span class="ar" style="font-size:1.3rem">${esc(w.ar)}</span></button>`).join('')}</div>
-          <div>${right.map((w) => `<button type="button" class="m-btn" data-side="R" data-key="${esc(w.ar)}"><span>${esc(meaning(w))}</span></button>`).join('')}</div>
+          <div>${left.map((w, idx) => `<button type="button" class="m-btn" style="animation-delay:${idx * 45}ms" data-side="L" data-key="${esc(w.ar)}"><span class="ar" style="font-size:1.3rem">${esc(w.ar)}</span></button>`).join('')}</div>
+          <div>${right.map((w, idx) => `<button type="button" class="m-btn" style="animation-delay:${idx * 45 + 30}ms" data-side="R" data-key="${esc(w.ar)}"><span>${esc(meaning(w))}</span></button>`).join('')}</div>
         </div>
       </div>
     </div>`;
@@ -324,29 +535,34 @@
         }
         if (sel.dataset.key === b.dataset.key) {
           [sel, b].forEach((x) => { x.disabled = true; x.classList.remove('is-sel'); x.classList.add('is-ok'); });
-          done++; sel = null;
+          done++; streak++; sel = null;
+          if ($('#mStreakSlot') && streak >= 2) {
+            $('#mStreakSlot').innerHTML = `<span class="m-streak">✦ ${esc(T('streakLbl'))} ×${streak}</span>`;
+          }
           if (done === 6) {
             stopMTimer();
             const sec = Math.max(1, Math.round((Date.now() - t0) / 1000) + errs * 5);
             const stars = errs === 0 ? '⭐⭐⭐' : errs <= 2 ? '⭐⭐' : '⭐';
             const shareTxt = `tumerkancimen.com/lehce · ${T('shareTitle')} (${ymd})\n${stars}  ⏱ ${sec} ${T('secUnit')} · ${errs} ${T('errWord')}\nhttps://tumerkancimen.com/lehce/?tab=oyun`;
             setTimeout(() => {
-              $('#mBox').innerHTML = `<div style="text-align:center;padding:12px 0">
+              $('#mBox').innerHTML = `<div style="text-align:center;padding:18px 0;animation:aibicPopIn .4s ease">
                 <p class="eyebrow" style="justify-content:center">${esc(T('completed'))}</p>
                 <h2 style="font-family:var(--font-display);font-size:1.8rem;margin:6px 0">${sec} ${esc(T('secUnit'))} · ${errs} ${esc(T('errWord'))}</h2>
-                <div style="font-size:1.3rem;margin-bottom:16px">${stars}</div>
+                <div style="font-size:1.45rem;margin-bottom:16px">${stars}</div>
                 <div class="row-g" style="justify-content:center;gap:10px">
                   <button type="button" class="pill-btn is-accent" id="mShare">${esc(T('shareScore'))}</button>
                   <button type="button" class="pill-btn" id="mAgain">${esc(T('newFreeRound'))}</button>
                 </div>
                 <p id="mMsg" style="font-size:0.84rem;color:var(--emerald);margin:10px 0 0"></p>
               </div>`;
+              spawnConfetti($('#mBox'));
               $('#mShare').onclick = async () => { try { await navigator.clipboard.writeText(shareTxt); $('#mMsg').textContent = T('copiedScore'); } catch (_) {} };
               $('#mAgain').onclick = () => startMatch('free');
             }, 350);
           }
         } else {
-          errs++; $('#mErrs').textContent = errs;
+          errs++; streak = 0; $('#mErrs').textContent = errs;
+          if ($('#mStreakSlot')) $('#mStreakSlot').innerHTML = '';
           const prev = sel;
           [prev, b].forEach((x) => { x.classList.remove('is-sel'); x.classList.add('is-bad'); });
           setTimeout(() => { [prev, b].forEach((x) => x.classList.remove('is-bad')); }, 420);
@@ -358,6 +574,7 @@
 
   function switchTab(tab) {
     stopMTimer();
+    stopFcTimer();
     activeTab = tab;
     document.querySelectorAll('[data-ltab]').forEach((b) => b.setAttribute('aria-selected', b.dataset.ltab === tab ? 'true' : 'false'));
     $('#lSozluk').hidden = tab !== 'sozluk';

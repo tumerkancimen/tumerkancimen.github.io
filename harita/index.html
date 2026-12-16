@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aibic Harita &amp; Silsileler — Arap Şiiri &amp; Belâgat Coğrafyası</title>
-<meta name="description" content="Câhiliye'den modern döneme 101 Arap şairi ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern ustaları dahil), 6 silsile rotası, 115 akademik tez/makale dizini ve Hangi Eser Kimin oyunu.">
+<meta name="description" content="Câhiliye'den modern döneme 102 Arap şairi ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern ustaları dahil), 6 silsile rotası, 115 akademik tez/makale dizini ve Hangi Eser Kimin oyunu.">
 <meta property="og:title" content="Arap Şiiri &amp; Belâgat Coğrafyası — Tümerkan Çimen">
-<meta property="og:description" content="101 Arap şairi ve belâgat âlimi, 52 şehir, 6 silsile rotası, 115 akademik kaynak ve Hangi Eser Kimin oyunu.">
+<meta property="og:description" content="102 Arap şairi ve belâgat âlimi, 54 şehir, 6 silsile rotası, 115 akademik kaynak ve Hangi Eser Kimin oyunu.">
 <meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
 <link rel="canonical" href="https://tumerkancimen.com/harita/">
 <meta property="og:url" content="https://tumerkancimen.com/harita/">
@@ -264,13 +264,17 @@
     background:var(--ok-soft);color:var(--ok);
   }
 
-  /* Quiz panel */
+  /* Quiz panel & Animations */
   .quiz-wrap{max-width:780px;margin:18px auto 40px}
   .quiz-card{
     border:1px solid var(--line);border-radius:var(--radius);
     background:var(--paper);box-shadow:var(--shadow);
     padding:clamp(20px,3vw,32px);
+    position:relative;overflow:hidden;
+    animation:hQuizIn .34s cubic-bezier(.22,1,.36,1) both;
   }
+  .quiz-prog{height:6px;border-radius:999px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden;margin-bottom:14px}
+  .quiz-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--poet),var(--scholar));transition:width .35s ease}
   .quiz-work-title{
     font-family:var(--serif);font-size:clamp(1.45rem,2.8vw,2.05rem);font-weight:700;
     color:var(--accent);margin:12px 0 6px;line-height:1.2;
@@ -281,17 +285,26 @@
     cursor:pointer;text-align:start;padding:14px 16px;
     border-radius:12px;border:1px solid var(--line);
     background:var(--bg);color:var(--ink);
-    display:flex;flex-direction:column;gap:2px;transition:border-color .18s ease,background .18s ease;
+    display:flex;flex-direction:column;gap:2px;
+    transition:transform .18s cubic-bezier(.22,1,.36,1),border-color .18s ease,background .18s ease,box-shadow .18s ease;
+    animation:hQuizIn .32s cubic-bezier(.22,1,.36,1) both;
   }
-  .quiz-opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
-  .quiz-opt.is-right{border-color:var(--ok);background:var(--ok-soft)}
-  .quiz-opt.is-wrong{border-color:var(--bad);background:var(--bad-soft)}
+  .quiz-opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft);transform:translateY(-2px)}
+  .quiz-opt.is-right{border-color:var(--ok);background:var(--ok-soft);animation:hPop .38s ease}
+  .quiz-opt.is-wrong{border-color:var(--bad);background:var(--bad-soft);animation:hShake .36s ease}
   .quiz-opt-ar{font-family:var(--ar);font-size:1.05rem;color:var(--muted)}
   .quiz-explain{
     margin-top:16px;padding:13px 15px;border-radius:12px;
     border:1px solid var(--border-gold);background:var(--gold-soft);
     font-size:.92rem;color:var(--ink-soft);line-height:1.6;
+    animation:hQuizIn .28s ease;
   }
+  .aibic-confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+  .aibic-confetti i{position:absolute;top:-12px;width:9px;height:14px;border-radius:2px;animation:hConfetti 1.4s cubic-bezier(.2,.7,.3,1) forwards}
+  @keyframes hQuizIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes hPop{0%{transform:scale(1)}45%{transform:scale(1.06)}100%{transform:scale(1)}}
+  @keyframes hShake{0%,100%{transform:translateX(0)}22%{transform:translateX(-7px)}46%{transform:translateX(7px)}70%{transform:translateX(-4px)}}
+  @keyframes hConfetti{0%{opacity:1;transform:translateY(0) rotate(0deg)}100%{opacity:0;transform:translateY(340px) rotate(540deg)}}
 
   /* Literature directory */
   .lit-wrap{padding:12px 0 36px}
@@ -340,11 +353,11 @@
     <span class="ar-sub" lang="ar" dir="rtl">خَرِيطَةُ الشِّعْرِ وَالبَلَاغَةِ العَرَبِيَّة</span>
     <span class="hero-eyebrow" id="uiEyebrow">Etkileşimli Tarihî Harita &amp; Belâgat Atlası</span>
     <div class="orn"><svg viewBox="0 0 40 16" aria-hidden="true"><path d="M20 1l7 7-7 7-7-7z"/><path d="M20 5l3 3-3 3-3-3z" fill="#07140f"/><path d="M8 5l3 3-3 3-3-3zM32 5l3 3-3 3-3-3z"/></svg></div>
-    <p class="sub" id="uiLead">Câhiliye’den modern döneme 101 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 6 silsile rotası, 115 tez/makale dizini ve Hangi Eser Kimin oyunu.</p>
+    <p class="sub" id="uiLead">Câhiliye’den modern döneme 102 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 6 silsile rotası, 115 tez/makale dizini ve Hangi Eser Kimin oyunu.</p>
     <p class="by">Hazırlayan: Tümerkan Çimen</p>
     <div class="hero-stats">
-      <div class="hero-stat"><b id="statFigures">101</b><span id="lblFigures">Şahsiyet</span></div>
-      <div class="hero-stat"><b id="statCities">52</b><span id="lblCities">Şehir</span></div>
+      <div class="hero-stat"><b id="statFigures">102</b><span id="lblFigures">Şahsiyet</span></div>
+      <div class="hero-stat"><b id="statCities">54</b><span id="lblCities">Şehir</span></div>
       <div class="hero-stat"><b id="statPapers">115</b><span id="lblPapers">Tez &amp; Makale</span></div>
     </div>
     <img class="hs hs-pill" src="../img/ay-isigi.webp" alt="" aria-hidden="true" width="736" height="1308" loading="lazy">
@@ -438,10 +451,10 @@
 </main>
 
 <script src="../assets/aibic-theme.js?v=20261228"></script>
-<script src="../assets/i18n-core.js?v=20261227"></script>
+<script src="../assets/i18n-core.js?v=20261229"></script>
 <script src="geo.js"></script>
-<script src="data.js"></script>
-<script src="app.js?v=20261228"></script>
+<script src="data.js?v=20261229"></script>
+<script src="app.js?v=20261229"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
