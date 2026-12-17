@@ -1,5 +1,5 @@
 /* Klasik Arap Şiiri & Belâgat Coğrafyası — Zenginleştirilmiş Veri Seti (TR / AR / EN)
- * 56 tarihî şehir · 105 şahsiyet · 7 silsile rotası · 115 akademik çalışma
+ * 57 tarihî şehir · 105 şahsiyet · 7 silsile rotası · 115 akademik çalışma
  */
 window.HARITA_DATA = {
   "eras": [
@@ -28,12 +28,20 @@ window.HARITA_DATA = {
       "en": "Abbasid Golden Age"
     },
     {
-      "id": "endulus",
+      "id": "klasik-zirve",
       "from": 1055,
       "to": 1258,
-      "tr": "Endülüs & Klasik Zirve",
-      "ar": "الأندلس وذروة البلاغة",
-      "en": "Andalus & Rhetorical Peak"
+      "tr": "Klasik Zirve",
+      "ar": "الذروة الكلاسيكية",
+      "en": "Classical Peak"
+    },
+    {
+      "id": "endulus",
+      "from": 756,
+      "to": 1492,
+      "tr": "Endülüs",
+      "ar": "الأندلس",
+      "en": "Al-Andalus"
     },
     {
       "id": "memluk",
@@ -266,9 +274,9 @@ window.HARITA_DATA = {
     "kartaca": {
       "lat": 37.6,
       "lon": -0.99,
-      "tr": "Kartaca (Endülüs)",
+      "tr": "Kartahena (Endülüs)",
       "ar": "قرطاجنة",
-      "en": "Cartagena"
+      "en": "Cartagena (Al-Andalus)"
     },
     "tunus": {
       "lat": 36.8,
@@ -444,6 +452,13 @@ window.HARITA_DATA = {
       "tr": "Hama",
       "ar": "حماة",
       "en": "Hama"
+    },
+    "fustat": {
+      "lat": 30.005,
+      "lon": 31.233,
+      "tr": "Fustat (Mısır)",
+      "ar": "الفسطاط",
+      "en": "Fustat (Egypt)"
     }
   },
   "figures": [
@@ -801,9 +816,9 @@ window.HARITA_DATA = {
       "era": "cahiliye",
       "year": 629,
       "hijri": {
-        "tr": "ö. ~629 m.",
-        "ar": "ت. نحو 629م",
-        "en": "d. c. 629 CE"
+        "tr": "ö. 7/629",
+        "ar": "ت 7/629",
+        "en": "d. 7/629"
       },
       "name": {
         "tr": "el-A‘şâ (Meymûn b. Kays)",
@@ -1310,11 +1325,11 @@ window.HARITA_DATA = {
       "id": "ebu-ubeyde",
       "type": "scholar",
       "era": "abbasi",
-      "year": 825,
+      "year": 824,
       "hijri": {
-        "tr": "ö. 210/825",
-        "ar": "ت. 210هـ / 825م",
-        "en": "d. 210/825"
+        "tr": "ö. 209/824",
+        "ar": "ت 209/824",
+        "en": "d. 209/824"
       },
       "name": {
         "tr": "Ebû Ubeyde Ma‘mer b. el-Müsennâ",
@@ -1423,7 +1438,7 @@ window.HARITA_DATA = {
       },
       "cities": [
         "sam",
-        "kahire",
+        "fustat",
         "bagdat",
         "musul"
       ],
@@ -1838,7 +1853,7 @@ window.HARITA_DATA = {
       "cities": [
         "kufe",
         "halep",
-        "kahire",
+        "fustat",
         "siraz",
         "bagdat"
       ],
@@ -2352,7 +2367,7 @@ window.HARITA_DATA = {
     {
       "id": "maarri",
       "type": "poet",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1057,
       "hijri": {
         "tr": "ö. 449/1057",
@@ -2397,11 +2412,11 @@ window.HARITA_DATA = {
     {
       "id": "ibn-resik",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1064,
       "hijri": {
         "tr": "ö. 456/1064",
-        "ar": "ت. 456هـ / 1064م",
+        "ar": "ت 456/1064",
         "en": "d. 456/1064"
       },
       "name": {
@@ -2484,11 +2499,11 @@ window.HARITA_DATA = {
     {
       "id": "hafaci",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1073,
       "hijri": {
         "tr": "ö. 466/1073",
-        "ar": "ت. 466هـ / 1073م",
+        "ar": "ت 466/1073",
         "en": "d. 466/1073"
       },
       "name": {
@@ -2555,7 +2570,7 @@ window.HARITA_DATA = {
     {
       "id": "curcani",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1078,
       "hijri": {
         "tr": "ö. 471/1078",
@@ -2635,7 +2650,7 @@ window.HARITA_DATA = {
     {
       "id": "zemahseri",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1144,
       "hijri": {
         "tr": "ö. 538/1144",
@@ -2717,7 +2732,7 @@ window.HARITA_DATA = {
     {
       "id": "vatvat",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1177,
       "hijri": {
         "tr": "ö. 573/1177",
@@ -2769,7 +2784,7 @@ window.HARITA_DATA = {
     {
       "id": "fahreddin-razi",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1210,
       "hijri": {
         "tr": "ö. 606/1210",
@@ -2844,7 +2859,7 @@ window.HARITA_DATA = {
     {
       "id": "sekkaki",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1229,
       "hijri": {
         "tr": "ö. 626/1229",
@@ -2924,7 +2939,7 @@ window.HARITA_DATA = {
     {
       "id": "ibnul-esir",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1239,
       "hijri": {
         "tr": "ö. 637/1239",
@@ -2985,7 +3000,7 @@ window.HARITA_DATA = {
     {
       "id": "ibn-ebil-isba",
       "type": "scholar",
-      "era": "endulus",
+      "era": "klasik-zirve",
       "year": 1256,
       "hijri": {
         "tr": "ö. 654/1256",
@@ -3038,7 +3053,7 @@ window.HARITA_DATA = {
     {
       "id": "kartacenni",
       "type": "scholar",
-      "era": "memluk",
+      "era": "endulus",
       "year": 1285,
       "hijri": {
         "tr": "ö. 684/1285",
@@ -3374,7 +3389,7 @@ window.HARITA_DATA = {
     {
       "id": "ibn-cabir",
       "type": "scholar",
-      "era": "memluk",
+      "era": "endulus",
       "year": 1378,
       "hijri": {
         "tr": "ö. 780/1378",
@@ -4083,9 +4098,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1871,
       "hijri": {
-        "tr": "1800–1871",
-        "ar": "1800–1871م",
-        "en": "1800–1871"
+        "tr": "ö. 1288/1871",
+        "ar": "ت 1288/1871",
+        "en": "d. 1288/1871"
       },
       "name": {
         "tr": "Nâsıf el-Yâzıcî",
@@ -4126,9 +4141,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1887,
       "hijri": {
-        "tr": "1804–1887",
-        "ar": "1804–1887م",
-        "en": "1804–1887"
+        "tr": "ö. 1305/1887",
+        "ar": "ت 1305/1887",
+        "en": "d. 1305/1887"
       },
       "name": {
         "tr": "Ahmed Fâris eş-Şidyâk",
@@ -4230,9 +4245,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1904,
       "hijri": {
-        "tr": "ö. 1904",
-        "ar": "ت. 1904م",
-        "en": "d. 1904"
+        "tr": "ö. 1322/1904",
+        "ar": "ت 1322/1904",
+        "en": "d. 1322/1904"
       },
       "name": {
         "tr": "Mahmûd Sâmî el-Bârûdî",
@@ -4273,9 +4288,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1924,
       "hijri": {
-        "tr": "ö. 1924",
-        "ar": "ت. 1924م",
-        "en": "d. 1924"
+        "tr": "ö. 1343/1924",
+        "ar": "ت 1343/1924",
+        "en": "d. 1343/1924"
       },
       "name": {
         "tr": "Mustafâ Lutfî el-Menfelûtî",
@@ -4316,9 +4331,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1931,
       "hijri": {
-        "tr": "ö. 1931",
-        "ar": "ت. 1931م",
-        "en": "d. 1931"
+        "tr": "ö. 1350/1931",
+        "ar": "ت 1350/1931",
+        "en": "d. 1350/1931"
       },
       "name": {
         "tr": "Cibrân Halîl Cibrân",
@@ -4359,9 +4374,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1932,
       "hijri": {
-        "tr": "1868–1932",
-        "ar": "1868–1932م",
-        "en": "1868–1932"
+        "tr": "ö. 1351/1932",
+        "ar": "ت 1351/1932",
+        "en": "d. 1351/1932"
       },
       "name": {
         "tr": "Ahmed Şevkî",
@@ -4406,9 +4421,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1932,
       "hijri": {
-        "tr": "ö. 1932",
-        "ar": "ت. 1932م",
-        "en": "d. 1932"
+        "tr": "ö. 1351/1932",
+        "ar": "ت 1351/1932",
+        "en": "d. 1351/1932"
       },
       "name": {
         "tr": "Hâfız İbrâhim",
@@ -4450,9 +4465,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1934,
       "hijri": {
-        "tr": "ö. 1934",
-        "ar": "ت. 1934م",
-        "en": "d. 1934"
+        "tr": "ö. 1353/1934",
+        "ar": "ت 1353/1934",
+        "en": "d. 1353/1934"
       },
       "name": {
         "tr": "Ebü’l-Kâsım eş-Şâbbî",
@@ -4494,9 +4509,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1937,
       "hijri": {
-        "tr": "ö. 1937",
-        "ar": "ت. 1937م",
-        "en": "d. 1937"
+        "tr": "ö. 1356/1937",
+        "ar": "ت 1356/1937",
+        "en": "d. 1356/1937"
       },
       "name": {
         "tr": "Mustafâ Sâdık er-Râfiî",
@@ -4540,9 +4555,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1941,
       "hijri": {
-        "tr": "ö. 1941",
-        "ar": "ت. 1941م",
-        "en": "d. 1941"
+        "tr": "ö. 1360/1941",
+        "ar": "ت 1360/1941",
+        "en": "d. 1360/1941"
       },
       "name": {
         "tr": "İbrâhim Tûkân",
@@ -4635,9 +4650,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1945,
       "hijri": {
-        "tr": "ö. 1945",
-        "ar": "ت. 1945م",
-        "en": "d. 1945"
+        "tr": "ö. 1364/1945",
+        "ar": "ت 1364/1945",
+        "en": "d. 1364/1945"
       },
       "name": {
         "tr": "Ma‘rûf er-Rusâfî",
@@ -4730,9 +4745,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1949,
       "hijri": {
-        "tr": "ö. 1949",
-        "ar": "ت. 1949م",
-        "en": "d. 1949"
+        "tr": "ö. 1368/1949",
+        "ar": "ت 1368/1949",
+        "en": "d. 1368/1949"
       },
       "name": {
         "tr": "Halîl Mutrân",
@@ -4777,9 +4792,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1949,
       "hijri": {
-        "tr": "ö. 1949",
-        "ar": "ت. 1949م",
-        "en": "d. 1949"
+        "tr": "ö. 1368/1949",
+        "ar": "ت 1368/1949",
+        "en": "d. 1368/1949"
       },
       "name": {
         "tr": "Mustafâ Vehbî et-Tell (Arâr)",
@@ -4876,9 +4891,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1957,
       "hijri": {
-        "tr": "ö. 1957",
-        "ar": "ت. 1957م",
-        "en": "d. 1957"
+        "tr": "ö. 1377/1957",
+        "ar": "ت 1377/1957",
+        "en": "d. 1377/1957"
       },
       "name": {
         "tr": "Îliyyâ Ebû Mâdî",
@@ -4919,9 +4934,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1964,
       "hijri": {
-        "tr": "ö. 1964",
-        "ar": "ت. 1964م",
-        "en": "d. 1964"
+        "tr": "ö. 1384/1964",
+        "ar": "ت 1384/1964",
+        "en": "d. 1384/1964"
       },
       "name": {
         "tr": "Abbâs Mahmûd el-Akkâd",
@@ -4966,9 +4981,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1964,
       "hijri": {
-        "tr": "ö. 1964",
-        "ar": "ت. 1964م",
-        "en": "d. 1964"
+        "tr": "ö. 1384/1964",
+        "ar": "ت 1384/1964",
+        "en": "d. 1384/1964"
       },
       "name": {
         "tr": "Bedr Şâkir es-Seyyâb",
@@ -5066,9 +5081,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1973,
       "hijri": {
-        "tr": "ö. 1973",
-        "ar": "ت. 1973م",
-        "en": "d. 1973"
+        "tr": "ö. 1393/1973",
+        "ar": "ت 1393/1973",
+        "en": "d. 1393/1973"
       },
       "name": {
         "tr": "Tâhâ Hüseyin",
@@ -5111,9 +5126,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1983,
       "hijri": {
-        "tr": "ö. 1983",
-        "ar": "ت. 1983م",
-        "en": "d. 1983"
+        "tr": "ö. 1404/1983",
+        "ar": "ت 1404/1983",
+        "en": "d. 1404/1983"
       },
       "name": {
         "tr": "Emel Dunkul",
@@ -5156,9 +5171,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1988,
       "hijri": {
-        "tr": "ö. 1988",
-        "ar": "ت. 1988م",
-        "en": "d. 1988"
+        "tr": "ö. 1409/1988",
+        "ar": "ت 1409/1988",
+        "en": "d. 1409/1988"
       },
       "name": {
         "tr": "Mîhâîl Nuayme",
@@ -5200,9 +5215,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1990,
       "hijri": {
-        "tr": "ö. 1990",
-        "ar": "ت. 1990م",
-        "en": "d. 1990"
+        "tr": "ö. 1411/1990",
+        "ar": "ت 1411/1990",
+        "en": "d. 1411/1990"
       },
       "name": {
         "tr": "Ömer Ebû Rîşe",
@@ -5245,9 +5260,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1997,
       "hijri": {
-        "tr": "ö. 1997",
-        "ar": "ت. 1997م",
-        "en": "d. 1997"
+        "tr": "ö. 1418/1997",
+        "ar": "ت 1418/1997",
+        "en": "d. 1418/1997"
       },
       "name": {
         "tr": "Muhammed Mehdî el-Cevâhirî",
@@ -5290,9 +5305,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1998,
       "hijri": {
-        "tr": "ö. 1998",
-        "ar": "ت. 1998م",
-        "en": "d. 1998"
+        "tr": "ö. 1419/1998",
+        "ar": "ت 1419/1998",
+        "en": "d. 1419/1998"
       },
       "name": {
         "tr": "Nizâr Kabbânî",
@@ -5335,9 +5350,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1999,
       "hijri": {
-        "tr": "ö. 1999",
-        "ar": "ت. 1999م",
-        "en": "d. 1999"
+        "tr": "ö. 1420/1999",
+        "ar": "ت 1420/1999",
+        "en": "d. 1420/1999"
       },
       "name": {
         "tr": "Abdülvehhâb el-Beyâtî",
@@ -5381,9 +5396,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2003,
       "hijri": {
-        "tr": "ö. 2003",
-        "ar": "ت. 2003م",
-        "en": "d. 2003"
+        "tr": "ö. 1424/2003",
+        "ar": "ت 1424/2003",
+        "en": "d. 1424/2003"
       },
       "name": {
         "tr": "Fedvâ Tûkân",
@@ -5479,9 +5494,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2006,
       "hijri": {
-        "tr": "ö. 2006",
-        "ar": "ت. 2006م",
-        "en": "d. 2006"
+        "tr": "ö. 1427/2006",
+        "ar": "ت 1427/2006",
+        "en": "d. 1427/2006"
       },
       "name": {
         "tr": "Necîb Mahfûz",
@@ -5523,9 +5538,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2006,
       "hijri": {
-        "tr": "ö. 2006",
-        "ar": "ت. 2006م",
-        "en": "d. 2006"
+        "tr": "ö. 1427/2006",
+        "ar": "ت 1427/2006",
+        "en": "d. 1427/2006"
       },
       "name": {
         "tr": "Muhammed el-Mâgût",
@@ -5567,9 +5582,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2007,
       "hijri": {
-        "tr": "ö. 2007",
-        "ar": "ت. 2007م",
-        "en": "d. 2007"
+        "tr": "ö. 1428/2007",
+        "ar": "ت 1428/2007",
+        "en": "d. 1428/2007"
       },
       "name": {
         "tr": "Nâzik el-Melâike",
@@ -5613,9 +5628,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2008,
       "hijri": {
-        "tr": "ö. 2008",
-        "ar": "ت. 2008م",
-        "en": "d. 2008"
+        "tr": "ö. 1429/2008",
+        "ar": "ت 1429/2008",
+        "en": "d. 1429/2008"
       },
       "name": {
         "tr": "Mahmûd Dervîş",
@@ -5660,9 +5675,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2009,
       "hijri": {
-        "tr": "ö. 2009",
-        "ar": "ت. 2009م",
-        "en": "d. 2009"
+        "tr": "ö. 1430/2009",
+        "ar": "ت 1430/2009",
+        "en": "d. 1430/2009"
       },
       "name": {
         "tr": "et-Tayyib Sâlih",
@@ -5703,9 +5718,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2013,
       "hijri": {
-        "tr": "1921–2013",
-        "ar": "1921–2013م",
-        "en": "1921–2013"
+        "tr": "ö. 1434/2013",
+        "ar": "ت 1434/2013",
+        "en": "d. 1434/2013"
       },
       "name": {
         "tr": "Süleyman el-Îsâ",
@@ -5747,9 +5762,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2014,
       "hijri": {
-        "tr": "ö. 2014",
-        "ar": "ت. 2014م",
-        "en": "d. 2014"
+        "tr": "ö. 1436/2014",
+        "ar": "ت 1436/2014",
+        "en": "d. 1436/2014"
       },
       "name": {
         "tr": "Semîh el-Kâsım",

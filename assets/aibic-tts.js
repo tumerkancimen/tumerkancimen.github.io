@@ -1,25 +1,38 @@
-/* Aibic Natural Arabic TTS Engine & Web Audio Feedback (aibic-tts.js)
- * Hata giderilmiş, doğal ses öncelikli (Natural/Neural/Enhanced/Premium/Google) Arapça seslendirme + ses/hız seçici
+/* Aibic Tekil Arapça Ses Altyapısı (aibic-tts.js)
+ * - Fushâ araçları (YDS, İ'râb Motoru, Belâgat): Fushâ nöral ses (ar-SA) + önceden kaydedilmiş MP3
+ * - Lehçe Sözlüğü: Levanten (Ürdün/Suriye, ar-JO / ar-SY) nöral ses profili + önceden kaydedilmiş MP3
+ * - Çalarken düğme görsel durum değişimi (.is-playing) ve ses çalınamazsa "Ses çalınamadı" uyarısı
+ * - Sade ses çubuğu: yalnızca hoparlör ikonu (Lucide) ve hız seçimi
  */
 (function (global) {
   'use strict';
 
   const SS = global.speechSynthesis;
   const UT = global.SpeechSynthesisUtterance;
-  const VOICE_KEY = 'aibic_tts_voice_v1';
   const RATE_KEY = 'aibic_tts_rate_v1';
   const MUTE_KEY = 'aibic_sfx_muted';
+
+  const ICON_SPEAKER = '<svg class="lucide" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+  const ICON_STOP = '<svg class="lucide" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="5" y="5" rx="2"/></svg>';
 
   let voices = [];
   let speakToken = 0;
   let audioCtx = null;
   let activeAudio = null;
+  let activeBtn = null;
+  let activeBtnOrigHtml = null;
   let audioBase = '';
   let audioMap = null;
+  let defaultProfile = 'fusha';
 
-  function setAudioPack(baseUrl, mapObj) {
+  function setAudioPack(baseUrl, mapObj, profile) {
     audioBase = baseUrl || '';
     audioMap = mapObj || null;
+    if (profile) defaultProfile = profile;
+  }
+
+  function setProfile(profile) {
+    defaultProfile = profile || 'fusha';
   }
 
   function loadVoices() {
@@ -31,35 +44,85 @@
     try { SS.addEventListener('voiceschanged', loadVoices); } catch (_) {}
   }
 
-  function rankVoice(v, preferDialect) {
+  function notifyError(msg) {
+    const text = msg || 'Ses çalınamadı';
+    if (global.AIBIC_UI && typeof global.AIBIC_UI.toast === 'function') {
+      global.AIBIC_UI.toast(text, true);
+      return;
+    }
+    let el = document.getElementById('aibicToast');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'aibicToast';
+      el.className = 'aibic-toast is-err';
+      el.setAttribute('role', 'status');
+      el.setAttribute('aria-live', 'polite');
+      document.body.appendChild(el);
+    }
+    el.textContent = text;
+    el.classList.add('is-on', 'is-err');
+    clearTimeout(el._t);
+    el._t = setTimeout(function () { el.classList.remove('is-on'); }, 3400);
+  }
+
+  function setButtonPlaying(btn, playing) {
+    if (!btn) return;
+    if (playing) {
+      if (activeBtn && activeBtn !== btn) setButtonPlaying(activeBtn, false);
+      activeBtn = btn;
+      if (btn.dataset.ttsOrigHtml == null) {
+        btn.dataset.ttsOrigHtml = btn.innerHTML;
+      }
+      activeBtnOrigHtml = btn.dataset.ttsOrigHtml;
+      btn.classList.add('is-playing', 'on');
+      btn.setAttribute('aria-pressed', 'true');
+      const svg = btn.querySelector('svg');
+      if (svg) {
+        svg.outerHTML = ICON_STOP;
+      }
+    } else {
+      btn.classList.remove('is-playing', 'on');
+      btn.setAttribute('aria-pressed', 'false');
+      if (btn.dataset.ttsOrigHtml != null) {
+        btn.innerHTML = btn.dataset.ttsOrigHtml;
+      }
+      if (activeBtn === btn) {
+        activeBtn = null;
+        activeBtnOrigHtml = null;
+      }
+    }
+  }
+
+  function rankVoice(v, isLevantine) {
     if (!v || !/^ar([-_]|$)/i.test(v.lang || '')) return -1;
     let score = 10;
     const name = (v.name || '').toLowerCase();
     const lang = (v.lang || '').toLowerCase();
     if (/natural|neural|online|premium|enhanced|wavenet|siri/i.test(name)) score += 120;
     if (/google/i.test(name)) score += 90;
-    if (/hamed|salma|shakir|zariyah|maged|majed|laila|tarik|mariam|naayf|fatima|hamdan/i.test(name)) score += 45;
     if (/compact|espeak/i.test(name)) score -= 40;
-    if (preferDialect && /ar[-_](jo|lb|sy|ps|eg)/i.test(lang)) score += 30;
-    else if (/ar[-_]sa/i.test(lang)) score += 25;
-    else if (/ar[-_](eg|ae|001)/i.test(lang)) score += 15;
-    if (!v.localService) score += 15; // Online neural voices usually sound much more natural
+    if (isLevantine) {
+      if (/ar[-_](jo|sy)/i.test(lang)) score += 80;
+      else if (/ar[-_](lb|ps)/i.test(lang)) score += 55;
+      else if (/ar[-_]eg/i.test(lang)) score += 20;
+      if (/taim|sana|laith|amany|rami|layla|laila/i.test(name)) score += 45;
+    } else {
+      if (/ar[-_]sa/i.test(lang)) score += 50;
+      else if (/ar[-_](ae|001|eg)/i.test(lang)) score += 20;
+      if (/hamed|zariyah|salma|shakir|maged|majed|tarik|mariam|naayf/i.test(name)) score += 45;
+    }
+    if (!v.localService) score += 15;
     return score;
   }
 
   function getArabicVoices(preferDialect) {
     loadVoices();
+    const isLev = preferDialect === true || preferDialect === 'levantine';
     return voices
       .filter((v) => /^ar([-_]|$)/i.test(v.lang || ''))
-      .sort((a, b) => rankVoice(b, preferDialect) - rankVoice(a, preferDialect));
+      .sort((a, b) => rankVoice(b, isLev) - rankVoice(a, isLev));
   }
 
-  function getSavedVoiceName() {
-    try { return localStorage.getItem(VOICE_KEY) || ''; } catch (_) { return ''; }
-  }
-  function setSavedVoiceName(name) {
-    try { localStorage.setItem(VOICE_KEY, name || ''); } catch (_) {}
-  }
   function getRate() {
     try {
       const r = parseFloat(localStorage.getItem(RATE_KEY) || '0.86');
@@ -72,16 +135,9 @@
 
   function pickBestVoice(preferDialect) {
     const arList = getArabicVoices(preferDialect);
-    if (!arList.length) return null;
-    const saved = getSavedVoiceName();
-    if (saved) {
-      const found = arList.find((v) => v.name === saved);
-      if (found) return found;
-    }
-    return arList[0];
+    return arList.length ? arList[0] : null;
   }
 
-  /* Derin Arapça Metin Temizleyici — TTS'in takıldığı / yanlış okuduğu tüm karakterleri ayıklar */
   function cleanArabic(raw, readFirstOnly) {
     let t = String(raw || '');
     if (readFirstOnly && t.includes('/')) {
@@ -95,7 +151,7 @@
       .replace(/[«»""''""]/g, ' ')
       .replace(/[A-Za-zçğıöşüÇĞİÖŞÜ0-9]+/g, ' ')
       .replace(/[_–—-]{2,}|…/g, ' ، ')
-      .replace(/ـ+/g, '') // Tatweel / kashida temizliği (بـ -> ب)
+      .replace(/ـ+/g, '')
       .replace(/[*•·۞﴿﴾]/g, ' ')
       .replace(/\s+/g, ' ')
       .trim();
@@ -127,121 +183,148 @@
     if (SS) {
       try { SS.cancel(); } catch (_) {}
     }
+    if (activeBtn) {
+      setButtonPlaying(activeBtn, false);
+    }
   }
 
   function speak(rawText, opts) {
     opts = opts || {};
+    const btn = opts.button || null;
+    if (btn && activeBtn === btn) {
+      stop();
+      return;
+    }
     const text = cleanArabic(rawText, opts.firstOnly !== false);
-    if (!text) return;
+    if (!text) {
+      notifyError('Ses çalınamadı');
+      return;
+    }
     stop();
     const myToken = speakToken;
     const rate = opts.rate || getRate();
+    const isLev = opts.dialect === true || opts.profile === 'levantine' || defaultProfile === 'levantine';
 
-    // 1. Öncelik: Stüdyo kalitesinde önceden üretilmiş ar-SA-HamedNeural MP3 sesi!
+    if (btn) setButtonPlaying(btn, true);
+
+    /* 1. Öncelik: Önceden üretilmiş nöral MP3 paketi */
     if (audioMap && audioBase) {
       const altText = cleanArabic(rawText, false);
-      const fn = audioMap[text] || audioMap[altText];
+      const fn = audioMap[text] || audioMap[altText] || audioMap[String(rawText || '').trim()];
       if (fn) {
         try {
           const a = new Audio(audioBase + fn);
           a.playbackRate = Math.max(0.7, Math.min(1.25, rate / 0.86));
           activeAudio = a;
-          a.onplay = () => { if (myToken === speakToken && opts.onStart) opts.onStart({ name: 'Hamed Neural (MP3)' }); };
-          a.onended = () => { if (myToken === speakToken) { activeAudio = null; if (opts.onEnd) opts.onEnd(); } };
-          a.onerror = () => { if (myToken === speakToken) { activeAudio = null; speakFallback(text, myToken, rate, opts); } };
-          a.play().catch(() => { if (myToken === speakToken) { activeAudio = null; speakFallback(text, myToken, rate, opts); } });
+          a.onplay = () => {
+            if (myToken === speakToken && opts.onStart) opts.onStart({ name: 'Neural MP3' });
+          };
+          a.onended = () => {
+            if (myToken === speakToken) {
+              activeAudio = null;
+              if (btn) setButtonPlaying(btn, false);
+              if (opts.onEnd) opts.onEnd();
+            }
+          };
+          a.onerror = () => {
+            if (myToken === speakToken) {
+              activeAudio = null;
+              speakFallback(text, myToken, rate, isLev, btn, opts);
+            }
+          };
+          a.play().catch(() => {
+            if (myToken === speakToken) {
+              activeAudio = null;
+              speakFallback(text, myToken, rate, isLev, btn, opts);
+            }
+          });
           return;
         } catch (_) {}
       }
     }
 
-    speakFallback(text, myToken, rate, opts);
+    speakFallback(text, myToken, rate, isLev, btn, opts);
   }
 
-  function speakFallback(text, myToken, rate, opts) {
+  function speakFallback(text, myToken, rate, isLev, btn, opts) {
+    const fail = (detail) => {
+      if (myToken !== speakToken) return;
+      if (btn) setButtonPlaying(btn, false);
+      notifyError('Ses çalınamadı');
+      if (opts.onError) opts.onError(detail || 'Ses çalınamadı');
+    };
+
     if (!SS || !UT) {
-      if (opts.onError) opts.onError('Bu tarayıcı sesli okumayı desteklemiyor.');
+      fail('Ses çalınamadı');
       return;
     }
-    const voice = pickBestVoice(!!opts.dialect);
+    const voice = pickBestVoice(isLev);
     const chunks = splitChunks(text);
 
-    // Chrome/Safari cancel-sonrası takılma hatasını önlemek için kısa bekleme
     setTimeout(() => {
       if (myToken !== speakToken) return;
       try { if (SS.paused) SS.resume(); } catch (_) {}
       let idx = 0;
+      let started = false;
       const nextChunk = () => {
         if (myToken !== speakToken) return;
         if (idx >= chunks.length) {
+          if (btn) setButtonPlaying(btn, false);
           if (opts.onEnd) opts.onEnd();
           return;
         }
         const u = new UT(chunks[idx++]);
-        u.lang = voice ? voice.lang : (opts.dialect ? 'ar-SA' : 'ar-SA');
+        u.lang = voice ? voice.lang : (isLev ? 'ar-JO' : 'ar-SA');
         if (voice) u.voice = voice;
         u.rate = rate;
         u.pitch = 1.0;
-        u.onstart = () => { if (idx === 1 && opts.onStart) opts.onStart(voice); };
+        u.onstart = () => {
+          started = true;
+          if (idx === 1 && opts.onStart) opts.onStart(voice);
+        };
         u.onend = () => { if (myToken === speakToken) nextChunk(); };
         u.onerror = (ev) => {
           if (myToken !== speakToken) return;
           if (ev && (ev.error === 'canceled' || ev.error === 'interrupted')) return;
-          if (opts.onError) opts.onError('Arapça ses paketi bulunamadı veya başlatılamadı.');
+          fail('Ses çalınamadı');
         };
-        try { SS.speak(u); } catch (_) {
-          if (opts.onError) opts.onError('Seslendirme başlatılamadı.');
+        try {
+          SS.speak(u);
+        } catch (_) {
+          fail('Ses çalınamadı');
         }
       };
       nextChunk();
+      setTimeout(() => {
+        if (myToken === speakToken && !started && !pickBestVoice(isLev)) {
+          stop();
+          notifyError('Ses çalınamadı');
+          if (opts.onError) opts.onError('Ses çalınamadı');
+        }
+      }, 1800);
     }, 60);
   }
 
-  /* Kompakt Ses & Hız Seçici Çubuğu (İsteğe bağlı slot içine yerleşir) */
-  function mountVoiceBar(el, preferDialect) {
+  /* Sade Ses Hızı Çubuğu: Yalnızca hoparlör ikonu ve hız seçimi */
+  function mountVoiceBar(el) {
     if (!el) return;
     const render = () => {
       const rate = getRate();
-      const hasMp3 = !!(audioMap && Object.keys(audioMap).length);
-      if (hasMp3) {
-        el.innerHTML = `<div class="aibic-tts-bar" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;font-size:.82rem;color:var(--muted);margin:6px 0">
-          <span style="color:var(--ok);font-weight:600">🔊 Hamed Neural (ar-SA) · Doğal Stüdyo Sesi</span>
-          <select class="inp" data-tts-rate style="min-height:30px;padding:3px 8px;font-size:.8rem">
-            <option value="0.72" ${rate <= 0.76 ? 'selected' : ''}>0.85× Yavaş</option>
-            <option value="0.86" ${rate > 0.76 && rate <= 0.92 ? 'selected' : ''}>1.0× Doğal</option>
-            <option value="1.0" ${rate > 0.92 ? 'selected' : ''}>1.15× Hızlı</option>
-          </select>
-        </div>`;
-        const rs = el.querySelector('[data-tts-rate]');
-        if (rs) rs.onchange = () => { setRate(parseFloat(rs.value)); };
-        return;
-      }
-      if (!SS) return;
-      const list = getArabicVoices(preferDialect);
-      const cur = pickBestVoice(preferDialect);
-      const hasNatural = list.some((v) => /natural|neural|online|premium|enhanced|google/i.test(v.name || ''));
-      el.innerHTML = `<div class="aibic-tts-bar" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;font-size:.8rem;color:var(--muted);margin:6px 0">
-        <span>🔊 Ses:</span>
-        ${list.length ? `<select class="inp" data-tts-voice style="min-height:30px;padding:3px 10px;font-size:.8rem;max-width:240px">
-          ${list.map((v) => `<option value="${v.name.replace(/"/g, '&quot;')}" ${cur && cur.name === v.name ? 'selected' : ''}>${v.name} (${v.lang})</option>`).join('')}
-        </select>` : '<span style="color:var(--gold)">Cihazda Arapça ses paketi bulunamadı</span>'}
-        <select class="inp" data-tts-rate style="min-height:30px;padding:3px 8px;font-size:.8rem">
-          <option value="0.72" ${rate <= 0.76 ? 'selected' : ''}>0.75× Yavaş</option>
-          <option value="0.86" ${rate > 0.76 && rate <= 0.92 ? 'selected' : ''}>0.85× Doğal</option>
-          <option value="1.0" ${rate > 0.92 ? 'selected' : ''}>1.0× Normal</option>
-        </select>
-        ${!hasNatural ? '<span title="macOS/iOS: Ayarlar → Erişilebilirlik → Sesli İçerik → Arapça → Maged/Laila (Gelişmiş). Windows/Mac: Microsoft Edge tarayıcısında Doğal (Natural) Arapça sesler ücretsiz gelir." style="cursor:help;border-bottom:1px dashed var(--gold);color:var(--gold)">Daha doğal ses ipucu ⓘ</span>' : ''}
-      </div>`;
-      const vs = el.querySelector('[data-tts-voice]');
-      if (vs) vs.onchange = () => { setSavedVoiceName(vs.value); speak('مَرْحَبًا بِكُمْ', { dialect: preferDialect }); };
+      el.innerHTML =
+        '<div class="aibic-tts-bar">' +
+          '<span class="aibic-tts-ico" aria-hidden="true">' + ICON_SPEAKER + '</span>' +
+          '<select class="inp aibic-tts-rate" data-tts-rate aria-label="Okuma hızı">' +
+            '<option value="0.72"' + (rate <= 0.76 ? ' selected' : '') + '>0.85× Yavaş</option>' +
+            '<option value="0.86"' + (rate > 0.76 && rate <= 0.92 ? ' selected' : '') + '>1.0× Normal</option>' +
+            '<option value="1.0"' + (rate > 0.92 ? ' selected' : '') + '>1.15× Hızlı</option>' +
+          '</select>' +
+        '</div>';
       const rs = el.querySelector('[data-tts-rate]');
       if (rs) rs.onchange = () => { setRate(parseFloat(rs.value)); };
     };
     render();
-    try { SS.addEventListener('voiceschanged', render); } catch (_) {}
   }
 
-  /* Hafif Web Audio Geri Bildirim Sesleri */
   function isMuted() { try { return localStorage.getItem(MUTE_KEY) === '1'; } catch (_) { return false; } }
   function sfx(kind) {
     if (isMuted()) return;
@@ -268,5 +351,15 @@
     } catch (_) {}
   }
 
-  global.AIBIC_TTS = { speak, stop, cleanArabic, getArabicVoices, pickBestVoice, mountVoiceBar, setAudioPack, sfx };
+  global.AIBIC_TTS = {
+    speak,
+    stop,
+    cleanArabic,
+    getArabicVoices,
+    pickBestVoice,
+    mountVoiceBar,
+    setAudioPack,
+    setProfile,
+    sfx
+  };
 })(window);

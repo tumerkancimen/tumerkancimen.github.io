@@ -12,11 +12,11 @@
     _title: 'Belâgat & Edebiyat Atölyesi — Kavram Sözlüğü, 2.140 Kaynakça & Okuma Yolu · Tümerkan Çimen',
     _desc: 'Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram sözlüğü, 2.140 akademik makale/tez kaynakçası, 4 aşamalı okuma yolu, tez önerileri ve 281 temel kitap rehberi.',
     back: '← Tümerkan Çimen',
-    navHarita: 'Harita & Silsileler ↗',
-    navLehce: 'Lehçe Sözlüğü ↗',
-    navYds: 'YDS Arapça ↗',
-    navIrab: "İ'râb Motoru ↗",
-    navSite: 'Site ↗',
+    navHarita: 'Harita',
+    navLehce: 'Lehçe Sözlüğü',
+    navYds: 'YDS Arapça',
+    navIrab: "İ'râb Motoru",
+    navSite: 'Site',
     eyebrow: 'Açık Araştırma Merkezi',
     title: 'Belâgat &amp; Edebiyat <em>Atölyesi</em>',
     lead: 'Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, tez önerileri ve 281 klasik–modern eser rehberi.',
@@ -25,11 +25,11 @@
     statReading: 'Okuma & Tez',
     statBooks: 'Temel Kitap',
     tabsAria: 'Atölye bölümleri',
-    tabGlossary: 'Kavram Sözlüğü',
-    tabBib: 'Akademik Kaynakça',
-    tabReading: 'Okuma Yolu & Tez',
-    tabBooks: 'Temel Kitaplar & Miftâh',
-    tabYeterlilik: 'YL & Doktora Yeterlilik',
+    tabGlossary: 'Kavramlar',
+    tabBib: 'Makale & Tez',
+    tabReading: 'Okuma Yolu',
+    tabBooks: 'Temel Eserler',
+    tabYeterlilik: 'Yeterlilik Sınavı',
     yetTitle: 'Yüksek Lisans & Doktora Yeterlilik Merkezi',
     yetSub: 'Belâgat, meânî, beyân, bedî‘, klasik şerh geleneği ve i‘câz alanında akademik yeterlilik sınavları; başardıkça süslü madalya ve nişanlar kazan.',
     yetMedalsLbl: 'Madalya & Rozet',
@@ -53,10 +53,10 @@
     yetWrong: 'Yanlış.',
     yetMaxRank: 'En Yüksek Rütbe',
     footCopy: '© 2026 Tümerkan Çimen · Belâgat & Edebiyat Atölyesi',
-    footHome: 'Ana sayfa ↗',
-    footHarita: 'Harita ↗',
-    footLehce: 'Lehçe ↗',
-    footUpdates: 'Yenilikler ↗',
+    footHome: 'Ana sayfa',
+    footHarita: 'Harita',
+    footLehce: 'Lehçe',
+    footUpdates: 'Yenilikler',
     all: 'Tümü',
     quizDoneTitle: 'Kavram Testi Tamamlandı',
     quizCorrect: 'doğru',
@@ -66,10 +66,10 @@
     nextQ: 'Sonraki →',
     seeResult: 'Sonucu gör',
     glossarySearchPh: 'Terim, Arapça veya tanım ara...',
-    startQuiz: '✦ Kavram Testi',
-    startCards: '▤ Fasikül Kartları',
+    startQuiz: 'Kavram Testi',
+    startCards: 'Çalışma Kartları',
     backToList: '← Sözlük Listesi',
-    starter20: '✦ Başlangıç (20 Temel)',
+    starter20: 'Başlangıç (20 Temel)',
     fasikulWord: 'Fasikül',
     backToFasikuls: '← Fasiküller',
     allYears: 'Tüm Yıllar',
@@ -184,14 +184,29 @@
   let activeTab = new URLSearchParams(location.search).get('tab') || 'sozluk';
   if (!['sozluk', 'kaynakca', 'okuma', 'kitaplar', 'yeterlilik'].includes(activeTab)) activeTab = 'sozluk';
 
-  /* =================== 1. KAVRAM SÖZLÜĞÜ, FASİKÜL KARTLARI & HIZLI TEST =================== */
-  let gCat = 'all', gQuery = '', gQuiz = null, gCardMode = false;
-  let gFasIdx = null, gCardPos = 0, gCardFlip = false, gCardTimer = null, gCardMs = 10000, gCardPaused = false;
-  const gCats = [...new Set(CORE.glossary.map((x) => x.cat))];
-  const G_KNOWN_KEY = 'belagat_glossary_known_v1';
-  function getGKnown() { try { return new Set(JSON.parse(localStorage.getItem(G_KNOWN_KEY) || '[]')); } catch (_) { return new Set(); } }
-  function saveGKnown(s) { try { localStorage.setItem(G_KNOWN_KEY, JSON.stringify([...s])); } catch (_) {} }
-  function stopGCardTimer() { if (gCardTimer) { clearInterval(gCardTimer); gCardTimer = null; } }
+  /* =================== 1. BÖLÜMLERE GÖRE GRUPLU KAVRAMLAR & HIZLI TEST =================== */
+  let gCat = 'all', gQuery = '', gQuiz = null, gExpandAll = false;
+  const GROUP_ORDER = [
+    'Meânî',
+    'Beyân',
+    'Bedî‘: ma‘nevî sanatlar',
+    'Bedî‘: lafzî sanatlar',
+    'Fesâhat ve kusurları',
+    'Temel kavramlar',
+    'Edebî tenkit ve şiir',
+    'Nahiv ve sarf (temel)'
+  ];
+  const GROUP_NICE = {
+    'Meânî': 'Meânî (Anlam ve Cümle Bilimi)',
+    'Beyân': 'Beyân (Teşbih, Mecâz, İstiâre, Kinâye)',
+    'Bedî‘: ma‘nevî sanatlar': 'Bedî‘: Ma‘nevî Sanatlar',
+    'Bedî‘: lafzî sanatlar': 'Bedî‘: Lafzî Sanatlar',
+    'Fesâhat ve kusurları': 'Fesâhat ve Kusurları',
+    'Temel kavramlar': 'Temel Belâgat Kavramları',
+    'Edebî tenkit ve şiir': 'Edebî Tenkit ve Şiir',
+    'Nahiv ve sarf (temel)': 'Nahiv ve Sarf Temelleri'
+  };
+  const gCats = GROUP_ORDER.filter((c) => CORE.glossary.some((x) => x.cat === c));
   const STARTER_TERMS = new Set(['belâgat','fesâhat','beyân','muktezâ-yı hâl','nazm','i‘câz','ilm-i meânî','haber','inşâ','haberin kısımları','takdim ve tehir','kasr','îcâz','ilm-i beyân','teşbih','mecâz-ı mürsel','istiâre','kinâye','ilm-i bedî‘','tıbâk (mutâbaka)','cinas (tecnîs)','tevriye']);
 
   function startTermQuiz() {
@@ -207,7 +222,6 @@
   }
 
   function renderGlossary() {
-    stopGCardTimer();
     const host = $('#secSozluk');
     const q = gQuery.trim().toLowerCase();
     const list = CORE.glossary.map((x, idx) => ({ x, idx, loc: gEntry(x, idx) })).filter(({ x, loc }) => {
@@ -216,116 +230,6 @@
       if (q && !`${x.ar} ${x.tr} ${x.en} ${loc.term} ${loc.desc} ${x.desc} ${x.ex}`.toLowerCase().includes(q)) return false;
       return true;
     });
-
-    if (gCardMode) {
-      const known = getGKnown();
-      const FAS_SIZE = 20;
-      const fasikuls = [];
-      for (let i = 0; i < list.length; i += FAS_SIZE) fasikuls.push(list.slice(i, i + FAS_SIZE));
-
-      if (gFasIdx === null || !fasikuls[gFasIdx]) {
-        gFasIdx = null;
-        host.innerHTML = `<div class="bar">
-          <div class="row-g">
-            <button type="button" class="pill-btn" id="gExitCards">${esc(T('backToList'))}</button>
-            <button type="button" class="pill-btn" data-gcat="all" aria-pressed="${gCat === 'all'}">${esc(T('all'))} (${CORE.glossary.length})</button>
-            <button type="button" class="pill-btn" data-gcat="starter20" aria-pressed="${gCat === 'starter20'}">${esc(T('starter20'))}</button>
-          </div>
-          <span class="mini-tag is-gold">${fasikuls.length} ${esc(T('fasikulWord'))} · 10 sn</span>
-        </div>
-        <div class="fas-grid">
-          ${fasikuls.map((deck, fi) => {
-            const dn = deck.filter((it) => known.has(it.x.ar)).length;
-            const pct = Math.round((dn / deck.length) * 100);
-            return `<button type="button" class="fas-book${dn === deck.length ? ' is-done' : ''}" data-gfas="${fi}">
-              <span class="fas-num">${esc(T('fasikulWord'))} ${fi + 1}</span>
-              <span class="fas-title">${fi * FAS_SIZE + 1}–${fi * FAS_SIZE + deck.length}</span>
-              <span class="fas-meta"><span>${deck.length} ${esc(T('statConcept'))}</span><b>${dn}/${deck.length}</b></span>
-              <span class="fas-bar"><i style="width:${pct}%"></i></span>
-            </button>`;
-          }).join('')}
-        </div>`;
-        $('#gExitCards').onclick = () => { gCardMode = false; gFasIdx = null; renderGlossary(); };
-        host.querySelectorAll('[data-gcat]').forEach((b) => { b.onclick = () => { gCat = b.dataset.gcat; gFasIdx = null; renderGlossary(); }; });
-        host.querySelectorAll('[data-gfas]').forEach((b) => { b.onclick = () => { gFasIdx = Number(b.dataset.gfas); gCardPos = 0; gCardFlip = false; gCardPaused = false; gCardMs = 10000; renderGlossary(); }; });
-        return;
-      }
-
-      const deck = fasikuls[gFasIdx];
-      if (gCardPos >= deck.length) {
-        host.innerHTML = `<div class="fc-wrap"><div class="quiz-box" id="gFasDone" style="text-align:center">
-          <div style="font-size:2.2rem">🏆</div>
-          <h2 style="font-family:var(--serif);margin:6px 0">${esc(T('fasikulWord'))} ${gFasIdx + 1} Tamamlandı!</h2>
-          <div class="row-g" style="justify-content:center;gap:10px;margin-top:14px">
-            <button type="button" class="pill-btn" id="gfBack">${esc(T('backToFasikuls'))}</button>
-            ${gFasIdx + 1 < fasikuls.length ? `<button type="button" class="pill-btn is-accent" id="gfNextFas">Sonraki Fasikül →</button>` : ''}
-          </div>
-        </div></div>`;
-        if (window.BELAGAT_YETERLILIK) window.BELAGAT_YETERLILIK.spawnConfetti($('#gFasDone'));
-        $('#gfBack').onclick = () => { gFasIdx = null; renderGlossary(); };
-        if ($('#gfNextFas')) $('#gfNextFas').onclick = () => { gFasIdx++; gCardPos = 0; gCardFlip = false; gCardMs = 10000; renderGlossary(); };
-        return;
-      }
-
-      const item = deck[gCardPos];
-      const secNow = Math.max(0, Math.ceil(gCardMs / 1000));
-      host.innerHTML = `<div class="fc-wrap">
-        <div class="fc-topbar">
-          <button type="button" class="pill-btn" id="gfBack">${esc(T('backToFasikuls'))}</button>
-          <span style="font-weight:700;color:var(--gold)">${esc(T('fasikulWord'))} ${gFasIdx + 1} · ${gCardPos + 1}/${deck.length}</span>
-          <div class="row-g" style="gap:6px">
-            <span class="fc-timer-pill${secNow <= 2 ? ' is-low' : ''}" id="gfTPill">⏱ ${secNow} sn</span>
-            <button type="button" class="pill-btn" style="padding:4px 10px;min-height:30px;font-size:.78rem" id="gfPause">${gCardPaused ? 'Devam' : 'Duraklat'}</button>
-          </div>
-        </div>
-        <div class="fc-timer-bar"><div class="fc-timer-fill" id="gfTFill" style="width:${(gCardMs / 100)}%"></div></div>
-        <div class="fc-stage">
-          <div class="fc-card${gCardFlip ? ' is-flipped' : ''}" id="gfBox" role="button" tabindex="0">
-            <div class="fc-face">
-              <span class="g-cat-tag">${esc(item.loc.cat)}</span>
-              <div class="g-term-ar" style="font-size:2.1rem" lang="ar" dir="rtl">${esc(item.x.ar)}</div>
-              <div style="font-family:var(--serif);font-size:1.35rem;font-weight:700">${esc(item.loc.term)}</div>
-              <div style="font-size:.82rem;color:var(--muted)">Tanımı görmek için dokun (Boşluk)</div>
-            </div>
-            <div class="fc-face fc-back">
-              <div style="font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--accent)">${esc(item.loc.term)} · <span class="ar" lang="ar" dir="rtl">${esc(item.x.ar)}</span></div>
-              <p style="margin:4px 0;font-size:.95rem;line-height:1.6;color:var(--ink)">${esc(item.loc.desc)}</p>
-              ${item.x.ex ? `<div class="g-ex" style="width:100%;font-size:.86rem">${esc(item.x.ex)}</div>` : ''}
-            </div>
-          </div>
-        </div>
-        <div class="fc-dots">${deck.map((it, di) => `<span class="fc-dot${di === gCardPos ? ' is-cur' : known.has(it.x.ar) ? ' is-ok' : ''}"></span>`).join('')}</div>
-        <div class="row-g" style="justify-content:center;gap:10px;margin-top:14px">
-          <button type="button" class="pill-btn is-emerald" id="gfKnow">${known.has(item.x.ar) ? 'Öğrenildi ✓' : 'Öğrendim ✓'}</button>
-          <button type="button" class="pill-btn is-accent" id="gfNext">Sonraki →</button>
-        </div>
-      </div>`;
-
-      const flip = () => { gCardFlip = !gCardFlip; $('#gfBox').classList.toggle('is-flipped', gCardFlip); if (gCardFlip) stopGCardTimer(); else startGCardTimer(); };
-      const startGCardTimer = () => {
-        stopGCardTimer();
-        if (gCardFlip || gCardPaused) return;
-        let last = Date.now();
-        gCardTimer = setInterval(() => {
-          if (gCardFlip || gCardPaused || !gCardMode || activeTab !== 'sozluk') { stopGCardTimer(); return; }
-          const now = Date.now(); gCardMs = Math.max(0, gCardMs - (now - last)); last = now;
-          const s = Math.max(0, Math.ceil(gCardMs / 1000));
-          if ($('#gfTFill')) { $('#gfTFill').style.width = (gCardMs / 100) + '%'; $('#gfTFill').classList.toggle('is-low', s <= 2); $('#gfTFill').classList.toggle('is-warn', s <= 5 && s > 2); }
-          if ($('#gfTPill')) { $('#gfTPill').textContent = `⏱ ${s} sn`; $('#gfTPill').classList.toggle('is-low', s <= 2); }
-          if (gCardMs <= 0) { stopGCardTimer(); gCardFlip = true; if ($('#gfBox')) $('#gfBox').classList.add('is-flipped'); }
-        }, 100);
-      };
-      $('#gfBack').onclick = () => { stopGCardTimer(); gFasIdx = null; renderGlossary(); };
-      $('#gfPause').onclick = () => { gCardPaused = !gCardPaused; $('#gfPause').textContent = gCardPaused ? 'Devam' : 'Duraklat'; if (gCardPaused) stopGCardTimer(); else startGCardTimer(); };
-      $('#gfBox').onclick = flip;
-      $('#gfKnow').onclick = () => { const k = getGKnown(); k.add(item.x.ar); saveGKnown(k); gCardPos++; gCardFlip = false; gCardMs = 10000; renderGlossary(); };
-      $('#gfNext').onclick = () => { gCardPos++; gCardFlip = false; gCardMs = 10000; renderGlossary(); };
-      let tx = 0;
-      $('#gfBox').ontouchstart = (e) => { tx = e.touches[0].clientX; };
-      $('#gfBox').ontouchend = (e) => { const dx = e.changedTouches[0].clientX - tx; if (dx < -55) $('#gfNext').click(); else if (dx > 55) $('#gfKnow').click(); };
-      startGCardTimer();
-      return;
-    }
 
     let quizHtml = '';
     if (gQuiz) {
@@ -358,7 +262,7 @@
               }
               return `<button type="button" class="q-opt${cls}" data-gq="${o.idx}" ${answered ? 'disabled' : ''}>
                 <div>${esc(oLoc.term)}</div>
-                <div class="ar" style="font-size:1rem;color:var(--gold-bright)">${esc(o.item.ar)}</div>
+                <div class="ar" style="font-size:1rem;color:var(--accent)">${esc(o.item.ar)}</div>
               </button>`;
             }).join('')}
           </div>
@@ -367,36 +271,83 @@
       }
     }
 
+    const grouped = [];
+    const byCat = new Map();
+    list.forEach((it) => {
+      const key = it.x.cat;
+      if (!byCat.has(key)) { byCat.set(key, []); grouped.push(key); }
+      byCat.get(key).push(it);
+    });
+    grouped.sort((a, b) => {
+      const ia = GROUP_ORDER.indexOf(a), ib = GROUP_ORDER.indexOf(b);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+    });
+
+    const chevIco = window.AIBIC_UI ? AIBIC_UI.icon('chevron-right', 18) : '';
+    const spkIco = window.AIBIC_UI ? AIBIC_UI.icon('volume-2', 14) : '';
+    const autoOpen = !!(q || gCat !== 'all' || gExpandAll);
+
     host.innerHTML = `
+      <div class="aibic-filter-bar" id="gFilterBar"></div>
       <div class="bar">
-        <div class="row-g">
+        <div class="row-g" id="gCatFilters">
           <button type="button" class="pill-btn" data-gcat="all" aria-pressed="${gCat === 'all'}">${esc(T('all'))} (${CORE.glossary.length})</button>
           <button type="button" class="pill-btn" data-gcat="starter20" aria-pressed="${gCat === 'starter20'}">${esc(T('starter20'))}</button>
-          ${gCats.map((c) => `<button type="button" class="pill-btn" data-gcat="${esc(c)}" aria-pressed="${gCat === c}">${esc(gCatLabel(c))}</button>`).join('')}
+          ${gCats.map((c) => {
+            const cnt = CORE.glossary.filter((x) => x.cat === c).length;
+            return `<button type="button" class="pill-btn" data-gcat="${esc(c)}" aria-pressed="${gCat === c}">${esc(gCatLabel(c))} (${cnt})</button>`;
+          }).join('')}
         </div>
         <div class="row-g">
           <input type="search" id="gSearch" class="inp" value="${esc(gQuery)}" placeholder="${esc(T('glossarySearchPh'))}">
-          <button type="button" class="pill-btn" id="gStartCards">${esc(T('startCards'))}</button>
+          <button type="button" class="pill-btn" id="gToggleAll">${gExpandAll ? 'Tümünü kapat' : 'Tümünü aç'}</button>
           <button type="button" class="pill-btn is-accent" id="gStartQuiz">${esc(T('startQuiz'))}</button>
         </div>
       </div>
       ${quizHtml}
-      <div class="g-grid">
-        ${list.map(({ x, loc }) => `<article class="g-card">
-          <span class="g-cat-tag">${esc(loc.cat)}</span>
-          <div class="g-card-top">
-            <h3 class="g-term-tr">${esc(loc.term)}</h3>
-            <span class="g-term-ar" lang="ar" dir="rtl">${esc(x.ar)}</span>
-          </div>
-          ${lang !== 'en' && x.en ? `<span class="g-term-en">${esc(x.en)}</span>` : ''}
-          <p class="g-desc">${esc(loc.desc)}</p>
-          ${x.ex ? `<div class="g-ex"><span style="color:var(--gold);font-size:0.74rem;letter-spacing:0.1em;text-transform:uppercase">${esc(T('exampleLbl'))}</span>${esc(x.ex)}</div>` : ''}
-        </article>`).join('')}
+      <div class="bel-groups">
+        ${grouped.length ? grouped.map((cat, gi) => {
+          const items = byCat.get(cat);
+          const niceTitle = (lang === 'tr' && GROUP_NICE[cat]) ? GROUP_NICE[cat] : gCatLabel(cat);
+          const isOpen = autoOpen || gi === 0;
+          return `<details class="bel-group"${isOpen ? ' open' : ''}>
+            <summary>
+              <span class="bel-group-title">
+                <span class="bel-group-chev" aria-hidden="true">${chevIco}</span>
+                <span>${esc(niceTitle)}</span>
+              </span>
+              <span class="bel-group-cnt">${items.length} kavram</span>
+            </summary>
+            <div class="bel-group-body">
+              <div class="g-grid">
+                ${items.map(({ x, loc }) => `<article class="g-card">
+                  <div class="g-card-top">
+                    <h3 class="g-term-tr">${esc(loc.term)}</h3>
+                    <span class="g-term-ar" lang="ar" dir="rtl">${esc(x.ar)}</span>
+                  </div>
+                  ${lang !== 'en' && x.en ? `<span class="g-term-en">${esc(x.en)}</span>` : ''}
+                  <p class="g-desc">${esc(loc.desc)}</p>
+                  ${x.ex ? `<div class="g-ex"><div class="g-ex-row"><span class="ar" lang="ar" dir="rtl">${esc(x.ex)}</span><button type="button" class="g-spk-btn" data-ex-spk="${esc(x.ex)}" aria-label="Şâhidi dinle">${spkIco}<span>Dinle</span></button></div></div>` : ''}
+                </article>`).join('')}
+              </div>
+            </div>
+          </details>`;
+        }).join('') : `<div class="g-card"><p class="g-desc">Aramanızla eşleşen kavram bulunamadı.</p></div>`}
       </div>
     `;
 
     host.querySelectorAll('[data-gcat]').forEach((b) => { b.onclick = () => { gCat = b.dataset.gcat; renderGlossary(); }; });
-    $('#gStartCards').onclick = () => { gCardMode = true; gFasIdx = null; renderGlossary(); };
+    host.querySelectorAll('[data-ex-spk]').forEach((b) => {
+      b.onclick = () => {
+        if (window.AIBIC_TTS) AIBIC_TTS.speak(b.dataset.exSpk, { button: b, profile: 'fusha', firstOnly: false });
+      };
+    });
+    if ($('#gToggleAll')) $('#gToggleAll').onclick = () => { gExpandAll = !gExpandAll; renderGlossary(); };
+    if (window.AIBIC_UI) {
+      document.querySelectorAll('.aibic-filter-sheet[data-belagat-fs]').forEach((el) => el.remove());
+      const fs = AIBIC_UI.initFilterSheet({ triggerMount: '#gFilterBar', nodes: ['#gCatFilters'], label: 'Filtreler' });
+      if (fs && fs.sheet) fs.sheet.setAttribute('data-belagat-fs', '1');
+    }
     $('#gStartQuiz').onclick = startTermQuiz;
     const gs = $('#gSearch');
     gs.oninput = (e) => {
@@ -708,7 +659,11 @@
               <h3 class="g-term-tr" style="font-size:1.12rem">${esc(b.title)}</h3>
               ${b.ar ? `<span class="g-term-ar" lang="ar" dir="rtl" style="font-size:1.15rem">${esc(b.ar)}</span>` : ''}
             </div>
-            <div style="font-size:0.84rem;color:var(--gold-bright)">${esc(b.author)}${b.date ? ' · ' + esc(b.date) : ''}</div>
+            <div style="font-size:0.84rem;color:var(--muted)">${esc(b.author)}${(() => {
+              const sc = window.AIBIC_DATA ? AIBIC_DATA.findScholar(b.author) : null;
+              const dt = sc ? AIBIC_DATA.formatDeathDate(sc.deathM, sc.deathH, b.author, lang) : b.date;
+              return dt ? ' · ' + esc(dt) : '';
+            })()}</div>
             ${b.desc ? `<p class="g-desc">${esc(b.desc)}</p>` : ''}
             <div class="row-g" style="margin-top:auto;padding-top:4px">
               ${b.url ? `<a class="pill-btn is-accent" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">${esc(T('openAccess'))}</a>` : ''}

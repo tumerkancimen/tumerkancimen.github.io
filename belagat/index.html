@@ -14,8 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#081a13">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="../img/magara.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261228">
+<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261230">
 <script>(function(){try{var t=localStorage.getItem('aibic-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <style>
   /* Cards grid */
@@ -40,8 +39,8 @@
     background:var(--gold-soft);font-size:.9rem;color:var(--ink);
   }
   .g-cat-tag{
-    font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
-    color:var(--ok);padding:2px 9px;border-radius:999px;
+    font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--ok);padding:2px 8px;border-radius:7px;
     background:var(--ok-soft);border:1px solid color-mix(in srgb,var(--ok) 30%,transparent);width:fit-content;
   }
 
@@ -57,7 +56,7 @@
   .cat-cite{font-size:.94rem;color:var(--ink);line-height:1.62}
   .cat-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
   .mini-tag{
-    font-size:.73rem;font-weight:600;padding:3px 9px;border-radius:999px;
+    font-size:.73rem;font-weight:600;padding:3px 8px;border-radius:7px;
     border:1px solid var(--line);background:var(--bg);color:var(--muted);
     text-transform:uppercase;letter-spacing:.05em;
   }
@@ -197,7 +196,7 @@
   .medal-card h3{margin:0;font-family:var(--serif);font-size:1.03rem;color:var(--ink)}
   .medal-card p{margin:0;font-size:.81rem;color:var(--muted);line-height:1.48}
   .medal-state{
-    margin-top:auto;padding:3px 11px;border-radius:999px;font-size:.73rem;font-weight:700;letter-spacing:.05em;
+    margin-top:auto;padding:3px 10px;border-radius:7px;font-size:.73rem;font-weight:700;letter-spacing:.05em;
     border:1px solid var(--line);background:var(--bg);color:var(--muted);
   }
   .medal-card.is-unlocked .medal-state{border-color:var(--border-gold);background:var(--gold-soft);color:var(--gold)}
@@ -230,7 +229,7 @@
   .yet-unlock-item{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:150px}
   .yet-unlock-item .medal-svg{width:82px;height:82px}
   .yet-streak{
-    display:inline-flex;align-items:center;gap:4px;padding:4px 11px;border-radius:999px;
+    display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:7px;
     background:var(--gold-soft);border:1px solid var(--border-gold);color:var(--gold);
     font-size:.78rem;font-weight:700;animation:aibicPopIn .3s ease;
   }
@@ -244,46 +243,40 @@
   @keyframes aibicPulse{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.6;transform:scale(1.06)}}
   @keyframes aibicConfettiFall{0%{opacity:1;transform:translateY(0) rotate(0deg)}100%{opacity:0;transform:translateY(340px) rotate(540deg)}}
 
-  /* Belâgat Fasikül Çalışma Kartları (10 sn + 3D Flip) */
-  .fas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 28px}
-  @media (max-width:780px){.fas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  .fas-book{
-    position:relative;cursor:pointer;text-align:start;
-    padding:16px 16px 14px;border-radius:6px 14px 14px 6px;
-    border:1px solid var(--line);border-inline-start:5px solid var(--gold);
-    background:linear-gradient(145deg,var(--paper) 0%,color-mix(in srgb,var(--gold) 6%,var(--paper)) 100%);
-    box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px;
-    transition:transform .22s ease,border-color .2s ease;animation:aibicFadeUp .35s ease both;
+  /* Açılır-kapanır Belâgat kavram grupları */
+  .bel-groups{display:flex;flex-direction:column;gap:12px;padding-bottom:32px}
+  details.bel-group{
+    border:1px solid var(--line);border-radius:var(--radius);
+    background:var(--paper);overflow:hidden;
   }
-  .fas-book:hover{transform:translateY(-3px);border-color:var(--accent)}
-  .fas-book.is-done{border-inline-start-color:var(--ok)}
-  .fas-num{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-  .fas-title{font-family:var(--serif);font-size:1.05rem;font-weight:700;color:var(--ink)}
-  .fas-meta{font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between}
-  .fas-bar{height:5px;border-radius:999px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden}
-  .fas-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--ok));transition:width .35s ease}
-  .fc-wrap{max-width:620px;margin:12px auto 34px;text-align:center}
-  .fc-topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-  .fc-timer-bar{width:100%;height:7px;border-radius:999px;margin-bottom:14px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden}
-  .fc-timer-fill{height:100%;width:100%;border-radius:999px;background:linear-gradient(90deg,var(--ok),var(--gold));transition:width .18s linear}
-  .fc-timer-fill.is-warn{background:linear-gradient(90deg,#e6a23c,#d97706)}
-  .fc-timer-fill.is-low{background:linear-gradient(90deg,#ef4444,#b91c1c)}
-  .fc-timer-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;border:1px solid var(--border-gold);background:var(--gold-soft);color:var(--gold);font-weight:700;font-size:.84rem;font-variant-numeric:tabular-nums}
-  .fc-timer-pill.is-low{color:#ef4444;border-color:rgba(239,68,68,.55);background:rgba(239,68,68,.12)}
-  .fc-stage{perspective:1200px}
-  .fc-card{position:relative;cursor:pointer;min-height:270px;transform-style:preserve-3d;transition:transform .56s cubic-bezier(.22,1,.36,1);user-select:none}
-  .fc-card.is-flipped{transform:rotateY(180deg)}
-  .fc-face{
-    position:absolute;inset:0;padding:26px 24px;border-radius:var(--radius-lg);border:1px solid var(--border-gold);
-    background:linear-gradient(160deg,var(--paper) 0%,color-mix(in srgb,var(--gold) 5%,var(--paper)) 100%);
-    box-shadow:var(--shadow);backface-visibility:hidden;-webkit-backface-visibility:hidden;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  details.bel-group[open]{border-color:var(--border-strong)}
+  details.bel-group summary{
+    list-style:none;cursor:pointer;padding:14px 18px;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    user-select:none;
   }
-  .fc-back{transform:rotateY(180deg);border-color:var(--accent);background:linear-gradient(160deg,var(--paper) 0%,color-mix(in srgb,var(--ok) 8%,var(--paper)) 100%)}
-  .fc-dots{display:flex;justify-content:center;gap:5px;flex-wrap:wrap;margin-top:12px}
-  .fc-dot{width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--ink) 18%,transparent)}
-  .fc-dot.is-cur{background:var(--gold);transform:scale(1.35)}
-  .fc-dot.is-ok{background:var(--ok)}
+  details.bel-group summary::-webkit-details-marker{display:none}
+  details.bel-group summary:hover{background:var(--surface-hover)}
+  .bel-group-title{
+    display:flex;align-items:center;gap:10px;min-width:0;
+    font-family:var(--serif);font-size:1.12rem;font-weight:700;color:var(--ink);
+  }
+  .bel-group-cnt{
+    font:600 .78rem var(--ui);padding:2px 8px;border-radius:7px;
+    background:var(--bg);border:1px solid var(--line);color:var(--muted);
+    white-space:nowrap;
+  }
+  .bel-group-chev{color:var(--muted);transition:transform .2s ease;display:inline-flex}
+  details.bel-group[open] .bel-group-chev{transform:rotate(90deg);color:var(--accent)}
+  .bel-group-body{padding:12px 16px 16px;border-top:1px solid var(--line);background:var(--bg)}
+  .bel-group-body .g-grid{padding-bottom:0}
+  .g-ex-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .g-spk-btn{
+    cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+    border-radius:7px;padding:4px 8px;min-height:30px;font:600 .76rem var(--ui);
+    display:inline-flex;align-items:center;gap:4px;flex-shrink:0;
+  }
+  .g-spk-btn:hover,.g-spk-btn.is-playing{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
 </style>
 </head>
 <body>
@@ -298,44 +291,40 @@
       <nav class="eco-links" aria-label="Aibic ekosistemi">
         <span id="langSlot"></span>
         <button type="button" id="themeBtn" class="theme-btn" aria-label="Karanlık moda geç" title="Tema değiştir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
-        <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" data-i18n="navYds">YDS Arapça ↗</a>
-        <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" data-i18n="navIrab">İ'râb Motoru ↗</a>
-        <a href="../harita/" data-i18n="navHarita">Harita &amp; Silsileler ↗</a>
-        <a href="../lehce/" data-i18n="navLehce">Lehçe Sözlüğü ↗</a>
-        <a href="../index.html" data-i18n="navSite">Site ↗</a>
+        <a href="https://tumerkancimen.com/yds-yokdil-arapca/" data-i18n="navYds">YDS Arapça</a>
+        <a href="https://tumerkancimen.com/irab-motoru/" data-i18n="navIrab">İ'râb Motoru</a>
+        <a href="../harita/" data-i18n="navHarita">Harita</a>
+        <a href="../lehce/" data-i18n="navLehce">Lehçe Sözlüğü</a>
+        <a href="../index.html" data-i18n="navSite">Site</a>
       </nav>
     </div>
   </div>
 
-  <div class="hero">
-    <h1 data-i18n-html="title">Belâgat &amp; Edebiyat <em>Atölyesi</em></h1>
-    <span class="ar-sub" lang="ar" dir="rtl">مُخْتَبَرُ البَلَاغَةِ وَالأَدَب</span>
-    <span class="hero-eyebrow" data-i18n="eyebrow">Açık Araştırma Merkezi</span>
-    <div class="orn"><svg viewBox="0 0 40 16" aria-hidden="true"><path d="M20 1l7 7-7 7-7-7z"/><path d="M20 5l3 3-3 3-3-3z" fill="#07140f"/><path d="M8 5l3 3-3 3-3-3zM32 5l3 3-3 3-3-3z"/></svg></div>
-    <p class="sub" data-i18n="lead">Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, tez önerileri ve 281 klasik–modern eser rehberi.</p>
-    <p class="by">Hazırlayan: Tümerkan Çimen</p>
-    <div class="hero-stats">
-      <div class="hero-stat"><b>104</b><span data-i18n="statConcept">Kavram</span></div>
-      <div class="hero-stat"><b>2.140</b><span data-i18n="statSource">Kaynak</span></div>
-      <div class="hero-stat"><b>26</b><span data-i18n="statReading">Okuma &amp; Tez</span></div>
-      <div class="hero-stat"><b>281</b><span data-i18n="statBooks">Temel Kitap</span></div>
-    </div>
-    <img class="hs hs-pill" src="../img/ay-isigi.webp" alt="" aria-hidden="true" width="736" height="1308" loading="lazy">
-    <img class="hs hs-dot" src="../img/palmiye.webp" alt="" aria-hidden="true" width="736" height="1307" loading="lazy">
+  <div class="tool-head">
+    <h1 data-i18n-html="title">Belâgat &amp; Edebiyat Atölyesi</h1>
+    <p data-i18n="lead">Arap dili, belâgatı ve edebiyatı üzerine 104 temel kavram, 2.140 akademik makale/tez taraması, 4 aşamalı okuma yolu, tez önerileri ve 281 klasik–modern eser rehberi.</p>
   </div>
 </header>
 
 <nav class="tabs-bar" aria-label="Atölye bölümleri" data-i18n-aria="tabsAria">
   <div class="tabs-inner" role="tablist">
-    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="sozluk" aria-selected="true"><span data-i18n="tabGlossary">Kavram Sözlüğü</span> <span class="cnt">104</span></button>
-    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="kaynakca" aria-selected="false"><span data-i18n="tabBib">Akademik Kaynakça</span> <span class="cnt">2.140</span></button>
-    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="okuma" aria-selected="false"><span data-i18n="tabReading">Okuma Yolu &amp; Tez</span> <span class="cnt">26</span></button>
-    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="kitaplar" aria-selected="false"><span data-i18n="tabBooks">Temel Kitaplar &amp; Miftâh</span> <span class="cnt">281</span></button>
-    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="yeterlilik" aria-selected="false"><span data-i18n="tabYeterlilik">YL &amp; Doktora Yeterlilik</span> <span class="cnt">✦</span></button>
+    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="sozluk" aria-selected="true"><span data-i18n="tabGlossary">Kavramlar</span> <span class="cnt" data-aibic-count="belagatConcepts">104</span></button>
+    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="kaynakca" aria-selected="false"><span data-i18n="tabBib">Makale &amp; Tez</span> <span class="cnt" data-aibic-count="belagatSources">2.140</span></button>
+    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="okuma" aria-selected="false"><span data-i18n="tabReading">Okuma Yolu</span> <span class="cnt" data-aibic-count="belagatReadings">26</span></button>
+    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="kitaplar" aria-selected="false"><span data-i18n="tabBooks">Temel Eserler</span> <span class="cnt" data-aibic-count="belagatBooks">281</span></button>
+    <button type="button" class="hub-tab tool-tab" role="tab" data-tab="yeterlilik" aria-selected="false"><span data-i18n="tabYeterlilik">Yeterlilik Sınavı</span></button>
   </div>
 </nav>
 
 <main class="container">
+  <section class="tool-spotlight" aria-label="Öne çıkan şâhid beyit">
+    <div>
+      <div class="tool-spotlight-label">Şâhid Beyit · İstişhâd</div>
+      <div class="tool-spotlight-ar" lang="ar" dir="rtl">عَلَى قَدْرِ أَهْلِ الْعَزْمِ تَأْتِي الْعَزَائِمُ &nbsp;❖&nbsp; وَتَأْتِي عَلَى قَدْرِ الْكِرَامِ الْمَكَارِمُ</div>
+      <div class="tool-spotlight-meta">el-Mütenebbî (ö. 354/965) — Cinâs-ı iştikâk ve mukâbele örneği</div>
+    </div>
+    <button type="button" class="pill-btn" id="belagatSpotlightSpeak" aria-label="Beyti dinle">Dinle</button>
+  </section>
   <section id="secSozluk"></section>
   <section id="secKaynakca" hidden></section>
   <section id="secOkuma" hidden></section>
@@ -345,21 +334,53 @@
   <footer class="site-footer">
     <span data-i18n="footCopy">© 2026 Tümerkan Çimen · Belâgat &amp; Edebiyat Atölyesi · Tüm hakları saklıdır. Kaynak gösterilerek alıntı yapılabilir; içeriğin ve verinin toplu olarak kopyalanması ve yeniden yayımlanması yazılı izne tabidir.</span>
     <div class="footer-right">
-      <a href="../index.html" data-i18n="footHome">Ana sayfa ↗</a>
-      <a href="../harita/" data-i18n="navHarita">Harita &amp; Silsileler ↗</a>
-      <a href="../lehce/" data-i18n="navLehce">Lehçe Sözlüğü ↗</a>
-      <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer" data-i18n="navYds">YDS Arapça ↗</a>
-      <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer" data-i18n="navIrab">İ'râb Motoru ↗</a>
-      <a href="../yenilikler.html" data-i18n="footUpdates">Yenilikler ↗</a>
+      <a href="../index.html" data-i18n="footHome">Ana sayfa</a>
+      <a href="../harita/" data-i18n="navHarita">Harita</a>
+      <a href="../lehce/" data-i18n="navLehce">Lehçe Sözlüğü</a>
+      <a href="https://tumerkancimen.com/yds-yokdil-arapca/" data-i18n="navYds">YDS Arapça</a>
+      <a href="https://tumerkancimen.com/irab-motoru/" data-i18n="navIrab">İ'râb Motoru</a>
+      <a href="../yenilikler.html" data-i18n="footUpdates">Yenilikler</a>
     </div>
   </footer>
 </main>
 
+<script src="../assets/aibic-data.js?v=20261230"></script>
+<script src="../assets/aibic-ui.js?v=20261230"></script>
+<script src="../assets/aibic-tts.js?v=20261230"></script>
 <script src="../assets/aibic-theme.js?v=20261228"></script>
 <script src="../assets/i18n-core.js?v=20261229"></script>
 <script src="data-core.js"></script>
-<script src="yeterlilik.js?v=20261229"></script>
-<script src="app.js?v=20261229"></script>
+<script src="yeterlilik.js?v=20261230"></script>
+<script src="app.js?v=20261230"></script>
+<script>
+(function(){
+  if(window.AIBIC_UI){
+    AIBIC_UI.initHeaderMenu({ current: 'belagat', base: '..' });
+    var bnav = AIBIC_UI.initBottomNav([
+      { id: 'sozluk', label: 'Kavramlar', icon: 'book-open' },
+      { id: 'kaynakca', label: 'Kaynakça', icon: 'library' },
+      { id: 'okuma', label: 'Okuma', icon: 'compass' },
+      { id: 'kitaplar', label: 'Kitaplar', icon: 'book-marked' },
+      { id: 'yeterlilik', label: 'Yeterlilik', icon: 'award' }
+    ], function(id){
+      var t = document.querySelector('.hub-tab[data-tab="' + id + '"]');
+      if(t) t.click();
+    });
+    document.querySelectorAll('.hub-tab').forEach(function(t){
+      t.addEventListener('click', function(){ if(bnav) bnav.setActive(t.dataset.tab); });
+    });
+  }
+  var sb = document.getElementById('belagatSpotlightSpeak');
+  if(sb && window.AIBIC_UI){
+    sb.innerHTML = AIBIC_UI.icon('volume-2', 16) + '<span>Dinle</span>';
+    sb.addEventListener('click', function(){
+      if(window.AIBIC_TTS){
+        AIBIC_TTS.speak('عَلَى قَدْرِ أَهْلِ الْعَزْمِ تَأْتِي الْعَزَائِمُ ، وَتَأْتِي عَلَى قَدْرِ الْكِرَامِ الْمَكَارِمُ', { button: sb, profile: 'fusha', firstOnly: false });
+      }
+    });
+  }
+})();
+</script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

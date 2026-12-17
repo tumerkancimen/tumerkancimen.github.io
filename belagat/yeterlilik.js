@@ -714,11 +714,11 @@
           const newlyUnlocked = (ex.newMedals || []).map((id) => MEDALS.find((m) => m.id === id)).filter(Boolean);
           host.innerHTML = `<div class="yet-exam-box" id="yetDoneBox" style="text-align:center;animation:aibicPopIn .4s ease">
             <span class="g-cat-tag" style="margin:0 auto">${esc(pickLoc(ex.track.title, lang))}</span>
-            <h2 style="font-family:var(--serif);font-size:1.75rem;margin:10px 0 6px">${passed ? '✦ ' + esc(T('yetPassed')) : esc(T('yetKeepGoing'))}</h2>
+            <h2 style="font-family:var(--serif);font-size:1.75rem;margin:10px 0 6px">${passed ? '' + esc(T('yetPassed')) : esc(T('yetKeepGoing'))}</h2>
             <div class="yet-score-big">${ex.ok} / ${ex.qs.length} <span>(%${pct})</span></div>
             <p style="color:var(--muted);margin:0 0 14px">+${ex.earnedXp} XP · ${esc(T('yetPassRule'))}</p>
             ${newlyUnlocked.length ? `<div class="yet-unlock-banner">
-              <p class="eyebrow" style="justify-content:center;margin:0 0 10px">✦ ${esc(T('yetNewMedal'))}</p>
+              <p class="eyebrow" style="justify-content:center;margin:0 0 10px">${esc(T('yetNewMedal'))}</p>
               <div class="yet-unlock-row">
                 ${newlyUnlocked.map((m) => `<div class="yet-unlock-item">${m.svg}<b>${esc(pickLoc(m.title, lang))}</b></div>`).join('')}
               </div>
@@ -744,7 +744,7 @@
           <div class="row-g" style="justify-content:space-between;align-items:center;margin-bottom:10px">
             <span class="g-cat-tag">${esc(pickLoc(ex.track.title, lang))} · ${ex.idx + 1} / ${ex.qs.length}</span>
             <div class="row-g" style="gap:8px">
-              ${ex.streak >= 2 ? `<span class="yet-streak">✦ ${esc(T('yetStreak'))} ×${ex.streak}</span>` : ''}
+              ${ex.streak >= 2 ? `<span class="yet-streak">${esc(T('yetStreak'))} ×${ex.streak}</span>` : ''}
               <button type="button" class="pill-btn" id="yetQuit">${esc(T('close'))}</button>
             </div>
           </div>
@@ -765,7 +765,7 @@
             }).join('')}
           </div>
           ${answered ? `<div class="yet-explain">
-            <div><b style="color:${q.picked === q.ansIdx ? 'var(--ok)' : 'var(--bad)'}">${q.picked === q.ansIdx ? '✓ ' + esc(T('yetRight')) : '✗ ' + esc(T('yetWrong'))}</b> ${esc(q.note)}</div>
+            <div><b style="color:${q.picked === q.ansIdx ? 'var(--ok)' : 'var(--bad)'}">${q.picked === q.ansIdx ? '' + esc(T('yetRight')) : '' + esc(T('yetWrong'))}</b> ${esc(q.note)}</div>
             <button type="button" class="pill-btn is-accent" id="yetNext">${esc(ex.idx < ex.qs.length - 1 ? T('nextQ') : T('seeResult'))}</button>
           </div>` : ''}
         </div>`;
@@ -823,7 +823,7 @@
             <div class="yet-xp-row">
               <b>${st.xp} XP</b>
               <div class="prog-track" style="flex:1;min-width:140px;max-width:280px"><div class="prog-fill" style="width:${rankPct}%"></div></div>
-              <span>${rankNext ? `${rankNext.minXp} XP → ${esc(pickLoc(rankNext, lang))}` : '✦ ' + esc(T('yetMaxRank'))}</span>
+              <span>${rankNext ? `${rankNext.minXp} XP → ${esc(pickLoc(rankNext, lang))}` : '' + esc(T('yetMaxRank'))}</span>
             </div>
           </div>
           <div class="yet-kpis">
@@ -832,7 +832,7 @@
           </div>
         </div>
         <div class="row-g" style="justify-content:flex-end;gap:8px;margin:-8px 0 14px;flex-wrap:wrap">
-          <button type="button" class="pill-btn" id="yetMuteBtn" style="font-size:.8rem;min-height:32px">${isMuted() ? '🔇 Ses Kapalı' : '🔊 Ses Efektleri Açık'}</button>
+          <button type="button" class="pill-btn" id="yetMuteBtn" style="font-size:.8rem;min-height:32px">${isMuted() ? '🔇 Ses Kapalı' : ' Ses Efektleri Açık'}</button>
           <button type="button" class="pill-btn" id="yetExportBtn" style="font-size:.8rem;min-height:32px">⬇ İlerlemeyi Yedekle (JSON)</button>
           <label class="pill-btn" style="font-size:.8rem;min-height:32px;cursor:pointer">⬆ Yedeği Yükle<input type="file" id="yetImportInp" accept=".json" hidden></label>
         </div>
@@ -872,11 +872,11 @@
             return `<article class="medal-card tier-${m.tier}${unlocked ? ' is-unlocked' : ' is-locked'}" style="animation-delay:${i * 50}ms">
               <div class="medal-art-wrap">
                 ${m.svg}
-                ${unlocked ? '<span class="medal-shine" aria-hidden="true"></span>' : '<span class="medal-lock-badge" aria-hidden="true">🔒</span>'}
+                ${unlocked ? '<span class="medal-shine" aria-hidden="true"></span>' : '<span class="medal-lock-badge" aria-hidden="true"></span>'}
               </div>
               <h3>${esc(pickLoc(m.title, lang))}</h3>
               <p>${esc(pickLoc(m.desc, lang))}</p>
-              <span class="medal-state">${unlocked ? '✦ ' + esc(T('yetEarned')) : esc(T('yetLocked'))}</span>
+              <span class="medal-state">${unlocked ? '' + esc(T('yetEarned')) : esc(T('yetLocked'))}</span>
               ${unlocked ? `<button type="button" class="pill-btn" data-medal-png="${m.id}" style="margin-top:6px;font-size:.74rem;min-height:28px;padding:3px 10px">PNG Berat İndir ↓</button>` : ''}
             </article>`;
           }).join('')}
@@ -884,7 +884,7 @@
       `;
 
       const muteBtn = host.querySelector('#yetMuteBtn');
-      if (muteBtn) muteBtn.onclick = () => { setMuted(!isMuted()); muteBtn.textContent = isMuted() ? '🔇 Ses Kapalı' : '🔊 Ses Efektleri Açık'; if (!isMuted()) playTone('ok'); };
+      if (muteBtn) muteBtn.onclick = () => { setMuted(!isMuted()); muteBtn.textContent = isMuted() ? '🔇 Ses Kapalı' : ' Ses Efektleri Açık'; if (!isMuted()) playTone('ok'); };
       const expBtn = host.querySelector('#yetExportBtn');
       if (expBtn) expBtn.onclick = () => {
         const payload = {

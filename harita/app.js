@@ -6,14 +6,27 @@
   const DATA = window.HARITA_DATA;
   if (!GEO || !DATA) return;
 
+  function figDate(f) {
+    if (!f) return '';
+    const raw = (f.hijri && (f.hijri[lang] || f.hijri.tr)) || '';
+    if (window.AIBIC_DATA) {
+      const sc = AIBIC_DATA.findScholar(f.id || (f.name && f.name.tr));
+      if (sc) return AIBIC_DATA.formatDeathDate(sc.deathM, sc.deathH, f.id, lang);
+      if (f.year >= 622 && raw && !raw.includes('/') && !/çağdaş|contemporary|معاصر|^d\.\s*19|^b\./i.test(raw)) {
+        return AIBIC_DATA.formatDeathDate(f.year, null, f.id, lang);
+      }
+    }
+    return raw;
+  }
+
   const UI = {
     tr: {
-      back: 'Site ↗', backHref: '../index.html',
+      back: 'Site', backHref: '../index.html',
       eyebrow: 'Etkileşimli Tarihî Harita & Belâgat Atlası',
-      title: 'Arap Şiiri <em>&amp; Belâgat Coğrafyası</em>',
+      title: 'Arap Şiiri &amp; Belâgat Coğrafyası',
       lead: 'Câhiliye’den modern döneme 105 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 7 silsile rotası, 115 akademik tez/makale ve Hangi Eser Kimin oyunu.',
       figures: 'Şahsiyet', cities: 'Şehir', papers: 'Tez & Makale',
-      tabMap: 'Harita & Silsileler', tabQuiz: 'Hangi Eser Kimin?', tabQuizBadge: 'Oyun', tabLit: 'Literatür Dizini',
+      tabMap: 'Harita', tabQuiz: 'Eser Oyunu', tabQuizBadge: 'Test', tabLit: 'Tez & Makaleler',
       all: 'Tümü', poets: 'Şairler', scholars: 'Belâgat & Dil Âlimleri',
       poetOne: 'Şair', scholarOne: 'Belâgat & Dil Âlimi',
       trailsLbl: 'Silsile Turları:', tagsLbl: 'Alt Alan:', clearTrail: 'Silsileyi kapat',
@@ -294,13 +307,13 @@
     if (t._title) document.title = t._title;
     $('#backHome').textContent = t.back;
     $('#backHome').href = t.backHref;
-    $('#uiEyebrow').textContent = t.eyebrow;
-    $('#uiTitle').innerHTML = t.title;
-    $('#uiLead').textContent = t.lead;
-    $('#lblFigures').textContent = t.figures;
-    $('#lblCities').textContent = t.cities;
-    $('#lblPapers').textContent = t.papers;
-    $('#statPapers').textContent = ALL_PAPERS.length;
+    if ($('#uiEyebrow')) $('#uiEyebrow').textContent = t.eyebrow;
+    if ($('#uiTitle')) $('#uiTitle').innerHTML = t.title;
+    if ($('#uiLead')) $('#uiLead').textContent = t.lead;
+    if ($('#lblFigures')) $('#lblFigures').textContent = t.figures;
+    if ($('#lblCities')) $('#lblCities').textContent = t.cities;
+    if ($('#lblPapers')) $('#lblPapers').textContent = t.papers;
+    if ($('#statPapers')) $('#statPapers').textContent = ALL_PAPERS.length;
     $('#tabMap').textContent = t.tabMap;
     $('#tabQuiz').innerHTML = `${esc(t.tabQuiz)} <span class="tab-count">${esc(t.tabQuizBadge)}</span>`;
     $('#tabLit').innerHTML = `${esc(t.tabLit)} <span class="tab-count">${ALL_PAPERS.length}</span>`;
@@ -391,7 +404,7 @@
     if (activeTrailId) {
       const tr = DATA.trails.find((x) => x.id === activeTrailId);
       ban.hidden = false;
-      ban.innerHTML = `<div><b>✦ ${esc(tr[lang])} (${tr.ids.length})</b><p>${esc(tr.desc[lang])}</p></div>
+      ban.innerHTML = `<div><b>${esc(tr[lang])} (${tr.ids.length})</b><p>${esc(tr.desc[lang])}</p></div>
         <button type="button" class="side-back" id="clearTrailBtn">${esc(t.clearTrail)}</button>`;
       $('#clearTrailBtn').onclick = () => { activeTrailId = null; vb = { ...BASE }; renderAll(); };
     } else {
@@ -439,7 +452,8 @@
       const cy = Number(el.dataset.cy);
       const rc = Number(el.dataset.rc);
       const mustShow = el.dataset.sel === '1';
-      const allowDefault = el.dataset.show === '1' || scale < 0.72;
+      // Uzak görünümde şehir adları gizli; yakınlaştırınca (scale <= 0.62) görünür
+      const allowDefault = scale <= 0.62;
       const textLen = (el.textContent || '').length;
       const lw = Math.max(26, textLen * 5.6 + 8) * scale;
 
@@ -535,8 +549,8 @@
       });
     });
 
-    $('#statFigures').textContent = figs.length;
-    $('#statCities').textContent = Object.keys(cityCounts).length;
+    if ($('#statFigures')) $('#statFigures').textContent = figs.length;
+    if ($('#statCities')) $('#statCities').textContent = Object.keys(cityCounts).length;
     $('#yearReadout').innerHTML = `${t.until}<em>${maxYear}</em>`;
 
     const selFig = selectedFigureId ? DATA.figures.find((f) => f.id === selectedFigureId) : null;
@@ -672,6 +686,28 @@
     </div>`;
   }
 
+  function bindSheetDrag(labelTxt) {
+    const bar = sidePanel.querySelector('.bs-drag-bar');
+    if (!bar) return;
+    const hint = bar.querySelector('.bs-bar-hint');
+    const syncHint = () => {
+      if (hint) hint.textContent = sidePanel.classList.contains('is-sheet-open') ? 'Aşağı indir' : 'Yukarı çek';
+    };
+    syncHint();
+    bar.onclick = () => {
+      sidePanel.classList.toggle('is-sheet-open');
+      syncHint();
+    };
+    let startY = 0;
+    bar.ontouchstart = (e) => { startY = e.touches[0].clientY; };
+    bar.ontouchend = (e) => {
+      const dy = e.changedTouches[0].clientY - startY;
+      if (dy < -24) sidePanel.classList.add('is-sheet-open');
+      else if (dy > 24) sidePanel.classList.remove('is-sheet-open');
+      syncHint();
+    };
+  }
+
   function renderSidePanel() {
     const t = UI[lang];
     const figs = filteredFigures();
@@ -687,9 +723,13 @@
         const papers = f.papers || [];
 
         sidePanel.innerHTML = `
+          <div class="bs-drag-bar" role="button" tabindex="0" aria-label="Listeyi aç veya kapat">
+            <span class="bs-grip"></span>
+            <div class="bs-bar-row"><span>${esc(f.name[lang])}</span><span class="bs-bar-hint">Aşağı indir</span></div>
+          </div>
           <div class="side-head">
             <span class="detail-badge ${f.type === 'scholar' ? 'is-scholar' : ''}">
-              <i class="${f.type === 'scholar' ? 'dot-scholar' : 'dot-poet'}"></i> ${esc(typeLbl)} · ${esc(f.hijri[lang])}
+              <i class="${f.type === 'scholar' ? 'dot-scholar' : 'dot-poet'}"></i> ${esc(typeLbl)} · ${esc(figDate(f))}
             </span>
             <button type="button" class="side-back" id="sideBackBtn">${esc(t.showAll)}</button>
           </div>
@@ -753,6 +793,8 @@
           b.onclick = () => { selectedFigureId = null; selectedCity = b.dataset.jumpCity; renderAll(); };
         });
         sidePanel.querySelectorAll('[data-jump-fig]').forEach((b) => { b.onclick = () => selectFigure(b.dataset.jumpFig); });
+        sidePanel.classList.add('is-sheet-open');
+        bindSheetDrag(f.name[lang]);
         return;
       }
     }
@@ -764,6 +806,10 @@
       : `${t.listTitle} (${list.length})`;
 
     sidePanel.innerHTML = `
+      <div class="bs-drag-bar" role="button" tabindex="0" aria-label="Şahsiyet listesini aç veya kapat">
+        <span class="bs-grip"></span>
+        <div class="bs-bar-row"><span>${esc(heading)}</span><span class="bs-bar-hint">Yukarı çek</span></div>
+      </div>
       <div class="side-head">
         <h2 class="side-title">${esc(heading)}</h2>
         ${selectedCity ? `<button type="button" class="side-back" id="sideBackBtn">${esc(t.showAll)}</button>` : ''}
@@ -776,7 +822,7 @@
               ${activeTrailId ? `<span style="color:var(--gold);font-size:0.78rem">${idx + 1}.</span>` : ''}
               ${esc(f.name[lang])}
             </div>
-            <div class="fig-item-sub">${esc(f.hijri[lang])} · ${f.cities.map((cid) => DATA.cities[cid][lang]).join(' · ')}${(f.papers || []).length ? ` · 📚 ${f.papers.length}` : ''}</div>
+            <div class="fig-item-sub">${esc(figDate(f))} · ${f.cities.map((cid) => DATA.cities[cid][lang]).join(' · ')}${(f.papers || []).length ? ` · ${f.papers.length} kaynak` : ''}</div>
           </div>
           ${lang !== 'ar' ? `<span class="fig-item-ar" lang="ar" dir="rtl">${esc(f.name.ar)}</span>` : ''}
         </button>
@@ -786,6 +832,8 @@
     const back = $('#sideBackBtn');
     if (back) back.onclick = () => { selectedCity = null; vb = { ...BASE }; renderAll(); };
     sidePanel.querySelectorAll('[data-open-fig]').forEach((b) => { b.onclick = () => selectFigure(b.dataset.openFig); });
+    if (selectedCity) sidePanel.classList.add('is-sheet-open');
+    bindSheetDrag(heading);
   }
 
   function selectFigure(id) {
@@ -844,7 +892,7 @@
 
     const headerBar = `<div class="ctrl-row" style="justify-content:space-between;margin-bottom:14px">
       <div class="ctrl-row">
-        <button type="button" class="m-pill" id="qModeDaily" aria-pressed="${qsObj.mode === 'daily'}">✦ ${esc(t.quizDaily)}</button>
+        <button type="button" class="m-pill" id="qModeDaily" aria-pressed="${qsObj.mode === 'daily'}">${esc(t.quizDaily)}</button>
         <button type="button" class="m-pill" id="qModeFree" aria-pressed="${qsObj.mode === 'free'}">${esc(t.quizFree)}</button>
       </div>
       <span class="detail-badge">${qsObj.done ? '10 / 10' : `${qsObj.idx + 1} / ${qsObj.questions.length}`}</span>
@@ -853,12 +901,12 @@
     if (qsObj.done) {
       const okN = qsObj.res.filter(Boolean).length;
       const squares = qsObj.res.map((ok) => ok ? '🟩' : '🟥').join('');
-      const shareTxt = `tumerkancimen.com/harita · Hangi Eser Kimin? (${qsObj.ymd})\n${squares}  ${okN}/${qsObj.questions.length} · ⏱ ${qsObj.sec} sn\nhttps://tumerkancimen.com/harita/?tab=quiz`;
+      const shareTxt = `tumerkancimen.com/harita · Hangi Eser Kimin? (${qsObj.ymd})\n${squares}  ${okN}/${qsObj.questions.length} · ${qsObj.sec} sn\nhttps://tumerkancimen.com/harita/?tab=quiz`;
       host.innerHTML = `${headerBar}<div class="quiz-card" id="hQuizDone" style="text-align:center">
         <p class="eyebrow" style="justify-content:center">${esc(qsObj.mode === 'daily' ? t.quizDaily : t.quizFree)}</p>
         <h2 class="quiz-work-title">${esc(t.quizDoneTitle)} ${okN} / ${qsObj.questions.length}</h2>
         <div style="font-size:1.35rem;letter-spacing:3px;margin:12px 0">${squares}</div>
-        <p style="color:var(--ink-muted);margin:0 0 18px">⏱ ${qsObj.sec} sn</p>
+        <p style="color:var(--ink-muted);margin:0 0 18px">${window.AIBIC_UI ? AIBIC_UI.icon('clock', 14) : ''} ${qsObj.sec} sn</p>
         <div class="ctrl-row" style="justify-content:center;gap:10px">
           <button type="button" class="play-btn" id="qShareBtn">${esc(t.quizShare)}</button>
           <button type="button" class="m-pill" id="qRestartBtn">${esc(t.quizAgain)}</button>
@@ -910,7 +958,7 @@
         </div>
         ${answered ? `<div class="quiz-explain">
           <b style="color:${isRight ? 'var(--ok)' : 'var(--bad)'}">${esc(isRight ? t.quizRight : t.quizWrong)} ${esc(q.ans.name[lang])}</b>
-          <p style="margin:6px 0 10px">${esc(q.ans.epithet[lang])} · ${esc(q.ans.hijri[lang])}</p>
+          <p style="margin:6px 0 10px">${esc(q.ans.epithet[lang])} · ${esc(figDate(q.ans))}</p>
           <div class="ctrl-row" style="justify-content:space-between">
             <button type="button" class="side-back" id="qSeeOnMap">${esc(t.quizSeeMap)}</button>
             <button type="button" class="play-btn" id="qNextBtn">${esc(qsObj.idx < qsObj.questions.length - 1 ? t.quizNext : t.quizFinish)}</button>

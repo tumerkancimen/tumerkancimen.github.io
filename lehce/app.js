@@ -12,13 +12,13 @@
     _title: 'Günlük Arapça Lehçe Sözlüğü (Ürdün & Şam) — Tümerkan Çimen',
     _desc: 'Ürdün ve Şam günlük konuşma Arapçasından 800 kelime ve ifade: anlık arama, telaffuz dinleme, çalışma kartları ve günlük 6\'lı eşleştirme.',
     back: '← Tümerkan Çimen',
-    navBelagat: 'Belâgat Atölyesi ↗',
-    navHarita: 'Harita & Silsileler ↗',
-    navYds: 'YDS Arapça ↗',
-    navIrab: "İ'râb Motoru ↗",
-    navSite: 'Site ↗',
+    navBelagat: 'Belâgat',
+    navHarita: 'Harita',
+    navYds: 'YDS Arapça',
+    navIrab: "İ'râb Motoru",
+    navSite: 'Site',
     eyebrow: 'Günlük Konuşma Arapçası · Ürdün & Şam',
-    title: 'Günlük Arapça <em>Lehçe Sözlüğü</em>',
+    title: 'Günlük Arapça Lehçe Sözlüğü',
     lead: 'Ürdün’de geçen beş yılın saha notlarından derlenen 800 günlük kelime, deyim ve sokak ifadesi — anlık arama, çalışma kartları ve günlük eşleştirme oyunuyla.',
     statWord: 'Kelime',
     statKnown: 'Öğrenilen',
@@ -27,10 +27,10 @@
     tabCards: 'Çalışma Kartları',
     tabMatch: 'Günün Eşleştirmesi',
     footCopy: '© 2026 Tümerkan Çimen · Ürdün & Şam Lehçesi',
-    footHome: 'Ana sayfa ↗',
-    footBelagat: 'Belâgat ↗',
-    footHarita: 'Harita ↗',
-    footUpdates: 'Yenilikler ↗',
+    footHome: 'Ana sayfa',
+    footBelagat: 'Belâgat',
+    footHarita: 'Harita',
+    footUpdates: 'Yenilikler',
     cat_all: 'Tümü',
     cat_mutfak: 'Mutfak & Yiyecek',
     cat_ev: 'Ev & Eşya',
@@ -47,10 +47,10 @@
     pageOf: 'Sayfa',
     cardLabel: 'Kart',
     tapToReveal: 'Anlamını görmek için karta dokun',
-    knownDone: 'Öğrenildi ✓',
-    markKnown: 'Öğrendim ✓',
+    knownDone: 'Öğrenildi',
+    markKnown: 'Öğrendim',
     nextCard: 'Sonraki kart →',
-    daily6: '✦ Günün 6 Kelimesi',
+    daily6: 'Günün 6 Kelimesi',
     freeRound: 'Serbest Tur',
     secUnit: 'sn',
     matchHint: 'Arapça ifadeyi karşılığıyla eşleştir',
@@ -95,23 +95,16 @@
   }
   function saveKnown(s) { try { localStorage.setItem(KNOWN_KEY, JSON.stringify([...s])); } catch (_) {} updateStats(); }
   function updateStats() {
-    $('#stTotal').textContent = DATA.length;
-    $('#stKnown').textContent = getKnown().size;
+    if ($('#stTotal')) $('#stTotal').textContent = DATA.length;
+    if ($('#stKnown')) $('#stKnown').textContent = getKnown().size;
   }
 
-  function speakAr(text) {
+  function speakAr(text, btn) {
     if (window.AIBIC_TTS) {
-      window.AIBIC_TTS.speak(text, { dialect: true, firstOnly: true });
+      window.AIBIC_TTS.speak(text, { dialect: true, profile: 'levantine', firstOnly: true, button: btn || null });
       return;
     }
-    if (!('speechSynthesis' in window)) return;
-    try {
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text.split('/')[0].trim());
-      u.lang = 'ar-SA';
-      u.rate = 0.86;
-      window.speechSynthesis.speak(u);
-    } catch (_) {}
+    if (window.AIBIC_UI) window.AIBIC_UI.toast('Ses çalınamadı', true);
   }
   function playSfx(kind) { if (window.AIBIC_TTS) window.AIBIC_TTS.sfx(kind); }
 
@@ -136,17 +129,37 @@
     return out;
   })();
 
-  /* =================== 1. SÖZLÜK =================== */
-  let dCat = 'all', dQuery = '', dPage = 1;
+  /* =================== 1. SÖZLÜK (ALFABETİK / KATEGORİYE GÖRE SIRALAMA + EŞ ANLAMLILAR) =================== */
+  let dCat = 'all', dQuery = '', dPage = 1, dSort = 'default';
+  const CAT_ORDER = ['ifade', 'mutfak', 'fiil', 'ev', 'sehir', 'duygu'];
+
   function renderDict() {
     const host = $('#lSozluk');
     const q = dQuery.trim().toLowerCase();
-    const base = (dCat === 'all' && !q) ? INTERLEAVED : DATA;
-    const list = base.filter((w) => {
+    const base = (dCat === 'all' && !q && dSort === 'default') ? INTERLEAVED : DATA;
+    let list = base.filter((w) => {
       if (dCat !== 'all' && w.c !== dCat) return false;
-      if (q && !`${w.ar} ${meaning(w)} ${w.tr} ${w.p}`.toLowerCase().includes(q)) return false;
+      if (q) {
+        const synTxt = (w.syns || []).map((s) => `${s.ar} ${s.p}`).join(' ');
+        const altTxt = (w.altTr || []).join(' ');
+        const hay = `${w.ar} ${meaning(w)} ${w.tr} ${w.p} ${w.meta || ''} ${altTxt} ${synTxt}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
       return true;
     });
+
+    if (dSort === 'alpha') {
+      list = [...list].sort((a, b) => meaning(a).localeCompare(meaning(b), 'tr'));
+    } else if (dSort === 'ar') {
+      list = [...list].sort((a, b) => a.ar.localeCompare(b.ar, 'ar'));
+    } else if (dSort === 'cat') {
+      list = [...list].sort((a, b) => {
+        const ca = CAT_ORDER.indexOf(a.c), cb = CAT_ORDER.indexOf(b.c);
+        if (ca !== cb) return (ca < 0 ? 99 : ca) - (cb < 0 ? 99 : cb);
+        return meaning(a).localeCompare(meaning(b), 'tr');
+      });
+    }
+
     const perPage = 60;
     const totalPages = Math.max(1, Math.ceil(list.length / perPage));
     if (dPage > totalPages) dPage = 1;
@@ -154,27 +167,42 @@
     const known = getKnown();
 
     host.innerHTML = `
+      <div class="aibic-filter-bar" id="lFilterBar"></div>
       <div class="bar">
-        <div class="row-g">
+        <div class="row-g" id="lCatFilters">
           ${CAT_KEYS.map((k) => `<button type="button" class="pill-btn" data-dcat="${k}" aria-pressed="${dCat === k}">${esc(catName(k))}</button>`).join('')}
         </div>
-        <div class="row-g">
+        <div class="row-g" id="lSearchSort">
           <input type="search" id="dSearch" class="inp" value="${esc(dQuery)}" placeholder="${esc(T('searchPh'))}">
-          <span style="font-size:0.83rem;color:var(--ink-muted)"><b>${list.length}</b> ${esc(T('wordsUnit'))}</span>
+          <select id="dSort" class="inp" aria-label="Sıralama">
+            <option value="default"${dSort === 'default' ? ' selected' : ''}>Önerilen sıralama</option>
+            <option value="alpha"${dSort === 'alpha' ? ' selected' : ''}>Alfabetik (A–Z)</option>
+            <option value="cat"${dSort === 'cat' ? ' selected' : ''}>Kategoriye göre</option>
+            <option value="ar"${dSort === 'ar' ? ' selected' : ''}>Arapça alfabetik</option>
+          </select>
+          <span style="font-size:0.83rem;color:var(--ink-muted);white-space:nowrap"><b>${list.length}</b> ${esc(T('wordsUnit'))}</span>
         </div>
       </div>
 
       <div class="w-grid">
         ${slice.map((w, i) => `<article class="w-card">
+          <span class="w-cat-line">${esc(catName(w.c) || '')}</span>
           <div class="w-ar" lang="ar" dir="rtl">${esc(w.ar)}</div>
+          <div class="w-pron-line">Okunuş: ${esc(w.p || '')}</div>
           <div class="w-tr">${esc(meaning(w))}</div>
-          <div class="w-foot">
-            <span class="w-pron">${w.p ? esc(w.p) : esc(catName(w.c) || '')}</span>
-            <div class="row-g" style="gap:4px">
-              <button type="button" class="w-mini-btn" data-spk="${i}" title="${esc(T('listen'))}" aria-label="${esc(T('listen'))}">${SPK_SVG}</button>
-              <button type="button" class="w-mini-btn" data-cp="${i}" title="${esc(T('copy'))}">${esc(T('copy'))}</button>
-              <button type="button" class="w-mini-btn" data-kn="${esc(w.ar)}" style="${known.has(w.ar) ? 'border-color:var(--emerald);color:var(--emerald)' : ''}">${known.has(w.ar) ? '✓' : '+'}</button>
+          ${Array.isArray(w.altTr) ? w.altTr.map((am) => `<div class="w-alt-line">${esc(am)}</div>`).join('') : ''}
+          ${w.meta ? `<div class="w-meta-line">${esc(w.meta)}</div>` : ''}
+          ${w.note ? `<div class="w-meta-line">${esc(w.note)}</div>` : ''}
+          ${Array.isArray(w.syns) && w.syns.length ? `<div class="w-syns">
+            <span class="w-syns-lbl">Eş anlamlılar</span>
+            <div class="w-syns-list">
+              ${w.syns.map((s) => `<button type="button" class="w-syn-chip" data-syn-spk="${esc(s.ar)}" title="Dinle"><span class="ar" lang="ar" dir="rtl">${esc(s.ar)}</span><small>${esc(s.p || '')}</small></button>`).join('')}
             </div>
+          </div>` : ''}
+          <div class="w-foot">
+            <button type="button" class="w-mini-btn" data-spk="${i}" title="${esc(T('listen'))}" aria-label="${esc(T('listen'))}">${SPK_SVG}<span>Dinle</span></button>
+            <button type="button" class="w-mini-btn" data-cp="${i}" title="${esc(T('copy'))}">${esc(T('copy'))}</button>
+            <button type="button" class="w-mini-btn" data-kn="${esc(w.ar)}" style="${known.has(w.ar) ? 'border-color:var(--emerald);color:var(--emerald)' : ''}">${known.has(w.ar) ? 'Öğrenildi' : '+'}</button>
           </div>
         </article>`).join('')}
       </div>
@@ -187,6 +215,13 @@
     `;
 
     host.querySelectorAll('[data-dcat]').forEach((b) => { b.onclick = () => { dCat = b.dataset.dcat; dPage = 1; renderDict(); }; });
+    const dSortEl = $('#dSort');
+    if (dSortEl) dSortEl.onchange = () => { dSort = dSortEl.value; dPage = 1; renderDict(); };
+    if (window.AIBIC_UI) {
+      document.querySelectorAll('.aibic-filter-sheet[data-lehce-fs]').forEach((el) => el.remove());
+      const fs = AIBIC_UI.initFilterSheet({ triggerMount: '#lFilterBar', nodes: ['#lCatFilters'], label: 'Filtreler' });
+      if (fs && fs.sheet) fs.sheet.setAttribute('data-lehce-fs', '1');
+    }
     const ds = $('#dSearch');
     ds.oninput = (e) => {
       dQuery = e.target.value; dPage = 1;
@@ -194,11 +229,12 @@
       renderDict();
       const el = $('#dSearch'); if (el) { el.focus(); el.setSelectionRange(pos, pos); }
     };
-    host.querySelectorAll('[data-spk]').forEach((b) => { b.onclick = () => speakAr(slice[Number(b.dataset.spk)].ar); });
+    host.querySelectorAll('[data-spk]').forEach((b) => { b.onclick = () => speakAr(slice[Number(b.dataset.spk)].ar, b); });
+    host.querySelectorAll('[data-syn-spk]').forEach((b) => { b.onclick = () => speakAr(b.dataset.synSpk, b); });
     host.querySelectorAll('[data-cp]').forEach((b) => {
       b.onclick = async () => {
         const w = slice[Number(b.dataset.cp)];
-        try { await navigator.clipboard.writeText(`${w.ar} — ${meaning(w)}`); b.textContent = '✓'; setTimeout(() => { b.textContent = T('copy'); }, 1200); } catch (_) {}
+        try { await navigator.clipboard.writeText(`${w.ar} (${w.p}) — ${meaning(w)}`); b.textContent = 'Kopyalandı'; setTimeout(() => { b.textContent = T('copy'); }, 1200); } catch (_) {}
       };
     });
     host.querySelectorAll('[data-kn]').forEach((b) => {
@@ -212,11 +248,10 @@
     if ($('#dNext')) $('#dNext').onclick = () => { dPage++; renderDict(); scrollTo({ top: 0, behavior: 'smooth' }); };
   }
 
-  /* =================== 2. ÇALIŞMA KARTLARI (FASİKÜL + 10 SN SAYAÇ) =================== */
-  const FASIKUL_SIZE = 20;
+  /* =================== 2. ÇALIŞMA KARTLARI (FASİKÜLSÜZ, SADE 10 SN KART DESTESİ) =================== */
   const CARD_SECONDS = 10;
   let fcCat = 'all';
-  let fcFasikul = null; // null = fasikül rafı, number (0-based) = açık fasikül
+  let fcDeck = [];
   let fcIdx = 0;
   let fcFlipped = false;
   let fcTimedOut = false;
@@ -232,8 +267,8 @@
     if (!container) return;
     const layer = document.createElement('div');
     layer.className = 'aibic-confetti';
-    const colors = ['#e2be6c', '#72d9a8', '#f3d992', '#0f5c43', '#d97706', '#fcfcf9'];
-    for (let i = 0; i < 34; i++) {
+    const colors = ['#4ea884', '#0f4c3a', '#e2be6c', '#72cfa0', '#fcfcf9'];
+    for (let i = 0; i < 30; i++) {
       const piece = document.createElement('i');
       piece.style.left = (Math.random() * 96 + 2) + '%';
       piece.style.background = colors[i % colors.length];
@@ -245,18 +280,20 @@
     setTimeout(() => { if (layer.parentNode) layer.remove(); }, 2200);
   }
 
-  function getCategoryPool() {
-    if (fcCat === 'all') return INTERLEAVED;
-    return DATA.filter((w) => w.c === fcCat);
-  }
-
-  function getFasikuls() {
-    const pool = getCategoryPool();
-    const out = [];
-    for (let i = 0; i < pool.length; i += FASIKUL_SIZE) {
-      out.push(pool.slice(i, i + FASIKUL_SIZE));
+  function buildDeck(shuffleIt) {
+    const pool = fcCat === 'all' ? [...INTERLEAVED] : DATA.filter((w) => w.c === fcCat);
+    if (shuffleIt) {
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
     }
-    return out;
+    fcDeck = pool;
+    fcIdx = 0;
+    fcFlipped = false;
+    fcTimedOut = false;
+    fcPaused = false;
+    fcRemainMs = CARD_SECONDS * 1000;
   }
 
   function updateFcTimerDom() {
@@ -270,7 +307,7 @@
       fill.classList.toggle('is-low', sec <= 2);
     }
     if (pill) {
-      pill.textContent = `⏱ ${sec} ${T('secUnit')}`;
+      pill.textContent = `${sec} ${T('secUnit')}`;
       pill.classList.toggle('is-low', sec <= 2);
     }
   }
@@ -280,7 +317,7 @@
     if (fcFlipped || fcPaused) return;
     let last = Date.now();
     fcTimerId = setInterval(() => {
-      if (fcFlipped || fcPaused || activeTab !== 'kart' || fcFasikul === null) {
+      if (fcFlipped || fcPaused || activeTab !== 'kart') {
         stopFcTimer();
         return;
       }
@@ -296,33 +333,20 @@
         if (card) {
           card.classList.add('is-flipped');
           const backTag = $('#fcTimeoutSlot');
-          if (backTag) backTag.innerHTML = `<span class="fc-timeout-tag">⏱ ${esc(T('timeUp'))}</span>`;
+          if (backTag) backTag.innerHTML = `<span class="fc-timeout-tag">${esc(T('timeUp'))}</span>`;
         }
       }
     }, 100);
   }
 
-  function openFasikul(idx) {
-    stopFcTimer();
-    fcFasikul = idx;
-    fcIdx = 0;
-    fcFlipped = false;
-    fcTimedOut = false;
-    fcPaused = false;
-    fcRemainMs = CARD_SECONDS * 1000;
-    renderCards();
-  }
-
   function nextFcCard(markCurrentKnown) {
     stopFcTimer();
-    const fasikuls = getFasikuls();
-    const deck = fasikuls[fcFasikul] || [];
-    if (markCurrentKnown && deck[fcIdx]) {
+    if (markCurrentKnown && fcDeck[fcIdx]) {
       const k = getKnown();
-      k.add(deck[fcIdx].ar);
+      k.add(fcDeck[fcIdx].ar);
       saveKnown(k);
     }
-    fcIdx++;
+    fcIdx = (fcIdx + 1) % Math.max(1, fcDeck.length);
     fcFlipped = false;
     fcTimedOut = false;
     fcPaused = false;
@@ -333,68 +357,16 @@
   function renderCards() {
     stopFcTimer();
     const host = $('#lKart');
-    const fasikuls = getFasikuls();
+    if (!fcDeck.length) buildDeck(false);
     const known = getKnown();
 
     const catBar = `<div class="bar" style="justify-content:center">
       ${CAT_KEYS.map((k) => `<button type="button" class="pill-btn" data-fcat="${k}" aria-pressed="${fcCat === k}">${esc(catName(k))}</button>`).join('')}
+      <button type="button" class="pill-btn" id="fcShuffle">${window.AIBIC_UI ? AIBIC_UI.icon('shuffle', 14) : ''} Karıştır</button>
     </div>`;
 
-    if (fcFasikul === null || !fasikuls[fcFasikul]) {
-      fcFasikul = null;
-      host.innerHTML = `${catBar}
-        <div class="fas-head">
-          <span style="font-size:0.88rem;color:var(--muted)">${esc(T('fasikulHint'))}</span>
-          <span class="mini-tag is-gold">${fasikuls.length} ${esc(T('fasikulWord'))}</span>
-        </div>
-        <div class="fas-grid">
-          ${fasikuls.map((deck, i) => {
-            const doneCnt = deck.filter((w) => known.has(w.ar)).length;
-            const pct = Math.round((doneCnt / deck.length) * 100);
-            const isComplete = doneCnt === deck.length;
-            const startN = i * FASIKUL_SIZE + 1;
-            const endN = startN + deck.length - 1;
-            return `<button type="button" class="fas-book${isComplete ? ' is-done' : ''}" data-fas="${i}" style="animation-delay:${Math.min(i, 12) * 28}ms">
-              ${isComplete ? '<span class="fas-stamp" aria-hidden="true">✓</span>' : ''}
-              <span class="fas-num">${esc(T('fasikulWord'))} ${i + 1}</span>
-              <span class="fas-title">${startN}–${endN}</span>
-              <span class="fas-meta"><span>${deck.length} ${esc(T('wordsUnit'))}</span><b>${doneCnt}/${deck.length}</b></span>
-              <span class="fas-bar"><i style="width:${pct}%"></i></span>
-            </button>`;
-          }).join('')}
-        </div>`;
-      host.querySelectorAll('[data-fcat]').forEach((b) => { b.onclick = () => { fcCat = b.dataset.fcat; fcFasikul = null; renderCards(); }; });
-      host.querySelectorAll('[data-fas]').forEach((b) => { b.onclick = () => openFasikul(Number(b.dataset.fas)); });
-      return;
-    }
-
-    const deck = fasikuls[fcFasikul];
-    if (fcIdx >= deck.length) {
-      const doneCnt = deck.filter((w) => known.has(w.ar)).length;
-      const hasNext = fcFasikul + 1 < fasikuls.length;
-      host.innerHTML = `${catBar}
-        <div class="fc-wrap">
-          <div class="m-box" id="fcDoneBox" style="text-align:center;padding:30px 22px;animation:aibicPopIn .4s ease">
-            <div style="font-size:2.4rem;margin-bottom:6px">🏆</div>
-            <p class="eyebrow" style="justify-content:center">${esc(T('fasikulWord'))} ${fcFasikul + 1}</p>
-            <h2 style="font-family:var(--serif);margin:6px 0 8px">${esc(T('fasikulDone'))}</h2>
-            <p style="color:var(--muted);margin:0 0 18px">${doneCnt} / ${deck.length} ${esc(T('knownDone'))}</p>
-            <div class="row-g" style="justify-content:center;gap:10px;flex-wrap:wrap">
-              <button type="button" class="pill-btn" id="fcBackShelf">${esc(T('backToFasikuls'))}</button>
-              <button type="button" class="pill-btn" id="fcReplay">${esc(T('replayFasikul'))}</button>
-              ${hasNext ? `<button type="button" class="pill-btn is-accent" id="fcNextFas">${esc(T('nextFasikul'))}</button>` : ''}
-            </div>
-          </div>
-        </div>`;
-      spawnConfetti($('#fcDoneBox'));
-      host.querySelectorAll('[data-fcat]').forEach((b) => { b.onclick = () => { fcCat = b.dataset.fcat; fcFasikul = null; renderCards(); }; });
-      $('#fcBackShelf').onclick = () => { fcFasikul = null; renderCards(); };
-      $('#fcReplay').onclick = () => openFasikul(fcFasikul);
-      if (hasNext) $('#fcNextFas').onclick = () => openFasikul(fcFasikul + 1);
-      return;
-    }
-
-    const w = deck[fcIdx];
+    const w = fcDeck[fcIdx] || fcDeck[0];
+    if (!w) { host.innerHTML = catBar; return; }
     const isKnown = known.has(w.ar);
     const secNow = Math.max(0, Math.ceil(fcRemainMs / 1000));
     const pctNow = Math.max(0, Math.min(100, (fcRemainMs / (CARD_SECONDS * 1000)) * 100));
@@ -402,10 +374,9 @@
     host.innerHTML = `${catBar}
       <div class="fc-wrap">
         <div class="fc-topbar">
-          <button type="button" class="pill-btn" id="fcBackShelf">${esc(T('backToFasikuls'))}</button>
-          <span style="font-weight:700;color:var(--gold);font-size:.9rem">${esc(T('fasikulWord'))} ${fcFasikul + 1} · ${fcIdx + 1} / ${deck.length}</span>
+          <span style="font-weight:700;color:var(--muted);font-size:.88rem">${esc(catName(w.c))} · ${fcIdx + 1} / ${fcDeck.length}</span>
           <div class="row-g" style="gap:6px">
-            <span class="fc-timer-pill${secNow <= 2 ? ' is-low' : ''}" id="fcTimerPill">⏱ ${secNow} ${esc(T('secUnit'))}</span>
+            <span class="fc-timer-pill${secNow <= 2 ? ' is-low' : ''}" id="fcTimerPill">${secNow} ${esc(T('secUnit'))}</span>
             <button type="button" class="w-mini-btn" id="fcPauseBtn">${esc(fcPaused ? T('resumeTimer') : T('pauseTimer'))}</button>
           </div>
         </div>
@@ -413,32 +384,31 @@
         <div class="fc-stage">
           <div class="fc-card${fcFlipped ? ' is-flipped' : ''}" id="fcBox" role="button" tabindex="0">
             <div class="fc-face fc-front">
-              <span style="font-size:0.74rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted)">${esc(catName(w.c))} · ${esc(T('cardLabel'))} ${fcIdx + 1} / ${deck.length}</span>
+              <span class="w-cat-line">${esc(catName(w.c))}</span>
               <div class="fc-ar" lang="ar" dir="rtl">${esc(w.ar)}</div>
-              ${w.p ? `<div class="w-pron" style="font-size:0.92rem">${esc(w.p)}</div>` : ''}
+              <div class="w-pron-line">${esc(w.p || '')}</div>
               <div style="font-size:0.84rem;color:var(--muted);margin-top:8px">${esc(T('tapToReveal'))}</div>
             </div>
             <div class="fc-face fc-back">
-              <div id="fcTimeoutSlot">${fcTimedOut ? `<span class="fc-timeout-tag">⏱ ${esc(T('timeUp'))}</span>` : ''}</div>
-              <div class="fc-ar" lang="ar" dir="rtl" style="font-size:1.7rem;opacity:.85">${esc(w.ar)}</div>
+              <div id="fcTimeoutSlot">${fcTimedOut ? `<span class="fc-timeout-tag">${esc(T('timeUp'))}</span>` : ''}</div>
+              <div class="fc-ar" lang="ar" dir="rtl" style="font-size:1.7rem;opacity:.88">${esc(w.ar)}</div>
               <div class="fc-tr">${esc(meaning(w))}</div>
-              ${w.p ? `<div class="w-pron" style="font-size:0.88rem">${esc(w.p)}</div>` : ''}
+              ${Array.isArray(w.altTr) ? w.altTr.map((am) => `<div class="w-alt-line">${esc(am)}</div>`).join('') : ''}
+              ${w.meta ? `<div style="font-size:.84rem;color:var(--muted)">${esc(w.meta)}</div>` : ''}
+              <div class="w-pron-line">${esc(w.p || '')}</div>
             </div>
           </div>
         </div>
-        <div class="fc-dots" aria-hidden="true">
-          ${deck.map((item, di) => `<span class="fc-dot${di === fcIdx ? ' is-cur' : known.has(item.ar) ? ' is-ok' : ''}"></span>`).join('')}
-        </div>
         <div class="row-g" style="justify-content:center;margin-top:16px;gap:10px;flex-wrap:wrap">
-          <button type="button" class="pill-btn" id="fcSpk" style="display:inline-flex;align-items:center;gap:6px">${SPK_SVG} ${esc(T('listen'))}</button>
+          <button type="button" class="pill-btn" id="fcSpk">${SPK_SVG}<span>${esc(T('listen'))}</span></button>
           <button type="button" class="pill-btn is-emerald" id="fcKnow">${esc(isKnown ? T('knownDone') : T('markKnown'))}</button>
           <button type="button" class="pill-btn is-accent" id="fcNext">${esc(T('nextCard'))}</button>
         </div>
       </div>
     `;
 
-    host.querySelectorAll('[data-fcat]').forEach((b) => { b.onclick = () => { fcCat = b.dataset.fcat; fcFasikul = null; renderCards(); }; });
-    $('#fcBackShelf').onclick = () => { stopFcTimer(); fcFasikul = null; renderCards(); };
+    host.querySelectorAll('[data-fcat]').forEach((b) => { b.onclick = () => { fcCat = b.dataset.fcat; buildDeck(false); renderCards(); }; });
+    if ($('#fcShuffle')) $('#fcShuffle').onclick = () => { buildDeck(true); renderCards(); };
     $('#fcPauseBtn').onclick = () => {
       fcPaused = !fcPaused;
       $('#fcPauseBtn').textContent = fcPaused ? T('resumeTimer') : T('pauseTimer');
@@ -459,7 +429,7 @@
       if (dx < -55) nextFcCard(false);
       else if (dx > 55) { playSfx('ok'); nextFcCard(true); }
     };
-    $('#fcSpk').onclick = () => speakAr(w.ar);
+    $('#fcSpk').onclick = () => speakAr(w.ar, $('#fcSpk'));
     $('#fcKnow').onclick = () => { playSfx('ok'); nextFcCard(true); };
     $('#fcNext').onclick = () => nextFcCard(false);
 
@@ -467,7 +437,7 @@
   }
 
   document.addEventListener('keydown', (e) => {
-    if (activeTab !== 'kart' || fcFasikul === null || e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+    if (activeTab !== 'kart' || e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
     if (e.key === ' ') { e.preventDefault(); const b = $('#fcBox'); if (b) b.click(); }
     else if (e.key === 'ArrowRight') { e.preventDefault(); const n = $('#fcNext'); if (n) n.click(); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); const k = $('#fcKnow'); if (k) k.click(); }
@@ -524,7 +494,7 @@
         </div>
         <div class="row-g" style="gap:8px">
           <span id="mStreakSlot"></span>
-          <span style="font-size:0.86rem;color:var(--gold-bright)" id="mClock">⏱ 0 ${esc(T('secUnit'))}</span>
+          <span style="font-size:0.86rem;color:var(--gold-bright)" id="mClock">0 ${esc(T('secUnit'))}</span>
         </div>
       </div>
       <div class="m-box" id="mBox">
@@ -543,7 +513,7 @@
     $('#mFreeBtn').onclick = () => startMatch('free');
     mTimer = setInterval(() => {
       const c = $('#mClock'); if (!c) { stopMTimer(); return; }
-      c.textContent = '⏱ ' + Math.round((Date.now() - t0) / 1000) + ' ' + T('secUnit');
+      c.textContent = '' + Math.round((Date.now() - t0) / 1000) + ' ' + T('secUnit');
     }, 500);
 
     host.querySelectorAll('.m-btn').forEach((b) => {
@@ -557,13 +527,13 @@
           [sel, b].forEach((x) => { x.disabled = true; x.classList.remove('is-sel'); x.classList.add('is-ok'); });
           done++; streak++; sel = null; playSfx('ok');
           if ($('#mStreakSlot') && streak >= 2) {
-            $('#mStreakSlot').innerHTML = `<span class="m-streak">✦ ${esc(T('streakLbl'))} ×${streak}</span>`;
+            $('#mStreakSlot').innerHTML = `<span class="m-streak">${esc(T('streakLbl'))} ×${streak}</span>`;
           }
           if (done === 6) {
             stopMTimer();
             const sec = Math.max(1, Math.round((Date.now() - t0) / 1000) + errs * 5);
             const stars = errs === 0 ? '⭐⭐⭐' : errs <= 2 ? '⭐⭐' : '⭐';
-            const shareTxt = `tumerkancimen.com/lehce · ${T('shareTitle')} (${ymd})\n${stars}  ⏱ ${sec} ${T('secUnit')} · ${errs} ${T('errWord')}\nhttps://tumerkancimen.com/lehce/?tab=oyun`;
+            const shareTxt = `tumerkancimen.com/lehce · ${T('shareTitle')} (${ymd})\n${stars}  ${sec} ${T('secUnit')} · ${errs} ${T('errWord')}\nhttps://tumerkancimen.com/lehce/?tab=oyun`;
             setTimeout(() => {
               $('#mBox').innerHTML = `<div style="text-align:center;padding:18px 0;animation:aibicPopIn .4s ease">
                 <p class="eyebrow" style="justify-content:center">${esc(T('completed'))}</p>
@@ -622,9 +592,25 @@
   }
 
   if (window.AIBIC_TTS) {
-    if (window.LEHCE_AUDIO_MAP) window.AIBIC_TTS.setAudioPack('audio/', window.LEHCE_AUDIO_MAP);
-    if ($('#ttsVoiceBar')) window.AIBIC_TTS.mountVoiceBar($('#ttsVoiceBar'), true);
+    if (window.LEHCE_AUDIO_MAP) window.AIBIC_TTS.setAudioPack('audio/', window.LEHCE_AUDIO_MAP, 'levantine');
+    else window.AIBIC_TTS.setProfile('levantine');
+    if ($('#ttsVoiceBar')) window.AIBIC_TTS.mountVoiceBar($('#ttsVoiceBar'));
   }
+  (function renderSpotlight(){
+    const box = $('#lehceSpotlight');
+    if (!box || !DATA.length) return;
+    const dayIdx = Math.floor(Date.now() / 86400000) % DATA.length;
+    const w = INTERLEAVED[dayIdx] || DATA[0];
+    box.innerHTML =
+      '<div>' +
+        '<div class="tool-spotlight-label">Günün Lehçe Kelimesi · ' + esc(catName(w.c) || '') + '</div>' +
+        '<div class="tool-spotlight-ar" lang="ar" dir="rtl">' + esc(w.ar) + '</div>' +
+        '<div class="tool-spotlight-meta"><strong>' + esc(meaning(w)) + '</strong>' + (w.p ? ' · ' + esc(w.p) : '') + '</div>' +
+      '</div>' +
+      '<button type="button" class="pill-btn" id="lehceSpotSpeak">' + (window.AIBIC_UI ? AIBIC_UI.icon('volume-2', 16) : '') + '<span>Dinle</span></button>';
+    const sp = $('#lehceSpotSpeak');
+    if (sp) sp.onclick = () => speakAr(w.ar, sp);
+  })();
   document.querySelectorAll('[data-ltab]').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.ltab)));
   updateStats();
   applyLanguage(lang);

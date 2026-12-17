@@ -77,10 +77,10 @@ html[lang="fa"] body{font-family:"Vazirmatn","Noto Naskh Arabic",system-ui,sans-
   --border-strong: rgba(243, 233, 219, 0.24);
   --border-gold: rgba(227, 161, 91, 0.45);
   --shadow-glass: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 238, 216, 0.08);
-  --radius-sm: 14px;
-  --radius-md: 20px;
-  --radius-lg: 26px;
-  --radius-pill: 999px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-pill: 7px;
   --font-display: 'EB Garamond', Georgia, serif;
   --font-sans: 'Hanken Grotesk', system-ui, -apple-system, 'EB Garamond', sans-serif;
   --font-text: 'EB Garamond', Georgia, serif;
@@ -111,7 +111,6 @@ body {
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
   line-height: 1.65;
 }
 
@@ -517,9 +516,9 @@ button:focus-visible {
 }
 
 .hero-title em {
-  font-style: italic;
-  padding-left: 0.42em;
-  color: var(--ink);
+  font-style: normal;
+  padding-left: 0;
+  color: inherit;
 }
 
 .hero-meta {
@@ -527,11 +526,13 @@ button:focus-visible {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 16px;
+  gap: 8px 14px;
+  max-width: 100%;
   font-size: 13px;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(243, 233, 219, 0.78);
+  color: rgba(243, 233, 219, 0.82);
+  overflow-wrap: break-word;
 }
 
 .hero-meta span.dot {
@@ -2788,5 +2789,34 @@ html[dir="rtl"] .update-row:hover .update-arrow {
     flex-direction: row;
     align-items: center;
     gap: 10px;
+  }
+}
+
+/* Bölüm 1 & 2: Düz tek renk başlıklar, dar ekran taşma koruması, 7px düğme/çip köşeleri */
+h1, h2, h3, h4 {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+h1 em, h2 em, h3 em,
+.hero-title em, .section-heading em, .film-h em, .bio-name em, .nav-brand em {
+  font-style: normal !important;
+  color: inherit !important;
+  padding-left: 0 !important;
+}
+.btn-primary, .btn-ghost, .nav-cta, .pill-tag, .work-badge, .lang-switch a, .nav-shell {
+  border-radius: 7px;
+}
+@media (max-width: 640px) {
+  .hero-meta {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    gap: 6px 10px;
+    line-height: 1.5;
+  }
+  .hero-meta span {
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: clamp(2.1rem, 10vw, 3.1rem);
   }
 }

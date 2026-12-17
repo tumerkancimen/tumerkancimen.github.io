@@ -14,8 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#081a13">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="../img/magara.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261228">
+<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261230">
 <script>(function(){try{var t=localStorage.getItem('aibic-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <style>
   :root{
@@ -54,10 +53,10 @@
     color:var(--muted);margin-inline-end:4px;
   }
   .m-pill{
-    cursor:pointer;min-height:36px;padding:6px 13px;border-radius:999px;
+    cursor:pointer;min-height:36px;padding:6px 12px;border-radius:7px;
     border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
     font:600 .83rem var(--ui);display:inline-flex;align-items:center;gap:6px;
-    transition:background .18s ease,border-color .18s ease,color .18s ease;
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
   }
   .m-pill:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--ink)}
   .m-pill[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
@@ -70,9 +69,9 @@
   .dot-scholar{background:var(--scholar);box-shadow:0 0 8px var(--scholar-glow)}
 
   .map-search{
-    background:var(--paper);border:1px solid var(--line);border-radius:999px;
-    padding:7px 14px;min-height:40px;color:var(--ink);font:inherit;font-size:.88rem;
-    min-width:230px;outline:none;transition:border-color .18s ease;
+    background:var(--paper);border:1px solid var(--line);border-radius:7px;
+    padding:7px 12px;min-height:38px;color:var(--ink);font:inherit;font-size:.88rem;
+    min-width:0;width:100%;max-width:280px;outline:none;transition:border-color .15s ease;
   }
   .map-search:focus{border-color:var(--accent)}
   .map-search::placeholder{color:var(--muted)}
@@ -88,8 +87,8 @@
   /* Main layout */
   .map-workspace{
     display:grid;
-    grid-template-columns:minmax(0,1.55fr) minmax(320px,.9fr);
-    gap:18px;align-items:start;padding-bottom:32px;
+    grid-template-columns:minmax(0,1.65fr) minmax(300px,.85fr);
+    gap:16px;align-items:start;padding-bottom:32px;
   }
   @media (max-width:1040px){.map-workspace{grid-template-columns:1fr}}
 
@@ -98,7 +97,7 @@
     background:var(--paper);overflow:hidden;box-shadow:var(--shadow);position:relative;
   }
   .map-viewport{
-    position:relative;width:100%;aspect-ratio:1040/520;min-height:340px;
+    position:relative;width:100%;min-height:60vh;height:62vh;max-height:680px;
     overflow:hidden;cursor:grab;
     background:radial-gradient(circle at 52% 46%,#0e231a 0%,#07140f 75%,#050e0a 100%);
     touch-action:none;
@@ -145,10 +144,10 @@
 
   .map-legend{
     position:absolute;bottom:12px;inset-inline-start:12px;
-    display:flex;gap:14px;flex-wrap:wrap;
-    padding:7px 12px;border-radius:999px;
-    background:rgba(7,20,15,.84);border:1px solid rgba(216,177,95,.32);
-    backdrop-filter:blur(8px);font-size:.76rem;color:#f3efe4;pointer-events:none;
+    display:flex;gap:12px;flex-wrap:wrap;
+    padding:6px 10px;border-radius:7px;
+    background:rgba(7,20,15,.84);border:1px solid rgba(255,255,255,.16);
+    backdrop-filter:blur(8px);font-size:.75rem;color:#f3efe4;pointer-events:none;
   }
   .map-legend span{display:inline-flex;align-items:center;gap:6px}
   .map-legend .dot-poet{background:#e2be6c}
@@ -161,7 +160,7 @@
   }
   .timeline-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
   .play-btn{
-    cursor:pointer;padding:7px 15px;min-height:36px;border-radius:999px;
+    cursor:pointer;padding:7px 14px;min-height:36px;border-radius:7px;
     border:1px solid var(--accent);background:var(--accent);
     color:var(--on-accent);font:600 .84rem var(--ui);
     display:inline-flex;align-items:center;gap:7px;
@@ -170,8 +169,8 @@
   .year-readout{font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--ink)}
   .year-readout em{color:var(--accent);font-style:normal}
   .timeline-slider{width:100%;accent-color:var(--accent);cursor:pointer;margin:2px 0 12px}
-  .era-chart{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
-  @media (max-width:640px){.era-chart{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .era-chart{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px}
+  @media (max-width:640px){.era-chart{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .era-bar-btn{
     cursor:pointer;text-align:start;padding:8px 10px;border-radius:10px;
     border:1px solid var(--line);background:var(--bg);
@@ -185,11 +184,47 @@
   .era-seg-s{background:var(--scholar);height:100%}
   .era-bar-meta{font-size:.71rem;color:var(--muted)}
 
-  /* Side panel */
+  /* Side panel (masaüstünde sağ kart, 768px altında yukarı çekilebilen alt panel) */
   .side-panel{
     border:1px solid var(--line);border-radius:var(--radius);
     background:var(--paper);box-shadow:var(--shadow);
-    padding:20px;max-height:820px;overflow-y:auto;
+    padding:18px;max-height:76vh;overflow-y:auto;
+  }
+  .bs-drag-bar{display:none}
+  @media (max-width:768px){
+    .map-workspace{padding-bottom:92px}
+    .map-card{margin:0 -12px;border-radius:0;border-inline:0}
+    .map-viewport{width:100%;min-height:60vh;height:60vh}
+    .side-panel{
+      position:fixed;
+      left:0;right:0;
+      bottom:calc(58px + env(safe-area-inset-bottom));
+      z-index:25;
+      border-radius:16px 16px 0 0;
+      border-bottom:0;
+      padding:0 16px 16px;
+      height:64px;
+      max-height:68vh;
+      overflow:hidden;
+      box-shadow:0 -8px 26px rgba(0,0,0,.22);
+      transition:height .24s var(--ease);
+    }
+    .side-panel.is-sheet-open{
+      height:64vh;
+      overflow-y:auto;
+    }
+    .bs-drag-bar{
+      display:flex;flex-direction:column;align-items:center;gap:6px;
+      position:sticky;top:0;z-index:2;
+      background:var(--paper);
+      padding:8px 0 10px;
+      cursor:pointer;
+      user-select:none;
+      touch-action:none;
+    }
+    .bs-grip{width:40px;height:4px;border-radius:4px;background:var(--border-strong)}
+    .bs-bar-row{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.86rem;font-weight:700;color:var(--ink)}
+    .bs-bar-hint{font-size:.76rem;font-weight:600;color:var(--accent)}
   }
   .side-head{
     display:flex;align-items:center;justify-content:space-between;gap:10px;
@@ -197,8 +232,8 @@
   }
   .side-title{margin:0;font-family:var(--serif);font-size:1.26rem;font-weight:700;color:var(--accent)}
   .side-back{
-    cursor:pointer;font-size:.82rem;font-weight:600;padding:5px 12px;min-height:32px;
-    border-radius:999px;border:1px solid var(--line);
+    cursor:pointer;font-size:.82rem;font-weight:600;padding:5px 11px;min-height:32px;
+    border-radius:7px;border:1px solid var(--line);
     background:var(--bg);color:var(--ink-soft);
   }
   .side-back:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
@@ -218,8 +253,8 @@
 
   .detail-badge{
     display:inline-flex;align-items:center;gap:6px;
-    font-size:.73rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
-    padding:3px 10px;border-radius:999px;
+    font-size:.73rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    padding:3px 9px;border-radius:7px;
     border:1px solid var(--border-gold);color:var(--gold);background:var(--gold-soft);
   }
   .detail-badge.is-scholar{border-color:color-mix(in srgb,var(--ok) 40%,transparent);color:var(--ok);background:var(--ok-soft)}
@@ -231,13 +266,13 @@
   .detail-label{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 7px}
   .route-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
   .route-chip{
-    cursor:pointer;padding:4px 10px;border-radius:999px;
+    cursor:pointer;padding:4px 10px;border-radius:7px;
     border:1px solid var(--line);background:var(--bg);
     font-size:.82rem;font-weight:500;color:var(--ink-soft);display:inline-flex;align-items:center;gap:4px;
   }
   .route-chip:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
   .ext-ref-chip{
-    padding:5px 11px;border-radius:999px;
+    padding:5px 10px;border-radius:7px;
     border:1px solid var(--border-gold);background:var(--gold-soft);
     font-size:.8rem;font-weight:600;color:var(--gold);display:inline-flex;align-items:center;gap:5px;
   }
@@ -260,7 +295,7 @@
   }
   .paper-link:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
   .paper-kind{
-    flex-shrink:0;font-size:.71rem;font-weight:600;padding:2px 8px;border-radius:999px;
+    flex-shrink:0;font-size:.71rem;font-weight:600;padding:2px 8px;border-radius:7px;
     background:var(--ok-soft);color:var(--ok);
   }
 
@@ -339,44 +374,34 @@
       <nav class="eco-links" aria-label="Aibic ekosistemi">
         <span id="langSlot"></span>
         <button type="button" id="themeBtn" class="theme-btn" aria-label="Karanlık moda geç" title="Tema değiştir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
-        <a id="navYds" href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">YDS Arapça ↗</a>
-        <a id="navIrab" href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer">İ'râb Motoru ↗</a>
-        <a id="navBelagat" href="../belagat/">Belâgat Atölyesi ↗</a>
-        <a id="navLehce" href="../lehce/">Lehçe Sözlüğü ↗</a>
-        <a id="backHome" href="../index.html">Site ↗</a>
+        <a id="navYds" href="https://tumerkancimen.com/yds-yokdil-arapca/">YDS Arapça</a>
+        <a id="navIrab" href="https://tumerkancimen.com/irab-motoru/">İ'râb Motoru</a>
+        <a id="navBelagat" href="../belagat/">Belâgat</a>
+        <a id="navLehce" href="../lehce/">Lehçe Sözlüğü</a>
+        <a id="backHome" href="../index.html">Site</a>
       </nav>
     </div>
   </div>
 
-  <div class="hero">
-    <h1 id="uiTitle">Arap Şiiri <em>&amp; Belâgat Coğrafyası</em></h1>
-    <span class="ar-sub" lang="ar" dir="rtl">خَرِيطَةُ الشِّعْرِ وَالبَلَاغَةِ العَرَبِيَّة</span>
-    <span class="hero-eyebrow" id="uiEyebrow">Etkileşimli Tarihî Harita &amp; Belâgat Atlası</span>
-    <div class="orn"><svg viewBox="0 0 40 16" aria-hidden="true"><path d="M20 1l7 7-7 7-7-7z"/><path d="M20 5l3 3-3 3-3-3z" fill="#07140f"/><path d="M8 5l3 3-3 3-3-3zM32 5l3 3-3 3-3-3z"/></svg></div>
-    <p class="sub" id="uiLead">Câhiliye’den modern döneme 105 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 7 silsile rotası, 115 tez/makale dizini ve Hangi Eser Kimin oyunu.</p>
-    <p class="by">Hazırlayan: Tümerkan Çimen</p>
-    <div class="hero-stats">
-      <div class="hero-stat"><b id="statFigures">105</b><span id="lblFigures">Şahsiyet</span></div>
-      <div class="hero-stat"><b id="statCities">56</b><span id="lblCities">Şehir</span></div>
-      <div class="hero-stat"><b id="statPapers">115</b><span id="lblPapers">Tez &amp; Makale</span></div>
-    </div>
-    <img class="hs hs-pill" src="../img/ay-isigi.webp" alt="" aria-hidden="true" width="736" height="1308" loading="lazy">
-    <img class="hs hs-dot" src="../img/palmiye.webp" alt="" aria-hidden="true" width="736" height="1307" loading="lazy">
+  <div class="tool-head">
+    <h1 id="uiTitle">Arap Şiiri &amp; Belâgat Coğrafyası</h1>
+    <p id="uiLead">Câhiliye’den modern döneme 105 şair ve belâgat âliminin şehirleri (10 Muallaka ve Nahda/Modern öncüleri dahil), 7 silsile rotası, 115 tez/makale dizini ve Hangi Eser Kimin oyunu.</p>
   </div>
 </header>
 
 <nav class="tabs-bar" aria-label="Görünümler">
   <div class="tabs-inner" role="tablist">
-    <button type="button" class="mode-tab tool-tab" role="tab" data-mode="map" aria-selected="true" id="tabMap">Harita &amp; Silsileler</button>
-    <button type="button" class="mode-tab tool-tab" role="tab" data-mode="quiz" aria-selected="false" id="tabQuiz">Hangi Eser Kimin? <span class="tab-count">Oyun</span></button>
-    <button type="button" class="mode-tab tool-tab" role="tab" data-mode="lit" aria-selected="false" id="tabLit">Literatür Dizini <span class="tab-count" id="tabLitCount">115</span></button>
+    <button type="button" class="mode-tab tool-tab" role="tab" data-mode="map" aria-selected="true" id="tabMap">Harita</button>
+    <button type="button" class="mode-tab tool-tab" role="tab" data-mode="quiz" aria-selected="false" id="tabQuiz">Eser Oyunu <span class="tab-count">Hangi Eser Kimin?</span></button>
+    <button type="button" class="mode-tab tool-tab" role="tab" data-mode="lit" aria-selected="false" id="tabLit">Tez &amp; Makaleler <span class="tab-count" id="tabLitCount" data-aibic-count="haritaPapers">115</span></button>
   </div>
 </nav>
 
 <main class="container">
   <!-- ============ SEKME 1: HARİTA ============ -->
   <div id="viewMap">
-    <div class="map-controls">
+    <div class="aibic-filter-bar" id="mapFilterBar"></div>
+    <div class="map-controls" id="mapControlsNode">
       <div class="ctrl-row" role="group" aria-label="Tür filtresi">
         <button type="button" class="m-pill" data-type="all" aria-pressed="true" id="btnTypeAll">Tümü</button>
         <button type="button" class="m-pill" data-type="poet" aria-pressed="false" id="btnTypePoet"><span class="dot-poet"></span> <span id="lblTypePoet">Şairler</span></button>
@@ -387,7 +412,7 @@
       </div>
     </div>
 
-    <div class="sub-controls">
+    <div class="sub-controls" id="mapSubControlsNode">
       <div class="ctrl-row" id="trailBar"></div>
       <div class="ctrl-row" id="tagBar"></div>
     </div>
@@ -440,21 +465,48 @@
   <footer class="site-footer">
     <span>© 2026 Tümerkan Çimen · Arap Şiiri &amp; Belâgat Coğrafyası · Tüm hakları saklıdır. Kaynak gösterilerek alıntı yapılabilir; içeriğin ve verinin toplu olarak kopyalanması ve yeniden yayımlanması yazılı izne tabidir.</span>
     <div class="footer-right">
-      <a href="../index.html" id="footHome">Ana sayfa ↗</a>
-      <a href="../belagat/">Belâgat Atölyesi ↗</a>
-      <a href="../lehce/">Lehçe Sözlüğü ↗</a>
-      <a href="https://tumerkancimen.com/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">YDS Arapça ↗</a>
-      <a href="https://tumerkancimen.com/irab-motoru/" target="_blank" rel="noopener noreferrer">İ'râb Motoru ↗</a>
-      <a href="../yenilikler.html" id="footUpdates">Yenilikler ↗</a>
+      <a href="../index.html" id="footHome">Ana sayfa</a>
+      <a href="../belagat/">Belâgat</a>
+      <a href="../lehce/">Lehçe Sözlüğü</a>
+      <a href="https://tumerkancimen.com/yds-yokdil-arapca/">YDS Arapça</a>
+      <a href="https://tumerkancimen.com/irab-motoru/">İ'râb Motoru</a>
+      <a href="../yenilikler.html" id="footUpdates">Yenilikler</a>
     </div>
   </footer>
 </main>
 
+<script src="../assets/aibic-data.js?v=20261230"></script>
+<script src="../assets/aibic-ui.js?v=20261230"></script>
 <script src="../assets/aibic-theme.js?v=20261228"></script>
 <script src="../assets/i18n-core.js?v=20261229"></script>
 <script src="geo.js"></script>
-<script src="data.js?v=20261229"></script>
-<script src="app.js?v=20261229"></script>
+<script src="data.js?v=20261230"></script>
+<script src="app.js?v=20261230"></script>
+<script>
+(function(){
+  if(!window.AIBIC_UI) return;
+  AIBIC_UI.initHeaderMenu({ current: 'harita', base: '..' });
+  var bnav = AIBIC_UI.initBottomNav([
+    { id: 'map', label: 'Harita', icon: 'map' },
+    { id: 'quiz', label: 'Eser Oyunu', icon: 'puzzle' },
+    { id: 'lit', label: 'Tez & Makale', icon: 'file-text' }
+  ], function(id){
+    var t = document.querySelector('.mode-tab[data-mode="' + id + '"]');
+    if(t) t.click();
+  });
+  document.querySelectorAll('.mode-tab').forEach(function(t){
+    t.addEventListener('click', function(){ if(bnav) bnav.setActive(t.dataset.mode); });
+  });
+  AIBIC_UI.initFilterSheet({
+    triggerMount: '#mapFilterBar',
+    nodes: ['#mapControlsNode', '#mapSubControlsNode'],
+    label: 'Filtreler'
+  });
+  var zi = document.getElementById('zoomIn'); if(zi) zi.innerHTML = AIBIC_UI.icon('plus', 16);
+  var zo = document.getElementById('zoomOut'); if(zo) zo.innerHTML = AIBIC_UI.icon('minus', 16);
+  var zr = document.getElementById('zoomReset'); if(zr) zr.innerHTML = AIBIC_UI.icon('rotate-ccw', 15);
+})();
+</script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
