@@ -708,3 +708,9 @@ footer.site-footer a:hover{color:var(--accent);text-decoration:underline}
   }
   .aibic-bnav .on{color:var(--accent)}
 }
+
+/* Dokunmatik ekranlarda küçük bağlantı ve düğmeler için en az ~40 px hedef (erişilebilirlik) */
+@media (pointer: coarse) {
+  .aibic-lp-btn, .g-spk-btn, .w-mini-btn, .w-syn-chip { min-height: 40px; }
+  .eco-links a, footer a { padding-block: 9px; }
+}
