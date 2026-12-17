@@ -1,5 +1,19 @@
 [
   {
+    "tarih": "2026-12-16",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Filee: bilgisayarında çalışan dosya çevirici",
+    "aciklama": "Dosyayı sürükle, imlecin altında açılan halkada biçimi seç, bitti. Taranmış Arapça sayfayı aranabilir PDF'e çevirir, makaleleri birleştirir; 270 biçim tanır, dosyalar hiçbir yere yüklenmez. Ücretsiz ve açık kaynak.",
+    "baglantilar": [
+      {
+        "ad": "Filee'yi indir",
+        "url": "https://github.com/KnifeLemon/Filee/releases/latest"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DhABNvrnRTw/"
+  },
+  {
     "tarih": "2026-12-14",
     "tur": "Reels",
     "kategori": "edebiyat",
