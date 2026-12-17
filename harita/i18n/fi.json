@@ -8,7 +8,7 @@
     "navIrab": "I‘rāb-moottori ↗",
     "eyebrow": "Interaktiivinen historiallinen kartta & retoriikan atlas",
     "title": "Arabialaisen runouden <em>&amp; retoriikan maantiede</em>",
-    "lead": "101 runoilijan ja retoriikan oppineen kaupungit jāhiliyya-kaudesta nykyaikaan (mukaan lukien kymmenen mu‘allaqaa sekä nahḍa-kauden ja modernismin edelläkävijät), 6 perinnereittiä, 115 akateemista opinnäytettä ja artikkelia sekä Kenen teos? -peli.",
+    "lead": "105 runoilijan ja retoriikan oppineen kaupungit jāhiliyya-kaudesta nykyaikaan (mukaan lukien kymmenen mu‘allaqaa sekä nahḍa-kauden ja modernismin edelläkävijät), 7 perinnereittiä, 115 akateemista opinnäytettä ja artikkelia sekä Kenen teos? -peli.",
     "figures": "Merkkihenkilöä",
     "cities": "Kaupunkia",
     "papers": "Opinnäytettä & artikkelia",
@@ -79,7 +79,8 @@
     "cahiliye": "Esi-islamilainen kausi (jāhiliyya)",
     "emevi": "Varhaisislam & umaijadit",
     "abbasi": "Abbasidien kultakausi",
-    "endulus": "Al-Andalus & retoriikan huippu",
+    "klasik-zirve": "Klassinen huippukausi",
+    "endulus": "Al-Andalus",
     "memluk": "Mamelukki- & kommentaarikausi",
     "modern": "Nahḍa & nykyaika"
   },
@@ -135,7 +136,12 @@
     "asvan": "Assuan",
     "iskenderiye": "Aleksandria",
     "tuzer": "Tozeur",
-    "hartum": "Khartum"
+    "hartum": "Khartum",
+    "meriye": "Almería",
+    "birecik": "Birecik (al-Bīra)",
+    "hille": "Al-Ḥilla",
+    "hama": "Hama",
+    "fustat": "Fustat"
   },
   "tagMeta": {
     "siir": "Runous",
@@ -172,6 +178,10 @@
     "nahda-modern": {
       "title": "Nahḍa ja moderni runous",
       "desc": "Al-Bārūdīn ja Shawqīn elvytyksestä sekä Muṭrānin ja al-Shābbīn romantiikasta Gibranin mahjar-kirjallisuuden ja al-Sayyābin sekä al-Malā’ikan vapaamittaisen runouden vallankumouksen kautta al-Jawāhirīin, Qabbānīin, Darwishiin ja Adonikseen."
+    },
+    "bedi-bediiyyat": {
+      "title": "Badīʿ- ja badīʿiyyāt-perinne",
+      "desc": "Badīʿ-tieteen linja Ibn al-Muʿtazzista, al-ʿAskarīsta, Vatvatista ja Ibn Abī al-Iṣbaʿista badīʿiyya-mestareihin al-Ḥillīin, Ibn Jābir al-Andalusīin, Ibn Ḥijjaan ja Ibn Maʿṣūmiin."
     }
   },
   "figures": {
@@ -288,7 +298,7 @@
       "quote": "Tämä on luku siitä, mitä sanat arabiassa ovat: sana on nomini, verbi tai merkitystä kantava partikkeli."
     },
     "ebu-nuvas": {
-      "hijri": "k. 198/813",
+      "hijri": "k. 198/814",
       "name": "Abū Nuwās",
       "epithet": "Abbasidikauden modernistisen runouden edelläkävijä",
       "works": "Dīwān · Zuhdiyyāt",
@@ -881,6 +891,34 @@
       "epithet": "Johtava nykypäivän azharilainen retoriikan mestari",
       "works": "Al-Balāgha al-Qur’āniyya fī tafsīr al-Zamakhsharī; al-I‘jāz al-balāghī; Dalālāt al-tarākīb",
       "quote": "Elvytti syvälliset analyyttiset luennat al-Jurjānīsta ja al-Zamakhsharīsta teoksissaan Dalālāt al-tarākīb ja al-Balāgha al-Qur’āniyya."
+    },
+    "safiyyuddin-hilli": {
+      "hijri": "k. 750/1349",
+      "name": "Ṣafī al-Dīn al-Ḥillī",
+      "epithet": "Badīʿiyya-lajin perustaja",
+      "works": "al-Kāfiya al-Badīʿiyya · Sharḥ al-Kāfiya al-Badīʿiyya",
+      "quote": "Hänen 145-säkeinen al-Kāfiya al-Badīʿiyyansa kokoaa 151 tyylikeinoa ja aloittaa badīʿiyya-perinteen."
+    },
+    "ibn-cabir": {
+      "hijri": "k. 780/1378",
+      "name": "Ibn Jābir al-Andalusī",
+      "epithet": "Andalusialainen badīʿiyya-lajin uranuurtaja",
+      "works": "al-Ḥulla al-Siyarāʾ (Badīʿiyyat al-ʿUmyān) · Sharḥ Alfiyyat Ibn Mālik",
+      "quote": "Hänen profeetan ylistysrunonsa al-Ḥulla al-Siyarāʾ punoo jokaiseen säkeeseen badīʿ-kuvion ja juurruttaa perinteen al-Andalusista Aleppoon ja Birecikiin."
+    },
+    "ibn-hicce": {
+      "hijri": "k. 837/1434",
+      "name": "Ibn Ḥijja al-Ḥamawī",
+      "epithet": "Badīʿ-tieteen ensyklopedisti, Khizānat al-Adabin kirjoittaja",
+      "works": "Khizānat al-Adab wa-Ghāyat al-Arab · Taqdīm Abī Bakr",
+      "quote": "Hänen kommentaarinsa Khizānat al-Adab teki badīʿiyya-perinteestä retoriikan ja kaksoismerkityksen (tawriya) ensyklopedian."
+    },
+    "ibn-masum": {
+      "hijri": "k. 1119/1707",
+      "name": "Ibn Maʿṣūm al-Madanī",
+      "epithet": "Seitsenosaisen badīʿ-kokoelman Anwār al-Rabīʿ kirjoittaja",
+      "works": "Anwār al-Rabīʿ fī Anwāʿ al-Badīʿ · Sulāfat al-ʿAṣr",
+      "quote": "Hänen seitsenosainen Anwār al-Rabīʿ on koko klassisen badīʿ- ja badīʿiyya-kirjallisuuden suuri synteesi."
     }
   }
 }

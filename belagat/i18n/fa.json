@@ -121,7 +121,12 @@
     "yetStreak": "پیاپی",
     "yetRight": "درست!",
     "yetWrong": "نادرست.",
-    "yetMaxRank": "بالاترین رتبه"
+    "yetMaxRank": "بالاترین رتبه",
+    "listen": "بشنوید",
+    "listenEx": "شنیدن شاهد",
+    "glossEmpty": "هیچ اصطلاحی با جستجوی شما مطابقت ندارد.",
+    "expandAll": "باز کردن همه",
+    "collapseAll": "بستن همه"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "بدیع: آرایه‌های لفظی",

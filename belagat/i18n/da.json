@@ -98,7 +98,12 @@
     "topic_ekol": "Skoler",
     "topic_modern": "Moderne & Lingvistik",
     "topic_ogretim": "Didaktik",
-    "navSite": "Forside ↗"
+    "navSite": "Forside ↗",
+    "listen": "Lyt",
+    "listenEx": "Lyt til eksemplet",
+    "glossEmpty": "Ingen begreber matcher din søgning.",
+    "expandAll": "Fold alle ud",
+    "collapseAll": "Fold alle sammen"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badīʿ: lydlige og ordlige figurer",

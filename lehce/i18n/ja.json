@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "電話",
-    "Aynısı (same-same) · susam": "同じ（same-same） · ごま",
-    "Arama yapmak": "電話をかける",
     "Patlıcanlı bir yemek": "ナスを使った料理",
     "Kırmızı biber": "赤唐辛子／赤ピーマン",
     "Ayran": "アイラン（塩味ヨーグルト飲料）",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "ピンセット · トング",
     "Jilet · falçata": "かみそり · カッターナイフ",
     "Yorgun": "疲れた",
-    "Dikkatsiz": "不注意な",
     "Şubeler": "支店・支部",
     "Yaprak sarması · üzüm yaprağı": "ブドウの葉包み料理 · ブドウの葉",
     "Kötü": "悪い",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "有線イヤホン",
     "Reklam": "広告・CM",
     "Tabela": "看板",
-    "Zor duruma düşme": "窮地に陥ること",
     "Çok iyi": "とても良い・最高",
     "Zorba": "いじめっ子・横暴な人",
     "Hızlı ol!": "急いで！",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "吹きかける · 水をかける",
     "Az": "少ない",
     "Kumanda": "リモコン",
-    "Endişelenmek": "心配する",
-    "Küsmek": "すねる・機嫌を損ねる",
     "Devlete muhalif": "反政府の",
     "Aklı başka yerde olan": "心ここにあらずの",
     "Kapak": "ふた・カバー",
@@ -186,7 +180,6 @@
     "Kaç": "いくつ・いくら",
     "Pipet": "ストロー",
     "Kılçık": "魚の骨",
-    "Sonradan anlayana": "後から気付く人に対して",
     "Bilmiyorum": "知りません・分からない",
     "Ambalaj": "包装・パッケージ",
     "Kül tablası": "灰皿",
@@ -789,6 +782,14 @@
     "Plan": "計画",
     "Makara": "糸巻き・リール",
     "Çukur": "穴・くぼみ",
-    "Mükemmel": "完璧な・素晴らしい"
+    "Mükemmel": "完璧な・素晴らしい",
+    "Cep telefonu dükkânı / aksesuarı": "携帯電話ショップ／アクセサリー",
+    "Aynısı": "同じ（セイムセイム）・ゴマ",
+    "Göz atmak / (internette) gezinmek": "閲覧する／（ネットを）見て回る",
+    "Sersem, kafası yerinde değil": "ぼうっとした、上の空",
+    "Utandırmak, zor durumda bırakmak": "恥をかかせる、困らせる",
+    "Senin için üzüldüm / sana kırgınım": "気の毒に思った／君に腹を立てている（文脈による）",
+    "Sana kırgınım / sana darıldım": "君に怒っている／すねている",
+    "Günaydın uykucu, sonunda uyandın": "おはよう寝坊すけ、やっと起きたね（比喩：気づくのが遅い人に）"
   }
 }

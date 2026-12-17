@@ -8,7 +8,7 @@
     "navIrab": "Iʿrāb-Engine ↗",
     "eyebrow": "Interaktive historische Karte & Rhetorik-Atlas",
     "title": "Geografie der arabischen Dichtung <em>&amp; Rhetorik</em>",
-    "lead": "Die Städte von 101 Dichtern und Rhetorikgelehrten von der Dschāhiliyya bis zur Moderne (einschl. der 10 Muʿallaqāt und Pioniere der Nahḍa/Moderne), 6 Traditionslinien, 115 wissenschaftliche Arbeiten und das Quiz „Welches Werk stammt von wem?“.",
+    "lead": "Die Städte von 105 Dichtern und Rhetorikgelehrten von der Dschāhiliyya bis zur Moderne (einschl. der 10 Muʿallaqāt und Pioniere der Nahḍa/Moderne), 7 Traditionslinien, 115 wissenschaftliche Arbeiten und das Quiz „Welches Werk stammt von wem?“.",
     "figures": "Persönlichkeiten",
     "cities": "Städte",
     "papers": "Studien & Aufsätze",
@@ -79,7 +79,8 @@
     "cahiliye": "Vorislamisch (Dschāhiliyya)",
     "emevi": "Frühislam & Umayyaden",
     "abbasi": "Abbasidische Blütezeit",
-    "endulus": "Al-Andalus & Blüte der Rhetorik",
+    "klasik-zirve": "Klassischer Höhepunkt",
+    "endulus": "Al-Andalus",
     "memluk": "Mamluken- & Kommentarepoche",
     "modern": "Nahḍa & Moderne"
   },
@@ -135,7 +136,12 @@
     "asvan": "Assuan",
     "iskenderiye": "Alexandria",
     "tuzer": "Tozeur",
-    "hartum": "Khartum"
+    "hartum": "Khartum",
+    "meriye": "Almería",
+    "birecik": "Birecik (al-Bīra)",
+    "hille": "Al-Ḥilla",
+    "hama": "Hama",
+    "fustat": "Fustat"
   },
   "tagMeta": {
     "siir": "Dichtung",
@@ -172,6 +178,10 @@
     "nahda-modern": {
       "title": "Nahḍa & moderne Dichtung",
       "desc": "Von der neoklassischen Erneuerung bei al-Bārūdī und Šauqī über die Romantik von Muṭrān und aš-Šābbī, die Mahdschar-Dichtung Dschibrāns und den freien Vers bei as-Sayyāb und al-Malāʾika bis zu al-Dschawāhirī, Qabbānī, Darwīsch und Adonis."
+    },
+    "bedi-bediiyyat": {
+      "title": "Badīʿ- & Badīʿiyyāt-Tradition",
+      "desc": "Die Linie der Badīʿ-Wissenschaft von Ibn al-Muʿtazz, al-ʿAskarī, Waṭwāṭ und Ibn Abī l-Iṣbaʿ bis zu den Meistern der Badīʿiyya: al-Ḥillī, Ibn Ǧābir al-Andalusī, Ibn Ḥiǧǧa und Ibn Maʿṣūm."
     }
   },
   "figures": {
@@ -288,7 +298,7 @@
       "quote": "Dies ist das Kapitel darüber, was die Wörter im Arabischen sind: ein Nomen, ein Verb oder eine Partikel mit Bedeutung."
     },
     "ebu-nuvas": {
-      "hijri": "gest. 198/813",
+      "hijri": "gest. 198/814",
       "name": "Abū Nuwās",
       "epithet": "Wegbereiter der abbasidischen modernen Dichtung",
       "works": "Dīwān · Zuhdiyyāt",
@@ -881,6 +891,34 @@
       "epithet": "Führender zeitgenössischer Azhar-Meister der Rhetorik",
       "works": "Al-Balāġa al-qurʾāniyya fī tafsīr az-Zamachscharī; al-Iʿdschāz al-balāġī; Dalālāt at-tarākīb",
       "quote": "Belebte in Dalālāt at-tarākīb und al-Balāġa al-qurʾāniyya tiefgehende analytische Lektüren von al-Dschurdschānī und az-Zamachscharī."
+    },
+    "safiyyuddin-hilli": {
+      "hijri": "gest. 750/1349",
+      "name": "Ṣafī ad-Dīn al-Ḥillī",
+      "epithet": "Begründer der Badīʿiyya-Gattung",
+      "works": "al-Kāfiya al-Badīʿiyya · Sharḥ al-Kāfiya al-Badīʿiyya",
+      "quote": "Seine al-Kāfiya al-Badīʿiyya mit 145 Versen versammelt 151 Stilfiguren und eröffnet die Badīʿiyya-Tradition."
+    },
+    "ibn-cabir": {
+      "hijri": "gest. 780/1378",
+      "name": "Ibn Ǧābir al-Andalusī",
+      "epithet": "Wegweisender andalusischer Meister der Badīʿiyya",
+      "works": "al-Ḥulla al-Siyarāʾ (Badīʿiyyat al-ʿUmyān) · Sharḥ Alfiyyat Ibn Mālik",
+      "quote": "Sein Prophetenlob al-Ḥulla as-Siyarāʾ verwebt in jedem Vers eine Badīʿ-Figur und verankert die Tradition von al-Andalus bis Aleppo und Birecik."
+    },
+    "ibn-hicce": {
+      "hijri": "gest. 837/1434",
+      "name": "Ibn Ḥiǧǧa al-Ḥamawī",
+      "epithet": "Enzyklopädischer Badīʿ-Meister, Autor der Ḫizānat al-Adab",
+      "works": "Khizānat al-Adab wa-Ghāyat al-Arab · Taqdīm Abī Bakr",
+      "quote": "Sein Kommentar Ḫizānat al-Adab machte die Badīʿiyya-Tradition zu einer Enzyklopädie der Rhetorik und des Doppelsinns (Tauriya)."
+    },
+    "ibn-masum": {
+      "hijri": "gest. 1119/1707",
+      "name": "Ibn Maʿṣūm al-Madanī",
+      "epithet": "Autor des siebenbändigen Badīʿ-Kompendiums Anwār ar-Rabīʿ",
+      "works": "Anwār al-Rabīʿ fī Anwāʿ al-Badīʿ · Sulāfat al-ʿAṣr",
+      "quote": "Sein siebenbändiges Anwār ar-Rabīʿ ist die große Synthese der gesamten klassischen Badīʿ- und Badīʿiyya-Literatur."
     }
   }
 }

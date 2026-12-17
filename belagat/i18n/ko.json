@@ -98,7 +98,12 @@
     "topic_ekol": "학파",
     "topic_modern": "현대 & 언어학",
     "topic_ogretim": "교육",
-    "navSite": "홈 ↗"
+    "navSite": "홈 ↗",
+    "listen": "듣기",
+    "listenEx": "예문 듣기",
+    "glossEmpty": "검색과 일치하는 개념이 없습니다.",
+    "expandAll": "모두 펼치기",
+    "collapseAll": "모두 접기"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "바디(Bedî‘): 언어적 기교",

@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Teléfono",
-    "Aynısı (same-same) · susam": "Lo mismo (igual-igual) · sésamo",
-    "Arama yapmak": "Hacer una llamada",
     "Patlıcanlı bir yemek": "Un plato con berenjena",
     "Kırmızı biber": "Pimiento rojo",
     "Ayran": "Bebida de yogur salado (ayran)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pinzas · tenazas",
     "Jilet · falçata": "Cuchilla de afeitar · cúter",
     "Yorgun": "Cansado",
-    "Dikkatsiz": "Descuidado / distraído",
     "Şubeler": "Sucursales",
     "Yaprak sarması · üzüm yaprağı": "Hojas de parra rellenas · hoja de parra",
     "Kötü": "Malo",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Auriculares con cable",
     "Reklam": "Anuncio / publicidad",
     "Tabela": "Letrero / rótulo",
-    "Zor duruma düşme": "Meterse en un aprieto",
     "Çok iyi": "Muy bien / excelente",
     "Zorba": "Matón / tirano",
     "Hızlı ol!": "¡Date prisa!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "Rociar · echa agua con manguera",
     "Az": "Poco",
     "Kumanda": "Mando a distancia",
-    "Endişelenmek": "Preocuparse",
-    "Küsmek": "Enfurruñarse / enfadarse",
     "Devlete muhalif": "Opositor al Estado",
     "Aklı başka yerde olan": "Distraído / con la cabeza en otra parte",
     "Kapak": "Tapa",
@@ -186,7 +180,6 @@
     "Kaç": "Cuánto / cuántos",
     "Pipet": "Pajita / popote",
     "Kılçık": "Espina de pescado",
-    "Sonradan anlayana": "Para el que cae en la cuenta tarde",
     "Bilmiyorum": "No sé",
     "Ambalaj": "Envase / embalaje",
     "Kül tablası": "Cenicero",
@@ -789,6 +782,14 @@
     "Plan": "Plan",
     "Makara": "Carrete / bobina",
     "Çukur": "Hoyo / zanja",
-    "Mükemmel": "Excelente / perfecto"
+    "Mükemmel": "Excelente / perfecto",
+    "Cep telefonu dükkânı / aksesuarı": "Tienda de móviles / accesorios",
+    "Aynısı": "Lo mismo (same-same) · sésamo",
+    "Göz atmak / (internette) gezinmek": "Hojear / navegar (por internet)",
+    "Sersem, kafası yerinde değil": "Atontado, ido",
+    "Utandırmak, zor durumda bırakmak": "Avergonzar, poner en un aprieto",
+    "Senin için üzüldüm / sana kırgınım": "Me dio pena por ti / estoy molesto contigo (según el contexto)",
+    "Sana kırgınım / sana darıldım": "Estoy molesto contigo / enfadado contigo",
+    "Günaydın uykucu, sonunda uyandın": "Buenos días, dormilón, por fin despiertas (también: a quien se entera tarde)"
   }
 }

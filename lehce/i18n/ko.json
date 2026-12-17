@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "전화기",
-    "Aynısı (same-same) · susam": "똑같음 (same-same) · 참깨",
-    "Arama yapmak": "전화 걸기",
     "Patlıcanlı bir yemek": "가지 요리",
     "Kırmızı biber": "홍고추 / 파프리카",
     "Ayran": "아이란 (요거트 음료)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "족집게 · 집게",
     "Jilet · falçata": "면도날 · 커터칼",
     "Yorgun": "피곤한",
-    "Dikkatsiz": "부주의한",
     "Şubeler": "지점들",
     "Yaprak sarması · üzüm yaprağı": "포도잎 쌈 요리 · 포도잎",
     "Kötü": "나쁜",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "유선 이어폰",
     "Reklam": "광고",
     "Tabela": "간판",
-    "Zor duruma düşme": "곤경에 처함",
     "Çok iyi": "아주 좋은",
     "Zorba": "폭군 / 괴롭히는 사람",
     "Hızlı ol!": "서둘러!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "뿌리다 · 물을 뿌려라",
     "Az": "적은",
     "Kumanda": "리모컨",
-    "Endişelenmek": "걱정하다",
-    "Küsmek": "삐지다 / 토라지다",
     "Devlete muhalif": "반정부 인사",
     "Aklı başka yerde olan": "정신이 다른 데 팔린",
     "Kapak": "뚜껑",
@@ -186,7 +180,6 @@
     "Kaç": "몇 / 얼마",
     "Pipet": "빨대",
     "Kılçık": "생선 가시",
-    "Sonradan anlayana": "뒤늦게 알아채는 사람에게 (뒤늦게 깨달은 이)",
     "Bilmiyorum": "모르겠어요",
     "Ambalaj": "포장 / 포장재",
     "Kül tablası": "재떨이",
@@ -789,6 +782,14 @@
     "Plan": "계획",
     "Makara": "실패 / 도르래",
     "Çukur": "구덩이",
-    "Mükemmel": "완벽한 / 훌륭한"
+    "Mükemmel": "완벽한 / 훌륭한",
+    "Cep telefonu dükkânı / aksesuarı": "휴대폰 가게 / 액세서리",
+    "Aynısı": "똑같은 것(same-same) · 참깨",
+    "Göz atmak / (internette) gezinmek": "둘러보다 / (인터넷) 서핑하다",
+    "Sersem, kafası yerinde değil": "멍한, 정신이 나간",
+    "Utandırmak, zor durumda bırakmak": "난처하게 하다, 곤란하게 만들다",
+    "Senin için üzüldüm / sana kırgınım": "네 일로 속상했어 / 너한테 서운해(문맥에 따라)",
+    "Sana kırgınım / sana darıldım": "너한테 서운해 / 삐쳤어",
+    "Günaydın uykucu, sonunda uyandın": "잘 잤니 잠꾸러기, 드디어 일어났네(비유: 뒤늦게 알아챈 사람에게)"
   }
 }

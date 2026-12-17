@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Telefono",
-    "Aynısı (same-same) · susam": "Uguale, lo stesso · sesamo",
-    "Arama yapmak": "Fare una chiamata",
     "Patlıcanlı bir yemek": "Un piatto a base di melanzane",
     "Kırmızı biber": "Peperone rosso / peperoncino rosso",
     "Ayran": "Ayran (bevanda allo yogurt salato)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pinzetta · pinza",
     "Jilet · falçata": "Lametta · taglierino",
     "Yorgun": "Stanco",
-    "Dikkatsiz": "Distratto, sbadato",
     "Şubeler": "Filiali",
     "Yaprak sarması · üzüm yaprağı": "Involtini di vite · foglia di vite",
     "Kötü": "Cattivo, brutto",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Auricolari con filo",
     "Reklam": "Pubblicità",
     "Tabela": "Insegna / cartello",
-    "Zor duruma düşme": "Trovarsi in una situazione difficile",
     "Çok iyi": "Ottimo, molto buono",
     "Zorba": "Prepotente, tiranno",
     "Hızlı ol!": "Sbrigati!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "Spruzzare · passa l'acqua",
     "Az": "Poco",
     "Kumanda": "Telecomando",
-    "Endişelenmek": "Preoccuparsi",
-    "Küsmek": "Togliere il saluto / offendersi",
     "Devlete muhalif": "Oppositore politico",
     "Aklı başka yerde olan": "Con la testa fra le nuvole, distratto",
     "Kapak": "Coperchio / tappo",
@@ -186,7 +180,6 @@
     "Kaç": "Quanto / quanti",
     "Pipet": "Cannuccia",
     "Kılçık": "Lisca (di pesce)",
-    "Sonradan anlayana": "A chi ci arriva dopo (detto a chi capisce in ritardo)",
     "Bilmiyorum": "Non lo so",
     "Ambalaj": "Imballaggio / confezione",
     "Kül tablası": "Posacenere",
@@ -789,6 +782,14 @@
     "Plan": "Piano, progetto",
     "Makara": "Rocchetto / carrucola",
     "Çukur": "Fossa, buca",
-    "Mükemmel": "Perfetto, eccellente"
+    "Mükemmel": "Perfetto, eccellente",
+    "Cep telefonu dükkânı / aksesuarı": "Negozio di cellulari / accessori",
+    "Aynısı": "Lo stesso (same-same) · sesamo",
+    "Göz atmak / (internette) gezinmek": "Sfogliare / navigare (su internet)",
+    "Sersem, kafası yerinde değil": "Intontito, fuori di testa",
+    "Utandırmak, zor durumda bırakmak": "Mettere in imbarazzo, in difficoltà",
+    "Senin için üzüldüm / sana kırgınım": "Mi è dispiaciuto per te / ce l’ho con te (secondo il contesto)",
+    "Sana kırgınım / sana darıldım": "Ce l’ho con te / sono offeso con te",
+    "Günaydın uykucu, sonunda uyandın": "Buongiorno dormiglione, finalmente sveglio (anche: a chi capisce tardi)"
   }
 }

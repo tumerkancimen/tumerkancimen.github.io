@@ -98,7 +98,12 @@
     "topic_ekol": "Écoles",
     "topic_modern": "Approches modernes & Linguistique",
     "topic_ogretim": "Didactique",
-    "navSite": "Accueil ↗"
+    "navSite": "Accueil ↗",
+    "listen": "Écouter",
+    "listenEx": "Écouter l’exemple",
+    "glossEmpty": "Aucune notion ne correspond à votre recherche.",
+    "expandAll": "Tout déplier",
+    "collapseAll": "Tout replier"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badî‘ : figures de diction (lafzî)",

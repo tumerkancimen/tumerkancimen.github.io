@@ -98,7 +98,12 @@
     "topic_ekol": "Schulen",
     "topic_modern": "Moderne & Linguistik",
     "topic_ogretim": "Didaktik",
-    "navSite": "Startseite ↗"
+    "navSite": "Startseite ↗",
+    "listen": "Anhören",
+    "listenEx": "Beleg anhören",
+    "glossEmpty": "Keine Begriffe entsprechen Ihrer Suche.",
+    "expandAll": "Alle aufklappen",
+    "collapseAll": "Alle zuklappen"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badīʿ: Wortfiguren (lafẓī)",

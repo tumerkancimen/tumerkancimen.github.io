@@ -98,7 +98,12 @@
     "topic_ekol": "Scuole",
     "topic_modern": "Approcci moderni & Linguistica",
     "topic_ogretim": "Didattica",
-    "navSite": "Home ↗"
+    "navSite": "Home ↗",
+    "listen": "Ascolta",
+    "listenEx": "Ascolta l’esempio",
+    "glossEmpty": "Nessun concetto corrisponde alla ricerca.",
+    "expandAll": "Espandi tutto",
+    "collapseAll": "Comprimi tutto"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: figure di parola",

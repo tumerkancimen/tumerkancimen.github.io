@@ -8,7 +8,7 @@
     "navIrab": "I‘rāb-motor ↗",
     "eyebrow": "Interaktivt historisk kort & retorisk atlas",
     "title": "Arabisk poesi <em>&amp; retorikkens geografi</em>",
-    "lead": "Byerne for 101 digtere og retoriklærde fra jāhiliyya-tiden til moderne tid (inkl. de ti mu‘allaqāt samt nahḍa- og modernismepionerer), 6 traditionsruter, 115 akademiske afhandlinger/artikler og spillet Hvem skrev værket?.",
+    "lead": "Byerne for 105 digtere og retoriklærde fra jāhiliyya-tiden til moderne tid (inkl. de ti mu‘allaqāt samt nahḍa- og modernismepionerer), 7 traditionsruter, 115 akademiske afhandlinger/artikler og spillet Hvem skrev værket?.",
     "figures": "Personligheder",
     "cities": "Byer",
     "papers": "Afhandlinger & artikler",
@@ -79,7 +79,8 @@
     "cahiliye": "Førislamisk tid (jāhiliyya)",
     "emevi": "Tidlig islam & umayyaderne",
     "abbasi": "Abbasidernes guldalder",
-    "endulus": "Al-Andalus & retorikkens højdepunkt",
+    "klasik-zirve": "Klassisk højdepunkt",
+    "endulus": "Al-Andalus",
     "memluk": "Mamluk- & kommentarepoken",
     "modern": "Nahḍa & moderne tid"
   },
@@ -135,7 +136,12 @@
     "asvan": "Aswan",
     "iskenderiye": "Alexandria",
     "tuzer": "Tozeur",
-    "hartum": "Khartoum"
+    "hartum": "Khartoum",
+    "meriye": "Almería",
+    "birecik": "Birecik (al-Bīra)",
+    "hille": "Al-Ḥilla",
+    "hama": "Hama",
+    "fustat": "Fustat"
   },
   "tagMeta": {
     "siir": "Poesi",
@@ -172,6 +178,10 @@
     "nahda-modern": {
       "title": "Nahḍa og moderne poesi",
       "desc": "Fra al-Bārūdīs og Shawqīs genoplivning samt Muṭrāns og al-Shābbīs romantik over Gibrans mahjar-litteratur og al-Sayyābs og al-Malā’ikas frie vers-revolution til al-Jawāhirī, Qabbānī, Darwish og Adonis."
+    },
+    "bedi-bediiyyat": {
+      "title": "Badīʿ- & badīʿiyyāt-linjen",
+      "desc": "Badīʿ-videnskabens linje fra Ibn al-Muʿtazz, al-ʿAskarī, Vaṭvāṭ og Ibn Abī al-Iṣbaʿ til badīʿiyya-mestrene al-Ḥillī, Ibn Jābir al-Andalusī, Ibn Ḥijja og Ibn Maʿṣūm."
     }
   },
   "figures": {
@@ -288,7 +298,7 @@
       "quote": "Dette er kapitlet om, hvad ord er på arabisk: et ord er et nomen, et verbum eller en partikel, der bærer betydning."
     },
     "ebu-nuvas": {
-      "hijri": "d. 198/813",
+      "hijri": "d. 198/814",
       "name": "Abū Nuwās",
       "epithet": "Pioner for abbasidisk modernistisk poesi",
       "works": "Dīwān · Zuhdiyyāt",
@@ -881,6 +891,34 @@
       "epithet": "Førende samtidig Azhar-mester i retorik",
       "works": "Al-Balāgha al-Qur’āniyya fī tafsīr al-Zamakhsharī; al-I‘jāz al-balāghī; Dalālāt al-tarākīb",
       "quote": "Genoplivede dybdegående analytiske læsninger af al-Jurjānī og al-Zamakhsharī i Dalālāt al-tarākīb og al-Balāgha al-Qur’āniyya."
+    },
+    "safiyyuddin-hilli": {
+      "hijri": "d. 750/1349",
+      "name": "Ṣafī al-Dīn al-Ḥillī",
+      "epithet": "Grundlægger af badīʿiyya-genren",
+      "works": "al-Kāfiya al-Badīʿiyya · Sharḥ al-Kāfiya al-Badīʿiyya",
+      "quote": "Hans al-Kāfiya al-Badīʿiyya på 145 vers samler 151 stilfigurer og indleder badīʿiyya-traditionen."
+    },
+    "ibn-cabir": {
+      "hijri": "d. 780/1378",
+      "name": "Ibn Jābir al-Andalusī",
+      "epithet": "Banebrydende andalusisk mester i badīʿiyya-genren",
+      "works": "al-Ḥulla al-Siyarāʾ (Badīʿiyyat al-ʿUmyān) · Sharḥ Alfiyyat Ibn Mālik",
+      "quote": "Hans profetlovprisning al-Ḥulla al-Siyarāʾ væver en badīʿ-figur ind i hvert vers og forankrer traditionen fra al-Andalus til Aleppo og Birecik."
+    },
+    "ibn-hicce": {
+      "hijri": "d. 837/1434",
+      "name": "Ibn Ḥijja al-Ḥamawī",
+      "epithet": "Encyklopædisk badīʿ-mester og forfatter til Khizānat al-Adab",
+      "works": "Khizānat al-Adab wa-Ghāyat al-Arab · Taqdīm Abī Bakr",
+      "quote": "Hans kommentarværk Khizānat al-Adab gjorde badīʿiyya-traditionen til en encyklopædi over retorik og tvetydighed (tawriya)."
+    },
+    "ibn-masum": {
+      "hijri": "d. 1119/1707",
+      "name": "Ibn Maʿṣūm al-Madanī",
+      "epithet": "Forfatter til badīʿ-kompendiet Anwār al-Rabīʿ i syv bind",
+      "works": "Anwār al-Rabīʿ fī Anwāʿ al-Badīʿ · Sulāfat al-ʿAṣr",
+      "quote": "Hans syvbindsværk Anwār al-Rabīʿ er den store syntese af hele den klassiske badīʿ- og badīʿiyya-litteratur."
     }
   }
 }

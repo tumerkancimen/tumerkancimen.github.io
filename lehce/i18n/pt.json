@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Telefone",
-    "Aynısı (same-same) · susam": "O mesmo (igualzinho) · gergelim",
-    "Arama yapmak": "Fazer uma ligação",
     "Patlıcanlı bir yemek": "Um prato com berinjela",
     "Kırmızı biber": "Pimentão vermelho / pimenta vermelha",
     "Ayran": "Ayran (bebida de iogurte salgado)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pinça · pegador",
     "Jilet · falçata": "Lâmina de barbear · estilete",
     "Yorgun": "Cansado",
-    "Dikkatsiz": "Desatento / descuidado",
     "Şubeler": "Filiais / agências",
     "Yaprak sarması · üzüm yaprağı": "Charuto de folha de uva · folha de parreira",
     "Kötü": "Ruim / mau",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Fone de ouvido com fio",
     "Reklam": "Anúncio / propaganda",
     "Tabela": "Placa / letreiro",
-    "Zor duruma düşme": "Meter-se em apuros",
     "Çok iyi": "Muito bom / excelente",
     "Zorba": "Valentão / tirano",
     "Hızlı ol!": "Depressa! / Anda logo!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "Borrifar · jogar água",
     "Az": "Pouco",
     "Kumanda": "Controle remoto",
-    "Endişelenmek": "Preocupar-se",
-    "Küsmek": "Amurrar / ficar magoado",
     "Devlete muhalif": "Opositor ao governo / dissidente",
     "Aklı başka yerde olan": "Distraído / com a cabeça longe",
     "Kapak": "Tampa",
@@ -186,7 +180,6 @@
     "Kaç": "Quanto / quantos",
     "Pipet": "Canudo",
     "Kılçık": "Espinha de peixe",
-    "Sonradan anlayana": "Para quem só entende depois (lerdo)",
     "Bilmiyorum": "Não sei",
     "Ambalaj": "Embalagem",
     "Kül tablası": "Cinzeiro",
@@ -789,6 +782,14 @@
     "Plan": "Plano",
     "Makara": "Carretel / roldana",
     "Çukur": "Buraco / fosso",
-    "Mükemmel": "Perfeito / excelente"
+    "Mükemmel": "Perfeito / excelente",
+    "Cep telefonu dükkânı / aksesuarı": "Loja de celulares / acessórios",
+    "Aynısı": "O mesmo (same-same) · gergelim",
+    "Göz atmak / (internette) gezinmek": "Navegar / dar uma olhada (na internet)",
+    "Sersem, kafası yerinde değil": "Atordoado, fora de si",
+    "Utandırmak, zor durumda bırakmak": "Constranger, deixar em situação difícil",
+    "Senin için üzüldüm / sana kırgınım": "Fiquei triste por você / estou chateado com você (conforme o contexto)",
+    "Sana kırgınım / sana darıldım": "Estou chateado com você / magoado com você",
+    "Günaydın uykucu, sonunda uyandın": "Bom dia, dorminhoco, finalmente acordou (também: a quem percebe tarde)"
   }
 }

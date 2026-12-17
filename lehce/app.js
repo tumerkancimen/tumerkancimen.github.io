@@ -10,7 +10,7 @@
 
   const UI_TR = {
     _title: 'Günlük Arapça Lehçe Sözlüğü (Ürdün & Şam) — Tümerkan Çimen',
-    _desc: 'Ürdün ve Şam günlük konuşma Arapçasından 800 kelime ve ifade: anlık arama, telaffuz dinleme, çalışma kartları ve günlük 6\'lı eşleştirme.',
+    _desc: 'Ürdün ve Şam günlük konuşma Arapçasından 737 kelime ve ifade: anlık arama, telaffuz dinleme, çalışma kartları ve günlük 6\'lı eşleştirme.',
     back: '← Tümerkan Çimen',
     navBelagat: 'Belâgat',
     navHarita: 'Harita',
@@ -70,16 +70,51 @@
     timeUp: 'Süre doldu!',
     pauseTimer: 'Duraklat',
     resumeTimer: 'Devam et',
-    streakLbl: 'Seri'
+    streakLbl: 'Seri',
+    pronLbl: "Okunuş:",
+    sortAria: "Sıralama",
+    sortDefault: "Önerilen sıralama",
+    sortAlpha: "Alfabetik (A–Z)",
+    sortCat: "Kategoriye göre",
+    sortAr: "Arapça alfabetik",
+    synsLbl: "Eş anlamlılar",
+    learned: "Öğrenildi",
+    copied: "Kopyalandı",
+    audioFail: "Ses çalınamadı",
+    spotLbl: "Günün Lehçe Kelimesi"
   };
 
   const CAT_KEYS = ['all', 'mutfak', 'ev', 'sehir', 'ifade', 'fiil', 'duygu'];
   let pack = null;
   let lang = I18N ? I18N.getLang('tr') : 'tr';
-  const loadPack = I18N ? I18N.createLoader('i18n', '20261228') : () => Promise.resolve(null);
+  const loadPack = I18N ? I18N.createLoader('i18n', '20261231B') : () => Promise.resolve(null);
 
+  // Paketlerde henüz çevrilmemiş arayüz dizeleri için Türkçe yerine İngilizce yedek
+  const UI_EN_FALLBACK = {
+    fasikulWord: "Set",
+    backToFasikuls: "← Sets",
+    fasikulHint: "Each set has 20 cards · 10 seconds per card",
+    fasikulDone: "Set Complete!",
+    nextFasikul: "Next set →",
+    replayFasikul: "Replay this set",
+    timeUp: "Time’s up!",
+    pauseTimer: "Pause",
+    resumeTimer: "Resume",
+    streakLbl: "Streak",
+    pronLbl: "Pronunciation:",
+    sortAria: "Sorting",
+    sortDefault: "Suggested order",
+    sortAlpha: "Alphabetical (A–Z)",
+    sortCat: "By category",
+    sortAr: "Arabic alphabetical",
+    synsLbl: "Synonyms",
+    learned: "Learned",
+    copied: "Copied",
+    audioFail: "Audio could not be played",
+    spotLbl: "Dialect Word of the Day"
+  };
   function T(k) {
-    return (pack && pack.ui && pack.ui[k]) || UI_TR[k] || k;
+    return (pack && pack.ui && pack.ui[k]) || (lang !== 'tr' && UI_EN_FALLBACK[k]) || UI_TR[k] || k;
   }
   function catName(c) {
     return T('cat_' + c);
@@ -104,7 +139,7 @@
       window.AIBIC_TTS.speak(text, { dialect: true, profile: 'levantine', firstOnly: true, button: btn || null });
       return;
     }
-    if (window.AIBIC_UI) window.AIBIC_UI.toast('Ses çalınamadı', true);
+    if (window.AIBIC_UI) window.AIBIC_UI.toast(T('audioFail'), true);
   }
   function playSfx(kind) { if (window.AIBIC_TTS) window.AIBIC_TTS.sfx(kind); }
 
@@ -174,11 +209,11 @@
         </div>
         <div class="row-g" id="lSearchSort">
           <input type="search" id="dSearch" class="inp" value="${esc(dQuery)}" placeholder="${esc(T('searchPh'))}">
-          <select id="dSort" class="inp" aria-label="Sıralama">
-            <option value="default"${dSort === 'default' ? ' selected' : ''}>Önerilen sıralama</option>
-            <option value="alpha"${dSort === 'alpha' ? ' selected' : ''}>Alfabetik (A–Z)</option>
-            <option value="cat"${dSort === 'cat' ? ' selected' : ''}>Kategoriye göre</option>
-            <option value="ar"${dSort === 'ar' ? ' selected' : ''}>Arapça alfabetik</option>
+          <select id="dSort" class="inp" aria-label="${esc(T('sortAria'))}">
+            <option value="default"${dSort === 'default' ? ' selected' : ''}>${esc(T('sortDefault'))}</option>
+            <option value="alpha"${dSort === 'alpha' ? ' selected' : ''}>${esc(T('sortAlpha'))}</option>
+            <option value="cat"${dSort === 'cat' ? ' selected' : ''}>${esc(T('sortCat'))}</option>
+            <option value="ar"${dSort === 'ar' ? ' selected' : ''}>${esc(T('sortAr'))}</option>
           </select>
           <span style="font-size:0.83rem;color:var(--ink-muted);white-space:nowrap"><b>${list.length}</b> ${esc(T('wordsUnit'))}</span>
         </div>
@@ -188,21 +223,21 @@
         ${slice.map((w, i) => `<article class="w-card">
           <span class="w-cat-line">${esc(catName(w.c) || '')}</span>
           <div class="w-ar" lang="ar" dir="rtl">${esc(w.ar)}</div>
-          <div class="w-pron-line">Okunuş: ${esc(w.p || '')}</div>
+          <div class="w-pron-line">${esc(T('pronLbl'))} ${esc(w.p || '')}</div>
           <div class="w-tr">${esc(meaning(w))}</div>
-          ${Array.isArray(w.altTr) ? w.altTr.map((am) => `<div class="w-alt-line">${esc(am)}</div>`).join('') : ''}
-          ${w.meta ? `<div class="w-meta-line">${esc(w.meta)}</div>` : ''}
-          ${w.note ? `<div class="w-meta-line">${esc(w.note)}</div>` : ''}
+          ${lang === 'tr' && Array.isArray(w.altTr) ? w.altTr.map((am) => `<div class="w-alt-line">${esc(am)}</div>`).join('') : ''}
+          ${lang === 'tr' && w.meta ? `<div class="w-meta-line">${esc(w.meta)}</div>` : ''}
+          ${lang === 'tr' && w.note ? `<div class="w-meta-line">${esc(w.note)}</div>` : ''}
           ${Array.isArray(w.syns) && w.syns.length ? `<div class="w-syns">
-            <span class="w-syns-lbl">Eş anlamlılar</span>
+            <span class="w-syns-lbl">${esc(T('synsLbl'))}</span>
             <div class="w-syns-list">
-              ${w.syns.map((s) => `<button type="button" class="w-syn-chip" data-syn-spk="${esc(s.ar)}" title="Dinle"><span class="ar" lang="ar" dir="rtl">${esc(s.ar)}</span><small>${esc(s.p || '')}</small></button>`).join('')}
+              ${w.syns.map((s) => `<button type="button" class="w-syn-chip" data-syn-spk="${esc(s.ar)}" title="${esc(T('listen'))}"><span class="ar" lang="ar" dir="rtl">${esc(s.ar)}</span><small>${esc(s.p || '')}</small></button>`).join('')}
             </div>
           </div>` : ''}
           <div class="w-foot">
-            <button type="button" class="w-mini-btn" data-spk="${i}" title="${esc(T('listen'))}" aria-label="${esc(T('listen'))}">${SPK_SVG}<span>Dinle</span></button>
+            <button type="button" class="w-mini-btn" data-spk="${i}" title="${esc(T('listen'))}" aria-label="${esc(T('listen'))}">${SPK_SVG}<span>${esc(T('listen'))}</span></button>
             <button type="button" class="w-mini-btn" data-cp="${i}" title="${esc(T('copy'))}">${esc(T('copy'))}</button>
-            <button type="button" class="w-mini-btn" data-kn="${esc(w.ar)}" style="${known.has(w.ar) ? 'border-color:var(--emerald);color:var(--emerald)' : ''}">${known.has(w.ar) ? 'Öğrenildi' : '+'}</button>
+            <button type="button" class="w-mini-btn" data-kn="${esc(w.ar)}" style="${known.has(w.ar) ? 'border-color:var(--emerald);color:var(--emerald)' : ''}">${known.has(w.ar) ? esc(T('learned')) : '+'}</button>
           </div>
         </article>`).join('')}
       </div>
@@ -234,7 +269,7 @@
     host.querySelectorAll('[data-cp]').forEach((b) => {
       b.onclick = async () => {
         const w = slice[Number(b.dataset.cp)];
-        try { await navigator.clipboard.writeText(`${w.ar} (${w.p}) — ${meaning(w)}`); b.textContent = 'Kopyalandı'; setTimeout(() => { b.textContent = T('copy'); }, 1200); } catch (_) {}
+        try { await navigator.clipboard.writeText(`${w.ar} (${w.p}) — ${meaning(w)}`); b.textContent = T('copied'); setTimeout(() => { b.textContent = T('copy'); }, 1200); } catch (_) {}
       };
     });
     host.querySelectorAll('[data-kn]').forEach((b) => {
@@ -393,8 +428,8 @@
               <div id="fcTimeoutSlot">${fcTimedOut ? `<span class="fc-timeout-tag">${esc(T('timeUp'))}</span>` : ''}</div>
               <div class="fc-ar" lang="ar" dir="rtl" style="font-size:1.7rem;opacity:.88">${esc(w.ar)}</div>
               <div class="fc-tr">${esc(meaning(w))}</div>
-              ${Array.isArray(w.altTr) ? w.altTr.map((am) => `<div class="w-alt-line">${esc(am)}</div>`).join('') : ''}
-              ${w.meta ? `<div style="font-size:.84rem;color:var(--muted)">${esc(w.meta)}</div>` : ''}
+              ${lang === 'tr' && Array.isArray(w.altTr) ? w.altTr.map((am) => `<div class="w-alt-line">${esc(am)}</div>`).join('') : ''}
+              ${lang === 'tr' && w.meta ? `<div style="font-size:.84rem;color:var(--muted)">${esc(w.meta)}</div>` : ''}
               <div class="w-pron-line">${esc(w.p || '')}</div>
             </div>
           </div>
@@ -603,11 +638,11 @@
     const w = INTERLEAVED[dayIdx] || DATA[0];
     box.innerHTML =
       '<div>' +
-        '<div class="tool-spotlight-label">Günün Lehçe Kelimesi · ' + esc(catName(w.c) || '') + '</div>' +
+        '<div class="tool-spotlight-label">' + esc(T('spotLbl')) + ' · ' + esc(catName(w.c) || '') + '</div>' +
         '<div class="tool-spotlight-ar" lang="ar" dir="rtl">' + esc(w.ar) + '</div>' +
         '<div class="tool-spotlight-meta"><strong>' + esc(meaning(w)) + '</strong>' + (w.p ? ' · ' + esc(w.p) : '') + '</div>' +
       '</div>' +
-      '<button type="button" class="pill-btn" id="lehceSpotSpeak">' + (window.AIBIC_UI ? AIBIC_UI.icon('volume-2', 16) : '') + '<span>Dinle</span></button>';
+      '<button type="button" class="pill-btn" id="lehceSpotSpeak">' + (window.AIBIC_UI ? AIBIC_UI.icon('volume-2', 16) : '') + '<span>' + esc(T('listen')) + '</span></button>';
     const sp = $('#lehceSpotSpeak');
     if (sp) sp.onclick = () => speakAr(w.ar, sp);
   })();

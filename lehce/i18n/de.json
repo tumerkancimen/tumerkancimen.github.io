@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Telefon",
-    "Aynısı (same-same) · susam": "Dasselbe (same-same) · Sesam",
-    "Arama yapmak": "Anrufen",
     "Patlıcanlı bir yemek": "Ein Gericht mit Auberginen",
     "Kırmızı biber": "Rote Paprika / roter Pfeffer",
     "Ayran": "Ayran (gesalzenes Joghurtgetränk)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pinzette · Zange",
     "Jilet · falçata": "Rasierklinge · Cuttermesser",
     "Yorgun": "Müde / erschöpft",
-    "Dikkatsiz": "Unachtsam / unaufmerksam",
     "Şubeler": "Filialen / Zweigstellen",
     "Yaprak sarması · üzüm yaprağı": "Gefüllte Weinblätter · Weinblatt",
     "Kötü": "Schlecht",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Kabelgebundene Kopfhörer",
     "Reklam": "Werbung",
     "Tabela": "Schild / Ladenschild",
-    "Zor duruma düşme": "In eine schwierige Lage geraten",
     "Çok iyi": "Sehr gut / großartig",
     "Zorba": "Tyrann / Schläger / Mobber",
     "Hızlı ol!": "Beeil dich! / Mach schnell!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "Sprühen / abspritzen · halt Wasser drauf",
     "Az": "Wenig",
     "Kumanda": "Fernbedienung / Steuerung",
-    "Endişelenmek": "Sich Sorgen machen",
-    "Küsmek": "Beleidigt sein / schmollen",
     "Devlete muhalif": "Regierungsgegner / Oppositioneller",
     "Aklı başka yerde olan": "Geistesabwesend / in Gedanken versunken",
     "Kapak": "Deckel",
@@ -186,7 +180,6 @@
     "Kaç": "Wie viel? / Wie viele?",
     "Pipet": "Trinkhalm / Strohhalm",
     "Kılçık": "Fischgräte",
-    "Sonradan anlayana": "Für jemanden mit langer Leitung",
     "Bilmiyorum": "Ich weiß nicht",
     "Ambalaj": "Verpackung",
     "Kül tablası": "Aschenbecher",
@@ -789,6 +782,14 @@
     "Plan": "Plan",
     "Makara": "Spule / Rolle / Flaschenzug",
     "Çukur": "Grube / Schlagloch",
-    "Mükemmel": "Ausgezeichnet / perfekt"
+    "Mükemmel": "Ausgezeichnet / perfekt",
+    "Cep telefonu dükkânı / aksesuarı": "Handyladen / Zubehör",
+    "Aynısı": "Dasselbe (same-same) · Sesam",
+    "Göz atmak / (internette) gezinmek": "Stöbern / (im Internet) surfen",
+    "Sersem, kafası yerinde değil": "Benommen, nicht ganz bei sich",
+    "Utandırmak, zor durumda bırakmak": "In Verlegenheit bringen, in eine schwierige Lage bringen",
+    "Senin için üzüldüm / sana kırgınım": "Du tust mir leid / ich bin dir böse (je nach Kontext)",
+    "Sana kırgınım / sana darıldım": "Ich bin dir böse / ich bin gekränkt",
+    "Günaydın uykucu, sonunda uyandın": "Guten Morgen, Schlafmütze, endlich wach (auch: für jemanden mit langer Leitung)"
   }
 }

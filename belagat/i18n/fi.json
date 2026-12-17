@@ -98,7 +98,12 @@
     "topic_ekol": "Koulukunnat",
     "topic_modern": "Nykytutkimus & kielitiede",
     "topic_ogretim": "Opetus",
-    "navSite": "Etusivu ↗"
+    "navSite": "Etusivu ↗",
+    "listen": "Kuuntele",
+    "listenEx": "Kuuntele esimerkki",
+    "glossEmpty": "Hakuasi vastaavia käsitteitä ei löytynyt.",
+    "expandAll": "Avaa kaikki",
+    "collapseAll": "Sulje kaikki"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: sanalliset tyylikeinot",

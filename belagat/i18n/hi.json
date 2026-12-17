@@ -98,7 +98,12 @@
     "topic_ekol": "संप्रदाय",
     "topic_modern": "समकालीन और भाषाविज्ञान",
     "topic_ogretim": "शिक्षण",
-    "navSite": "मुख्य पृष्ठ ↗"
+    "navSite": "मुख्य पृष्ठ ↗",
+    "listen": "सुनें",
+    "listenEx": "उदाहरण सुनें",
+    "glossEmpty": "आपकी खोज से मेल खाती कोई अवधारणा नहीं मिली।",
+    "expandAll": "सभी खोलें",
+    "collapseAll": "सभी बंद करें"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "बदीअ: शब्दालंकार",

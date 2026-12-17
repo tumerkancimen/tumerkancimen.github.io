@@ -98,7 +98,12 @@
     "topic_ekol": "Школы",
     "topic_modern": "Современность и лингвистика",
     "topic_ogretim": "Преподавание",
-    "navSite": "Главная ↗"
+    "navSite": "Главная ↗",
+    "listen": "Слушать",
+    "listenEx": "Прослушать пример",
+    "glossEmpty": "По вашему запросу термины не найдены.",
+    "expandAll": "Развернуть всё",
+    "collapseAll": "Свернуть всё"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Бади‘: словесные фигуры",

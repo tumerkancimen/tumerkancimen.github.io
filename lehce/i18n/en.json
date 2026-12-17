@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Phone",
-    "Aynısı (same-same) · susam": "The same (same-same) · sesame",
-    "Arama yapmak": "To make a phone call",
     "Patlıcanlı bir yemek": "An eggplant dish",
     "Kırmızı biber": "Red pepper",
     "Ayran": "Yogurt drink (ayran / shanīna)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Tweezers · tongs",
     "Jilet · falçata": "Razor blade · box cutter",
     "Yorgun": "Tired",
-    "Dikkatsiz": "Careless",
     "Şubeler": "Branches",
     "Yaprak sarması · üzüm yaprağı": "Stuffed grape leaves · vine leaves",
     "Kötü": "Bad",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Wired earphones",
     "Reklam": "Advertisement",
     "Tabela": "Signboard",
-    "Zor duruma düşme": "Getting into a tight spot",
     "Çok iyi": "Very good / awesome",
     "Zorba": "Bully / thug",
     "Hızlı ol!": "Hurry up!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "To spray · hose down",
     "Az": "A little / few",
     "Kumanda": "Remote control",
-    "Endişelenmek": "To worry",
-    "Küsmek": "To sulk / get upset with someone",
     "Devlete muhalif": "Political dissident / oppositionist",
     "Aklı başka yerde olan": "Absent-minded / distracted",
     "Kapak": "Lid / cap",
@@ -186,7 +180,6 @@
     "Kaç": "How many / how much",
     "Pipet": "Drinking straw",
     "Kılçık": "Fishbone",
-    "Sonradan anlayana": "For someone slow on the uptake",
     "Bilmiyorum": "I don't know",
     "Ambalaj": "Packaging / wrapper",
     "Kül tablası": "Ashtray",
@@ -789,6 +782,14 @@
     "Plan": "Plan",
     "Makara": "Spool / reel / joke",
     "Çukur": "Pit / pothole",
-    "Mükemmel": "Excellent / perfect"
+    "Mükemmel": "Excellent / perfect",
+    "Cep telefonu dükkânı / aksesuarı": "Mobile phone shop / accessories",
+    "Aynısı": "The same (same-same) · sesame",
+    "Göz atmak / (internette) gezinmek": "To browse / surf (the internet)",
+    "Sersem, kafası yerinde değil": "Dazed, out of it",
+    "Utandırmak, zor durumda bırakmak": "To embarrass, put someone on the spot",
+    "Senin için üzüldüm / sana kırgınım": "I felt sorry for you / I’m upset with you (by context)",
+    "Sana kırgınım / sana darıldım": "I’m upset with you / I’m cross with you",
+    "Günaydın uykucu, sonunda uyandın": "Morning, sleepyhead, you’re finally up (also: to someone slow to notice)"
   }
 }

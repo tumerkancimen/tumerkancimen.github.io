@@ -8,7 +8,7 @@
     "navIrab": "Motore di I‘rāb ↗",
     "eyebrow": "Mappa Storica Interattiva & Atlante di Retorica",
     "title": "Geografia della Poesia <em>&amp; Retorica Araba</em>",
-    "lead": "Le città di 101 poeti e maestri di retorica dall'epoca preislamica all'età moderna (inclusi i 10 poeti delle Mu‘allaqāt e i pionieri della Nahḍa), 6 itinerari genealogici, 115 tesi e articoli accademici e il gioco «Di chi è quest'opera?».",
+    "lead": "Le città di 105 poeti e maestri di retorica dall'epoca preislamica all'età moderna (inclusi i 10 poeti delle Mu‘allaqāt e i pionieri della Nahḍa), 7 itinerari genealogici, 115 tesi e articoli accademici e il gioco «Di chi è quest'opera?».",
     "figures": "Figure",
     "cities": "Città",
     "papers": "Tesi & Articoli",
@@ -79,7 +79,8 @@
     "cahiliye": "Epoca preislamica",
     "emevi": "Primo Islam & Età omayyade",
     "abbasi": "Età d'oro abbaside",
-    "endulus": "Al-Andalus & Apogeo della retorica",
+    "klasik-zirve": "Apogeo classico",
+    "endulus": "Al-Andalus",
     "memluk": "Età mamelucca & dei commenti",
     "modern": "Nahḍa & Età moderna"
   },
@@ -135,7 +136,12 @@
     "asvan": "Assuan",
     "iskenderiye": "Alessandria",
     "tuzer": "Tozeur",
-    "hartum": "Khartum"
+    "hartum": "Khartum",
+    "meriye": "Almería",
+    "birecik": "Birecik (al-Bīra)",
+    "hille": "Al-Ḥilla",
+    "hama": "Hama",
+    "fustat": "Fustat"
   },
   "tagMeta": {
     "siir": "Poesia",
@@ -172,6 +178,10 @@
     "nahda-modern": {
       "title": "Nahḍa & Poesia moderna",
       "desc": "Dalla rinascita di al-Bārūdī e Shawqī al Romanticismo di Muṭrān e al-Shābbī, attraverso il Mahjar di Gibran e la rivoluzione del verso libero di al-Sayyāb e al-Malā’ika fino ad al-Jawāhirī, Qabbānī, Darwīsh e Adonis."
+    },
+    "bedi-bediiyyat": {
+      "title": "Linea del badīʿ e delle badīʿiyyāt",
+      "desc": "La scienza del badīʿ da Ibn al-Muʿtazz, al-ʿAskarī, Vatvat e Ibn Abī al-Iṣbaʿ fino ai maestri della badīʿiyya: al-Ḥillī, Ibn Jābir al-Andalusī, Ibn Ḥijja e Ibn Maʿṣūm."
     }
   },
   "figures": {
@@ -288,7 +298,7 @@
       "quote": "Questo è il capitolo su cosa siano le parole in arabo: la parola è nome, verbo o particella portatrice di significato."
     },
     "ebu-nuvas": {
-      "hijri": "m. 198/813",
+      "hijri": "m. 198/814",
       "name": "Abū Nuwās",
       "epithet": "Pioniere della poesia modernista abbaside",
       "works": "Dīwān · Zuhdiyyāt",
@@ -881,6 +891,34 @@
       "epithet": "Maestro azharita contemporaneo della retorica",
       "works": "Al-Balāgha al-qur’āniyya fī tafsīr al-Zamakhsharī; al-I‘jāz al-balāghī; Dalālāt al-tarākīb",
       "quote": "Ha rinnovato l'analisi profonda di al-Jurjānī e al-Zamakhsharī in opere di riferimento quali Dalālāt al-tarākīb e al-Balāgha al-qur’āniyya."
+    },
+    "safiyyuddin-hilli": {
+      "hijri": "m. 750/1349",
+      "name": "Ṣafī al-Dīn al-Ḥillī",
+      "epithet": "Fondatore del genere della badīʿiyya",
+      "works": "al-Kāfiya al-Badīʿiyya · Sharḥ al-Kāfiya al-Badīʿiyya",
+      "quote": "La sua al-Kāfiya al-Badīʿiyya di 145 versi raccoglie 151 figure retoriche e inaugura la tradizione della badīʿiyya."
+    },
+    "ibn-cabir": {
+      "hijri": "m. 780/1378",
+      "name": "Ibn Jābir al-Andalusī",
+      "epithet": "Pioniere andaluso della badīʿiyya",
+      "works": "al-Ḥulla al-Siyarāʾ (Badīʿiyyat al-ʿUmyān) · Sharḥ Alfiyyat Ibn Mālik",
+      "quote": "La sua lode profetica al-Ḥulla al-Siyarāʾ intreccia una figura del badīʿ in ogni verso e radica la tradizione da al-Andalus ad Aleppo e Birecik."
+    },
+    "ibn-hicce": {
+      "hijri": "m. 837/1434",
+      "name": "Ibn Ḥijja al-Ḥamawī",
+      "epithet": "Maestro enciclopedico del badīʿ, autore della Khizānat al-Adab",
+      "works": "Khizānat al-Adab wa-Ghāyat al-Arab · Taqdīm Abī Bakr",
+      "quote": "Il suo commento Khizānat al-Adab ha fatto della tradizione della badīʿiyya un’enciclopedia della retorica e del doppio senso (tawriya)."
+    },
+    "ibn-masum": {
+      "hijri": "m. 1119/1707",
+      "name": "Ibn Maʿṣūm al-Madanī",
+      "epithet": "Autore del compendio di badīʿ in sette volumi Anwār al-Rabīʿ",
+      "works": "Anwār al-Rabīʿ fī Anwāʿ al-Badīʿ · Sulāfat al-ʿAṣr",
+      "quote": "I suoi sette volumi di Anwār al-Rabīʿ sono la grande sintesi dell’intero corpus classico del badīʿ e della badīʿiyya."
     }
   }
 }

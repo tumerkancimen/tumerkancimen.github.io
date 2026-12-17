@@ -817,7 +817,7 @@ window.HARITA_DATA = {
       "year": 629,
       "hijri": {
         "tr": "ö. 7/629",
-        "ar": "ت 7/629",
+        "ar": "ت. 7هـ / 629م",
         "en": "d. 7/629"
       },
       "name": {
@@ -1217,11 +1217,11 @@ window.HARITA_DATA = {
       "id": "ebu-nuvas",
       "type": "poet",
       "era": "abbasi",
-      "year": 813,
+      "year": 814,
       "hijri": {
-        "tr": "ö. 198/813",
-        "ar": "ت. 198هـ / 813م",
-        "en": "d. 198/813"
+        "tr": "ö. 198/814",
+        "ar": "ت. 198هـ / 814م",
+        "en": "d. 198/814"
       },
       "name": {
         "tr": "Ebû Nüvâs",
@@ -1328,7 +1328,7 @@ window.HARITA_DATA = {
       "year": 824,
       "hijri": {
         "tr": "ö. 209/824",
-        "ar": "ت 209/824",
+        "ar": "ت. 209هـ / 824م",
         "en": "d. 209/824"
       },
       "name": {
@@ -2416,7 +2416,7 @@ window.HARITA_DATA = {
       "year": 1064,
       "hijri": {
         "tr": "ö. 456/1064",
-        "ar": "ت 456/1064",
+        "ar": "ت. 456هـ / 1064م",
         "en": "d. 456/1064"
       },
       "name": {
@@ -2503,7 +2503,7 @@ window.HARITA_DATA = {
       "year": 1073,
       "hijri": {
         "tr": "ö. 466/1073",
-        "ar": "ت 466/1073",
+        "ar": "ت. 466هـ / 1073م",
         "en": "d. 466/1073"
       },
       "name": {
@@ -3430,7 +3430,7 @@ window.HARITA_DATA = {
       "bio": "Endülüs'ün Meriye (Almería) şehrinde doğdu; beş yaşında görme yetisini kaybetti. Kadim dostu Ebû Ca‘fer er-Ruaynî ile Doğu'ya yolculuk edip Kahire, Dımaşk ve Halep'te ilim halkalarına katıldı; son yıllarını Fırat kıyısındaki Bîrecik'te (el-Bîre) geçirdi. Bedîiyye türünün en erken ve en etkili örneklerinden olan «el-Hulletü's-siyerâ» (Bedîiyyetü'l-A‘mâ) kasidesinde her beyitte bir bedî‘ sanatını Hz. Peygamber'in medhiyle birleştirmiş, Ruaynî'nin «Tırâzü'l-hulle» şerhiyle bedî‘ literatüründe kalıcı bir iz bırakmıştır.",
       "keyNote": "Bedî‘ sanatlarını na‘t-ı nebî kasidesinde toplayan Bedîiyye geleneğinin Safiyyüddîn el-Hillî ile birlikte kurucu sütunlarından; her beyti bir bedî‘ sanatına şâhid olacak şekilde kurgular.",
       "quote": {
-        "ar": "في كلِّ حَيٍّ لِسَلْمى باللِّوى طَلَلُ ۞ يَشْكُو الصَّبابةَ مِمَّا صابَهُ الخَلَلُ",
+        "ar": "بِطَيْبَةَ انْزِلْ وَيَمِّمْ سَيِّدَ الأُمَمِ ۞ وَانْشُرْ لَهُ المَدْحَ وَانْثُرْ طَيِّبَ الكَلِمِ",
         "tr": "Bedî‘ sanatlarını Hz. Peygamber'in medhiyle birleştiren «el-Hulletü's-siyerâ» (Bedîiyyetü'l-A‘mâ), Endülüs'ten Halep ve Bîrecik'e uzanan bedîiyyât geleneğinin başyapıtlarındandır.",
         "en": "His prophetic ode al-Hullah al-Siyara (Badi‘iyyat al-‘Umyan) weaves classical badi‘ figures into every verse, anchoring the badi‘iyyah tradition from al-Andalus to Aleppo and Birecik."
       },
@@ -3990,7 +3990,7 @@ window.HARITA_DATA = {
     {
       "id": "ibn-masum",
       "type": "scholar",
-      "era": "osmanli",
+      "era": "memluk",
       "year": 1707,
       "hijri": {
         "tr": "ö. 1119/1707",
@@ -4027,7 +4027,7 @@ window.HARITA_DATA = {
       "bio": "Medine’de doğdu; Hindistan’da Haydarâbâd’da yüksek devlet görevlerinde bulundu, ömrünün son yıllarını Şîrâz’da geçirdi. Kendi bedîiyyesini şerh ettiği yedi ciltlik «Envârü’r-rebî‘», İbnü’l-Mu‘tez’den İbn Hicce’ye kadar bütün bedî‘ geleneğini toplayan en kapsamlı eserlerden biridir.",
       "keyNote": "Yedi ciltlik «Envârü’r-rebî‘» ile klasik bedî‘ ve bedîiyyât literatürünü en geniş tarihî perspektifle derleyen son büyük halka.",
       "quote": {
-        "ar": "حَسُنَ ابْتِدَائِي بِذِكْرِ السَّادَةِ الكُرَمَا ۞ وَطَابَ مَدْحُهُمُ فِي البَدْءِ وَالخَتَمِ",
+        "ar": "حُسْنُ ابْتِدَائِي بِذِكْرَى جِيرَةِ الحَرَمِ ۞ لَهُ بَرَاعَةُ شَوْقٍ يَسْتَهِلُّ دَمِي",
         "tr": "«Envârü’r-rebî‘ fî envâ‘i’l-bedî‘», klasik bedî‘ sanatlarını yedi ciltte toplayan bedîiyyât geleneğinin zirve külliyatıdır.",
         "en": "His seven-volume Anwar al-Rabi‘ stands as the grand synthesis of the entire classical badi‘ and badi‘iyyah corpus."
       },
@@ -4098,9 +4098,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1871,
       "hijri": {
-        "tr": "ö. 1288/1871",
-        "ar": "ت 1288/1871",
-        "en": "d. 1288/1871"
+        "tr": "ö. 1287/1871",
+        "ar": "ت. 1287هـ / 1871م",
+        "en": "d. 1287/1871"
       },
       "name": {
         "tr": "Nâsıf el-Yâzıcî",
@@ -4142,7 +4142,7 @@ window.HARITA_DATA = {
       "year": 1887,
       "hijri": {
         "tr": "ö. 1305/1887",
-        "ar": "ت 1305/1887",
+        "ar": "ت. 1305هـ / 1887م",
         "en": "d. 1305/1887"
       },
       "name": {
@@ -4246,7 +4246,7 @@ window.HARITA_DATA = {
       "year": 1904,
       "hijri": {
         "tr": "ö. 1322/1904",
-        "ar": "ت 1322/1904",
+        "ar": "ت. 1322هـ / 1904م",
         "en": "d. 1322/1904"
       },
       "name": {
@@ -4288,9 +4288,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1924,
       "hijri": {
-        "tr": "ö. 1343/1924",
-        "ar": "ت 1343/1924",
-        "en": "d. 1343/1924"
+        "tr": "ö. 1342/1924",
+        "ar": "ت. 1342هـ / 1924م",
+        "en": "d. 1342/1924"
       },
       "name": {
         "tr": "Mustafâ Lutfî el-Menfelûtî",
@@ -4331,9 +4331,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1931,
       "hijri": {
-        "tr": "ö. 1350/1931",
-        "ar": "ت 1350/1931",
-        "en": "d. 1350/1931"
+        "tr": "ö. 1349/1931",
+        "ar": "ت. 1349هـ / 1931م",
+        "en": "d. 1349/1931"
       },
       "name": {
         "tr": "Cibrân Halîl Cibrân",
@@ -4375,7 +4375,7 @@ window.HARITA_DATA = {
       "year": 1932,
       "hijri": {
         "tr": "ö. 1351/1932",
-        "ar": "ت 1351/1932",
+        "ar": "ت. 1351هـ / 1932م",
         "en": "d. 1351/1932"
       },
       "name": {
@@ -4422,7 +4422,7 @@ window.HARITA_DATA = {
       "year": 1932,
       "hijri": {
         "tr": "ö. 1351/1932",
-        "ar": "ت 1351/1932",
+        "ar": "ت. 1351هـ / 1932م",
         "en": "d. 1351/1932"
       },
       "name": {
@@ -4466,7 +4466,7 @@ window.HARITA_DATA = {
       "year": 1934,
       "hijri": {
         "tr": "ö. 1353/1934",
-        "ar": "ت 1353/1934",
+        "ar": "ت. 1353هـ / 1934م",
         "en": "d. 1353/1934"
       },
       "name": {
@@ -4510,7 +4510,7 @@ window.HARITA_DATA = {
       "year": 1937,
       "hijri": {
         "tr": "ö. 1356/1937",
-        "ar": "ت 1356/1937",
+        "ar": "ت. 1356هـ / 1937م",
         "en": "d. 1356/1937"
       },
       "name": {
@@ -4556,7 +4556,7 @@ window.HARITA_DATA = {
       "year": 1941,
       "hijri": {
         "tr": "ö. 1360/1941",
-        "ar": "ت 1360/1941",
+        "ar": "ت. 1360هـ / 1941م",
         "en": "d. 1360/1941"
       },
       "name": {
@@ -4651,7 +4651,7 @@ window.HARITA_DATA = {
       "year": 1945,
       "hijri": {
         "tr": "ö. 1364/1945",
-        "ar": "ت 1364/1945",
+        "ar": "ت. 1364هـ / 1945م",
         "en": "d. 1364/1945"
       },
       "name": {
@@ -4746,7 +4746,7 @@ window.HARITA_DATA = {
       "year": 1949,
       "hijri": {
         "tr": "ö. 1368/1949",
-        "ar": "ت 1368/1949",
+        "ar": "ت. 1368هـ / 1949م",
         "en": "d. 1368/1949"
       },
       "name": {
@@ -4793,7 +4793,7 @@ window.HARITA_DATA = {
       "year": 1949,
       "hijri": {
         "tr": "ö. 1368/1949",
-        "ar": "ت 1368/1949",
+        "ar": "ت. 1368هـ / 1949م",
         "en": "d. 1368/1949"
       },
       "name": {
@@ -4892,7 +4892,7 @@ window.HARITA_DATA = {
       "year": 1957,
       "hijri": {
         "tr": "ö. 1377/1957",
-        "ar": "ت 1377/1957",
+        "ar": "ت. 1377هـ / 1957م",
         "en": "d. 1377/1957"
       },
       "name": {
@@ -4934,9 +4934,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1964,
       "hijri": {
-        "tr": "ö. 1384/1964",
-        "ar": "ت 1384/1964",
-        "en": "d. 1384/1964"
+        "tr": "ö. 1383/1964",
+        "ar": "ت. 1383هـ / 1964م",
+        "en": "d. 1383/1964"
       },
       "name": {
         "tr": "Abbâs Mahmûd el-Akkâd",
@@ -4982,7 +4982,7 @@ window.HARITA_DATA = {
       "year": 1964,
       "hijri": {
         "tr": "ö. 1384/1964",
-        "ar": "ت 1384/1964",
+        "ar": "ت. 1384هـ / 1964م",
         "en": "d. 1384/1964"
       },
       "name": {
@@ -5082,7 +5082,7 @@ window.HARITA_DATA = {
       "year": 1973,
       "hijri": {
         "tr": "ö. 1393/1973",
-        "ar": "ت 1393/1973",
+        "ar": "ت. 1393هـ / 1973م",
         "en": "d. 1393/1973"
       },
       "name": {
@@ -5126,9 +5126,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1983,
       "hijri": {
-        "tr": "ö. 1404/1983",
-        "ar": "ت 1404/1983",
-        "en": "d. 1404/1983"
+        "tr": "ö. 1403/1983",
+        "ar": "ت. 1403هـ / 1983م",
+        "en": "d. 1403/1983"
       },
       "name": {
         "tr": "Emel Dunkul",
@@ -5171,9 +5171,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1988,
       "hijri": {
-        "tr": "ö. 1409/1988",
-        "ar": "ت 1409/1988",
-        "en": "d. 1409/1988"
+        "tr": "ö. 1408/1988",
+        "ar": "ت. 1408هـ / 1988م",
+        "en": "d. 1408/1988"
       },
       "name": {
         "tr": "Mîhâîl Nuayme",
@@ -5215,9 +5215,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 1990,
       "hijri": {
-        "tr": "ö. 1411/1990",
-        "ar": "ت 1411/1990",
-        "en": "d. 1411/1990"
+        "tr": "ö. 1410/1990",
+        "ar": "ت. 1410هـ / 1990م",
+        "en": "d. 1410/1990"
       },
       "name": {
         "tr": "Ömer Ebû Rîşe",
@@ -5261,7 +5261,7 @@ window.HARITA_DATA = {
       "year": 1997,
       "hijri": {
         "tr": "ö. 1418/1997",
-        "ar": "ت 1418/1997",
+        "ar": "ت. 1418هـ / 1997م",
         "en": "d. 1418/1997"
       },
       "name": {
@@ -5306,7 +5306,7 @@ window.HARITA_DATA = {
       "year": 1998,
       "hijri": {
         "tr": "ö. 1419/1998",
-        "ar": "ت 1419/1998",
+        "ar": "ت. 1419هـ / 1998م",
         "en": "d. 1419/1998"
       },
       "name": {
@@ -5351,7 +5351,7 @@ window.HARITA_DATA = {
       "year": 1999,
       "hijri": {
         "tr": "ö. 1420/1999",
-        "ar": "ت 1420/1999",
+        "ar": "ت. 1420هـ / 1999م",
         "en": "d. 1420/1999"
       },
       "name": {
@@ -5397,7 +5397,7 @@ window.HARITA_DATA = {
       "year": 2003,
       "hijri": {
         "tr": "ö. 1424/2003",
-        "ar": "ت 1424/2003",
+        "ar": "ت. 1424هـ / 2003م",
         "en": "d. 1424/2003"
       },
       "name": {
@@ -5495,7 +5495,7 @@ window.HARITA_DATA = {
       "year": 2006,
       "hijri": {
         "tr": "ö. 1427/2006",
-        "ar": "ت 1427/2006",
+        "ar": "ت. 1427هـ / 2006م",
         "en": "d. 1427/2006"
       },
       "name": {
@@ -5539,7 +5539,7 @@ window.HARITA_DATA = {
       "year": 2006,
       "hijri": {
         "tr": "ö. 1427/2006",
-        "ar": "ت 1427/2006",
+        "ar": "ت. 1427هـ / 2006م",
         "en": "d. 1427/2006"
       },
       "name": {
@@ -5583,7 +5583,7 @@ window.HARITA_DATA = {
       "year": 2007,
       "hijri": {
         "tr": "ö. 1428/2007",
-        "ar": "ت 1428/2007",
+        "ar": "ت. 1428هـ / 2007م",
         "en": "d. 1428/2007"
       },
       "name": {
@@ -5629,7 +5629,7 @@ window.HARITA_DATA = {
       "year": 2008,
       "hijri": {
         "tr": "ö. 1429/2008",
-        "ar": "ت 1429/2008",
+        "ar": "ت. 1429هـ / 2008م",
         "en": "d. 1429/2008"
       },
       "name": {
@@ -5676,7 +5676,7 @@ window.HARITA_DATA = {
       "year": 2009,
       "hijri": {
         "tr": "ö. 1430/2009",
-        "ar": "ت 1430/2009",
+        "ar": "ت. 1430هـ / 2009م",
         "en": "d. 1430/2009"
       },
       "name": {
@@ -5719,7 +5719,7 @@ window.HARITA_DATA = {
       "year": 2013,
       "hijri": {
         "tr": "ö. 1434/2013",
-        "ar": "ت 1434/2013",
+        "ar": "ت. 1434هـ / 2013م",
         "en": "d. 1434/2013"
       },
       "name": {
@@ -5762,9 +5762,9 @@ window.HARITA_DATA = {
       "era": "modern",
       "year": 2014,
       "hijri": {
-        "tr": "ö. 1436/2014",
-        "ar": "ت 1436/2014",
-        "en": "d. 1436/2014"
+        "tr": "ö. 1435/2014",
+        "ar": "ت. 1435هـ / 2014م",
+        "en": "d. 1435/2014"
       },
       "name": {
         "tr": "Semîh el-Kâsım",
