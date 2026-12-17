@@ -349,7 +349,8 @@
 <script src="../assets/aibic-tts.js?v=20261231"></script>
 <script src="../assets/aibic-theme.js?v=20261228"></script>
 <script src="../assets/i18n-core.js?v=20261229"></script>
-<script src="data-core.js"></script>
+<script src="data-core.js?v=20261230"></script>
+<script src="audio/map.js?v=20261232"></script>
 <script src="yeterlilik.js?v=20261230"></script>
 <script src="app.js?v=20261230"></script>
 <script>
@@ -369,6 +370,9 @@
     document.querySelectorAll('.hub-tab').forEach(function(t){
       t.addEventListener('click', function(){ if(bnav) bnav.setActive(t.dataset.tab); });
     });
+  }
+  if(window.AIBIC_TTS && window.BELAGAT_AUDIO_MAP){
+    AIBIC_TTS.setAudioPack('audio/', window.BELAGAT_AUDIO_MAP, 'fusha');
   }
   var sb = document.getElementById('belagatSpotlightSpeak');
   if(sb && window.AIBIC_UI){
