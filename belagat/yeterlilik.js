@@ -233,7 +233,7 @@
       track: 'miftah',
       prompt: 'Miftâh–Telhîs geleneğinde «Telhîsü’l-Miftâh» üzerine yazdığı «el-Mutavvel» ve «el-Muhtasar» şerhleriyle Osmanlı medreselerini şekillendiren âlim kimdir?',
       ar: 'المُطَوَّل وَمُخْتَصَرُ المَعَانِي',
-      opts: ['Sa‘düddîn et-Teftâzânî (ö. 792/1390)', 'Fahreddîn er-Râzî (ö. 606/1210)', 'Ebû Hilâl el-Askerî (ö. 395/1005)', 'İbn Reşîk el-Kayrevânî (ö. 456/1063)'],
+      opts: ['Sa‘düddîn et-Teftâzânî (ö. 792/1390)', 'Fahreddîn er-Râzî (ö. 606/1210)', 'Ebû Hilâl el-Askerî (ö. 400/1009)', 'İbn Reşîk el-Kayrevânî (ö. 456/1063)'],
       ans: 0,
       note: 'Teftâzânî’nin el-Mutavvel’i üzerine Seyyid Şerîf el-Cürcânî ve Hasan Çelebi başta olmak üzere pek çok hâşiye kaleme alınmıştır.'
     },
