@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "电话、手机",
-    "Aynısı (same-same) · susam": "一模一样 · 芝麻",
-    "Arama yapmak": "打电话",
     "Patlıcanlı bir yemek": "一道茄子菜肴",
     "Kırmızı biber": "红辣椒",
     "Ayran": "咸酸奶饮（Ayran）",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "镊子 · 夹子",
     "Jilet · falçata": "剃须刀片 · 美工刀",
     "Yorgun": "疲惫的",
-    "Dikkatsiz": "粗心大意的",
     "Şubeler": "分店、分支机构",
     "Yaprak sarması · üzüm yaprağı": "葡萄叶卷 · 葡萄叶",
     "Kötü": "坏的、糟糕的",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "有线耳机",
     "Reklam": "广告",
     "Tabela": "招牌、指示牌",
-    "Zor duruma düşme": "陷入困境",
     "Çok iyi": "非常好、极佳",
     "Zorba": "恶霸、霸凌者",
     "Hızlı ol!": "快点！",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "喷洒 · 冲水",
     "Az": "少、一点点",
     "Kumanda": "遥控器",
-    "Endişelenmek": "担心、忧虑",
-    "Küsmek": "生气不理人、闹别扭",
     "Devlete muhalif": "反政府的、持不同政见者",
     "Aklı başka yerde olan": "心不在焉的、走神的",
     "Kapak": "盖子",
@@ -186,7 +180,6 @@
     "Kaç": "多少、几",
     "Pipet": "吸管",
     "Kılçık": "鱼刺",
-    "Sonradan anlayana": "（形容）反应慢半拍的人",
     "Bilmiyorum": "我不知道",
     "Ambalaj": "包装",
     "Kül tablası": "烟灰缸",
@@ -789,6 +782,14 @@
     "Plan": "计划",
     "Makara": "线轴、滑轮",
     "Çukur": "坑、洼地",
-    "Mükemmel": "完美、极好"
+    "Mükemmel": "完美、极好",
+    "Cep telefonu dükkânı / aksesuarı": "手机店／手机配件",
+    "Aynısı": "一样（same-same）· 芝麻",
+    "Göz atmak / (internette) gezinmek": "浏览／（上网）冲浪",
+    "Sersem, kafası yerinde değil": "发懵的，脑子不清醒",
+    "Utandırmak, zor durumda bırakmak": "使难堪，使陷入窘境",
+    "Senin için üzüldüm / sana kırgınım": "我为你难过／我在生你的气（视语境）",
+    "Sana kırgınım / sana darıldım": "我在生你的气／跟你闹别扭",
+    "Günaydın uykucu, sonunda uyandın": "早上好，瞌睡虫，终于醒了（比喻：反应迟的人）"
   }
 }

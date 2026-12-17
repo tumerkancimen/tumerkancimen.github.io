@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Puhelin",
-    "Aynısı (same-same) · susam": "Sama asia (same-same) · seesami",
-    "Arama yapmak": "Soittaa puhelu",
     "Patlıcanlı bir yemek": "Munakoisoruoka",
     "Kırmızı biber": "Punainen paprika / chili",
     "Ayran": "Ayran (suolattu jogurttijuoma)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pinsetit · pihdit",
     "Jilet · falçata": "Partaterä · mattoveitsi",
     "Yorgun": "Väsynyt",
-    "Dikkatsiz": "Huolimaton",
     "Şubeler": "Toimipisteet / sivuliikkeet",
     "Yaprak sarması · üzüm yaprağı": "Viininlehtikääryleet · viininlehti",
     "Kötü": "Huono",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Langalliset kuulokkeet",
     "Reklam": "Mainos",
     "Tabela": "Kyltti",
-    "Zor duruma düşme": "Vaikeaan tilanteeseen joutuminen",
     "Çok iyi": "Erittäin hyvä",
     "Zorba": "Kiusaaja / tyranni",
     "Hızlı ol!": "Pidä kiirettä!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "Suihkuttaa · suihkuta vettä",
     "Az": "Vähän",
     "Kumanda": "Kaukosäädin",
-    "Endişelenmek": "Huolestua",
-    "Küsmek": "Loukkaantua / suuttua",
     "Devlete muhalif": "Hallituksen vastainen / oppositiolainen",
     "Aklı başka yerde olan": "Hajamielinen (ajatus muualla)",
     "Kapak": "Kansi",
@@ -186,7 +180,6 @@
     "Kaç": "Kuinka monta / pakene",
     "Pipet": "Pilli",
     "Kılçık": "Kalanruoto",
-    "Sonradan anlayana": "Hitaasti sytyttävälle",
     "Bilmiyorum": "En tiedä",
     "Ambalaj": "Pakkaus",
     "Kül tablası": "Tuhkakuppi",
@@ -789,6 +782,14 @@
     "Plan": "Suunnitelma",
     "Makara": "Rulla / kela",
     "Çukur": "Kuoppa",
-    "Mükemmel": "Erinomainen / täydellinen"
+    "Mükemmel": "Erinomainen / täydellinen",
+    "Cep telefonu dükkânı / aksesuarı": "Puhelinliike / tarvikkeet",
+    "Aynısı": "Sama (same-same) · seesami",
+    "Göz atmak / (internette) gezinmek": "Selata / surffata (netissä)",
+    "Sersem, kafası yerinde değil": "Pökerryksissä, pihalla",
+    "Utandırmak, zor durumda bırakmak": "Nolata, saattaa hankalaan tilanteeseen",
+    "Senin için üzüldüm / sana kırgınım": "Olin pahoillani puolestasi / olen loukkaantunut sinulle (yhteydestä riippuen)",
+    "Sana kırgınım / sana darıldım": "Olen loukkaantunut sinulle / suutuksissa",
+    "Günaydın uykucu, sonunda uyandın": "Huomenta unikeko, vihdoin hereillä (myös: hitaasti tajuavalle)"
   }
 }

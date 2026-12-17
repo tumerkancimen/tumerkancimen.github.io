@@ -79,7 +79,8 @@
     "cahiliye": "Époque préislamique (Jâhiliyya)",
     "emevi": "Débuts de l’Islam & Omeyyades",
     "abbasi": "Âge d’or abbasside",
-    "endulus": "Al-Andalus & Apogée rhétorique",
+    "klasik-zirve": "Apogée classique",
+    "endulus": "Al-Andalus",
     "memluk": "Époque mamelouke & Commentaires",
     "modern": "Nahda & Époque moderne"
   },
@@ -135,7 +136,12 @@
     "asvan": "Assouan",
     "iskenderiye": "Alexandrie",
     "tuzer": "Tozeur",
-    "hartum": "Khartoum"
+    "hartum": "Khartoum",
+    "meriye": "Almería",
+    "birecik": "Birecik (al-Bîra)",
+    "hille": "Hilla",
+    "hama": "Hama",
+    "fustat": "Fostat"
   },
   "tagMeta": {
     "siir": "Poésie",
@@ -172,6 +178,10 @@
     "nahda-modern": {
       "title": "Nahda & Poésie moderne",
       "desc": "Du renouveau d’al-Bârûdî et Shawqî et du romantisme de Mutrân et d’al-Shâbbî, par le Mahjar de Gibran et le vers libre d’al-Sayyâb et al-Malâ’ika, jusqu’à al-Jawâhirî, Kabbani, Darwich et Adonis."
+    },
+    "bedi-bediiyyat": {
+      "title": "Lignée du badîʿ et des badîʿiyyât",
+      "desc": "La science du badîʿ, d’Ibn al-Muʿtazz, al-ʿAskarî, Vatvât et Ibn Abî al-Isbaʿ jusqu’aux maîtres de la badîʿiyya : al-Hillî, Ibn Jâbir al-Andalusî, Ibn Hijja et Ibn Maʿsûm."
     }
   },
   "figures": {
@@ -288,7 +298,7 @@
       "quote": "Voici le chapitre traitant de ce que sont les mots en arabe : le mot est un nom, un verbe ou une particule porteuse de sens."
     },
     "ebu-nuvas": {
-      "hijri": "m. 198/813",
+      "hijri": "m. 198/814",
       "name": "Abû Nuwâs",
       "epithet": "Pionnier de la poésie moderniste abbasside",
       "works": "Dîwân · Zuhdiyyât",
@@ -881,6 +891,34 @@
       "epithet": "Éminent maître contemporain de la rhétorique à al-Azhar",
       "works": "al-Balâgha al-Qur’âniyya fî tafsîr al-Zamakhsharî ; al-I‘jâz al-balâghî ; Dalâlât al-tarâkîb",
       "quote": "Renouvela l’analyse approfondie d’al-Jurjânî et d’al-Zamakhsharî dans Dalâlât al-tarâkîb et al-Balâgha al-Qur’âniyya."
+    },
+    "safiyyuddin-hilli": {
+      "hijri": "m. 750/1349",
+      "name": "Safî al-Dîn al-Hillî",
+      "epithet": "Fondateur du genre de la badîʿiyya",
+      "works": "al-Kāfiya al-Badīʿiyya · Sharḥ al-Kāfiya al-Badīʿiyya",
+      "quote": "Sa Kâfiya badîʿiyya de 145 vers rassemble 151 figures et inaugure la tradition de la badîʿiyya."
+    },
+    "ibn-cabir": {
+      "hijri": "m. 780/1378",
+      "name": "Ibn Jâbir al-Andalusî",
+      "epithet": "Maître andalou pionnier de la badîʿiyya",
+      "works": "al-Ḥulla al-Siyarāʾ (Badīʿiyyat al-ʿUmyān) · Sharḥ Alfiyyat Ibn Mālik",
+      "quote": "Son éloge prophétique al-Hulla al-Siyarâ’ tisse une figure du badîʿ dans chaque vers et ancre la tradition d’al-Andalus jusqu’à Alep et Birecik."
+    },
+    "ibn-hicce": {
+      "hijri": "m. 837/1434",
+      "name": "Ibn Hijja al-Hamawî",
+      "epithet": "Maître encyclopédique du badîʿ, auteur de la Khizânat al-adab",
+      "works": "Khizānat al-Adab wa-Ghāyat al-Arab · Taqdīm Abī Bakr",
+      "quote": "Son commentaire Khizânat al-adab a fait de la tradition de la badîʿiyya une encyclopédie de la rhétorique et du double sens (tawriya)."
+    },
+    "ibn-masum": {
+      "hijri": "m. 1119/1707",
+      "name": "Ibn Maʿsûm al-Madanî",
+      "epithet": "Auteur du compendium de badîʿ en sept volumes Anwâr al-rabîʿ",
+      "works": "Anwār al-Rabīʿ fī Anwāʿ al-Badīʿ · Sulāfat al-ʿAṣr",
+      "quote": "Ses Anwâr al-rabîʿ en sept volumes constituent la grande synthèse de tout le corpus classique du badîʿ et de la badîʿiyya."
     }
   }
 }

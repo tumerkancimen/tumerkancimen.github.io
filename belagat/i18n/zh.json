@@ -98,7 +98,12 @@
     "topic_ekol": "学派流派",
     "topic_modern": "现代与语言学",
     "topic_ogretim": "教学法",
-    "navSite": "首页 ↗"
+    "navSite": "首页 ↗",
+    "listen": "收听",
+    "listenEx": "收听例句",
+    "glossEmpty": "没有与搜索匹配的术语。",
+    "expandAll": "全部展开",
+    "collapseAll": "全部收起"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "藻饰学：辞藻修辞格",

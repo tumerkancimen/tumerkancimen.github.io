@@ -98,7 +98,12 @@
     "topic_ekol": "Schools",
     "topic_modern": "Modern & Linguistics",
     "topic_ogretim": "Pedagogy",
-    "navSite": "Home ↗"
+    "navSite": "Home ↗",
+    "listen": "Listen",
+    "listenEx": "Listen to the example",
+    "glossEmpty": "No concepts match your search.",
+    "expandAll": "Expand all",
+    "collapseAll": "Collapse all"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: Verbal Figures",

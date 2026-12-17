@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Telefoon",
-    "Aynısı (same-same) · susam": "Hetzelfde (same-same) · sesam",
-    "Arama yapmak": "Bellen",
     "Patlıcanlı bir yemek": "Een gerecht met aubergine",
     "Kırmızı biber": "Rode peper / paprika",
     "Ayran": "Ayran (yoghurtdrank)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pincet · tang",
     "Jilet · falçata": "Scheermesje · stanleymes",
     "Yorgun": "Moe",
-    "Dikkatsiz": "Onoplettend",
     "Şubeler": "Filialen / vestigingen",
     "Yaprak sarması · üzüm yaprağı": "Gevulde druivenbladeren · druivenblad",
     "Kötü": "Slecht",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Bedrade oortjes / koptelefoon",
     "Reklam": "Reclame",
     "Tabela": "Uithangbord",
-    "Zor duruma düşme": "In een lastig parket raken",
     "Çok iyi": "Heel goed",
     "Zorba": "Pester / bruut",
     "Hızlı ol!": "Schiet op!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "Spuiten / sproeien · water spuiten",
     "Az": "Weinig",
     "Kumanda": "Afstandsbediening / bediening",
-    "Endişelenmek": "Zich zorgen maken",
-    "Küsmek": "Boos/beledigd zijn en niet meer praten",
     "Devlete muhalif": "Opposant van de staat",
     "Aklı başka yerde olan": "Verstrooid / met gedachten ergens anders",
     "Kapak": "Deksel / dop",
@@ -186,7 +180,6 @@
     "Kaç": "Hoeveel",
     "Pipet": "Rietje",
     "Kılçık": "Visgraat",
-    "Sonradan anlayana": "Voor wie het pas achteraf doorheeft",
     "Bilmiyorum": "Ik weet het niet",
     "Ambalaj": "Verpakking",
     "Kül tablası": "Asbak",
@@ -789,6 +782,14 @@
     "Plan": "Plan",
     "Makara": "Klos / katrol",
     "Çukur": "Kuil / put",
-    "Mükemmel": "Uitstekend / perfect"
+    "Mükemmel": "Uitstekend / perfect",
+    "Cep telefonu dükkânı / aksesuarı": "Telefoonwinkel / accessoires",
+    "Aynısı": "Hetzelfde (same-same) · sesam",
+    "Göz atmak / (internette) gezinmek": "Bladeren / surfen (op internet)",
+    "Sersem, kafası yerinde değil": "Versuft, er niet bij",
+    "Utandırmak, zor durumda bırakmak": "In verlegenheid brengen, in een lastig parket brengen",
+    "Senin için üzüldüm / sana kırgınım": "Ik vond het erg voor je / ik ben boos op je (afhankelijk van context)",
+    "Sana kırgınım / sana darıldım": "Ik ben boos op je / ik ben gekwetst",
+    "Günaydın uykucu, sonunda uyandın": "Goedemorgen slaapkop, eindelijk wakker (ook: tegen wie iets laat doorheeft)"
   }
 }

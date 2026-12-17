@@ -66,6 +66,7 @@
     nextQ: 'Sonraki →',
     seeResult: 'Sonucu gör',
     glossarySearchPh: 'Terim, Arapça veya tanım ara...',
+    listen: 'Dinle', listenEx: 'Şâhidi dinle', glossEmpty: 'Aramanızla eşleşen kavram bulunamadı.', expandAll: 'Tümünü aç', collapseAll: 'Tümünü kapat',
     startQuiz: 'Kavram Testi',
     startCards: 'Çalışma Kartları',
     backToList: '← Sözlük Listesi',
@@ -150,10 +151,48 @@
 
   let pack = null;
   let lang = I18N ? I18N.getLang('tr') : 'tr';
-  const loadPack = I18N ? I18N.createLoader('i18n', '20261228') : () => Promise.resolve(null);
+  const loadPack = I18N ? I18N.createLoader('i18n', '20261231B') : () => Promise.resolve(null);
 
+  // Paketlerde henüz çevrilmemiş arayüz dizeleri için Türkçe yerine İngilizce yedek
+  const UI_EN_FALLBACK = {
+    tabYeterlilik: "Qualifying Exam",
+    yetTitle: "MA & PhD Qualifying Exam Center",
+    yetSub: "Academic qualifying exams in balāgha, maʿānī, bayān, badīʿ, the classical commentary tradition and iʿjāz; earn ornate medals and honours as you pass.",
+    yetMedalsLbl: "Medals & Badges",
+    yetPassedLbl: "Modules Passed",
+    yetTracksTitle: "Qualifying Exam & Practice Modules",
+    yetPassRule: "Pass mark: 70% · Progress is saved in your browser",
+    yetQWord: "questions",
+    yetBestLbl: "Best",
+    yetNotTried: "Not attempted yet",
+    yetStartBtn: "Start exam →",
+    yetGalleryTitle: "Medals, Badges & Academic Honours",
+    yetUnlocked: "earned",
+    yetEarned: "Earned",
+    yetLocked: "Locked",
+    yetPassed: "Qualification Passed!",
+    yetKeepGoing: "Practice Complete",
+    yetNewMedal: "You earned a new medal / honour!",
+    yetBackHub: "Back to the Exam Center",
+    yetStreak: "Streak",
+    yetRight: "Correct!",
+    yetWrong: "Incorrect.",
+    yetMaxRank: "Highest Rank",
+    startCards: "Study Cards",
+    backToList: "← Glossary List",
+    starter20: "Starter (20 Core)",
+    fasikulWord: "Set",
+    backToFasikuls: "← Sets",
+    allYears: "All Years",
+    yr2020: "2020–2026 (Recent)",
+    yr2010: "2010–2019",
+    yr2000: "2000–2009",
+    yrPre: "1999 and earlier",
+    copyIsnad: "Copy ISNAD 2 citation",
+    exportBib: "Download BibTeX (.bib)"
+  };
   function T(k) {
-    return (pack && pack.ui && pack.ui[k]) || UI_TR[k] || k;
+    return (pack && pack.ui && pack.ui[k]) || (lang !== 'tr' && UI_EN_FALLBACK[k]) || UI_TR[k] || k;
   }
   function gCatLabel(c) {
     return (pack && pack.glossaryCats && pack.glossaryCats[c]) || c;
@@ -300,7 +339,7 @@
         </div>
         <div class="row-g">
           <input type="search" id="gSearch" class="inp" value="${esc(gQuery)}" placeholder="${esc(T('glossarySearchPh'))}">
-          <button type="button" class="pill-btn" id="gToggleAll">${gExpandAll ? 'Tümünü kapat' : 'Tümünü aç'}</button>
+          <button type="button" class="pill-btn" id="gToggleAll">${esc(gExpandAll ? T('collapseAll') : T('expandAll'))}</button>
           <button type="button" class="pill-btn is-accent" id="gStartQuiz">${esc(T('startQuiz'))}</button>
         </div>
       </div>
@@ -327,12 +366,12 @@
                   </div>
                   ${lang !== 'en' && x.en ? `<span class="g-term-en">${esc(x.en)}</span>` : ''}
                   <p class="g-desc">${esc(loc.desc)}</p>
-                  ${x.ex ? `<div class="g-ex"><div class="g-ex-row"><span class="ar" lang="ar" dir="rtl">${esc(x.ex)}</span><button type="button" class="g-spk-btn" data-ex-spk="${esc(x.ex)}" aria-label="Şâhidi dinle">${spkIco}<span>Dinle</span></button></div></div>` : ''}
+                  ${x.ex ? `<div class="g-ex"><div class="g-ex-row"><span class="ar" lang="ar" dir="rtl">${esc(x.ex)}</span><button type="button" class="g-spk-btn" data-ex-spk="${esc(x.ex)}" aria-label="${esc(T('listenEx'))}">${spkIco}<span>${esc(T('listen'))}</span></button></div></div>` : ''}
                 </article>`).join('')}
               </div>
             </div>
           </details>`;
-        }).join('') : `<div class="g-card"><p class="g-desc">Aramanızla eşleşen kavram bulunamadı.</p></div>`}
+        }).join('') : `<div class="g-card"><p class="g-desc">${esc(T('glossEmpty'))}</p></div>`}
       </div>
     `;
 

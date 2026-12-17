@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Telefon",
-    "Aynısı (same-same) · susam": "Xuddi oʻzi · kunjut",
-    "Arama yapmak": "Qoʻngʻiroq qilish",
     "Patlıcanlı bir yemek": "Baqlajonli bir taom",
     "Kırmızı biber": "Qizil qalampir",
     "Ayran": "Ayron",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pinset · qisqich",
     "Jilet · falçata": "Ustara tigʻi · kanselyariya pichogʻi",
     "Yorgun": "Charchagan",
-    "Dikkatsiz": "Eʼtiborsiz",
     "Şubeler": "Filiallar",
     "Yaprak sarması · üzüm yaprağı": "Tok doʻlmasi · uzum bargi",
     "Kötü": "Yomon",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Simli quloqchin",
     "Reklam": "Reklama",
     "Tabela": "Peshlavha",
-    "Zor duruma düşme": "Qiyin ahvolga tushish",
     "Çok iyi": "Juda yaxshi",
     "Zorba": "Zoʻravon",
     "Hızlı ol!": "Tezroq boʻl!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "Purkamoq · suv sep",
     "Az": "Oz",
     "Kumanda": "Pult",
-    "Endişelenmek": "Xavotirlanmoq",
-    "Küsmek": "Arazlamoq",
     "Devlete muhalif": "Davlatga muxolif",
     "Aklı başka yerde olan": "Xayoli parishon",
     "Kapak": "Qopqoq",
@@ -186,7 +180,6 @@
     "Kaç": "Nechta / qancha",
     "Pipet": "Naycha (ichimlik uchun)",
     "Kılçık": "Baliq qiltanogʻi",
-    "Sonradan anlayana": "Keyinroq tushunadigan odamga (kech anglovchiga)",
     "Bilmiyorum": "Bilmayman",
     "Ambalaj": "Qadoq / oʻram",
     "Kül tablası": "Kuldon",
@@ -789,6 +782,14 @@
     "Plan": "Reja",
     "Makara": "Gʻaltak",
     "Çukur": "Chuqur",
-    "Mükemmel": "Mukammal / aʼlo"
+    "Mükemmel": "Mukammal / aʼlo",
+    "Cep telefonu dükkânı / aksesuarı": "Mobil telefon doʻkoni / aksessuarlar",
+    "Aynısı": "Xuddi oʻzi (same-same) · kunjut",
+    "Göz atmak / (internette) gezinmek": "Koʻz yugurtirish / (internetda) kezish",
+    "Sersem, kafası yerinde değil": "Gangib qolgan, esi joyida emas",
+    "Utandırmak, zor durumda bırakmak": "Uyaltirmoq, noqulay ahvolga solmoq",
+    "Senin için üzüldüm / sana kırgınım": "Sen uchun xafa boʻldim / sendan ranjidim (vaziyatga qarab)",
+    "Sana kırgınım / sana darıldım": "Sendan ranjidim / sendan arazladim",
+    "Günaydın uykucu, sonunda uyandın": "Xayrli tong, uyquchi, nihoyat uygʻonding (majoziy: kech payqaganga)"
   }
 }

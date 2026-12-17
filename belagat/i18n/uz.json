@@ -98,7 +98,12 @@
     "topic_ekol": "Maktablar",
     "topic_modern": "Zamonaviy & Tilshunoslik",
     "topic_ogretim": "Oʻqitish",
-    "navSite": "Bosh sahifa ↗"
+    "navSite": "Bosh sahifa ↗",
+    "listen": "Tinglash",
+    "listenEx": "Misolni tinglash",
+    "glossEmpty": "Qidiruvingizga mos tushuncha topilmadi.",
+    "expandAll": "Hammasini ochish",
+    "collapseAll": "Hammasini yopish"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badiʼ: lafziy sanʼatlar",

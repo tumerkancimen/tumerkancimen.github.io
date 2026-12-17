@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Telefon",
-    "Aynısı (same-same) · susam": "Det samme (same-same) · sesam",
-    "Arama yapmak": "At ringe op",
     "Patlıcanlı bir yemek": "En ret med aubergine",
     "Kırmızı biber": "Rød peberfrugt",
     "Ayran": "Ayran (yoghurtdrik)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pincet · tang",
     "Jilet · falçata": "Barberblad · hobbykniv",
     "Yorgun": "Træt",
-    "Dikkatsiz": "Uopmærksom",
     "Şubeler": "Filialer",
     "Yaprak sarması · üzüm yaprağı": "Fyldte vinblade · vinblad",
     "Kötü": "Dårlig",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Kablede hovedtelefoner",
     "Reklam": "Reklame",
     "Tabela": "Skilt",
-    "Zor duruma düşme": "At havne i knibe",
     "Çok iyi": "Meget god / rigtig godt",
     "Zorba": "Bølle / tyran",
     "Hızlı ol!": "Skynd dig!",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "At sprøjte · sprøjt vand",
     "Az": "Lidt / få",
     "Kumanda": "Fjernbetjening",
-    "Endişelenmek": "At bekymre sig",
-    "Küsmek": "At blive fornærmet / sur",
     "Devlete muhalif": "Statskritisk / oppositionsmedlem",
     "Aklı başka yerde olan": "Fraværende / med tankerne andetsteds",
     "Kapak": "Låg",
@@ -186,7 +180,6 @@
     "Kaç": "Hvor mange / hvor meget",
     "Pipet": "Sugerør",
     "Kılçık": "Fiskeben",
-    "Sonradan anlayana": "Til en, der fatter det sent",
     "Bilmiyorum": "Jeg ved det ikke",
     "Ambalaj": "Emballage",
     "Kül tablası": "Askebæger",
@@ -789,6 +782,14 @@
     "Plan": "Plan",
     "Makara": "Spole / trisse",
     "Çukur": "Hul / grube",
-    "Mükemmel": "Fremragende / perfekt"
+    "Mükemmel": "Fremragende / perfekt",
+    "Cep telefonu dükkânı / aksesuarı": "Mobilbutik / tilbehør",
+    "Aynısı": "Det samme (same-same) · sesam",
+    "Göz atmak / (internette) gezinmek": "At browse / surfe (på nettet)",
+    "Sersem, kafası yerinde değil": "Omtåget, ikke helt til stede",
+    "Utandırmak, zor durumda bırakmak": "At gøre forlegen, sætte i en svær situation",
+    "Senin için üzüldüm / sana kırgınım": "Jeg havde ondt af dig / jeg er sur på dig (efter kontekst)",
+    "Sana kırgınım / sana darıldım": "Jeg er sur på dig / fornærmet på dig",
+    "Günaydın uykucu, sonunda uyandın": "Godmorgen syvsover, endelig vågen (også: til en, der fatter det sent)"
   }
 }

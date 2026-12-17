@@ -98,7 +98,12 @@
     "topic_ekol": "学派",
     "topic_modern": "現代＆言語学",
     "topic_ogretim": "教育法",
-    "navSite": "ホーム ↗"
+    "navSite": "ホーム ↗",
+    "listen": "聞く",
+    "listenEx": "例文を聞く",
+    "glossEmpty": "検索に一致する用語はありません。",
+    "expandAll": "すべて開く",
+    "collapseAll": "すべて閉じる"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "バディーウ学：語形上の修辞技巧",

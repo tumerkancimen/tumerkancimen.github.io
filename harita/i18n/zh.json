@@ -79,7 +79,8 @@
     "cahiliye": "蒙昧时期",
     "emevi": "伊斯兰初期与倭马亚王朝",
     "abbasi": "阿拔斯黄金时代",
-    "endulus": "安达卢斯与修辞学高峰",
+    "klasik-zirve": "古典鼎盛期",
+    "endulus": "安达卢斯",
     "memluk": "马穆鲁克与注疏时代",
     "modern": "复兴运动（Nahda）与现代"
   },
@@ -135,7 +136,12 @@
     "asvan": "阿斯旺",
     "iskenderiye": "亚历山大",
     "tuzer": "托泽尔",
-    "hartum": "喀土穆"
+    "hartum": "喀土穆",
+    "meriye": "阿尔梅里亚",
+    "birecik": "比雷吉克（比拉）",
+    "hille": "希拉",
+    "hama": "哈马",
+    "fustat": "福斯塔特"
   },
   "tagMeta": {
     "siir": "诗歌",
@@ -172,6 +178,10 @@
     "nahda-modern": {
       "title": "复兴运动与现代诗歌",
       "desc": "从巴鲁迪与邵基的古典复兴、穆特兰与沙比的浪漫主义、纪伯伦的旅美文学、赛亚卜与马拉伊凯的自由诗革命，直至贾瓦希里、卡巴尼、达尔维什与阿多尼斯。"
+    },
+    "bedi-bediiyyat": {
+      "title": "修饰学与“修饰颂诗”谱系",
+      "desc": "从伊本·穆阿塔兹、阿斯卡里、瓦特瓦特与伊本·阿比·伊斯巴，到修饰颂诗（Badiʿiyya）名家希利、伊本·贾比尔·安达卢西、伊本·希加与伊本·马苏姆的修饰学传承。"
     }
   },
   "figures": {
@@ -288,7 +298,7 @@
       "quote": "此章论阿拉伯语之词类：词分名词、动词与表意虚词。"
     },
     "ebu-nuvas": {
-      "hijri": "卒于伊斯兰历 198 年 / 公元 813 年",
+      "hijri": "卒于伊斯兰历 198 年 / 公元 814 年",
       "name": "艾布·努瓦斯（Abu Nuwas）",
       "epithet": "阿拔斯新潮诗派先驱",
       "works": "诗集 · 《苦行诗》（Zuhdiyyat）",
@@ -881,6 +891,34 @@
       "epithet": "当代爱资哈尔修辞学泰斗",
       "works": "《扎马赫沙里经注中的古兰修辞》；《修辞不可模仿性》；《结构之语义》",
       "quote": "在《结构之语义》与《古兰修辞》中复兴了对朱尔贾尼与扎马赫沙里的深度文本细读。"
+    },
+    "safiyyuddin-hilli": {
+      "hijri": "卒于伊斯兰历 750 年 / 公元 1349 年",
+      "name": "萨菲丁·希利（Safi al-Din al-Hilli）",
+      "epithet": "修饰颂诗（Badiʿiyya）体裁的奠基者",
+      "works": "《修饰颂诗》（al-Kafiya al-Badiʿiyya）· 《修饰颂诗注》",
+      "quote": "其145联的《修饰颂诗》（al-Kafiya al-Badiʿiyya）汇集151种修辞格，开启修饰颂诗传统。"
+    },
+    "ibn-cabir": {
+      "hijri": "卒于伊斯兰历 780 年 / 公元 1378 年",
+      "name": "伊本·贾比尔·安达卢西（Ibn Jabir al-Andalusi）",
+      "epithet": "修饰颂诗体裁的安达卢斯先驱",
+      "works": "《华美之衣》（盲人修饰颂诗）· 《伊本·马立克千行诗注》",
+      "quote": "其赞颂先知的《华美之衣》（al-Hulla al-Siyara）每联嵌入一种修辞格，使这一传统从安达卢斯延伸至阿勒颇与比雷吉克。"
+    },
+    "ibn-hicce": {
+      "hijri": "卒于伊斯兰历 837 年 / 公元 1434 年",
+      "name": "伊本·希加·哈马维（Ibn Hijja al-Hamawi）",
+      "epithet": "修饰学百科式大家，《文学宝库》作者",
+      "works": "《文学宝库》（Khizanat al-Adab）· 《艾布·伯克尔优先论》",
+      "quote": "其注疏《文学宝库》（Khizanat al-Adab）将修饰颂诗传统提升为修辞与双关（tawriya）的百科全书。"
+    },
+    "ibn-masum": {
+      "hijri": "卒于伊斯兰历 1119 年 / 公元 1707 年",
+      "name": "伊本·马苏姆·马达尼（Ibn Maʿsum al-Madani）",
+      "epithet": "七卷本修饰学汇编《春之光》作者",
+      "works": "《春之光》（Anwar al-Rabiʿ）· 《时代之醇》（Sulafat al-ʿAsr）",
+      "quote": "七卷本《春之光》（Anwar al-Rabiʿ）是整个古典修饰学与修饰颂诗文献的集大成之作。"
     }
   }
 }

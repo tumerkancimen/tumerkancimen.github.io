@@ -241,7 +241,7 @@
       track: 'miftah',
       prompt: 'Arapça belâgatı Meânî, Beyân ve (ek olarak) Bedî‘ üçlü tasnifine oturtan «Miftâhu’l-Ulûm»un müellifi kimdir?',
       ar: 'مِفْتَاحُ العُلُوم',
-      opts: ['Ebû Ya‘kūb es-Sekkâkî (ö. 626/1229)', 'Zemahşerî (ö. 538/1144)', 'Bâkıllânî (ö. 403/1013)', 'İbn Sinân el-Hafâcî (ö. 466/1074)'],
+      opts: ['Ebû Ya‘kūb es-Sekkâkî (ö. 626/1229)', 'Zemahşerî (ö. 538/1144)', 'Bâkıllânî (ö. 403/1013)', 'İbn Sinân el-Hafâcî (ö. 466/1073)'],
       ans: 0,
       note: 'Sekkâkî, Miftâhu’l-Ulûm’un üçüncü kısmında belâgatı sistematik ders yapısına kavuşturmuş, Kazvînî bunu Telhîs ile özetlemiştir.'
     },
@@ -265,7 +265,7 @@
       track: 'icaz',
       prompt: 'Fesâhatin ses ve kelime düzeyindeki şartlarını mahreç uzaklığı ekseninde inceleyen «Sırrü’l-Fesâha» kime aittir?',
       ar: 'سِرُّ الفَصَاحَة',
-      opts: ['İbn Sinân el-Hafâcî (ö. 466/1074)', 'Rummânî (ö. 384/994)', 'Hattâbî (ö. 388/998)', 'Âmidî (ö. 370/981)'],
+      opts: ['İbn Sinân el-Hafâcî (ö. 466/1073)', 'Rummânî (ö. 384/994)', 'Hattâbî (ö. 388/998)', 'Âmidî (ö. 370/981)'],
       ans: 0,
       note: 'Hafâcî, Halîl b. Ahmed’in mahreç sistemini geliştirerek kelimenin fesâhati için sekiz şart ortaya koymuştur.'
     },
@@ -416,7 +416,7 @@
     },
     {
       track: 'sahid',
-      prompt: '«وَمَنْ رَحْمَتِهِ جَعَلَ لَكُمُ اللَّيْلَ وَالنَّهَارَ لِتَسْكُنُوا فِيهِ وَلِتَبْتَغُوا مِنْ فَضْلِهِ» (Kasas 28/73) âyetinde gece ve gündüzü anıp ardından her birine ait hikmeti sırayla zikretmek hangi bedî‘ sanatıdır?',
+      prompt: '«وَمِنْ رَحْمَتِهِ جَعَلَ لَكُمُ اللَّيْلَ وَالنَّهَارَ لِتَسْكُنُوا فِيهِ وَلِتَبْتَغُوا مِنْ فَضْلِهِ» (Kasas 28/73) âyetinde gece ve gündüzü anıp ardından her birine ait hikmeti sırayla zikretmek hangi bedî‘ sanatıdır?',
       ar: 'جَعَلَ لَكُمُ اللَّيْلَ وَالنَّهَارَ لِتَسْكُنُوا فِيهِ وَلِتَبْتَغُوا مِنْ فَضْلِهِ ﴿القصص: ٧٣﴾',
       opts: ['Leff ü neşr-i müretteb', 'Cem‘ maa’t-tefrîk', 'Teksîm', 'Tecdîd-i istiare'],
       ans: 0,

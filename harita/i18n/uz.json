@@ -79,7 +79,8 @@
     "cahiliye": "Johiliyat davri",
     "emevi": "Ilk Islom va Umaviylar",
     "abbasi": "Abbosiylar Oltin Davri",
-    "endulus": "Andalus va Balogʻat Choʻqqisi",
+    "klasik-zirve": "Klassik choʻqqi davri",
+    "endulus": "Andalus",
     "memluk": "Mamluklar va Sharhlar Davri",
     "modern": "Nahda va Zamonaviy Davr"
   },
@@ -135,7 +136,12 @@
     "asvan": "Asvon",
     "iskenderiye": "Iskandariya",
     "tuzer": "Tuzar",
-    "hartum": "Xartum"
+    "hartum": "Xartum",
+    "meriye": "Almeriya",
+    "birecik": "Birejik (al-Bira)",
+    "hille": "Hilla",
+    "hama": "Hama",
+    "fustat": "Fustot"
   },
   "tagMeta": {
     "siir": "Sheʼriyat",
@@ -172,6 +178,10 @@
     "nahda-modern": {
       "title": "Nahda va Zamonaviy Sheʼriyat",
       "desc": "Borudiy va Shavqiyning uygʻonish davridan Mutron va Shobbiy romantizmi, Jubronning Mahjar adabiyoti, Sayyob va Maloikaning erkin sheʼr inqilobi orqali Javohiriy, Qabboniy, Darvish va Adonisgacha."
+    },
+    "bedi-bediiyyat": {
+      "title": "Badiʼ va badiiyyot silsilasi",
+      "desc": "Ibn al-Muʼtazz, al-Askariy, Vatvot va Ibn Abil-Isbaʼdan badiiyya ustozlari — al-Hilliy, Ibn Jobir al-Andalusiy, Ibn Hijja va Ibn Maʼsumgacha boʻlgan badiʼ ilmi silsilasi."
     }
   },
   "figures": {
@@ -288,7 +298,7 @@
       "quote": "Bu arab tilidagi soʻzlar haqidagi bobdir: soʻz ism, feʼl yoki biror maʼno uchun kelgan harfdir."
     },
     "ebu-nuvas": {
-      "hijri": "vaf. 198/813",
+      "hijri": "vaf. 198/814",
       "name": "Abu Nuvos",
       "epithet": "Abbosiylar yangi sheʼriyati peshqadami",
       "works": "Devon · Zuhdiyot",
@@ -881,6 +891,34 @@
       "epithet": "Zamonaviy Azhar balogʻat maktabining yetakchi ustodi",
       "works": "al-Balogʻatul-Qurʼoniya fi tafsiriz-Zamaxshariy; al-Eʼjozul-balogʻiy; Dalolotut-tarokib",
       "quote": "«Dalolotut-tarokib» va «al-Balogʻatul-Qurʼoniya» asarlarida Jurjoniy hamda Zamaxshariyning chuqur tahliliy mutolaasini qayta jonlantirgan."
+    },
+    "safiyyuddin-hilli": {
+      "hijri": "vaf. 750/1349",
+      "name": "Safiyuddin al-Hilliy",
+      "epithet": "Badiiyya janrining asoschisi",
+      "works": "al-Kofiya al-badiiyya · Sharhul-Kofiya",
+      "quote": "145 baytli «al-Kofiya al-badiiyya»si 151 badiiy sanʼatni jamlab, badiiyya anʼanasini boshlab bergan."
+    },
+    "ibn-cabir": {
+      "hijri": "vaf. 780/1378",
+      "name": "Ibn Jobir al-Andalusiy",
+      "epithet": "Badiiyya janrining andaluslik peshqadami",
+      "works": "al-Hulla as-siyaro (Badiiyyatul-umyon) · Sharhu Alfiyyati Ibn Molik",
+      "quote": "Paygʻambar madhidagi «al-Hulla as-siyaro»si har baytga bir badiʼ sanʼatini toʻqib, anʼanani Andalusdan Halab va Birejikkacha mustahkamlagan."
+    },
+    "ibn-hicce": {
+      "hijri": "vaf. 837/1434",
+      "name": "Ibn Hijja al-Hamaviy",
+      "epithet": "Badiʼ ilmining qomusiy ustozi, «Xizonat al-adab» muallifi",
+      "works": "Xizonat al-adab va gʻoyat al-arab · Taqdimu Abi Bakr",
+      "quote": "«Xizonat al-adab» sharhi badiiyya anʼanasini balogʻat va tavriya qomusiga aylantirgan."
+    },
+    "ibn-masum": {
+      "hijri": "vaf. 1119/1707",
+      "name": "Ibn Maʼsum al-Madaniy",
+      "epithet": "Yetti jildlik «Anvor ar-rabiʼ» badiʼ majmuasi muallifi",
+      "works": "Anvor ar-rabiʼ fi anvoʼil-badiʼ · Sulofat al-asr",
+      "quote": "Yetti jildlik «Anvor ar-rabiʼ» butun klassik badiʼ va badiiyya merosining buyuk sintezidir."
     }
   }
 }

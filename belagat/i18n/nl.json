@@ -98,7 +98,12 @@
     "topic_ekol": "Scholen",
     "topic_modern": "Hedendaags & Taalkunde",
     "topic_ogretim": "Onderwijs",
-    "navSite": "Startpagina ↗"
+    "navSite": "Startpagina ↗",
+    "listen": "Luisteren",
+    "listenEx": "Voorbeeld beluisteren",
+    "glossEmpty": "Geen begrippen gevonden voor je zoekopdracht.",
+    "expandAll": "Alles uitklappen",
+    "collapseAll": "Alles inklappen"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badī‘: klank- en woordfiguren",

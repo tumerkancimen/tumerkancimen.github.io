@@ -9,7 +9,8 @@
   function figDate(f) {
     if (!f) return '';
     const raw = (f.hijri && (f.hijri[lang] || f.hijri.tr)) || '';
-    if (window.AIBIC_DATA) {
+    // Merkezî biçimleyici yalnız TR/AR/EN önekini bilir; diğer dillerde paketteki etiket kullanılır.
+    if (window.AIBIC_DATA && ['tr', 'ar', 'en'].includes(lang)) {
       const sc = AIBIC_DATA.findScholar(f.id || (f.name && f.name.tr));
       if (sc) return AIBIC_DATA.formatDeathDate(sc.deathM, sc.deathH, f.id, lang);
       if (f.year >= 622 && raw && !raw.includes('/') && !/çağdaş|contemporary|معاصر|^d\.\s*19|^b\./i.test(raw)) {
@@ -59,7 +60,8 @@
       quizDoneTitle: 'Tur Tamamlandı!', quizShare: 'Skoru paylaş', quizCopied: 'Skor panoya kopyalandı!',
       quizAgain: 'Yeni serbest tur', quizSeeMap: 'Haritada gör →',
       litSearchPh: 'Tez, makale veya âlim adıyla ara...', litAll: 'Tümü', litTez: 'Tez', litMakale: 'Makale', litKitap: 'Kitap',
-      litOpen: 'Çalışmayı aç ↗', litEmpty: 'Eşleşen çalışma bulunamadı.'
+      litOpen: 'Çalışmayı aç ↗', litEmpty: 'Eşleşen çalışma bulunamadı.',
+      sheetDown: 'Aşağı indir', sheetUp: 'Yukarı çek', sheetToggle: 'Paneli aç veya kapat', srcUnit: 'kaynak'
     },
     ar: {
       back: 'الموقع ↗', backHref: '../ar/index.html',
@@ -100,7 +102,8 @@
       quizDoneTitle: 'اكتملت الجولة!', quizShare: 'مشاركة النتيجة', quizCopied: 'تم نسخ النتيجة!',
       quizAgain: 'جولة جديدة', quizSeeMap: 'عرض في الخريطة ←',
       litSearchPh: 'ابحث في الرسائل والأبحاث أو باسم العالم...', litAll: 'الكل', litTez: 'رسالة جامعية', litMakale: 'مقال محكّم', litKitap: 'كتاب',
-      litOpen: 'فتح الدراسة ↗', litEmpty: 'لا توجد دراسات مطابقة.'
+      litOpen: 'فتح الدراسة ↗', litEmpty: 'لا توجد دراسات مطابقة.',
+      sheetDown: 'اسحب للأسفل', sheetUp: 'اسحب للأعلى', sheetToggle: 'فتح اللوحة أو إغلاقها', srcUnit: 'مصدر'
     },
     en: {
       back: 'Site ↗', backHref: '../en/index.html',
@@ -141,12 +144,13 @@
       quizDoneTitle: 'Round Complete!', quizShare: 'Share score', quizCopied: 'Score copied!',
       quizAgain: 'Play another round', quizSeeMap: 'View on map →',
       litSearchPh: 'Search thesis, article, or scholar...', litAll: 'All', litTez: 'Thesis', litMakale: 'Article', litKitap: 'Book',
-      litOpen: 'Open study ↗', litEmpty: 'No matching studies found.'
+      litOpen: 'Open study ↗', litEmpty: 'No matching studies found.',
+      sheetDown: 'Pull down', sheetUp: 'Pull up', sheetToggle: 'Open or close the panel', srcUnit: 'sources'
     }
   };
 
   const I18N = window.AIBIC_I18N;
-  const loadHaritaPack = I18N ? I18N.createLoader('i18n', '20261228') : () => Promise.resolve(null);
+  const loadHaritaPack = I18N ? I18N.createLoader('i18n', '20261231B') : () => Promise.resolve(null);
   const qs = new URLSearchParams(location.search);
   let lang = I18N ? I18N.getLang('tr') : (['tr', 'ar', 'en'].includes(qs.get('lang')) ? qs.get('lang') : 'tr');
 
@@ -189,15 +193,20 @@
       DATA.trails.forEach((tr) => {
         const pt = pack.trails[tr.id];
         if (pt) {
-          if (pt.title) tr[code] = pt.title;
+          if (pt.title || pt.name) tr[code] = pt.title || pt.name;
           if (pt.desc && tr.desc) tr.desc[code] = pt.desc;
         }
       });
     }
+    // Pakette eksik kalan kayıtlar "undefined" yerine İngilizce görünsün
+    DATA.eras.forEach((e) => { if (!e[code]) e[code] = e.en; });
+    Object.values(DATA.cities).forEach((c) => { if (!c[code]) c[code] = c.en; });
+    if (DATA.tagMeta) Object.values(DATA.tagMeta).forEach((m) => { if (!m[code]) m[code] = m.en; });
+    if (DATA.trails) DATA.trails.forEach((tr) => { if (!tr[code]) tr[code] = tr.en; if (tr.desc && !tr.desc[code]) tr.desc[code] = tr.desc.en; });
     if (pack.figures) {
       DATA.figures.forEach((f) => {
-        const pf = pack.figures[f.id];
-        if (!pf) return;
+        const pf = pack.figures[f.id] || {};
+        ['hijri', 'name', 'epithet', 'works', 'quote'].forEach((k) => { if (f[k] && !pf[k] && !f[k][code]) f[k][code] = f[k].en; });
         if (pf.hijri && f.hijri) f.hijri[code] = pf.hijri;
         if (pf.name && f.name) f.name[code] = pf.name;
         if (pf.epithet && f.epithet) f.epithet[code] = pf.epithet;
@@ -691,7 +700,7 @@
     if (!bar) return;
     const hint = bar.querySelector('.bs-bar-hint');
     const syncHint = () => {
-      if (hint) hint.textContent = sidePanel.classList.contains('is-sheet-open') ? 'Aşağı indir' : 'Yukarı çek';
+      if (hint) hint.textContent = sidePanel.classList.contains('is-sheet-open') ? UI[lang].sheetDown : UI[lang].sheetUp;
     };
     syncHint();
     bar.onclick = () => {
@@ -723,9 +732,9 @@
         const papers = f.papers || [];
 
         sidePanel.innerHTML = `
-          <div class="bs-drag-bar" role="button" tabindex="0" aria-label="Listeyi aç veya kapat">
+          <div class="bs-drag-bar" role="button" tabindex="0" aria-label="${esc(t.sheetToggle)}">
             <span class="bs-grip"></span>
-            <div class="bs-bar-row"><span>${esc(f.name[lang])}</span><span class="bs-bar-hint">Aşağı indir</span></div>
+            <div class="bs-bar-row"><span>${esc(f.name[lang])}</span><span class="bs-bar-hint">${esc(t.sheetDown)}</span></div>
           </div>
           <div class="side-head">
             <span class="detail-badge ${f.type === 'scholar' ? 'is-scholar' : ''}">
@@ -806,9 +815,9 @@
       : `${t.listTitle} (${list.length})`;
 
     sidePanel.innerHTML = `
-      <div class="bs-drag-bar" role="button" tabindex="0" aria-label="Şahsiyet listesini aç veya kapat">
+      <div class="bs-drag-bar" role="button" tabindex="0" aria-label="${esc(t.sheetToggle)}">
         <span class="bs-grip"></span>
-        <div class="bs-bar-row"><span>${esc(heading)}</span><span class="bs-bar-hint">Yukarı çek</span></div>
+        <div class="bs-bar-row"><span>${esc(heading)}</span><span class="bs-bar-hint">${esc(t.sheetUp)}</span></div>
       </div>
       <div class="side-head">
         <h2 class="side-title">${esc(heading)}</h2>
@@ -822,7 +831,7 @@
               ${activeTrailId ? `<span style="color:var(--gold);font-size:0.78rem">${idx + 1}.</span>` : ''}
               ${esc(f.name[lang])}
             </div>
-            <div class="fig-item-sub">${esc(figDate(f))} · ${f.cities.map((cid) => DATA.cities[cid][lang]).join(' · ')}${(f.papers || []).length ? ` · ${f.papers.length} kaynak` : ''}</div>
+            <div class="fig-item-sub">${esc(figDate(f))} · ${f.cities.map((cid) => DATA.cities[cid][lang]).join(' · ')}${(f.papers || []).length ? ` · ${f.papers.length} ${UI[lang].srcUnit}` : ''}</div>
           </div>
           ${lang !== 'ar' ? `<span class="fig-item-ar" lang="ar" dir="rtl">${esc(f.name.ar)}</span>` : ''}
         </button>

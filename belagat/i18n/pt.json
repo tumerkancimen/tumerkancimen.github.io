@@ -98,7 +98,12 @@
     "topic_ekol": "Escolas",
     "topic_modern": "Contemporâneo & Linguística",
     "topic_ogretim": "Ensino",
-    "navSite": "Início ↗"
+    "navSite": "Início ↗",
+    "listen": "Ouvir",
+    "listenEx": "Ouvir o exemplo",
+    "glossEmpty": "Nenhum conceito corresponde à sua pesquisa.",
+    "expandAll": "Expandir tudo",
+    "collapseAll": "Recolher tudo"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "Badīʿ: figuras de dicção (lafẓī)",

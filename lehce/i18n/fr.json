@@ -55,8 +55,6 @@
   },
   "w": {
     "Telefon": "Téléphone",
-    "Aynısı (same-same) · susam": "Pareil (kif-kif) · sésame",
-    "Arama yapmak": "Passer un appel",
     "Patlıcanlı bir yemek": "Plat à base d’aubergines",
     "Kırmızı biber": "Poivron rouge / piment rouge",
     "Ayran": "Ayran (boisson au yaourt salé)",
@@ -88,7 +86,6 @@
     "Cımbız · maşa": "Pince à épiler · pince",
     "Jilet · falçata": "Lame de rasoir · cutter",
     "Yorgun": "Fatigué",
-    "Dikkatsiz": "Inattentif, étourdi",
     "Şubeler": "Succursales, agences",
     "Yaprak sarması · üzüm yaprağı": "Feuilles de vigne farcies · feuilles de vigne",
     "Kötü": "Mauvais",
@@ -121,7 +118,6 @@
     "Kablolu kulaklık": "Écouteurs filaires",
     "Reklam": "Publicité",
     "Tabela": "Enseigne, panneau",
-    "Zor duruma düşme": "Embarras, situation délicate",
     "Çok iyi": "Très bien, excellent",
     "Zorba": "Brute, tyran, caïd",
     "Hızlı ol!": "Dépêche-toi !",
@@ -162,8 +158,6 @@
     "Püskürtmek · su tut": "Asperger · arroser au jet",
     "Az": "Peu",
     "Kumanda": "Télécommande",
-    "Endişelenmek": "S’inquiéter",
-    "Küsmek": "Bouder, se fâcher",
     "Devlete muhalif": "Opposant au régime",
     "Aklı başka yerde olan": "Distrait, la tête ailleurs",
     "Kapak": "Couvercle",
@@ -186,7 +180,6 @@
     "Kaç": "Combien",
     "Pipet": "Paille (pour boire)",
     "Kılçık": "Arête de poisson",
-    "Sonradan anlayana": "À celui qui comprend avec retard",
     "Bilmiyorum": "Je ne sais pas",
     "Ambalaj": "Emballage",
     "Kül tablası": "Cendrier",
@@ -789,6 +782,14 @@
     "Plan": "Plan",
     "Makara": "Bobine, poulie",
     "Çukur": "Fosse, trou",
-    "Mükemmel": "Parfait, excellent"
+    "Mükemmel": "Parfait, excellent",
+    "Cep telefonu dükkânı / aksesuarı": "Boutique de téléphones / accessoires",
+    "Aynısı": "Pareil (same-same) · sésame",
+    "Göz atmak / (internette) gezinmek": "Parcourir / naviguer (sur Internet)",
+    "Sersem, kafası yerinde değil": "Hébété, dans les vapes",
+    "Utandırmak, zor durumda bırakmak": "Embarrasser, mettre dans l’embarras",
+    "Senin için üzüldüm / sana kırgınım": "J’ai eu de la peine pour toi / je t’en veux (selon le contexte)",
+    "Sana kırgınım / sana darıldım": "Je t’en veux / je suis fâché contre toi",
+    "Günaydın uykucu, sonunda uyandın": "Bonjour la marmotte, enfin réveillé (aussi : à qui comprend tard)"
   }
 }
