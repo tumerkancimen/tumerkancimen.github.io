@@ -49,7 +49,10 @@
   var FADE_IN = 0.07, FADE_OUT = 0.14; // video ile tablo arasındaki çapraz geçiş payı
   var TAU = 0.085;    // yumuşatma süresi (sn)
   var conn = navigator.connection || {};
-  var useVideo = !conn.saveData && !/(^|-)2g$/.test(conn.effectiveType || '');
+  // Telefonda (dar ekran), veri tasarrufunda ve yavaş bağlantıda geçiş videoları hiç indirilmez:
+  // tablolar arası yakınlaştırma geçişi kullanılır (≈1,9 MB daha az veri). Masaüstünde video kalır.
+  var narrow = window.matchMedia('(max-width: 768px)').matches;
+  var useVideo = !narrow && !conn.saveData && !/(^|-)2g$/.test(conn.effectiveType || '');
   film.classList.add('film-on');
   film.style.height = (N * SEG * 100) + 'vh';
   var clamp = function (v) { return v < 0 ? 0 : v > 1 ? 1 : v; };
@@ -103,7 +106,7 @@
   window.addEventListener('load', function () { setTimeout(allow, 1500); });
   var warm = function (i) {
     if (!useVideo || !warmOK) return;
-    [i, i + 1, i + 2].forEach(function (k, n) {
+    [i, i + 1].forEach(function (k, n) {
       var v = vids[k];
       if (!v || v.getAttribute('src') || v._warming) return;
       v._warming = true;
