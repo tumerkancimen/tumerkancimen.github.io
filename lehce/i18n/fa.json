@@ -61,7 +61,18 @@
     "timeUp": "زمان تمام شد!",
     "pauseTimer": "توقف",
     "resumeTimer": "ادامه",
-    "streakLbl": "پیاپی"
+    "streakLbl": "پیاپی",
+    "audioFail": "پخش صدا ممکن نشد",
+    "copied": "کپی شد",
+    "learned": "یاد گرفتم",
+    "pronLbl": "تلفظ:",
+    "sortAlpha": "الفبایی لاتین (A–Z)",
+    "sortAr": "ترتیب الفبای عربی",
+    "sortAria": "ترتیب",
+    "sortCat": "بر اساس دسته",
+    "sortDefault": "ترتیب پیشنهادی",
+    "spotLbl": "واژهٔ لهجه‌ای روز",
+    "synsLbl": "مترادف‌ها"
   },
   "w": {
     "Telefon": "تلفن",

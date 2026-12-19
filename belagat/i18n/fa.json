@@ -126,7 +126,19 @@
     "listenEx": "شنیدن شاهد",
     "glossEmpty": "هیچ اصطلاحی با جستجوی شما مطابقت ندارد.",
     "expandAll": "باز کردن همه",
-    "collapseAll": "بستن همه"
+    "collapseAll": "بستن همه",
+    "startCards": "کارت‌های مطالعه",
+    "backToList": "← فهرست اصطلاحات",
+    "starter20": "آغاز (۲۰ اصطلاح پایه)",
+    "fasikulWord": "جزوه",
+    "backToFasikuls": "← جزوه‌ها",
+    "allYears": "همه سال‌ها",
+    "yr2020": "۲۰۲۰–۲۰۲۶ (جدید)",
+    "yr2010": "۲۰۱۰–۲۰۱۹",
+    "yr2000": "۲۰۰۰–۲۰۰۹",
+    "yrPre": "۱۹۹۹ و پیش از آن",
+    "copyIsnad": "کپی ارجاع ISNAD 2",
+    "exportBib": "دریافت BibTeX (.bib)"
   },
   "glossaryCats": {
     "Bedî‘: lafzî sanatlar": "بدیع: آرایه‌های لفظی",
