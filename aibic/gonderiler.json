@@ -1,5 +1,35 @@
 [
   {
+    "tarih": "2026-12-20",
+    "tur": "Reels",
+    "kategori": "edebiyat",
+    "baslik": "Mûsâ ve Hızır: Kehf'in en çok soru sorduran kıssası",
+    "aciklama": "Hz. Mûsâ iki denizin birleştiği yerde bir kul buldu ve ondan öğrenmek istedi: <span class=\"ar\" lang=\"ar\" dir=\"rtl\">إِنَّكَ لَنْ تَسْتَطِيعَ مَعِيَ صَبْرًا</span>. Üç olayın sırrı tek cümlede açılır.",
+    "instagram": "https://www.instagram.com/reel/DhKUTxRNk-O/"
+  },
+  {
+    "tarih": "2026-12-19",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Caveman: yapay zekâyı süssüz konuşturan skill",
+    "aciklama": "Cevap önce gelir, her cümle tek fikir taşır; \"değil\", \"asla\" gibi anlam taşıyan kelimeler ve kod harfi harfine kalır. Projenin kendi denemesinde \"kısa yaz\" talimatına göre yüzde 3, en sıkı modda yüzde 35 daha az çıktı. Apache-2.0, ücretsiz.",
+    "baglantilar": [
+      {
+        "ad": "Caveman (GitHub)",
+        "url": "https://github.com/juliusbrussee/caveman"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DhHvlksG5ry/"
+  },
+  {
+    "tarih": "2026-12-18",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "grill-me: tez planı yazmadan önce seni sorguya çeken skill",
+    "aciklama": "Matt Pocock'un açık kaynak skill'i fikrini karar ağacı gibi açar, tur tur soru sorar ve her sorunun altına kendi önerisini yazıp kararı sana bırakır. Sen \"anlaştık\" demeden plan yazmaz. MIT, ücretsiz.",
+    "instagram": "https://www.instagram.com/p/DhFK3lAn8N1/"
+  },
+  {
     "tarih": "2026-12-17",
     "tur": "Reels",
     "kategori": "edebiyat",
