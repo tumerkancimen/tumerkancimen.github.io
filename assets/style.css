@@ -2824,3 +2824,25 @@ h1 em, h2 em, h3 em,
     font-size: clamp(2.1rem, 10vw, 3.1rem);
   }
 }
+
+/* Klavye kullanıcıları için içeriğe atlama bağlantısı */
+.skip-link {
+  position: fixed;
+  top: 12px;
+  inset-inline-start: 12px;
+  z-index: 1000;
+  padding: 12px 20px;
+  border-radius: var(--radius-pill);
+  background: var(--gold);
+  color: var(--bg);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip-link:focus-visible {
+  transform: none;
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+main:focus { outline: none; }

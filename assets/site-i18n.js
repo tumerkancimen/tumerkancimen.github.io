@@ -9,7 +9,7 @@
   var scriptSrc = (document.currentScript && document.currentScript.src) || '';
   var assetsBase = scriptSrc ? scriptSrc.replace(/site-i18n\.js(?:\?.*)?$/, '') : 'assets/';
   var i18nBase = assetsBase + 'i18n';
-  var loadDict = CORE.createLoader(i18nBase, '20261230');
+  var loadDict = CORE.createLoader(i18nBase, '20261232');
 
   var staticLang = document.documentElement.getAttribute('data-static-lang') || '';
   var pageId = document.documentElement.getAttribute('data-i18n-page') || detectPageId();
