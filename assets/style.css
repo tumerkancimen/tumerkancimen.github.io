@@ -408,6 +408,10 @@ button:focus-visible {
   align-items: center;
   gap: 8px;
 }
+@media (max-width: 1140px) {
+  .nav-mobile-right { display: inline-flex; }
+  .nav-toggle { display: inline-flex; }
+}
 
 .nav-drawer.is-open {
   display: flex;
