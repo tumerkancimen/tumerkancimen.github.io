@@ -66,7 +66,7 @@
     nextQ: 'Sonraki →',
     seeResult: 'Sonucu gör',
     glossarySearchPh: 'Terim, Arapça veya tanım ara...',
-    listen: 'Dinle', listenEx: 'Şâhidi dinle', glossEmpty: 'Aramanızla eşleşen kavram bulunamadı.', expandAll: 'Tümünü aç', collapseAll: 'Tümünü kapat',
+    listen: 'Dinle', irabShort: "İ'râb ↗", irabTitle: "İ'râb Motoru'nda çözümle", listenEx: 'Şâhidi dinle', glossEmpty: 'Aramanızla eşleşen kavram bulunamadı.', expandAll: 'Tümünü aç', collapseAll: 'Tümünü kapat',
     startQuiz: 'Kavram Testi',
     startCards: 'Çalışma Kartları',
     backToList: '← Sözlük Listesi',
@@ -366,7 +366,13 @@
                   </div>
                   ${lang !== 'en' && x.en ? `<span class="g-term-en">${esc(x.en)}</span>` : ''}
                   <p class="g-desc">${esc(loc.desc)}</p>
-                  ${x.ex ? `<div class="g-ex"><div class="g-ex-row"><span class="ar" lang="ar" dir="rtl">${esc(x.ex)}</span><button type="button" class="g-spk-btn" data-ex-spk="${esc(x.ex)}" aria-label="${esc(T('listenEx'))}">${spkIco}<span>${esc(T('listen'))}</span></button></div></div>` : ''}
+                  ${x.ex ? (() => {
+                    const cleanEx = String(x.ex || '').replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+                    const exIrab = /[\u0600-\u06FF]/.test(cleanEx)
+                      ? 'https://tumerkancimen.com/irab-motoru/?q=' + encodeURIComponent(cleanEx.split(/\s+/).slice(0, 18).join(' '))
+                      : '';
+                    return `<div class="g-ex"><div class="g-ex-row"><span class="ar" lang="ar" dir="rtl">${esc(x.ex)}</span><span class="row-g" style="gap:6px;flex-shrink:0"><button type="button" class="g-spk-btn" data-ex-spk="${esc(x.ex)}" aria-label="${esc(T('listenEx'))}">${spkIco}<span>${esc(T('listen'))}</span></button>${exIrab ? `<a class="g-spk-btn g-irab-btn" href="${esc(exIrab)}" target="_blank" rel="noopener" title="${esc(T('irabTitle'))}" style="text-decoration:none">${esc(T('irabShort'))}</a>` : ''}</span></div></div>`;
+                  })() : ''}
                 </article>`).join('')}
               </div>
             </div>
@@ -554,7 +560,12 @@
   function getDoneSet() {
     try { return new Set(JSON.parse(localStorage.getItem(DONE_KEY) || '[]')); } catch (_) { return new Set(); }
   }
-  function saveDoneSet(s) { try { localStorage.setItem(DONE_KEY, JSON.stringify([...s])); } catch (_) {} }
+  function saveDoneSet(s) {
+    try { localStorage.setItem(DONE_KEY, JSON.stringify([...s])); } catch (_) {}
+    if (window.BELAGAT_YETERLILIK && window.BELAGAT_YETERLILIK.scheduleEcoSync) {
+      window.BELAGAT_YETERLILIK.scheduleEcoSync();
+    }
+  }
   let pickedThesis = null;
 
   async function renderReading() {

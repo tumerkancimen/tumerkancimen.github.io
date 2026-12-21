@@ -583,8 +583,64 @@
     }
   }
 
+  function readEcoBelagat() {
+    let done = [], glossary = [];
+    try { done = JSON.parse(localStorage.getItem('belagat_reading_done_v1') || '[]'); } catch (_) {}
+    try { glossary = JSON.parse(localStorage.getItem('belagat_glossary_known_v1') || '[]'); } catch (_) {}
+    return {
+      done: Array.isArray(done) ? done : [],
+      glossary: Array.isArray(glossary) ? glossary : [],
+      yeterlilik: loadState()
+    };
+  }
+
+  function mergeEcoBelagat(localVal, remoteVal) {
+    const l = localVal && typeof localVal === 'object' ? localVal : {};
+    const r = remoteVal && typeof remoteVal === 'object' ? remoteVal : {};
+    const uStr = (a, b) => [...new Set([...(Array.isArray(a) ? a : []), ...(Array.isArray(b) ? b : [])])];
+    const yl = l.yeterlilik && typeof l.yeterlilik === 'object' ? l.yeterlilik : {};
+    const yr = r.yeterlilik && typeof r.yeterlilik === 'object' ? r.yeterlilik : {};
+    const bestScores = {};
+    [yl.bestScores, yr.bestScores].forEach((bs) => {
+      if (!bs || typeof bs !== 'object') return;
+      Object.keys(bs).forEach((k) => { bestScores[k] = Math.max(Number(bestScores[k]) || 0, Number(bs[k]) || 0); });
+    });
+    return {
+      done: uStr(l.done, r.done),
+      glossary: uStr(l.glossary, r.glossary),
+      yeterlilik: {
+        xp: Math.max(Number(yl.xp) || 0, Number(yr.xp) || 0),
+        passed: uStr(yl.passed, yr.passed),
+        bestScores,
+        medals: uStr(yl.medals, yr.medals),
+        totalExams: Math.max(Number(yl.totalExams) || 0, Number(yr.totalExams) || 0)
+      }
+    };
+  }
+
+  function writeEcoBelagat(merged) {
+    if (!merged || typeof merged !== 'object') return;
+    try {
+      if (Array.isArray(merged.done)) localStorage.setItem('belagat_reading_done_v1', JSON.stringify(merged.done));
+      if (Array.isArray(merged.glossary)) localStorage.setItem('belagat_glossary_known_v1', JSON.stringify(merged.glossary));
+      if (merged.yeterlilik) localStorage.setItem(STORAGE_KEY, JSON.stringify(merged.yeterlilik));
+    } catch (_) {}
+  }
+
+  function scheduleEcoSync() {
+    if (window.AIBIC_SYNC) {
+      window.AIBIC_SYNC.scheduleSync('eco_belagat', readEcoBelagat, mergeEcoBelagat, writeEcoBelagat, 1500);
+    }
+  }
+
+  function syncEcoNow() {
+    if (!window.AIBIC_SYNC) return Promise.resolve({ status: 'unavailable' });
+    return window.AIBIC_SYNC.syncNamespace('eco_belagat', readEcoBelagat, mergeEcoBelagat, writeEcoBelagat);
+  }
+
   function saveState(st) {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(st)); } catch (_) {}
+    scheduleEcoSync();
   }
 
   function getRank(xp) {
@@ -698,6 +754,8 @@
   window.BELAGAT_YETERLILIK = {
     spawnConfetti,
     playTone,
+    syncEcoNow,
+    scheduleEcoSync,
     render: function (host, ctx) {
       const { CORE, lang, esc, T, gEntry } = ctx;
       const st = loadState();
@@ -831,7 +889,8 @@
             <div class="yet-kpi"><b>${st.passed.length}/${TRACKS.length}</b><span>${esc(T('yetPassedLbl'))}</span></div>
           </div>
         </div>
-        <div class="row-g" style="justify-content:flex-end;gap:8px;margin:-8px 0 14px;flex-wrap:wrap">
+        <div class="row-g" style="justify-content:flex-end;gap:8px;margin:-8px 0 14px;flex-wrap:wrap;align-items:center">
+          <span id="yetSyncBadge"></span>
           <button type="button" class="pill-btn" id="yetMuteBtn" style="font-size:.8rem;min-height:32px">${isMuted() ? '🔇 Ses Kapalı' : ' Ses Efektleri Açık'}</button>
           <button type="button" class="pill-btn" id="yetExportBtn" style="font-size:.8rem;min-height:32px">⬇ İlerlemeyi Yedekle (JSON)</button>
           <label class="pill-btn" style="font-size:.8rem;min-height:32px;cursor:pointer">⬆ Yedeği Yükle<input type="file" id="yetImportInp" accept=".json" hidden></label>
@@ -883,6 +942,12 @@
         </div>
       `;
 
+      const yetSyncEl = host.querySelector('#yetSyncBadge');
+      if (yetSyncEl && window.AIBIC_SYNC) {
+        window.AIBIC_SYNC.mountBadge(yetSyncEl, {
+          onSync: () => syncEcoNow().then((r) => { if (r && r.localChanged) window.BELAGAT_YETERLILIK.render(host, ctx); return r; })
+        });
+      }
       const muteBtn = host.querySelector('#yetMuteBtn');
       if (muteBtn) muteBtn.onclick = () => { setMuted(!isMuted()); muteBtn.textContent = isMuted() ? '🔇 Ses Kapalı' : ' Ses Efektleri Açık'; if (!isMuted()) playTone('ok'); };
       const expBtn = host.querySelector('#yetExportBtn');
@@ -932,4 +997,7 @@
       });
     }
   };
+  if (window.AIBIC_SYNC && window.AIBIC_SYNC.getSession()) {
+    syncEcoNow();
+  }
 })();

@@ -1,0 +1,46 @@
+{
+  "version": "20261237",
+  "files": [
+    {
+      "canonical": "assets/aibic-data.js",
+      "targets": {
+        "yds-yokdil-arapca": "js/aibic-data.js",
+        "irab-motoru": "aibic-data.js"
+      }
+    },
+    {
+      "canonical": "assets/aibic-ui.js",
+      "targets": {
+        "yds-yokdil-arapca": "js/aibic-ui.js",
+        "irab-motoru": "aibic-ui.js"
+      }
+    },
+    {
+      "canonical": "assets/aibic-tts.js",
+      "targets": {
+        "irab-motoru": "aibic-tts.js"
+      }
+    },
+    {
+      "canonical": "assets/aibic-sync.js",
+      "targets": {
+        "irab-motoru": "aibic-sync.js"
+      }
+    },
+    {
+      "canonical": "assets/i18n-core.js",
+      "targets": {
+        "yds-yokdil-arapca": "js/i18n-core.js",
+        "irab-motoru": "i18n-core.js"
+      }
+    },
+    {
+      "canonical": "assets/tc-walnut.css",
+      "transform": "css-parent-fonts",
+      "targets": {
+        "yds-yokdil-arapca": "css/tc-walnut.css",
+        "irab-motoru": "css/tc-walnut.css"
+      }
+    }
+  ]
+}

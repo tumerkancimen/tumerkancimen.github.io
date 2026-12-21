@@ -15,8 +15,41 @@
 <meta name="theme-color" content="#090604">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/aibic-tool.css?v=20261235">
-<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261236">
-<script>(function(){try{var t=localStorage.getItem('aibic-theme');document.documentElement.dataset.theme='dark';}catch(e){}})();</script>
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261237">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://tumerkancimen.com/lehce/#app",
+      "name": "Aibic Lehçe Sözlüğü",
+      "url": "https://tumerkancimen.com/lehce/",
+      "description": "737 günlük Arapça ve Ürdün lehçesi sözcüğü: anlık arama, okunuş ipuçları, çalışma kartları (flashcard) ve günlük 6'lı eşleştirme oyunu.",
+      "inLanguage": ["tr", "ar-JO", "ar", "en"],
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" },
+      "author": {
+        "@type": "Person",
+        "@id": "https://tumerkancimen.com/#person",
+        "name": "Cevdet Tümerkan Çimen",
+        "url": "https://tumerkancimen.com/"
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "name": "Ürdün & Şam Günlük Arapçası Sözlüğü",
+      "url": "https://tumerkancimen.com/lehce/",
+      "inLanguage": ["tr", "ar-JO", "ar"],
+      "description": "737 günlük Arapça ve Ürdün lehçesi sözcüğü ve deyimi.",
+      "author": { "@id": "https://tumerkancimen.com/#person" }
+    }
+  ]
+}
+</script>
+<script>(function(){try{document.documentElement.dataset.theme='dark';}catch(e){}})();</script>
 <style>
   /* Dictionary grid */
   .w-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:24px}
@@ -203,6 +236,7 @@
 
 <main id="icerik" class="container" tabindex="-1">
   <section class="tool-spotlight" id="lehceSpotlight" aria-label="Günün kelimesi"></section>
+  <div id="lehceSyncBadge" style="display:flex;justify-content:flex-end;margin:-6px 0 12px"></div>
   <section id="lSozluk"></section>
   <section id="lKart" hidden></section>
   <section id="lOyun" hidden></section>
@@ -211,6 +245,7 @@
     <span data-i18n="footCopy">© 2026 Tümerkan Çimen · Ürdün &amp; Şam Lehçesi · Tüm hakları saklıdır. Kaynak gösterilerek alıntı yapılabilir; içeriğin ve verinin toplu olarak kopyalanması ve yeniden yayımlanması yazılı izne tabidir.</span>
     <div class="footer-right">
       <a href="../index.html" data-i18n="footHome">Ana sayfa</a>
+      <a href="../rehber/">Rehberler</a>
       <a href="../belagat/" data-i18n="navBelagat">Belâgat</a>
       <a href="../harita/" data-i18n="navHarita">Harita</a>
       <a href="https://tumerkancimen.com/yds-yokdil-arapca/" data-i18n="navYds">YDS Arapça</a>
@@ -224,10 +259,11 @@
 <script src="../assets/aibic-ui.js?v=20261230"></script>
 <script src="../assets/aibic-theme.js?v=20261228"></script>
 <script src="../assets/aibic-tts.js?v=20261231"></script>
+<script src="../assets/aibic-sync.js?v=20261237"></script>
 <script src="../assets/i18n-core.js?v=20261229"></script>
 <script src="data.js?v=20261231B"></script>
 <script src="audio/map.js?v=20261230"></script>
-<script src="app.js?v=20261231B"></script>
+<script src="app.js?v=20261237"></script>
 <script>
 (function(){
   if(window.AIBIC_UI){

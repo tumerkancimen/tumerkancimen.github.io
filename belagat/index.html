@@ -15,8 +15,42 @@
 <meta name="theme-color" content="#090604">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/aibic-tool.css?v=20261235">
-<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261236">
-<script>(function(){try{var t=localStorage.getItem('aibic-theme');document.documentElement.dataset.theme='dark';}catch(e){}})();</script>
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261237">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://tumerkancimen.com/belagat/#app",
+      "name": "Aibic Belâgat & Edebiyat Atölyesi",
+      "url": "https://tumerkancimen.com/belagat/",
+      "description": "Arap dili, belâgatı ve edebiyatı için 104 kavramlık sözlük, 2.140 akademik makale ve tez kaynakçası, 4 aşamalı okuma yolu, 26 tez önerisi ve 281 temel eser rehberi.",
+      "inLanguage": ["tr", "ar", "en"],
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" },
+      "author": {
+        "@type": "Person",
+        "@id": "https://tumerkancimen.com/#person",
+        "name": "Cevdet Tümerkan Çimen",
+        "url": "https://tumerkancimen.com/"
+      }
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Belâgat & Edebiyat Atölyesi",
+      "url": "https://tumerkancimen.com/belagat/",
+      "inLanguage": ["tr", "ar", "en"],
+      "learningResourceType": ["Glossary", "Bibliography", "Reading List", "Quiz"],
+      "isAccessibleForFree": true,
+      "author": { "@id": "https://tumerkancimen.com/#person" }
+    }
+  ]
+}
+</script>
+<script>(function(){try{document.documentElement.dataset.theme='dark';}catch(e){}})();</script>
 <style>
   /* Cards grid */
   .g-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:32px}
@@ -326,7 +360,10 @@
       <div class="tool-spotlight-ar" lang="ar" dir="rtl">عَلَى قَدْرِ أَهْلِ الْعَزْمِ تَأْتِي الْعَزَائِمُ &nbsp;❖&nbsp; وَتَأْتِي عَلَى قَدْرِ الْكِرَامِ الْمَكَارِمُ</div>
       <div class="tool-spotlight-meta">el-Mütenebbî (ö. 354/965) — Cinâs-ı iştikâk ve mukâbele örneği</div>
     </div>
-    <button type="button" class="pill-btn" id="belagatSpotlightSpeak" aria-label="Beyti dinle">Dinle</button>
+    <div class="row-g" style="gap:8px;flex-wrap:wrap">
+      <button type="button" class="pill-btn" id="belagatSpotlightSpeak" aria-label="Beyti dinle">Dinle</button>
+      <a class="pill-btn" href="https://tumerkancimen.com/irab-motoru/?q=%D8%B9%D9%8E%D9%84%D9%8E%D9%89%20%D9%82%D9%8E%D8%AF%D9%92%D8%B1%D9%90%20%D8%A3%D9%8E%D9%87%D9%92%D9%84%D9%90%20%D8%A7%D9%84%D9%92%D8%B9%D9%8E%D8%B2%D9%92%D9%85%D9%90%20%D8%AA%D9%8E%D8%A3%D9%92%D8%AA%D9%90%D9%8A%20%D8%A7%D9%84%D9%92%D8%B9%D9%8E%D8%B2%D9%8E%D8%A7%D8%A6%D9%90%D9%85%D9%8F%20%D9%88%D9%8E%D8%AA%D9%8E%D8%A3%D9%92%D8%AA%D9%90%D9%8A%20%D8%B9%D9%8E%D9%84%D9%8E%D9%89%20%D9%82%D9%8E%D8%AF%D9%92%D8%B1%D9%90%20%D8%A7%D9%84%D9%92%D9%83%D9%90%D8%B1%D9%8E%D8%A7%D9%85%D9%90%20%D8%A7%D9%84%D9%92%D9%85%D9%8E%D9%83%D9%8E%D8%A7%D8%B1%D9%90%D9%85%D9%8F" target="_blank" rel="noopener">İ'râb Motoru'nda çözümle ↗</a>
+    </div>
   </section>
   <section id="secSozluk"></section>
   <section id="secKaynakca" hidden></section>
@@ -338,6 +375,7 @@
     <span data-i18n="footCopy">© 2026 Tümerkan Çimen · Belâgat &amp; Edebiyat Atölyesi · Tüm hakları saklıdır. Kaynak gösterilerek alıntı yapılabilir; içeriğin ve verinin toplu olarak kopyalanması ve yeniden yayımlanması yazılı izne tabidir.</span>
     <div class="footer-right">
       <a href="../index.html" data-i18n="footHome">Ana sayfa</a>
+      <a href="../rehber/">Rehberler</a>
       <a href="../harita/" data-i18n="navHarita">Harita</a>
       <a href="../lehce/" data-i18n="navLehce">Lehçe Sözlüğü</a>
       <a href="https://tumerkancimen.com/yds-yokdil-arapca/" data-i18n="navYds">YDS Arapça</a>
@@ -350,12 +388,13 @@
 <script src="../assets/aibic-data.js?v=20261230"></script>
 <script src="../assets/aibic-ui.js?v=20261230"></script>
 <script src="../assets/aibic-tts.js?v=20261231"></script>
+<script src="../assets/aibic-sync.js?v=20261237"></script>
 <script src="../assets/aibic-theme.js?v=20261228"></script>
 <script src="../assets/i18n-core.js?v=20261229"></script>
 <script src="data-core.js?v=20261230"></script>
 <script src="audio/map.js?v=20261232"></script>
-<script src="yeterlilik.js?v=20261231B"></script>
-<script src="app.js?v=20261231B"></script>
+<script src="yeterlilik.js?v=20261237"></script>
+<script src="app.js?v=20261237"></script>
 <script>
 (function(){
   if(window.AIBIC_UI){
