@@ -26,11 +26,18 @@ Services offered: Arabic–Turkish translation and editing (academic and general
 ## Projects
 
 - Geography of Arabic Poetry & Rhetoric: interactive historical atlas of 105 Arabic poets and rhetoricians across 57 cities, 7 lineages, 115 papers, and an author-work game (https://tumerkancimen.com/harita/)
-- Balāgha & Literature Workshop: 104 rhetoric terms with quiz, 2,140 searchable academic references, a 4-stage reading path with 26 thesis proposals, and 281 core books (https://tumerkancimen.com/belagat/)
-- Jordanian & Levantine Arabic Dictionary: 800 everyday Arabic words and expressions from field notes in Jordan with audio, flashcards, and a daily 6-pair match game (https://tumerkancimen.com/lehce/)
-- Aibic İ'râb Motoru: web app that analyzes Arabic words and sentences for morphology (sarf), syntax (nahw), semantics and rhetoric (https://tumerkancimen.com/irab-motoru/)
-- Aibic YDS Arapça: offline-capable PWA and Android app with 1,076 leveled questions (A1–C1), timed 180-min mock exams, click-to-translate Arabic readings, SRS vocabulary and cloud sync for YDS and YÖKDİL Arabic (https://tumerkancimen.com/yds-yokdil-arapca/)
+- Balāgha & Literature Workshop: 104 rhetoric terms with quiz, 2,140 searchable academic references, a 4-stage reading path with 26 thesis proposals, 281 core books, direct I‘rāb Engine links on examples, and optional cloud sync (https://tumerkancimen.com/belagat/)
+- Jordanian & Levantine Arabic Dictionary: 737 everyday Arabic words and expressions from field notes in Jordan with audio, flashcards, daily 6-pair match game, I‘rāb Engine links, and optional cloud sync (https://tumerkancimen.com/lehce/)
+- Aibic İ'râb Motoru: installable PWA web app that analyzes Arabic words and sentences for morphology (sarf), syntax (nahw), semantics and rhetoric, with favorites and optional cloud sync (https://tumerkancimen.com/irab-motoru/)
+- Aibic YDS Arapça: offline-capable PWA and Android app with 1,076 leveled questions (A1–C1, category-chunked lazy loading), timed 180-min mock exams, click-to-translate Arabic readings, SRS vocabulary and cloud sync for YDS and YÖKDİL Arabic (https://tumerkancimen.com/yds-yokdil-arapca/)
 - Claude skills: [academic research assistant](https://github.com/tumerkancimen/akademik-arastirma-asistani) (İSNAD 2 citation style), [YDS–YÖKDİL study assistant](https://github.com/tumerkancimen/yds-arapca-calisma-asistani), [question bank generator](https://github.com/tumerkancimen/question-bank)
+
+## Study guides (Turkish)
+
+- [Arabic Rhetoric & YDS/YÖKDİL Guides](https://tumerkancimen.com/rehber/): Index of structured study guides built directly from Aibic datasets
+- [Arabic Rhetorical Devices Guide](https://tumerkancimen.com/rehber/belagat-sanatlari.html): 87 concepts across Ma‘ānī, Bayān, Badī‘, and Faṣāḥah with classical examples and I‘rāb Engine links
+- [Top YDS & YÖKDİL Arabic Particles, Conjunctions & Prepositional Verbs](https://tumerkancimen.com/rehber/yds-arapca-edatlar-baglaclar.html): Frequency-ranked tables (35 verbs, 35 prepositions/particles, 30 conjunctions) from past exam scans
+- [YDS & YÖKDİL Arabic 17 Core Grammar Topics Summary](https://tumerkancimen.com/rehber/yds-arapca-dilbilgisi-ozeti.html): Rules, vocalized examples, and exam tips for the 17 core Arabic grammar topics
 
 ## Literary writing (Turkish)
 

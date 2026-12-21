@@ -1,0 +1,26 @@
+name: Site Bütünlük ve SEO Kontrolü
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: JS, i18n, sitemap, JSON-LD ve iç link kontrolü
+        run: node scripts/check-site.mjs
+      - name: aibic gönderi listesi eşleşmesi
+        run: python3 aibic/uret.py --kontrol

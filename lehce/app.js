@@ -81,7 +81,9 @@
     learned: "Öğrenildi",
     copied: "Kopyalandı",
     audioFail: "Ses çalınamadı",
-    spotLbl: "Günün Lehçe Kelimesi"
+    spotLbl: "Günün Lehçe Kelimesi",
+    irabShort: "İ'râb ↗",
+    irabTitle: "İ'râb Motoru'nda çözümle"
   };
 
   const CAT_KEYS = ['all', 'mutfak', 'ev', 'sehir', 'ifade', 'fiil', 'duygu'];
@@ -111,7 +113,9 @@
     learned: "Learned",
     copied: "Copied",
     audioFail: "Audio could not be played",
-    spotLbl: "Dialect Word of the Day"
+    spotLbl: "Dialect Word of the Day",
+    irabShort: "I‘rāb ↗",
+    irabTitle: "Analyze in I‘rāb Engine"
   };
   function T(k) {
     return (pack && pack.ui && pack.ui[k]) || (lang !== 'tr' && UI_EN_FALLBACK[k]) || UI_TR[k] || k;
@@ -123,12 +127,37 @@
     if (lang === 'tr' || !pack || !pack.w) return w.tr;
     return pack.w[w.tr] || w.tr;
   }
+  function irabUrl(arText) {
+    const clean = String(arText || '').replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!/[\u0600-\u06FF]/.test(clean)) return '';
+    return 'https://tumerkancimen.com/irab-motoru/?q=' + encodeURIComponent(clean.split(/\s+/).slice(0, 18).join(' '));
+  }
 
   const KNOWN_KEY = 'lehce_known_v1';
   function getKnown() {
     try { return new Set(JSON.parse(localStorage.getItem(KNOWN_KEY) || '[]')); } catch (_) { return new Set(); }
   }
-  function saveKnown(s) { try { localStorage.setItem(KNOWN_KEY, JSON.stringify([...s])); } catch (_) {} updateStats(); }
+  function mergeEcoLehce(localVal, remoteVal) {
+    const l = localVal && Array.isArray(localVal.known) ? localVal.known : [];
+    const r = remoteVal && Array.isArray(remoteVal.known) ? remoteVal.known : [];
+    return { known: [...new Set([...l, ...r])] };
+  }
+  function writeEcoLehce(merged) {
+    if (!merged || !Array.isArray(merged.known)) return;
+    try { localStorage.setItem(KNOWN_KEY, JSON.stringify(merged.known)); } catch (_) {}
+    updateStats();
+  }
+  function syncEcoLehce() {
+    if (!window.AIBIC_SYNC) return Promise.resolve({ status: 'unavailable' });
+    return window.AIBIC_SYNC.syncNamespace('eco_lehce', () => ({ known: [...getKnown()] }), mergeEcoLehce, writeEcoLehce);
+  }
+  function saveKnown(s) {
+    try { localStorage.setItem(KNOWN_KEY, JSON.stringify([...s])); } catch (_) {}
+    updateStats();
+    if (window.AIBIC_SYNC) {
+      window.AIBIC_SYNC.scheduleSync('eco_lehce', () => ({ known: [...getKnown()] }), mergeEcoLehce, writeEcoLehce, 1500);
+    }
+  }
   function updateStats() {
     if ($('#stTotal')) $('#stTotal').textContent = DATA.length;
     if ($('#stKnown')) $('#stKnown').textContent = getKnown().size;
@@ -237,6 +266,7 @@
           <div class="w-foot">
             <button type="button" class="w-mini-btn" data-spk="${i}" title="${esc(T('listen'))}" aria-label="${esc(T('listen'))}">${SPK_SVG}<span>${esc(T('listen'))}</span></button>
             <button type="button" class="w-mini-btn" data-cp="${i}" title="${esc(T('copy'))}">${esc(T('copy'))}</button>
+            ${irabUrl(w.ar) ? `<a class="w-mini-btn" href="${esc(irabUrl(w.ar))}" target="_blank" rel="noopener" title="${esc(T('irabTitle'))}" style="text-decoration:none">${esc(T('irabShort'))}</a>` : ''}
             <button type="button" class="w-mini-btn" data-kn="${esc(w.ar)}" style="${known.has(w.ar) ? 'border-color:var(--emerald);color:var(--emerald)' : ''}">${known.has(w.ar) ? esc(T('learned')) : '+'}</button>
           </div>
         </article>`).join('')}
@@ -436,6 +466,7 @@
         </div>
         <div class="row-g" style="justify-content:center;margin-top:16px;gap:10px;flex-wrap:wrap">
           <button type="button" class="pill-btn" id="fcSpk">${SPK_SVG}<span>${esc(T('listen'))}</span></button>
+          ${irabUrl(w.ar) ? `<a class="pill-btn" href="${esc(irabUrl(w.ar))}" target="_blank" rel="noopener" title="${esc(T('irabTitle'))}" style="text-decoration:none">${esc(T('irabShort'))}</a>` : ''}
           <button type="button" class="pill-btn is-emerald" id="fcKnow">${esc(isKnown ? T('knownDone') : T('markKnown'))}</button>
           <button type="button" class="pill-btn is-accent" id="fcNext">${esc(T('nextCard'))}</button>
         </div>
@@ -642,10 +673,24 @@
         '<div class="tool-spotlight-ar" lang="ar" dir="rtl">' + esc(w.ar) + '</div>' +
         '<div class="tool-spotlight-meta"><strong>' + esc(meaning(w)) + '</strong>' + (w.p ? ' · ' + esc(w.p) : '') + '</div>' +
       '</div>' +
-      '<button type="button" class="pill-btn" id="lehceSpotSpeak">' + (window.AIBIC_UI ? AIBIC_UI.icon('volume-2', 16) : '') + '<span>' + esc(T('listen')) + '</span></button>';
+      '<div class="row-g" style="gap:8px;flex-wrap:wrap">' +
+        '<button type="button" class="pill-btn" id="lehceSpotSpeak">' + (window.AIBIC_UI ? AIBIC_UI.icon('volume-2', 16) : '') + '<span>' + esc(T('listen')) + '</span></button>' +
+        (irabUrl(w.ar) ? '<a class="pill-btn" href="' + esc(irabUrl(w.ar)) + '" target="_blank" rel="noopener" style="text-decoration:none">' + esc(T('irabShort')) + '</a>' : '') +
+      '</div>';
     const sp = $('#lehceSpotSpeak');
     if (sp) sp.onclick = () => speakAr(w.ar, sp);
   })();
+  if (window.AIBIC_SYNC && $('#lehceSyncBadge')) {
+    const syncCtrl = window.AIBIC_SYNC.mountBadge($('#lehceSyncBadge'), {
+      onSync: () => syncEcoLehce().then((r) => { if (r && r.localChanged && activeTab === 'sozluk') renderDict(); return r; })
+    });
+    if (window.AIBIC_SYNC.getSession()) {
+      syncEcoLehce().then((r) => {
+        if (syncCtrl) syncCtrl.update(r && r.status === 'error' ? 'error' : 'synced');
+        if (r && r.localChanged && activeTab === 'sozluk') renderDict();
+      });
+    }
+  }
   document.querySelectorAll('[data-ltab]').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.ltab)));
   updateStats();
   applyLanguage(lang);
