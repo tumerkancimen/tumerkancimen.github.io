@@ -1,5 +1,19 @@
 [
   {
+    "tarih": "2026-12-21",
+    "tur": "Reels",
+    "kategori": "arac",
+    "baslik": "Şâmile'yi Antigravity'e bağla: 4 adımda MCP",
+    "aciklama": "Şâmile'nin resmî ücretsiz MCP adresi (mcp.shamela.ws) Gemini'de değil Antigravity'de çalışıyor. Kurulum, ayar dosyası ve \"shamela\" bağlantısının kontrolü dört adımda. Alıntıyı yine de kitabın kendisinden doğrula.",
+    "baglantilar": [
+      {
+        "ad": "Şâmile MCP rehberi",
+        "url": "https://shamela.ws/mcp-guide/"
+      }
+    ],
+    "instagram": "https://www.instagram.com/reel/DhM5GFqtJ5t/"
+  },
+  {
     "tarih": "2026-12-20",
     "tur": "Reels",
     "kategori": "edebiyat",
