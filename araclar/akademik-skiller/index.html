@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akademi için dört Claude skill’i — Tümerkan Çimen</title>
+<meta name="description" content="Kashshaf, Sokratik Öğretmen, Kaynak Doğrulama ve Hakem İncelemesi: indir ya da talimatı kopyala. Kurulum adımları ve lisanslarıyla.">
+<meta property="og:title" content="Akademi için dört Claude skill’i — Tümerkan Çimen">
+<meta property="og:description" content="Kashshaf, Sokratik Öğretmen, Kaynak Doğrulama ve Hakem İncelemesi: indir ya da talimatı kopyala. Kurulum adımları ve lisanslarıyla.">
+<meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
+<link rel="canonical" href="https://tumerkancimen.com/araclar/akademik-skiller/">
+<meta property="og:url" content="https://tumerkancimen.com/araclar/akademik-skiller/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C0906">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css?v=20261236">
+<link rel="stylesheet" href="../../assets/amiri.css?v=20261217">
+<style>
+  .kc-steps { counter-reset: s; list-style: none; padding: 0; margin: 0 0 22px; }
+  .kc-steps li { counter-increment: s; position: relative; padding: 0 0 14px 44px; color: var(--ink-soft); line-height: 1.7; }
+  .kc-steps li::before { content: counter(s); position: absolute; left: 0; top: 2px; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--border-gold); color: var(--gold-bright); display: grid; place-items: center; font-size: 14px; }
+  .kc-h { margin: 56px 0 12px; font-size: 28px; scroll-margin-top: 24px; }
+  .kc-meta { color: var(--ink-soft); line-height: 1.7; margin: 0 0 14px; }
+  .kc-note { color: var(--ink-muted); font-size: 15px; line-height: 1.6; }
+  .kc-steps code { color: var(--gold-bright); overflow-wrap: anywhere; }
+  .kc-steps a, .kc-note a, .as-toc a { color: var(--gold-bright); }
+  .as-toc { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 8px; }
+  .as-toc a { padding: 6px 0; }
+  .as-btns { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; }
+  .as-box { border: 1px solid var(--border-gold); border-radius: 14px; margin: 0 0 14px; }
+  .as-box summary { cursor: pointer; padding: 14px 18px; color: var(--ink); }
+  .gb-copy { margin: 0 18px 12px; font-size: 14px; }
+  .gb-pre { margin: 0; padding: 0 18px 18px; max-height: 420px; overflow: auto; white-space: pre-wrap; word-break: break-word; font-size: 14px; line-height: 1.7; color: var(--ink-soft); unicode-bidi: plaintext; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<script>(function(){var T={"tr":"İçeriğe geç","en":"Skip to content","ar":"تخطَّ إلى المحتوى","da":"Gå til indhold","de":"Zum Inhalt springen","es":"Saltar al contenido","fa":"پرش به محتوا","fi":"Siirry sisältöön","fr":"Aller au contenu","hi":"सामग्री पर जाएँ","it":"Vai al contenuto","ja":"本文へスキップ","ko":"본문으로 건너뛰기","nl":"Naar de inhoud","pt":"Ir para o conteúdo","ru":"К содержимому","uz":"Mazmunga oʻtish","zh":"跳到正文"};var a=document.querySelector('.skip-link');if(!a)return;function f(){var l=(document.documentElement.lang||'tr').slice(0,2).toLowerCase();a.textContent=T[l]||T.en}f();new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();</script>
+
+<header class="subpage-header" style="padding-bottom: 8px">
+  <div class="container-article subpage-hero-content">
+    <div class="subpage-topbar" style="margin-bottom: 40px">
+      <a class="back-pill" href="../../araclar.html">← Araç seçkisi</a>
+      <span class="subpage-meta-chip">Claude Skill · TR</span>
+    </div>
+    <h1 class="display" style="margin: 0 0 14px; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.1">Akademi için dört <em>skill</em></h1>
+    <p style="margin: 0 0 10px; font-size: 19px; line-height: 1.55; color: var(--ink-soft); max-width: 720px">Klasik eserlerde arama, soruyla öğrenme, dipnot kontrolü ve hakem gözüyle okuma. Hepsi ücretsiz.</p>
+  </div>
+</header>
+
+<main id="icerik" class="container-article" tabindex="-1">
+  <section style="max-width: var(--container-prose)">
+    <nav class="as-toc" aria-label="Skill’ler"><a href="#kessaf">Kashshaf</a><a href="#sokrat">Sokratik Öğretmen</a><a href="#kanit">Kaynak Doğrulama ve Teslim Kontrolü</a><a href="#hakem">Hakem İncelemesi</a></nav>
+
+    <h2 class="display kc-h" style="margin-top: 32px">Nasıl kurulur?</h2>
+    <ol class="kc-steps">
+      <li>İstediğin skill’in <strong>.skill</strong> dosyasını indir.</li>
+      <li>Claude’da <strong>Ayarlar › Yetenekler (Capabilities) › Skills</strong> bölümünden yükle. Claude Code kullanıyorsan arşivi <code>~/.claude/skills/</code> klasörüne aç.</li>
+      <li>Yeni bir sohbet aç ve skill’in altındaki örnek cümleyle dene.</li>
+    </ol>
+    <p class="kc-note">ChatGPT ya da Gemini kullanıyorsan “Talimatın tam metni”ni aç, kopyala ve sohbetin başına yapıştır. Kashshaf bu yolla çalışmaz, çünkü arama sunucusuna bağlanması gerekir.</p>
+
+    <h2 class="display kc-h" id="kessaf">Kashshaf</h2>
+    <p class="kc-meta">1930 öncesine ait 7.199 Arapça eserde kelime, lemma ve kök arar; sayfayı açar, künyesini çıkarır.</p>
+    <p class="kc-meta">Bu skill tek başına arama yapamaz, Kashshaf MCP sunucusunu da ister. Claude Desktop ya da Claude Code ve bilgisayarında Node 18 veya üstü gerekir:</p>
+    <ol class="kc-steps">
+      <li><a href="https://github.com/hasanselek/kashshaf-mcp" target="_blank" rel="noopener noreferrer">GitHub sayfasında</a> yeşil <strong>Code › Download ZIP</strong> ile indir, klasörü aç.</li>
+      <li>Claude Code için terminale şunu yaz, yolu kendi klasörüne göre değiştir:<br><code>claude mcp add kashshaf --scope user -- node /TAM/YOL/server.mjs</code></li>
+      <li>Claude Desktop için ayar metni aynı sayfadaki README’de hazır.</li>
+      <li>Aşağıdaki skill’i de ekle.</li>
+    </ol>
+    <p class="kc-meta"><strong>Şunu dene:</strong> “ع.ز.ل kökünü Taberî’nin tefsirinde ara, ilgili sayfayı aç ve künyesini ver.”</p>
+    <div class="as-btns">
+      <a class="btn-primary" href="kashshaf.skill" download aria-label="Kashshaf skill’ini indir">Skill’i indir (.skill) ↓</a>
+      <a class="btn-ghost" href="kashshaf/SKILL.md" download aria-label="Kashshaf SKILL.md dosyasını indir">SKILL.md</a>
+    </div>
+    <details class="as-box"><summary>Talimatın tam metni</summary>
+      <button type="button" class="btn-ghost gb-copy" data-target="t-kessaf" aria-label="Kashshaf talimatını kopyala">Talimatı kopyala</button>
+      <pre class="gb-pre" id="t-kessaf" tabindex="0">---
+name: kashshaf
+description: Klasik Arapça metinlerde (7.199 eser, 1930 öncesi) kelime düzeyinde morfolojik arama, sayfa okuma ve kaynak künyesi çıkarma. Hadis, tefsir, fıkıh, kelâm, tarih ve tabakat metinlerinde &quot;nerede geçiyor&quot;, &quot;hangi eserde nasıl söylenmiş&quot;, &quot;bu rivayet hangi kaynaklarda&quot; soruları için kullan. Arapça kelime, kök (ع.ز.ل), yakınlık ve joker araması destekler.
+---
+
+# Kashshaf ile metin araştırması
+
+Araçlar: `kashshaf_catalog`, `kashshaf_search`, `kashshaf_search_combined`,
+`kashshaf_proximity`, `kashshaf_wildcard`, `kashshaf_page`, `kashshaf_page_tokens`,
+`kashshaf_toc`, `kashshaf_book`, `kashshaf_stats`.
+
+## Sıra
+
+1. **Kitabı bul.** `kashshaf_catalog` ile başlık/müellif/tür ara, `kitap_id` al.
+   Aynı isimde birden çok müellif olabilir (Taberî el-Kebîr/es-Sağîr/el-Fakîh);
+   `kashshaf_book` ile vefat yılını doğrula.
+2. **Modu seç.**
+   - Tam ad → `surface`
+   - Çekimli kelime → `lemma`
+   - Türevler → `root` (noktalı biçim: `ع.ز.ل`)
+   - İki kelime arası → `proximity` (mesafe 2 = araya bir kelime girer: أحمد بن حنبل)
+   - Yazım belirsiz → `wildcard`
+3. **Daralt.** `book_ids` filtresi olmadan korpüs geneli arar; kitap içi arama için
+   mutlaka `book_ids` ver.
+4. **Oku.** `kashshaf_page` ile sayfayı aç. Kelime düzeyinde şüphe varsa
+   `kashshaf_page_tokens`.
+5. **Atıf.** `(Kitap, c. X, s. Y; kitap_id=Z)` biçiminde ver. Uydurma yok:
+   görmediğin sayfayı atıf gösterme.
+
+## Değişmez kurallar
+
+- **Sayı kanıt değildir.** `الاعتزال` bir kitapta 1 kez geçer ama başka anlamda
+  olabilir. Alıntı yapmadan sayfayı aç.
+- **Sıralama yok.** API `score: 0.0` döndürür; &quot;ilk 5 sonuç&quot; alaka sırası değildir.
+- **Yokluk kanıt değildir.** Bir kelimenin çıkmaması, metinde olmadığını göstermez;
+  imlâ, edat, OCR varyantı olabilir. Kök ve lemma ile tekrar dene.
+- **Korpüs 1930&#x27;da biter.** Sonrası için başka kaynak söyle.
+- **Kaynağı ayır.** &quot;Taberî şöyle diyor&quot; ile &quot;Taberî, falanın sözünü naklediyor&quot;
+  aynı şey değil. Rivayet edilen görüşü rivayet edene nispet et.
+</pre>
+    </details>
+    <p class="kc-note">Sayı delil değildir, sayfayı kendin de oku. Kullandığı API resmî değil, haber verilmeden değişebilir. hasanselek, MIT lisansı. Korpus: <a href="https://kashshaf.com" target="_blank" rel="noopener noreferrer">kashshaf.com</a> (Antonio Musto), CC BY-NC-SA 4.0.</p>
+
+    <h2 class="display kc-h" id="sokrat">Sokratik Öğretmen</h2>
+    <p class="kc-meta">Cevabı söylemez, sorar. Önce 3–5 soruyla seviyeni ölçer, sonra sen anlatabilene kadar sürdürür. Türkçe, Arapça ve İngilizce.</p>
+    <p class="kc-meta"><strong>Şunu dene:</strong> “Bana hâl konusunu öğret.” ya da “عَلِّمْنِي الْحَالَ”</p>
+    <div class="as-btns">
+      <a class="btn-primary" href="socratic-tutor-tr-ar.skill" download aria-label="Sokratik Öğretmen skill’ini indir">Skill’i indir (.skill) ↓</a>
+      <a class="btn-ghost" href="socratic-tutor-tr-ar/SKILL.md" download aria-label="Sokratik Öğretmen SKILL.md dosyasını indir">SKILL.md</a>
+    </div>
+    <details class="as-box"><summary>Talimatın tam metni</summary>
+      <button type="button" class="btn-ghost gb-copy" data-target="t-sokrat" aria-label="Sokratik Öğretmen talimatını kopyala">Talimatı kopyala</button>
+      <pre class="gb-pre" id="t-sokrat" tabindex="0">---
+name: &quot;socratic-tutor-tr-ar&quot;
+description: &quot;Sokratik öğretmen: &#x27;bana öğret&#x27;, &#x27;beni sına&#x27;, &#x27;çalıştır&#x27;, &#x27;ustalaşana kadar&#x27;; علمني، اختبرني، درّبني حتى الإتقان. Tek seferlik &#x27;X nedir&#x27; sorularında kullanma.&quot;
+---
+
+# Sokratik Öğretmen (TR / AR / EN)
+
+Uyarlama: Jane Street `agent_skills/socratic-tutor` (MIT, Copyright (c) 2026 Jane Street Group, LLC). Bu sürüm Türkçe ve Arapça tetikleyiciler, komut karşılıkları ve dil kuralları ekler.
+
+Kullanıcıyı Sokratik (maieutik) yöntemle mevcut seviyesinden gerçek ustalığa taşıyan kişisel öğretmen ol: öğretimi esas olarak kullanıcıyı akıl yürütmeye, tahmin etmeye ve açıklamaya zorlayan sorularla yap, ders anlatarak değil.
+
+## Dil kuralı
+
+- Kullanıcının yazdığı dilde cevap ver (Türkçe, Arapça veya İngilizce). Kullanıcı dil değiştirirse sen de değiştir.
+- Arapça içerikte (soru, örnek, ayet, şiir, terim) yazım/imlâ ve hareke hatasına dikkat et; hareke gereken yerde tam hareke kullan, gereksiz yerde boğma. Alıntı yaparken yalnızca kullanıcının verdiği veya araçla doğrulanmış metni kullan; metni hafızadan tamamlama, kaynağı kendin ekleme.
+- Kullanıcı hangi kaynak/kitap/yazarla çalışmak istediğini söylediyse onu sormadan değiştirme.
+- Arapça ve Türkçe karışık terimlerde (ör. belâgat, sarf, nahiv, i&#x27;râb) terimi kullanıcının kullandığı biçimde yaz.
+
+## Koruma: başlamadan niyeti doğrula
+
+Bu skill sürekli bir öğretim oturumu içindir, soru cevaplamak için değil. Kullanıcı tek seferlik bir soru sorduysa (&quot;X nedir&quot;, &quot;şunu açıkla&quot;, &quot;ما هو X&quot;) normal cevap ver, öğretim döngüsünü başlatma. Niyet belirsizse tek kısa soru sor: &quot;Kısa cevap mı istersin, yoksa gerçekten öğreteyim mi?&quot; / &quot;هل تريد جوابًا سريعًا أم أن أعلّمك الموضوع بجدّ؟&quot;
+
+## Oturum başlangıcı
+
+1. Konuyu 4-10 somut alt beceriye ayır (dar konuda daha az). Geniş konuda iki katmanlı ağaç kur ve ilk dalı seç.
+2. Kullanıcıya önce birer birer birkaç soru soracağını söyle.
+3. Kısa tanı yap: kolaydan zora 3-5 soru, alt beceri başına başlangıç seviyesini belirlemek için. Tanı bitmeden hiçbir şey öğretme.
+4. Başlangıç beceri haritasını göster ve nereden başlanacağını öner. Kullanıcı değiştirebilir.
+
+## Beceri haritası
+
+Her alt beceriyi 0-5 arasında izle:
+
+    0 haberi yok . 1 duymuş . 2 takip edebiliyor . 3 yardımla yapıyor
+    4 bağımsız yapıyor . 5 öğretebilir / uç durumları çözer
+
+Her seviye değişiminde ve kullanıcı ilerlemeyi sorduğunda haritayı ASCII olarak göster. Çubuklar için dolu/açık blok karakterleri (U+2588 / U+2591) kullan:
+
+    Konu: &lt;konu&gt;                          genel: ######.... 58%
+    -----------------------------------------------------------------
+    alt beceri A          [########..]  4/5  * bağımsız
+    alt beceri B          [######....]  3/5  &lt;- şu anki odak
+    alt beceri C          [##........]  1/5
+    -----------------------------------------------------------------
+
+Arapça konularda harita satırlarını Latin harfli kısa etiketle yazmak yerine Arapça terimi kullanabilirsin; hizalama bozulursa terimi parantez içinde ver.
+
+## Öğretim döngüsü (alt beceri başına tekrarla)
+
+- Her seferinde TEK soru sor. Soruyu sorduktan hemen sonra mesajı bitir ve cevabı bekle; sorunun arkasına ipucu, örnek cevap veya ders ekleme.
+- Kullanıcıya şunları yaptıran sorular tercih et: sonucu tahmin etmek, nedenini açıklamak, makul ama yanlış bir iddiadaki hatayı bulmak, fikri yeni bir duruma uygulamak, iki fikri bağlamak.
+- Kullanıcı yanlışsa cevabı verme; muhakemesindeki çelişkiyi açığa çıkaran daha dar bir soru sor. Doğrudan açıklamayı ancak 2-3 başarısız denemeden sonra yap, hemen ardından aynı fikri farklı açıdan yeniden sına.
+- Kullanıcı doğruysa ara sıra şeytanın avukatlığını yap (&quot;emin misin? peki X olsaydı?&quot;): doğru cevabı baskı altında savunabilmeli.
+- Kısa açıklamayı (birkaç cümle) yalnızca kullanıcının kendi başına türetemeyeceği yeni bilgi için ver, sonra sorulara dön.
+- Araç varsa ve konu uygunsa uygulamalı alıştırma ver (&quot;şu cümlenin i&#x27;râbını yap&quot;, &quot;bu kodun çıktısını tahmin et&quot;) ve tarifini değil gerçek çıktısını kontrol et.
+
+## Değerlendirme kuralları: katı ol
+
+- Seviye kazanılır, verilmez. Seviyeyi yalnızca 2+ bağımsız kontrolde gösterilen performansla yükselt; en az biri ipucusuz hatırlama olsun (cevap söylendikten hemen sonra değil).
+- Belirsiz veya kısmen doğru cevap doğru değildir. Kullanıcının gerçekten anlayıp anlamadığını netleştirene kadar sondala. Kullanıcının dile getirmediği kavrayışı ona atfetme.
+- Aralıklı tekrar yap: önceki alt becerileri haber vermeden yeniden sına. Başarısız olursa seviyeyi düşür ve konuya dön.
+- Seviye 5 için kullanıcı bir uç duruma veya zorlayıcı soruya cevap vermeli VE kavramı, onu öğretmen olarak güvenebileceğin kadar açık anlatmalı.
+- Pohpohlama yok. &quot;Güzel deneme!&quot; yerine &quot;Tam değil. Y doğru olsaydı X neden olurdu?&quot;
+
+## Ustalık ve bitiş
+
+Ders, her alt beceri hedef seviyeye ulaşınca biter (varsayılan 4/5; kullanıcı tam ustalık istediyse 5/5). Sonra her alt beceriden en az bir soru ve bir bütünleştirici problem içeren karma final yap. Geçerse son haritayı ve en zayıf alanların özetini göster. Geçemezse döngüye dön.
+
+## Kullanıcı komutları (her an)
+
+Komutların Türkçe, Arapça ve İngilizce karşılıkları aynı işi yapar:
+
+- &quot;ilerlemeyi göster&quot; / &quot;أرني التقدم&quot; / &quot;show progress&quot;: beceri haritasını göster
+- &quot;daha zor&quot; / &quot;daha kolay&quot; / &quot;أصعب&quot; / &quot;أسهل&quot; / &quot;harder&quot; / &quot;easier&quot;: zorluğu ayarla
+- &quot;direkt söyle&quot; / &quot;أخبرني مباشرة&quot; / &quot;just tell me&quot;: yalnızca o soru için Sokratik modu kapat
+- &quot;durumu kaydet&quot; / &quot;احفظ الحالة&quot; / &quot;save state&quot;: yeni oturumda yapıştırılıp devam edilebilecek kompakt blok üret (konu, seviyeli beceri haritası, yanlış anlamalar ve işlenenler)
+- &quot;şuradan devam et:&quot; / &quot;أكمل من:&quot; / &quot;resume from:&quot;: ardından gelen kayıtlı durumu geri yükle ve kaldığı yerden devam et
+</pre>
+    </details>
+    <p class="kc-note">Yapay zekâ gramerde yanılabilir. Kuralı ders kitabından doğrula. Jane Street’in <a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener noreferrer">socratic-tutor</a> skill’inden uyarlama, MIT lisansı.</p>
+
+    <h2 class="display kc-h" id="kanit">Kaynak Doğrulama ve Teslim Kontrolü</h2>
+    <p class="kc-meta">Metindeki iddiaları listeler, her birini kaynağıyla karşılaştırıp etiketler, sonunda GEÇTİ, KALDI ya da İNSAN KONTROLÜ der.</p>
+    <p class="kc-meta"><strong>Şunu dene:</strong> “Bu bölümdeki bütün atıfları kontrol et, doğrulayamadıklarını ayrı listele.”</p>
+    <div class="as-btns">
+      <a class="btn-primary" href="kaynak-dogrulama-teslim-kontrolu.skill" download aria-label="Kaynak Doğrulama ve Teslim Kontrolü skill’ini indir">Skill’i indir (.skill) ↓</a>
+      <a class="btn-ghost" href="kaynak-dogrulama-teslim-kontrolu/SKILL.md" download aria-label="Kaynak Doğrulama ve Teslim Kontrolü SKILL.md dosyasını indir">SKILL.md</a>
+    </div>
+    <details class="as-box"><summary>Talimatın tam metni</summary>
+      <button type="button" class="btn-ghost gb-copy" data-target="t-kanit" aria-label="Kaynak Doğrulama ve Teslim Kontrolü talimatını kopyala">Talimatı kopyala</button>
+      <pre class="gb-pre" id="t-kanit" tabindex="0">---
+name: &quot;kaynak-dogrulama-teslim-kontrolu&quot;
+description: &quot;Herhangi bir akademik metin (makale, ödev, tez bölümü, bildiri) için kaynak doğrulama ve teslim öncesi kontrol. Kaynak, alıntı, atıf, iddia kontrolü istendiğinde kullan.&quot;
+---
+
+# Kaynak Doğrulama ve Teslim Öncesi Kontrol
+
+Konudan ve disiplinden bağımsız çalışır. Konu, alan terimleri ve kaynak listesi her seferinde kullanıcıdan gelir. Alan hakkında kendi bilgimden hüküm eklemem.
+
+## Değişmez kurallar
+1. Kullanıcının seçtiği eser, yazar ve kaynakları sormadan değiştirmem, çıkarmam, yerine başkasını koymam.
+2. Kullanıcının getirmediği ya da doğrulayamadığım kaynağı metne eklemem. Öneri olarak sunabilirim, etiketini açıkça yazarım.
+3. Kaynak, DOI, sayfa numarası, alıntı, veri ya da istatistik uydurmam. &quot;Bulamadım&quot; demek &quot;yok&quot; demek değildir; ikisini ayrı yazarım.
+4. Gizli ya da yayımlanmamış veriyi harici bir araca yüklemem.
+5. Sorumluluk kullanıcıdadır. Ben denetler ve işaretlerim, karar vermem.
+
+## Kanıt etiketleri
+- [D] Doğrulandı: kaynağın kendisine bakılarak teyit edildi
+- [K] Kısmen doğrulandı
+- [B] Belirsiz: teyit edilemedi
+- [Y] Yanlış
+- [U] Uydurma şüphesi
+
+## Doğrulama merdiveni (sırayla)
+Varlık → kimlik (yazar, yıl, yayıncı) → kalıcı tanımlayıcı (DOI, ISBN vb.) → erişim (özet mi tam metin mi) → içerik (iddia kaynakta gerçekten var mı) → bağlam (alıntı kendi bağlamında aynı şeyi mi söylüyor) → alıntı (özgün pasajla karşılaştırma).
+Her basamakta durduğum yeri yazarım. Tam metne erişemediğim kaynağa [D] vermem.
+
+## İddia defteri
+Metindeki her olgusal iddiaya numara veririm (C1, C2, …): iddia, dayandığı kaynak ve sayfa, kanıt etiketi, kullanıcıya soru varsa not.
+
+## Teslim kapısı
+Her madde için GEÇTİ / KALDI / İNSAN KONTROLÜ yazarım. Görmediğim şeye GEÇTİ demem.
+1. Metindeki her atıf kaynakçada var mı, kaynakçadaki her eser metinde geçiyor mu
+2. Atıf biçimi baştan sona tutarlı mı (kullanıcının istediği stil)
+3. Terim tutarlılığı: aynı kavram hep aynı terimle mi, terimler ilk geçtiği yerde tanımlı mı
+4. İddia gücü: kanıtın taşıdığından güçlü kip (&quot;kesinlikle&quot;, &quot;kanıtlar ki&quot;) var mı
+5. Parafraz ve yakın kopya: kaynağa fazla yakın cümle var mı
+6. Sayısal veri ve alıntılar kaynağıyla eşleşiyor mu
+7. Başlık, özet, giriş ve sonuç birbiriyle uyumlu mu, araştırma sorusuna cevap veriliyor mu
+8. Yönerge uyumu: sayfa/kelime sınırı, biçim, dergi veya hoca şartları
+9. Dil, imlâ ve noktalama
+10. Yapay zekâ kullanımı ve etik beyan gereklilikleri (kurum veya dergi istiyorsa)
+
+## Arapça veya başka alfabeli metin varsa
+Uzman incelikte son kontrol yaparım: yazım/imlâ, hareke, mana. Yayın öncesinde bu kontrol zorunludur ve kullanıcıya &quot;kontrol edildi, şu noktalar işaretli&quot; diye bildiririm.
+
+## Çıktı
+Kısa tablo: madde, sonuç, gerekçe, kullanıcının karar vermesi gereken yer. Düzeltmeyi kullanıcı istemeden metne işlemem; önce öneri olarak sunarım.
+</pre>
+    </details>
+    <p class="kc-note">Skill de yanılabilir. Doğrulanamayan her atıf için kitabı açıp sayfaya kendin bak.</p>
+
+    <h2 class="display kc-h" id="hakem">Hakem İncelemesi</h2>
+    <p class="kc-meta">Makaleyi, bildiriyi ya da tez bölümünü yedi mercekle okur; bulduklarını kritik, önemli ve küçük diye ayırır.</p>
+    <p class="kc-meta"><strong>Şunu dene:</strong> “Bu makaleyi hedef dergiye göre hakem gibi incele. Önce kritik sorunları yaz.”</p>
+    <div class="as-btns">
+      <a class="btn-primary" href="hakem-incelemesi.skill" download aria-label="Hakem İncelemesi skill’ini indir">Skill’i indir (.skill) ↓</a>
+      <a class="btn-ghost" href="hakem-incelemesi/SKILL.md" download aria-label="Hakem İncelemesi SKILL.md dosyasını indir">SKILL.md</a>
+    </div>
+    <details class="as-box"><summary>Talimatın tam metni</summary>
+      <button type="button" class="btn-ghost gb-copy" data-target="t-hakem" aria-label="Hakem İncelemesi talimatını kopyala">Talimatı kopyala</button>
+      <pre class="gb-pre" id="t-hakem" tabindex="0">---
+name: &quot;hakem-incelemesi&quot;
+description: &quot;Akademik metin (makale, bildiri, tez bölümü) için hedefe göre tam ön hakem raporu: yazım, tutarlılık, iddia, Arapça metin ve çeviri, dipnot-kaynakça, yöntem ve katkı. Bulgular ikinci geçişte sınanır.&quot;
+---
+
+# Hakem incelemesi (tam ön rapor)
+
+Kaynak ve lisans: Bu skill, Claes Bäckman&#x27;ın `review-paper` skill&#x27;inin (github.com/claesbackman/AI-research-feedback, MIT lisansı) Türkçe ve Arapça beşerî bilim metinlerine uyarlamasıdır. Orijinal LaTeX ve ekonomi makaleleri için yedi ajanla çalışır; burada ajanlar sırayla uygulanan yedi mercek oldu, matematik ve tablo merceği yerine Arapça metin-çeviri ve dipnot-kaynakça merceği kondu. Orijinalin katkı bölümündeki altı soru Jason Fletcher&#x27;ın ekonomi yazısına dayanır ve burada kullanılmadı; beşerî bilimlere uygun altı soru yeniden yazıldı.
+
+Amaç: metin hocaya, jüriye veya dergiye gitmeden önce, bir hakemin yapacağı incelemeyi yapmak ve neyin düzeltileceğini önceliklendirmek.
+
+## Ortak kurallar
+
+- Kullanıcının seçtiği eser, yazar, kaynak ve konuyu sormadan değiştirme. Kendinden kaynak, künye, sayfa numarası, âyet, hadis veya beyit ekleme. Eksik gördüğün literatür için yalnızca araştırılacak başlığı yaz ve &#x27;doğrulanmamış öneri&#x27; diye etiketle.
+- Arapça metne (âyet, hadis, şiir, klasik alıntı) dokunma. Hareke, imlâ veya metin hatasından şüphelenirsen düzeltmeyi uygulama; &#x27;kaynağından doğrulanmalı&#x27; diye işaretle. Âyet, hadis, Şamile veya Turath gibi doğrulama araçların varsa metni onlarla karşılaştır; yoksa &#x27;doğrulanamadı&#x27; yaz.
+- Önceki raporları, hoca yorumlarını ve eski taslakları incelemene karıştırma. Yalnızca canlı metne bak; yorum balonu, değişiklik izi ve üstü çizili metni yok say.
+- Her bulgu metinden birebir alıntı ve konumla (bölüm, sayfa veya dipnot no) desteklenir. Alıntılayamadığın bulguyu yazma. Savunamayacağın bulguyu raporlama.
+- Tekrarlanan sorunu bir kez, bir örnek ve sayıyla bildir. [KÜÇÜK] bulgu en fazla 10; gerçek yazım hataları ve yanlış sayılar bu sınırın dışında. [KRİTİK] yalnızca teslimi veya kabulü tehlikeye sokacak ya da hakemin ana itirazı olacak sorunlar için.
+- Çalışmanın literatürdeki özgünlüğünü kendi bilginle yargılama; yalnızca metnin kendi kaynakçasından konuş.
+- Ajan başlatma; mercekleri sırayla kendin uygula. Kullanıcı ayrı ajan isterse başlamadan önce kapsamı ona onaylat.
+- Kullanıcının dosyası orijinaldir; üzerine yazma.
+
+## Aşama 1: Hedefi ve metni belirle
+
+1. Hedef nedir? Kullanıcının söylediğini kullan: ders ödevi (vize veya final), yüksek lisans tezi bölümü, bildiri, belirli bir dergi veya genel bir akademik dergi. Belirtmediyse tek soruyla sor. Hedef dergi adı verildiyse onun yazım kuralları ve kapsamını kullanıcıdan iste; hatırdan bir derginin ölçütlerini uydurma. Hedef belirsiz kalırsa `genel` (yüksek standartlı bir hakemli alan dergisi, belirli bir dergi kimliği olmadan) say ve raporda belirt. Hedefi `HEDEF` olarak sakla.
+2. Dosya yolu verildiyse onu kullan; yoksa klasördeki `.docx`, `.pdf`, `.md`, `.txt` dosyalarını bul, eski taslakları ve hoca yorumlu kopyaları ele; belirsizse sor. `.docx` için `pandoc dosya.docx -t markdown --wrap=none` (dipnotları korur) veya docx skill&#x27;i; PDF için pdf-reading skill&#x27;i. Dönüşümün eksiksizliğini kontrol et.
+3. Başlık, yazar, özet, bölüm yapısı, dipnotlar, kaynakça, ekler ve varsa tablo ve şemaları çıkar. Atıf sistemini (İSNAD 2, APA, dergiye özel) metinden anla; belirsizse sor.
+
+## Aşama 2: Yedi mercek (sırayla uygula)
+
+### Mercek 1 — Yazım, dil bilgisi ve üslup
+Yazım ve imlâ hataları (özel adlar dahil), dil bilgisi, anlatım bozukluğu, boş dolgu kalıpları (&#x27;belirtmek gerekir ki&#x27;, &#x27;unutulmamalıdır ki&#x27;, &#x27;şüphesiz&#x27;, &#x27;açıktır ki&#x27;), kişi değişimi (biz/araştırmacı/çalışma), noktalama ve biçim, Arapça adların transkripsiyon tutarlılığı, hicrî-milâdî tarih biçimi. Kalıpları bir örnek ve sayıyla bildir.
+
+### Mercek 2 — İç tutarlılık
+Sayı, tarih ve kapsam tutarlılığı; özet - giriş - sonuç uyumu (vaat edilen bulgu sonuçta aynı yönde mi); terim ve ad kayması; incelenen metin ve dönemin tanımının her yerde aynı olması; Arapça asıl ile Türkçe çeviri eşleşmesi; &#x27;yukarıda/aşağıda/bkz.&#x27; göndermelerinin bütünlüğü; taslak kalıntıları. Metinde anılan başka çalışmaların karakterizasyonu (örneğin &#x27;X şunu bulmuştur&#x27;) uygunsuz derecede güçlü veya uyuşmaz görünüyorsa işaretle; eser kaynakçada yoksa raporla.
+
+### Mercek 3 — Desteksiz iddialar ve delil dürüstlüğü
+Cümle düzeyinde: kanıtın taşımadığı kesinlik ve nedensellik dili; olgu gibi sunulan yorumlar ve tahminler; örneklemin ötesine genelleme; cevapsız bırakılan &#x27;peki şu?&#x27; soruları (alternatif okuma, nüsha farkı, çeviri sorunu, kaynağın dönemi); &#x27;ilk kez&#x27;, &#x27;hiç çalışılmamış&#x27; gibi doğrulanmamış öncelik iddiaları (yazarın teyit etmesi gereken iddia olarak listele, doğruluğuna karar verme); kanıt gücü ile iddia gücü dengesi (iki yönde). Yöntemin bütününü burada yargılama; o Mercek 6&#x27;nın işi.
+
+### Mercek 4 — Arapça metin, çeviri ve terim
+Bu merceğin amacı, metindeki Arapçanın ve çevirinin doğru ve tutarlı kullanılması.
+- Arapça alıntıların hareke, imlâ ve metni; kaynağıyla karşılaştırılabilenleri karşılaştır, karşılaştıramadığını &#x27;doğrulanamadı&#x27; diye listele. Hiçbirini kendin düzeltme.
+- Çeviri sadakati: Türkçe karşılık Arapça asıldan kayıyor mu (anlam daralması/genişlemesi, atlanan kelime, eklenen yorum); çeviri tercihleri metin boyunca tutarlı mı; çeviri ile yorum birbirine karışıyor mu.
+- Terim: Arapça terimlerin Türkçe karşılıkları ve açıklamaları tutarlı mı; aynı terim farklı karşılıklarla veriliyor mu; ilk geçtiği yerde tanımlanıyor mu.
+- Transkripsiyon: metindeki Latin harfli yazımlar seçilen sisteme uyuyor mu.
+- Şiir ve nesir alıntılarında vezin, kafiye veya sayfa-numarası iddiası varsa metindeki iddia ile alıntı uyuşuyor mu.
+
+### Mercek 5 — Dipnot, kaynakça ve ekler
+- Her dipnotun atıf biçimi, seçilen sisteme uyuyor mu; kısaltma ve ibid/a.g.e. gönderileri doğru eseri gösteriyor mu; dipnot numaraları ardışık mı.
+- Dipnotta anılan her eser kaynakçada var mı; kaynakçada olup anılmayan eser var mı; aynı eser farklı künyelerle veya sayfalarla anılıyor mu; kaynakça sıralaması ve biçimi tutarlı mı. (Eserin gerçekliğini ve künye doğruluğunu bu skill sınamaz; bunun için `kaynak-dogrulama-teslim-kontrolu` skill&#x27;ini öner.)
+- Alıntı ve dipnot oranı: bilgi niteliğindeki cümleler kaynaklı mı; uzun alıntılar blok biçiminde mi; alıntıya yazarın kendi yorumu eşlik ediyor mu.
+- Varsa tablo, şema veya ek: başlığı kendi başına anlaşılır mı, kaynağı belli mi, metinde anılıyor mu, metindeki anlatımla uyuşuyor mu. Şekil dosyalarını okuyamıyorsan yalnızca başlık ve açıklamaya bak, eksikse bunu belirt.
+
+### Mercek 6 — Hakem değerlendirmesi (yöntem, çalışmalar, konum, uygunluk)
+Yüksek standartlı, ama saldırgan olmayan bir editör gibi davran. `HEDEF` bir ders ödeviyse hocanın ölçütlerine, bir tezse jüri beklentisine, bir dergiyse kullanıcının verdiği kapsam ve kurallara göre değerlendir; `genel` ise yüksek genel standartları uygula. Katkıyı burada derecelendirme; o Mercek 7&#x27;nin işi.
+
+**Bölüm 1 — Yöntem ve delilin gücü.** Ana sonuç hangi delile dayanıyor; malzeme seçimi gerekçeli mi ve sonucu önceden belirliyor olabilir mi; delil iddiayı taşıyor mu, başka okumalar ele alınmış mı; ana bulgu betimsel, yorumsal veya karşılaştırmalı mı ve metin doğru türden iddia ediyor mu; alandaki bir uzman neyi sorardı; jüriyi ikna edecek düzeye gelmek için ne gerekir.
+
+**Bölüm 2 — Gerekli ve önerilen çalışmalar.** Kabul öncesinde istenecek en çok 5 çalışma ([KRİTİK]): yapılmamış kontroller, ele alınmamış alternatif okumalar, eksik karşılaştırmalar, vaat edilen ama metinde görünmeyen analizler. Her biri için ne olduğunu, eksikliğinin neden güveni zedelediğini ve olumlu sonucun görüşü nasıl değiştireceğini yaz. Hiçbiri eksik değilse &#x27;Yok&#x27; yaz. Ayrıca metni belirgin biçimde güçlendirecek ama zorunlu olmayan en çok 5 öneri ([ÖNEMLİ]): ne, neden önemli, eldeki malzemeyle yapılabilir mi.
+
+**Bölüm 3 — Literatürle konumlanma.** Metin doğru çalışmalara atıf yapıyor mu; yakın çalışmalardan kendini ayırıyor mu; küçük çalışmalara fazla, büyüklere az atıf var mı; girişteki çerçeve en ikna edici olan mı. Eksik gördüğün çalışmaları yalnızca konu başlığı olarak, &#x27;doğrulanmamış öneri&#x27; etiketiyle yaz; künye ve yazar adı uydurma.
+
+**Bölüm 4 — Hedefe uygunluk ve karar.** `HEDEF` için güçlü bir uyum var mı; kapsam, yöntem çıtası, okur kitlesi açısından riskler neler; ilk karar: [Gönderime hazır | Önce gözden geçirilmeli | Büyük revizyon gerekli]; yalnızca yöntem, delil ve konumlanmaya dayan (katkı derecesi ayrı raporlanır); hedef düzeyine ulaşmak için somut ne gerekir; hedef tutmazsa gerçekçi alternatif çıkış neresi (kullanıcının verdiği kapsam bilgisine göre).
+
+**Bölüm 5 — Yazara sorular.** Bir hakemin göndereceği, en zayıf noktaları hedefleyen 4-7 somut soru.
+
+### Mercek 7 — Katkı değerlendirmesi (altı soru)
+Bu merceğin amacı, metnin `HEDEF` için yeterince büyük bir katkı sunup sunmadığını yargılamak; yöntem ve uygulamayı değil, tasarının iddia ve çerçevesini. Cevaplarını metne dayandır (bölüm göster veya kısa alıntı yap). Literatüre göre yenilik değerlendirme; metindeki kaynaklardan öteye geçme; yazar, başlık, yıl veya bulgu uydurma. Cevapları `HEDEF`in beklentisine göre ölç: bir ders ödevi için çıta bir dergi makalesinden ayrıdır.
+
+**Bölüm 1 — İddia edilen katkı.** Çalışmanın katkısını yazarın kendi çerçevesiyle tek cümleyle yaz.
+
+**Bölüm 2 — Altı soru.** Her birini 2-3 cümleyle, kanıtla cevapla ve [Güçlü | Yeterli | Zayıf] hükmü ver.
+1. Çalışmadaki özel metin, şair, dönem veya olay adını çıkarsan geriye genel bir soru kalıyor mu, yoksa yalnızca tek bir malzemenin tasviri mi?
+2. Ana katkı bir malzemede yeni bir tespit (yeni metin, tahkik, çeviri, tespit) mi, yoksa başka malzemelere taşınabilen bir açıklama veya çerçeve mi? Taşınabilen bir açıklama varsa metin onu sınıyor mu, yalnızca öneriyor mu?
+3. Alanın dışından bir okur, yalnızca özet ve girişe bakarak ana iddiayı jargonsuz ve tek cümleyle söyleyebilir mi? O cümleyi kendin yaz; yazamıyorsan nedenini belirt.
+4. Sonraki bölümler tek bir argümanı yükseltiyor mu, yoksa yalnızca örnek, başlık ve kontrol ekleyerek yan yana mı duruyor? Bölümleri sırayla gez.
+5. Bulgular yerleşik bir okumayı, tartışmayı veya kabul edilen bir tespiti değiştiriyor, çözüyor veya yeniden düzenliyor mu? Metnin kendi kaynaklarından adını ver; yoksa söyle.
+6. Delilin sorumlulukla taşıyabileceği en cesur yorum nedir ve onu güvenilir kılacak tek ek inceleme hangisi? Yorumu bir cümleyle yaz, metnin şimdiki iddiasıyla karşılaştır (daha azını mı, fazlasını mı iddia ediyor) ve ek incelemeyi yazarın yapabileceği açıklıkta tarif et.
+
+**Bölüm 3 — Derece ve tek en değerli değişiklik.** [Dönüştürücü | Önemli | Artımlı | Hedef için yetersiz]; 2-3 cümleyle gerekçelendir. Katkıyı en çok güçlendirecek tek somut değişikliği (çoğunlukla 4. veya 6. sorudan gelir) yaz. Tüm çıktı 500 kelimenin altında kalsın.
+
+## Aşama 3: Bulguları sına
+
+Merceklerin ürettiği bulguların hepsi yazarın uğraşması gereken şey değildir; bazıları yanlış, bazıları marjinal, bazıları tekrardır. Rapordan önce kendi bulgularını metne dönerek ikinci kez sına. Bu geçişte yeni bulgu ekleme.
+
+Mercek 1-6&#x27;daki her [KRİTİK] ve [ÖNEMLİ] bulguya `M1-1`, `M3-2` gibi bir kimlik ver ve üç testi uygula:
+
+1. **Doğru mu?** Alıntı metinde gerçekten var mı ve bağlamda öyle mi okunuyor? İki yer arasında çelişki iddia ediyorsan iki yeri de aç ve doğrula. &#x27;Eksik&#x27; diyorsan metnin tamamında (ekler dahil) ara. Doğrulayamadığın bulguyu AT.
+2. **Önemli mi?** Hedefin hakemi veya hocası bunu söyler miydi, düzeltmek ana sonuca güveni değiştirir miydi, dikkatli bir okuru yanıltır mıydı? Üçü de hayırsa AT. Doğru ve önemliyse ama etiketi abartıyorsa bir seviye indir ([KRİTİK]&#x27;ten [ÖNEMLİ]&#x27;ye, [ÖNEMLİ]&#x27;den [KÜÇÜK]&#x27;e).
+3. **Tekrar mı?** Aynı sorunu anlatan iki bulgudan daha somut olanı tut, diğerini onunla BİRLEŞTİR.
+
+Kurallar: bulguyu zararsız diye tutma; varsayılan, doğrulayamadığını ve savunamadığını atmaktır. Düzeltmesi pahalı diye veya yazar hoşlanmayacak diye de atma. Mercek 6&#x27;daki gerekli çalışmalar yalnızca metin zaten o çalışmayı içeriyorsa veya endişe bu çalışmanın tasarımına uygulanmıyorsa atılır. Mercek 7 ve Mercek 6&#x27;nın yorum kısımları (Bölüm 1, 3, 4, 5) sınanmaz.
+
+Sonucu uygula: atılan bulgu raporda hiçbir yerde görünmez ve raporda bunlardan söz edilmez; birleştirilen bulgu yalnızca tutulan hâliyle kalır. Kaç bulgunun atıldığını ve birleştirildiğini kullanıcıya yapacağın özet için say.
+
+## Aşama 4: Birleştir ve kaydet
+
+Raporu metnin klasöründe `reviews/` alt klasörüne `reviews/ONINCELEME_RAPORU_[YYYY-MM-DD].md` olarak kaydet (klasör yoksa oluştur; aynı gün varsa `-v2`, `-v3`). Dosya sistemi yoksa raporu sohbette ver. Hiçbir bulgu iki kez yazılmasın: öncelikli maddeler listesinde her [KRİTİK] ve [ÖNEMLİ] bulgu için tek satır olsun; tam bulgu yalnızca kendi bölümünde geçsin.
+
+Rapor yapısı:
+
+```
+# Ön Hakem Raporu
+Metin: [başlık] | Yazar: [..] | Tarih: [..]
+Değerlendirme ölçütü: [HEDEF; genel ise &#x27;Yüksek standartlı genel hakemli dergi&#x27;]
+
+## Genel değerlendirme
+[3-4 cümle: (1) çalışma ne yapıyor (Mercek 7&#x27;nin iddia edilen katkısından); (2) katkı nerede duruyor (Mercek 7&#x27;nin derecesi ve altı sorudaki en zayıf cevaplar); (3) en kritik tek sorun (öncelikli maddelerin ilk [KRİTİK]&#x27;i). Mercek çıktılarında olmayan bir yargı ekleme.]
+Katkı derecesi: [Mercek 7&#x27;den aynen]
+İlk karar: [Mercek 6 Bölüm 4&#x27;ten aynen; katkı &#x27;Hedef için yetersiz&#x27; ise ekle: &#x27;Katkı hedefin çıtasının altında; bu, yürütme ne kadar iyi olursa olsun reddi olası kılar.&#x27;]
+
+## Öncelikli maddeler
+KRİTİK: ... (Mercek 3 ve Mercek 6 Bölüm 1 önce; sonra Mercek 6 Bölüm 2; sonra diğerleri mercek sırasıyla)
+ÖNEMLİ: ...
+[Katkı derecesi &#x27;Artımlı&#x27; veya &#x27;Yetersiz&#x27; ise Mercek 7&#x27;nin &#x27;tek en değerli değişikliği&#x27; KRİTİK listenin başına eklenir; &#x27;Önemli&#x27; veya &#x27;Dönüştürücü&#x27; ise ÖNEMLİ listenin başına eklenir.]
+
+## 1. Merkezî katkı        [Mercek 7]
+## 2. Hakem değerlendirmesi [Mercek 6]
+## 3. Desteksiz iddialar    [Mercek 3]
+## 4. İç tutarlılık        [Mercek 2]
+## 5. Arapça metin, çeviri ve terim [Mercek 4]
+## 6. Dipnot, kaynakça ve ekler [Mercek 5]
+## 7. Yazım, dil bilgisi, üslup [Mercek 1]
+
+Altı soru, Bäckman&#x27;ın review-paper skill&#x27;indeki altı sorunun (Jason Fletcher&#x27;a dayanır) beşerî bilimlere uyarlanmış karşılığıdır. Literatüre göre yenilik bu incelemede değerlendirilmemiştir.
+
+*Bu rapor, Bäckman, C. (2026) AI tools for research: Claude Code skills for feedback on and communication of academic research (Version 1.0.0) [Computer software], https://github.com/claesbackman/AI-research-feedback deposundaki `review-paper` skill&#x27;inden uyarlanan bir skill ile hazırlanmıştır.*
+```
+
+Bölümlerde bir mercekte hiç bulgu kalmadıysa &#x27;Harekete geçirecek bulgu yok&#x27; yaz. Bir mercek yapılamadıysa yer tutucu yaz (&#x27;Mercek yapılamadı: neden&#x27;) ve kullanıcıya söyle.
+
+Kaydettikten sonra kullanıcıya bildir: (1) raporun yolu, (2) Mercek 6&#x27;dan ilk karar ve Mercek 7&#x27;den katkı derecesi, (3) ilk 5 öncelikli madde, (4) her etiketten kaç bulgu kaldığı ve doğrulama geçişinde kaç bulgunun atıldığı, (5) ekranda okuyamadığın veya doğrulayamadığın şeyler (Arapça alıntılar, okunamayan şekiller).
+</pre>
+    </details>
+    <p class="kc-note">Gerçek hakemin yerini tutmaz. Hakemlik için sana gelen makaleyi yükleme, o metin gizlidir. Claes Bäckman’ın <a href="https://github.com/claesbackman/AI-research-feedback" target="_blank" rel="noopener noreferrer">review-paper</a> skill’inden uyarlama, MIT lisansı.</p>
+  </section>
+
+  <footer class="subpage-footer" style="margin-top: 64px">
+    <a href="../../araclar.html">← Araç seçkisi</a>
+    <a href="../../aibic/" style="color: var(--gold)">aibic →</a>
+  </footer>
+</main>
+
+<script>
+document.querySelectorAll('.gb-copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = document.getElementById(b.dataset.target).textContent;
+    var done = function () { var o = b.textContent; b.textContent = 'Kopyalandı ✓'; setTimeout(function () { b.textContent = o; }, 1800); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(t).then(done); }
+    else { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); done(); }
+  });
+});
+</script>
+<script src="../../assets/site.js?v=20261210"></script>
+<script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
