@@ -1,5 +1,19 @@
 [
   {
+    "tarih": "2026-12-22",
+    "tur": "Karusel",
+    "kategori": "arac",
+    "baslik": "Tinycast: tek arama kutusuyla on akademik kaynak",
+    "aciklama": "Mac için ücretsiz ve açık kaynak komut paleti; on eklentiyle DİA, Kubbealtı, tarajm, YEK ve TTK tek kutudan aranır, ⇧⌘A İSNAD 2'ye uygun dipnotu panoya alır. macOS 26 ve Apple silicon ister.",
+    "baglantilar": [
+      {
+        "ad": "Tinycast eklentileri",
+        "url": "https://github.com/hasanselek"
+      }
+    ],
+    "instagram": "https://www.instagram.com/p/DhPeHLmk7Mp/"
+  },
+  {
     "tarih": "2026-12-21",
     "tur": "Reels",
     "kategori": "arac",
