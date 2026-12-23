@@ -62,14 +62,19 @@ ${scripts}
 const appLd = (slug, name, desc) => ({ '@type': 'WebApplication', '@id': `https://tumerkancimen.com/${slug}/#app`, name, url: `https://tumerkancimen.com/${slug}/`, description: desc, inLanguage: ['tr', 'ar'], applicationCategory: 'EducationalApplication', operatingSystem: 'Web', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, author: person });
 
 /* ---- Mâ'l-fark ---- */
-const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'fark/data.json'), 'utf8'));
-const K = { bilgi: 'Bilgi ve düşünme', soz: 'Söz ve dil', duygu: 'Duygu', davranis: 'Davranış' };
-for (const x of D) if (!K[x.k] || !x.a || !x.b || !x.q || !x.s || !x.p || !x.tr) throw new Error('Eksik kayıt: ' + JSON.stringify(x));
-const farkDesc = `Yakın anlamlı ${D.length} Arapça kelime çifti: ilim ile ma'rifet, hamd ile şükür, havf ile haşyet. Her fark Ebû Hilâl el-Askerî'nin el-Furûku'l-luğaviyye'sinden sayfa numarasıyla.`;
+const { bolumler: BOL, farklar: D } = JSON.parse(fs.readFileSync(path.join(ROOT, 'fark/data.json'), 'utf8'));
+// Sayfaya yalnız seçme çiftler (o:1) yazılır; tamamını fark.js data.json'dan yükler.
+const SECME = D.filter((x) => x.o);
+const farkIds = new Set();
+for (const x of D) {
+  if (!BOL[x.k] || !x.a || !x.b || !x.at || !x.bt || !x.q || !x.s || !x.p || !x.tr || !x.id) throw new Error('Eksik kayıt: ' + JSON.stringify(x));
+  if (farkIds.has(x.id)) throw new Error('Yinelenen id: ' + x.id); farkIds.add(x.id);
+}
+const farkDesc = `Yakın anlamlı Arapça kelimeler arasında ${D.length} fark: ilim ile ma'rifet, hamd ile şükür, havf ile haşyet. Her fark Ebû Hilâl el-Askerî'nin el-Furûku'l-luğaviyye'sinden sayfa numarasıyla.`;
 fs.writeFileSync(path.join(ROOT, 'fark/index.html'), page({
   slug: 'fark', title: "Mâ'l-fark: Yakın Anlamlı Arapça Kelimeler Sözlüğü", desc: farkDesc,
   name: "Mâ'l-fark", sub: 'Yakın anlamlı kelimeler', h1: "Mâ'l-fark: yakın anlamlı kelimeler",
-  lead: `Anlamı birbirine yakın ${D.length} Arapça kelime çiftinin farkı. Kaynak: Ebû Hilâl el-Askerî (ö. 395/1005), el-Furûku'l-luğaviyye, thk. Muhammed Selîm.`,
+  lead: `Anlamı birbirine yakın Arapça kelimeler arasında ${D.length} fark. Kaynak: Ebû Hilâl el-Askerî (ö. 395/1005), el-Furûku'l-luğaviyye, thk. Muhammed Selîm.`,
   css: `.f-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:6px 0 28px}@media(max-width:760px){.f-grid{grid-template-columns:1fr}}
 .f-card{padding:18px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);display:flex;flex-direction:column;gap:8px;scroll-margin-top:20px}
 .f-pair{margin:0;display:flex;align-items:baseline;gap:12px;direction:rtl;font:400 1.7rem/1.6 var(--ar);color:var(--ink)}.f-pair i{font:400 .85rem var(--ui);color:var(--muted)}
@@ -77,23 +82,22 @@ fs.writeFileSync(path.join(ROOT, 'fark/index.html'), page({
 .f-card blockquote{margin:0;padding:8px 12px;border-radius:8px;background:var(--bg);font:400 1.12rem/1.9 var(--ar);direction:rtl;text-align:right}
 .f-src{font-size:.82rem;color:var(--muted)}.f-quiz{margin:4px 0 20px;padding:18px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper)}
 .f-quiz p{margin:0 0 12px}.f-ops{display:flex;gap:10px;flex-wrap:wrap}.f-ops button{font:400 1.35rem/1.5 var(--ar);min-height:52px;padding:6px 20px}.f-ops .ok{border-color:var(--ok);color:var(--ok)}.f-ops .bad{border-color:var(--bad);color:var(--bad)}
-.f-note{font-size:.88rem;color:var(--muted);padding-bottom:24px}`,
-  body: `  <div class="bar"><div class="row-g" role="group" aria-label="Konu">
-    <button type="button" class="pill-btn" data-k="" aria-pressed="true">Tümü</button>${Object.entries(K).map(([k, t]) => `<button type="button" class="pill-btn" data-k="${k}" aria-pressed="false">${t}</button>`).join('')}
-  </div><div class="row-g"><input type="search" class="inp" id="fq" placeholder="Arapça veya Türkçe ara" aria-label="Kelime ara"><span class="f-src" id="fn" role="status">${D.length} çift</span></div></div>
+.f-ara{flex:1 1 420px;flex-wrap:wrap}.f-ara .inp{flex:1 1 200px;min-width:0;max-width:100%}.f-pair{flex-wrap:wrap}.f-more{text-align:center;margin:0 0 24px}.f-note{font-size:.88rem;color:var(--muted);padding-bottom:24px}`,
+  body: `  <div class="bar"><div class="row-g f-ara"><input type="search" class="inp" id="fq" placeholder="Arapça veya Türkçe ara" aria-label="Kelime ara"><select class="inp" id="fk" aria-label="Konu"><option value="">Bütün konular</option>${BOL.map((t, k) => `<option value="${k}">${esc(t)} (${D.filter((x) => x.k === k).length})</option>`).join('')}</select></div><span class="f-src" id="fn" role="status">${D.length} fark</span></div>
   <section class="f-quiz" aria-label="Kendini sına"><p id="qText"></p><div class="f-ops" id="qOps"></div><div style="margin-top:12px;display:flex;gap:12px;align-items:center"><button type="button" class="pill-btn" id="qNext">Yeni soru</button><span id="qRes" class="f-src" role="status"></span></div></section>
   <div class="f-grid" id="fg">
-${D.map((x) => { const id = (x.at + '-' + x.bt).normalize('NFD').replace(/[\u0300-\u036f']/g, '').replace(/ı/g, 'i').toLowerCase(); return `    <article class="f-card" id="${esc(id)}" data-k="${x.k}">
+${SECME.map((x) => `    <article class="f-card" id="${esc(x.id)}">
       <h2 class="f-pair" lang="ar"><span>${x.a}</span><i lang="tr">ile</i><span>${x.b}</span></h2>
       <div class="f-lat">${esc(x.at)} ile ${esc(x.bt)}</div>
       <p>${esc(x.tr)}</p>
       <blockquote lang="ar">${x.q}</blockquote>
       <a class="f-src" href="https://shamela.ws/book/10414/${x.p}" target="_blank" rel="noopener">el-Askerî, el-Furûk, s. ${x.s} · Şâmile'de aç ↗</a>
-    </article>`; }).join('\n')}
+    </article>`).join('\n')}
   </div>
-  <p class="f-note">Türkçe açıklamalar özetle aktarımdır, birebir tercüme değildir. Arapça cümleler Şâmile'deki metinden harekesiz alındı. el-Askerî'nin ayrımları her metinde aynen geçerli olmayabilir; kendisi de yakın kelimelerin birbirinin yerine kullanıldığını söyler. <a href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener">Merak ettiğin çifti @aibic.tr'ye yaz ↗</a></p>`,
-  scripts: `<script src="fark.js?v=1"></script>`,
-  ld: { '@context': 'https://schema.org', '@graph': [appLd('fark', "Mâ'l-fark", farkDesc), { '@type': 'DefinedTermSet', name: "Mâ'l-fark: Yakın Anlamlı Arapça Kelimeler", url: 'https://tumerkancimen.com/fark/', hasDefinedTerm: D.map((x) => ({ '@type': 'DefinedTerm', name: `${x.a} / ${x.b}`, alternateName: `${x.at} ile ${x.bt}`, description: x.tr })) }] }
+  <p class="f-more"><button type="button" class="pill-btn" id="fm" hidden>Daha fazla göster</button></p>
+  <p class="f-note">Türkçe açıklamalar özetle aktarımdır, birebir tercüme değildir. Arapça cümleler Şâmile'deki metinden harekesiz alındı; açık dizgi hataları eserin Şâmile'deki öteki baskısına bakılarak düzeltildi. Kelâm konularındaki ayrımlar müellifin kendi görüşüdür. el-Askerî'nin ayrımları her metinde aynen geçerli olmayabilir; kendisi de yakın kelimelerin birbirinin yerine kullanıldığını söyler. <a href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener">Merak ettiğin çifti @aibic.tr'ye yaz ↗</a></p>`,
+  scripts: `<script src="fark.js?v=2"></script>`,
+  ld: { '@context': 'https://schema.org', '@graph': [appLd('fark', "Mâ'l-fark", farkDesc), { '@type': 'DefinedTermSet', name: "Mâ'l-fark: Yakın Anlamlı Arapça Kelimeler", url: 'https://tumerkancimen.com/fark/', hasDefinedTerm: SECME.map((x) => ({ '@type': 'DefinedTerm', name: `${x.a} / ${x.b}`, alternateName: `${x.at} ile ${x.bt}`, description: x.tr })) }] }
 }));
 
 /* ---- Aruz ---- */
@@ -121,4 +125,4 @@ fs.writeFileSync(path.join(ROOT, 'aruz/index.html'), page({
   scripts: '<script src="aruz.js?v=2"></script>\n<script src="sayfa.js?v=2"></script>',
   ld: { '@context': 'https://schema.org', ...appLd('aruz', 'Aibic Aruz', aruzDesc) }
 }));
-console.log(`Üretildi: fark/ (${D.length} çift), aruz/`);
+console.log(`Üretildi: fark/ (${D.length} fark), aruz/`);
