@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// fark/ (Mâ'l-fark) ve aruz/ sayfalarını üretir. Kelime çiftleri fark/data.json dosyasındadır.
+// fark/ (Mâ'l-fark) sayfasını üretir. Kelime çiftleri fark/data.json dosyasındadır.
 // Kullanım: node scripts/build-tools.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const person = { '@type': 'Person', '@id': 'https://tumerkancimen.com/#person', name: 'Cevdet Tümerkan Çimen', url: 'https://tumerkancimen.com/' };
-const LINKS = [['../yds-yokdil-arapca/', 'YDS Arapça'], ['../irab-motoru/', "İ'râb Motoru"], ['../belagat/', 'Belâgat'], ['../lehce/', 'Lehçe'], ['../harita/', 'Harita'], ['../fark/', "Mâ'l-fark"], ['../aruz/', 'Aruz'], ['../kunnase/', 'Künnâşe'], ['../index.html', 'Site']];
+const LINKS = [['../yds-yokdil-arapca/', 'YDS Arapça'], ['../irab-motoru/', "İ'râb Motoru"], ['../belagat/', 'Belâgat'], ['../lehce/', 'Lehçe'], ['../harita/', 'Harita'], ['../fark/', "Mâ'l-fark"], ['../index.html', 'Site']];
 const abs = (h) => (/yds-yokdil|irab-motoru/.test(h) ? h.replace('../', 'https://tumerkancimen.com/') : h);
 
 function page({ slug, title, desc, name, sub, h1, lead, css, body, scripts, ld }) {
@@ -99,30 +99,4 @@ ${SECME.map((x) => `    <article class="f-card" id="${esc(x.id)}">
   scripts: `<script src="fark.js?v=2"></script>`,
   ld: { '@context': 'https://schema.org', '@graph': [appLd('fark', "Mâ'l-fark", farkDesc), { '@type': 'DefinedTermSet', name: "Mâ'l-fark: Yakın Anlamlı Arapça Kelimeler", url: 'https://tumerkancimen.com/fark/', hasDefinedTerm: SECME.map((x) => ({ '@type': 'DefinedTerm', name: `${x.a} / ${x.b}`, alternateName: `${x.at} ile ${x.bt}`, description: x.tr })) }] }
 }));
-
-/* ---- Aruz ---- */
-const aruzDesc = 'Harekeli Arapça beytin takti‘ini çıkarır ve bahrini bulur. On altı bahir, kural tabanlı ve ücretsiz; metin tarayıcıdan çıkmaz.';
-fs.writeFileSync(path.join(ROOT, 'aruz/index.html'), page({
-  slug: 'aruz', title: 'Aruz: Arapça Beytin Bahrini Bul', desc: aruzDesc, name: 'Aibic Aruz', sub: 'Takti‘ ve bahir', h1: 'Beytin bahrini bul',
-  lead: 'Harekeli bir beyit yaz; takti‘ini ve bahrini gör. Araç aruz kurallarıyla çalışır, yapay zekâ kullanmaz.',
-  css: `.a-form{display:grid;gap:12px;padding:18px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper)}.a-form label{font-size:.88rem;color:var(--muted)}
-.a-form input{width:100%;font:400 1.5rem/1.8 var(--ar);direction:rtl;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
-.a-row{display:flex;flex-wrap:wrap;gap:8px}.a-out{padding:22px 0}.a-name{font:700 2rem/1.3 var(--serif);margin:0;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}.a-name span{font:400 1.9rem var(--ar);color:var(--accent)}
-.a-feet{display:flex;flex-direction:row-reverse;justify-content:flex-start;flex-wrap:wrap;gap:8px;margin:12px 0}.a-foot{padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);text-align:center}.a-foot b{display:block;font:400 1.3rem/1.7 var(--ar)}.a-foot small{font:600 .95rem ui-monospace,monospace;color:var(--accent);direction:rtl;unicode-bidi:bidi-override}
-.a-warn{padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);margin:12px 0}.a-help{color:var(--ink-soft);max-width:720px;padding-bottom:28px}.a-help h2{font:700 1.3rem var(--serif);color:var(--ink)}`,
-  body: `  <form class="a-form" id="af">
-    <div><label for="m1">Birinci mısra (sadr)</label><input id="m1" lang="ar" dir="rtl" autocomplete="off" value="قِفَا نَبْكِ مِنْ ذِكْرَى حَبِيبٍ وَمَنْزِلِ"></div>
-    <div><label for="m2">İkinci mısra (acüz), isteğe bağlı</label><input id="m2" lang="ar" dir="rtl" autocomplete="off" value="بِسِقْطِ اللِّوَى بَيْنَ الدَّخُولِ فَحَوْمَلِ"></div>
-    <div class="a-row"><button class="pill-btn" type="submit" aria-pressed="true">Bahrini bul</button><span class="a-row" id="ex"></span></div>
-  </form>
-  <section class="a-out" id="ao" aria-live="polite"></section>
-  <section class="a-help">
-    <h2>Nasıl okunur?</h2>
-    <p>Harekeli harf <b>/</b>, sâkin harf <b>o</b> ile gösterilir. Şedde iki harf sayılır, tenvin nûn olarak okunur, vasıl hemzesi düşer.</p>
-    <h2>Sınırları</h2>
-    <p>Metin tam harekeli olmalı; eksik hareke sonucu bozar. Araç nazım zaruretlerini ve nadir zihafları bilmeyebilir. İki bahir aynı ölçüye denk gelirse ikisini de gösterir. Ödevde ya da tezde kullanmadan önce sonucu bir aruz kitabından kontrol et.</p>
-  </section>`,
-  scripts: '<script src="aruz.js?v=2"></script>\n<script src="sayfa.js?v=2"></script>',
-  ld: { '@context': 'https://schema.org', ...appLd('aruz', 'Aibic Aruz', aruzDesc) }
-}));
-console.log(`Üretildi: fark/ (${D.length} fark), aruz/`);
+console.log(`Üretildi: fark/ (${D.length} fark)`);
