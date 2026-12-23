@@ -1,5 +1,5 @@
 {
-  "version": "20261237",
+  "version": "20261238",
   "files": [
     {
       "canonical": "assets/aibic-data.js",
@@ -40,6 +40,12 @@
       "targets": {
         "yds-yokdil-arapca": "css/tc-walnut.css",
         "irab-motoru": "css/tc-walnut.css"
+      }
+    },
+    {
+      "canonical": "aruz/aruz.js",
+      "targets": {
+        "irab-motoru": "aruz.js"
       }
     }
   ]

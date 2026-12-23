@@ -155,5 +155,37 @@
     }).sort((a, b) => a.score - b.score);
     return { results: res, unmarked: [...new Set(scans.flatMap((s) => s.unmarked))], exact: res[0].d === 0 };
   }
-  global.ARUZ = { analyze, scan, footName: (x) => NAMES[x] || x, meters: M };
+  /* Metin tam bir beyit mi? İki mısra da aynı bahre eksiksiz uymuyorsa null döner; düz cümlede susması için bilerek katıdır.
+     Mısralar ayrılmamışsa bölme yerini kendisi arar. */
+  let exact = null;
+  function detect(text) {
+    const raw = String(text || '').trim();
+    const L = (raw.match(/[\u0621-\u064A]/g) || []).length, H = (raw.match(/[\u064B-\u0652]/g) || []).length;
+    if (L < 16 || H < L * 0.4) return null;
+    if (!exact) exact = M.map((m) => new Set(m.forms.map((f) => f.join(''))));
+    const halves = raw.split(/\s*(?:\n+|\.{2,}|…|[*|/۞]+|\t+|\s{3,})\s*/).filter((x) => /[\u0621-\u064A]/.test(x));
+    const pairs = [];
+    if (halves.length === 2) pairs.push(halves);
+    else if (halves.length === 1) {
+      const w = raw.split(/\s+/);
+      if (w.length < 5 || w.length > 24) return null;
+      for (let i = 2; i <= w.length - 2; i++) pairs.push([w.slice(0, i).join(' '), w.slice(i).join(' ')]);
+    } else return null;
+    // Bütünü tek başına bir mısraya uyan satır beyit sayılmaz: günlük cümleler de tek mısra ölçüsüne denk gelebiliyor
+    if (halves.length === 1) {
+      const one = scan(raw);
+      if (M.some((m, i) => !/\(/.test(m.tr) && one.variants.some((v) => v.length >= 18 && exact[i].has(v)))) return null;
+    }
+    let best = null;
+    for (const p of pairs) {
+      const sc = p.map(scan);
+      if (!M.some((m, i) => sc.every((s) => s.variants.some((v) => exact[i].has(v))))) continue;
+      const r = analyze(p);
+      if (r.exact && (!best || r.results[0].score < best.score)) best = { parts: p, results: r.results, score: r.results[0].score };
+    }
+    if (!best) return null;
+    const t = best.results[0];
+    return { parts: best.parts, meter: t, also: best.results.slice(1).filter((x) => x.d === 0 && x.id !== t.id) };
+  }
+  global.ARUZ = { analyze, detect, scan, footName: (x) => NAMES[x] || x, meters: M };
 })(typeof window !== 'undefined' ? window : globalThis);
