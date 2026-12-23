@@ -27,4 +27,15 @@ for (const [id, a, b] of T) {
   if (!ok) bad++;
   console.log(ok ? 'OK  ' : 'HATA', id, '->', t.id, 'fark', t.d, '| ikinci:', r.results[1].id, r.results[1].d, r.unmarked.length ? 'işaretsiz: ' + r.unmarked.join(' ') : '', ok && !t.d ? '' : t.fits.map((f) => f.scan + ' ~ ' + f.form.join(' ')).join(' || '));
 }
-console.log(`${T.length - bad}/${T.length} doğru`); process.exit(bad ? 1 : 0);
+// Beyit tanıma: mısralar ayrılmadan, tek satır olarak
+const D = ctx.window.ARUZ.detect;
+for (const [id, a, b] of T) {
+  for (const t of [a + ' ' + b, a + ' ... ' + b, a + '\n' + b]) {
+    const r = D(t);
+    if (!r || r.meter.id !== id || r.parts[0] !== a) { bad++; console.log('HATA tanıma', id, r ? r.meter.id + ' | ' + r.parts[0] : 'bulunamadı'); break; }
+  }
+}
+// Düz cümleler beyit sayılmamalı
+const DUZ = ['وَإِذَا الْمَنِيَّةُ أَنْشَبَتْ أَظْفَارَهَا', 'أَهْلًا وَسَهْلًا بِكَ فِي بَيْتِنَا', 'ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ صَبَاحًا وَعَادَ إِلَى الْبَيْتِ مَسَاءً', 'الْعِلْمُ نُورٌ وَالْجَهْلُ ظَلَامٌ', 'كَأَنَّ وَجْهَكَ الْبَدْرُ', 'قَرَأَ الْوَلَدُ الْكِتَابَ ثُمَّ كَتَبَ الدَّرْسَ فِي الدَّفْتَرِ'];
+for (const t of DUZ) if (D(t)) { bad++; console.log('HATA düz cümle beyit sayıldı:', t); }
+console.log(bad ? `${bad} hata` : `${T.length}/${T.length} beyit doğru, tanıma doğru`); process.exit(bad ? 1 : 0);

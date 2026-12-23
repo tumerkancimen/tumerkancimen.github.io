@@ -35,5 +35,7 @@
   }
   EX.forEach(([n, a, b]) => { const x = el('button', 'pill-btn', n); x.type = 'button'; x.onclick = () => { $('#m1').value = a; $('#m2').value = b; run(); }; $('#ex').append(x); });
   $('#af').addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  const P = new URLSearchParams(location.search);
+  if (P.get('m1')) { $('#m1').value = P.get('m1').slice(0, 300); $('#m2').value = (P.get('m2') || '').slice(0, 300); }
   run();
 })();

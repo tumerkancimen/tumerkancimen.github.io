@@ -388,7 +388,7 @@ const guideLd = (slug, headline, description, faq, extra = []) => ({
 });
 const dnFaq = [
   ['Ücretsiz YDS Arapça denemesi nerede çözülür?', `Aibic YDS Arapça'da 80 soruluk, 180 dakikalık süreli deneme ve ${TOTAL_Q} açıklamalı soru ücretsizdir. Tarayıcıda açılır, üyelik istemez.`],
-  ['Sorular ÖSYM soruları mı?', "Hayır, uygulama ÖSYM ile bağlantılı değildir. Resmî çıkmış sorular ve sınav bilgisi için ÖSYM'nin sitesine bakılmalıdır."],
+  ['Aibic YDS Arapça ÖSYM ile bağlantılı mı?', "Hayır, bağımsız bir çalışma aracıdır. Resmî çıkmış sorular ve sınav bilgisi için ÖSYM'nin sitesine bakılmalıdır."],
   ['YÖKDİL Arapçaya da uygun mu?', 'Kelime, bağlaç, dil bilgisi ve paragraf çalışmaları YÖKDİL için de işe yarar. Süreli deneme YDS düzenindedir.'],
   ['İnternetsiz çalışır mı?', 'Site bir kez açıldıktan sonra çevrimdışı da kullanılabilir. Android için ayrıca APK vardır.']
 ];

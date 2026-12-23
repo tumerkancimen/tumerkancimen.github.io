@@ -118,7 +118,7 @@ fs.writeFileSync(path.join(ROOT, 'aruz/index.html'), page({
     <h2>Sınırları</h2>
     <p>Metin tam harekeli olmalı; eksik hareke sonucu bozar. Araç nazım zaruretlerini ve nadir zihafları bilmeyebilir. İki bahir aynı ölçüye denk gelirse ikisini de gösterir. Ödevde ya da tezde kullanmadan önce sonucu bir aruz kitabından kontrol et.</p>
   </section>`,
-  scripts: '<script src="aruz.js?v=1"></script>\n<script src="sayfa.js?v=1"></script>',
+  scripts: '<script src="aruz.js?v=2"></script>\n<script src="sayfa.js?v=2"></script>',
   ld: { '@context': 'https://schema.org', ...appLd('aruz', 'Aibic Aruz', aruzDesc) }
 }));
 console.log(`Üretildi: fark/ (${D.length} çift), aruz/`);
