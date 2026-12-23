@@ -31,9 +31,18 @@ for (const f of FARK) {
 const belCtx = { window: {} }; new Function('window', fs.readFileSync(path.join(ROOT, 'belagat/data-core.js'), 'utf8'))(belCtx.window);
 const belGit = {}, belM = {};
 for (const g of belCtx.window.BELAGAT_CORE.glossary) { const h = (idx.get(nz(g.ar)) || []).filter((i) => 'BNUSD'.includes(rows[i][4]) && !/^Künye/.test(rows[i][1])); if (h.length) { belGit[g.ar] = h[0] + 1; h.forEach((i) => { belM[i] = g.ar; }); } }
+// TDV İslâm Ansiklopedisi: elle seçilmiş eşleşmeler (scripts/tdv/eslesme.json). Eşleşmesi olmayan terimde sayfa arama bağlantısı verir.
+const TDV = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tdv/eslesme.json'), 'utf8'));
+const tdvBul = (w, t, k) => { const x = TDV.terim[w + '|' + t]; if (!x || (k && x.k && !x.k.includes(k))) return null; for (const s of x.m) if (!TDV.ad[s] || !/^[a-z0-9-]+$/.test(s)) throw new Error('TDV maddesi bozuk: ' + s); return x.m; };
+const tdvM = {}, tdvF = {}, tdvVar = new Set();
+rows.forEach((r, i) => { const m = tdvBul(r[0], r[1], r[4]); if (m) { tdvM[i] = m; tdvVar.add(r[0] + '|' + r[1]); } });
+for (const f of FARK) { const m = [[f.a, f.at], [f.b, f.bt]].map(([w, t]) => { const x = tdvBul(w, t); if (x) tdvVar.add(w + '|' + t); return x || 0; }); if (m[0] || m[1]) tdvF[f.id] = m; }
+for (const k of Object.keys(TDV.terim)) if (!tdvVar.has(k)) throw new Error('TDV eşleşmesinin terimi kalmamış: ' + k);
+const tdvAd = (o) => { const s = new Set(Object.values(o).flat(2).filter(Boolean)); return Object.fromEntries(Object.entries(TDV.ad).filter(([x]) => s.has(x))); };
 fs.mkdirSync(OUT, { recursive: true });
-fs.writeFileSync(path.join(OUT, 'data.json'), JSON.stringify({ maddeler: rows, fark: farkM, farkAd, belagat: belM }));
-fs.writeFileSync(path.join(OUT, 'baglar.json'), JSON.stringify({ fark: farkGit, belagat: belGit }));
+fs.writeFileSync(path.join(OUT, 'data.json'), JSON.stringify({ maddeler: rows, fark: farkM, farkAd, belagat: belM, tdv: tdvM, tdvAd: tdvAd(tdvM) }));
+fs.writeFileSync(path.join(OUT, 'baglar.json'), JSON.stringify({ fark: farkGit, belagat: belGit, tdv: tdvF, tdvAd: tdvAd(tdvF) }));
+console.log(`TDV: ${Object.keys(tdvM).length}/${rows.length} tarif, ${Object.keys(tdvF).length}/${FARK.length} fark doğrudan maddeye bağlı`);
 console.log(`Bağlantı: ${Object.keys(farkM).length} madde <-> ${Object.keys(farkGit).length} fark, ${Object.keys(belM).length} madde <-> ${Object.keys(belGit).length} belâgat kavramı`);
 const n = rows.length, nf = n.toLocaleString('tr-TR');
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -65,7 +74,7 @@ fs.writeFileSync(path.join(OUT, 'index.html'), `<!doctype html>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/aibic-tool.css?v=20261239">
 <link rel="stylesheet" href="../assets/tc-walnut.css?v=20261237">
-<link rel="stylesheet" href="tarifat.css?v=20261226">
+<link rel="stylesheet" href="tarifat.css?v=20261227">
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 </script>
@@ -122,6 +131,8 @@ ${TABS.map(([id, l], i) => `  <button type="button" class="tool-tab" role="tab" 
     <p>Allah&#39;a hakkıyla hamd, yarattıklarının en hayırlısı Muhammed&#39;e ve âline salât ve selâm olsun. Bunlar, topladığım tarifler ve bu ilimlerin ehlinin kitaplarından aldığım terimlerdir. İsteyenlerin ulaşması ve ilgi duyanların yararlanması kolay olsun diye onları eliften yâya kadar alfabe sırasıyla dizdim. Hidayete erdiren Allah&#39;tır; başlangıcımda da dönüşümde de dayanağım O&#39;dur.</p>
     <h2>Metin ve sayfa numaraları</h2>
     <p>Sayfa numaraları şu baskıya aittir: Beyrut, Dârü&#39;l-Kütübi&#39;l-İlmiyye, 1403/1983. Arapça metin Mektebetü&#39;ş-Şâmile&#39;den alındı; her maddede aynı sayfanın bağlantısı var. Kitapta aynı terim birkaç kez tarif edilir; bu tarifler ayrı ayrı sayıldı.</p>
+    <h2>TDV İslâm Ansiklopedisi bağlantıları</h2>
+    <p>Her maddede TDV İslâm Ansiklopedisi&#39;ne bağlantı var. Karşılığı belirlenen terimler doğrudan ansiklopedi maddesine, ötekiler ansiklopedinin arama sayfasına gider. Eşleştirme bu kütüphane için yapıldı; ansiklopedi maddesi terimi Cürcânî&#39;den daha geniş veya başka yönüyle ele alabilir.</p>
     <h2>Türkçe manalar</h2>
     <p>Çeviriler yapay zekâ yardımıyla bu kütüphane için hazırlandı ve henüz uzman kontrolünden geçmedi. Akademik çalışmada Arapça metni esas alın. Köşeli parantez içindeki notlar kitaba ait değildir; çoğu, baskıdaki dizgi hatalarını gösterir. İlim dalları da kitapta ayrılmamıştır, aramayı kolaylaştırmak için sonradan belirlendi.</p>
     <p>Tarifler müellifin dönemini ve mezhebini yansıtır; fırkalar ve inkâr hükümleri hakkındaki ifadeler ona aittir.</p>
@@ -133,7 +144,7 @@ ${TABS.map(([id, l], i) => `  <button type="button" class="tool-tab" role="tab" 
 </main>
 <script src="../assets/aibic-ui.js?v=20261239"></script>
 <script>if(window.AIBIC_UI)AIBIC_UI.initHeaderMenu({current:"tarifat",base:'..',links:${JSON.stringify(LINKS.map(([h, t]) => ({ id: t, label: t, href: h })))}});</script>
-<script src="tarifat.js?v=20261226"></script>
+<script src="tarifat.js?v=20261227"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

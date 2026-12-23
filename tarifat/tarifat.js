@@ -19,11 +19,20 @@
   const STEP = 60, genis = window.matchMedia('(min-width:900px)');
   const alanOpts = (all) => `<option value="">${all}</option>` + Object.keys(ALAN).map((k) => `<option value="${k}">${ALAN[k][0]} (${nf(D.filter((e) => e.k === k).length)})</option>`).join('');
 
+  /* TDV İslâm Ansiklopedisi: karşılığı belli olan terim maddeye, olmayan aramaya gider */
+  const TDV = 'https://islamansiklopedisi.org.tr/';
+  function tdv(e) {
+    const m = X.tdv[e.i], ad = e.t.replace(/\s*[\[(].*$/, '');
+    return `<h3>TDV İslâm Ansiklopedisi'nde</h3><p>${m ? m.map((s) => `<a href="${TDV}${s}" target="_blank" rel="noopener">${esc(X.tdvAd[s])} maddesi ↗</a>`).join('')
+      : `<a href="${TDV}arama/${norm(ad.replace(/^e[lnstzrd][szhd]?-/, '').replace(/-/g, ' ')).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}" target="_blank" rel="noopener nofollow">“${esc(ad)}” için arama yap ↗</a>`}</p>`;
+  }
+
   /* Tek madde */
   function madde(e) {
     const on = saved.has(e.key), ayni = byW.get(e.nw).filter((x) => x !== e), fk = X.fark[e.i] || [], bl = X.belagat[e.i];
     const cumle = (e.w + ' ' + e.d).split(/[.؛،:]/)[0].split(/\s+/).slice(0, 18).join(' ');
     const ilg = [
+      tdv(e),
       ayni.length ? `<h3>Aynı terimin öteki tarifleri</h3><p>${ayni.map((x) => `<a href="#m${x.i + 1}">${esc(x.t)}, s. ${x.p}</a>`).join('')}</p>` : '',
       fk.length ? `<h3>Mâ'l-fark'ta karşılaştırın</h3><p>${fk.slice(0, 6).map((id) => `<a href="../fark/#${encodeURIComponent(id)}">${esc(X.farkAd[id])}</a>`).join('')}${fk.length > 6 ? `<a href="../fark/?q=${encodeURIComponent(e.w)}">Hepsi (${fk.length})</a>` : ''}</p>` : '',
       bl ? `<h3>Belâgat Atölyesi'nde</h3><p><a href="../belagat/?q=${encodeURIComponent(bl)}">Bu kavramı açın</a></p>` : ''
@@ -33,7 +42,7 @@
       <p class="mana">${esc(e.m)}</p><p class="asil" lang="ar">${esc(e.d)}</p>
       <div class="btns"><button type="button" class="btn" data-act="save" aria-pressed="${on}">${on ? 'Kaydedildi' : 'Kaydet'}</button><button type="button" class="btn" data-act="copy">Kopyala</button><button type="button" class="btn" data-act="link">Bağlantı</button>
       <a class="btn" href="https://tumerkancimen.com/irab-motoru/?q=${encodeURIComponent(cumle)}" target="_blank" rel="noopener">İ'râbı ↗</a><a class="btn" href="https://shamela.ws/book/7312/${e.s}" target="_blank" rel="noopener">Şâmile ↗</a></div>
-      ${ilg ? `<div class="ilg">${ilg}</div>` : ''}</article>`;
+      <div class="ilg">${ilg}</div></article>`;
   }
   const satir = (e) => `<button type="button" class="satir" id="m${e.i + 1}" data-i="${e.i}" aria-expanded="false"><i>${e.p}</i><span><b>${esc(e.t)}</b><small>${ALAN[e.k][0]}</small></span><span class="hat" lang="ar">${esc(e.w)}</span></button>`;
 
@@ -191,7 +200,7 @@
   });
   const goHash = () => { const m = /^#m(\d+)$/.exec(location.hash), e = m && D[+m[1] - 1]; if (e) git(e); return !!e; };
 
-  fetch('data.json?v=20261226').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+  fetch('data.json?v=20261227').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
     X = d; D = d.maddeler.map(([w, t, m, dd, k, h, p, s], i) => ({ i, w, t, m, d: dd, k, h, p, s, nw: norm(w).replace(/^ال/, ''), nt: norm(t.replace(/\s*[\[(].*$/, '')), hay: norm(w + ' ' + t + ' ' + m + ' ' + dd) }));
     const c = {}; D.forEach((e) => { const k = e.s + '|' + e.nw; c[k] = (c[k] || 0) + 1; e.key = k + (c[k] > 1 ? '|' + c[k] : ''); byKey.set(e.key, e); if (!byW.has(e.nw)) byW.set(e.nw, []); byW.get(e.nw).push(e); });
     const say = (h) => nf(D.filter((e) => e.h === h).length);
