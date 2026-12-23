@@ -1,14 +1,24 @@
 (function () {
   'use strict';
-  const $ = (s) => document.querySelector(s), grid = $('#fg'), more = $('#fm'), ADIM = 40;
+  const $ = (s) => document.querySelector(s), grid = $('#fg'), more = $('#fm'), sel = $('#fk'), ADIM = 40, UI = window.AIBIC_UI, GRUP = window.FARK_GRUP || [];
   const norm = (s) => String(s).toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f\u064B-\u0652\u0670'’]/g, '').replace(/ı/g, 'i').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
-  let D = [], found = [], shown = 0;
+  let D = [], B = [], found = [], shown = 0, grup = '';
   const el = (tag, cls, text, lang) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; if (lang) e.lang = lang; return e; };
+  const btn = (cls, text, fn) => { const b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', fn); return b; };
+
+  function pair(cls, x) { const p = el('div', cls, '', 'ar'), s = el('i', '', '❖'); s.setAttribute('aria-hidden', 'true'); p.append(el('span', '', x.a), s, el('span', '', x.b)); return p; }
+  async function copy(x) {
+    const text = x.a + ' / ' + x.b + '\n' + x.at + ' ile ' + x.bt + '\n\n' + x.tr + '\n\n' + x.q + '\n\nel-Askerî, el-Furûk, s. ' + x.s + '\nhttps://tumerkancimen.com/fark/#' + x.id;
+    let ok = true; try { await navigator.clipboard.writeText(text); } catch (e) { ok = false; }
+    if (UI) UI.toast(ok ? 'Kopyalandı' : 'Kopyalanamadı', !ok);
+  }
   function card(x) {
     const c = el('article', 'f-card'); c.id = x.id;
-    const h = el('h2', 'f-pair', '', 'ar'); h.append(el('span', '', x.a), el('i', '', 'ile', 'tr'), el('span', '', x.b));
-    const a = el('a', 'f-src', 'el-Askerî, el-Furûk, s. ' + x.s + ' · Şâmile\'de aç ↗'); a.href = 'https://shamela.ws/book/10414/' + x.p; a.target = '_blank'; a.rel = 'noopener';
-    c.append(h, el('div', 'f-lat', x.at + ' ile ' + x.bt), el('p', '', x.tr), el('blockquote', '', x.q, 'ar'), a);
+    const h = el('h2', '', x.at + ' '); h.append(el('i', '', 'ile'), ' ' + x.bt);
+    const bas = el('div', 'f-bas'); bas.append(h, pair('f-pair', x));
+    const a = el('a', 'f-btn', 'Şâmile ↗'); a.href = 'https://shamela.ws/book/10414/' + x.p; a.target = '_blank'; a.rel = 'noopener';
+    const foot = el('div', 'f-foot'), ops = el('div'); ops.append(btn('f-btn', 'Kopyala', () => copy(x)), a); foot.append(el('span', 'f-src', 'el-Furûk, s. ' + x.s), ops);
+    c.append(el('span', 'f-cat', B[x.k]), bas, el('p', '', x.tr), el('blockquote', '', x.q, 'ar'), foot);
     return c;
   }
   function show(n) {
@@ -17,23 +27,59 @@
     more.hidden = shown >= found.length; more.textContent = 'Daha fazla göster (' + (found.length - shown) + ')';
   }
   function filter() {
-    const q = norm($('#fq').value.trim()), k = $('#fk').value;
+    const q = norm($('#fq').value.trim()), k = sel.value, ks = grup === '' ? null : GRUP[grup];
     // Önce kelimenin kendisinde, sonra açıklamada geçenler
-    const pool = D.filter((x) => k === '' || x.k === Number(k)), inPair = pool.filter((x) => x.w.includes(q));
+    const pool = D.filter((x) => (k !== '' ? x.k === Number(k) : !ks || ks.includes(x.k))), inPair = pool.filter((x) => x.w.includes(q));
     found = q ? inPair.concat(pool.filter((x) => !x.w.includes(q) && x.h.includes(q))) : pool;
     grid.textContent = ''; shown = 0; show(ADIM);
-    $('#fn').textContent = found.length ? found.length + ' fark' : 'Bu kelime kitapta bulunamadı';
+    const n = $('#fn'); n.textContent = ''; if (found.length) n.append(el('b', '', String(found.length)), ' fark'); else n.textContent = 'Bu kelime bulunamadı';
   }
-  function fromHash() {
-    let id = ''; try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
-    const x = id && D.find((y) => y.id === id); if (!x) return;
-    if (!document.getElementById(id)) { $('#fq').value = ''; $('#fk').value = String(x.k); filter(); while (!document.getElementById(id) && shown < found.length) show(ADIM); }
-    document.getElementById(id)?.scrollIntoView();
+  function setGrup(g) {
+    grup = g; sel.value = '';
+    document.querySelectorAll('.f-kon [data-g]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.g === g)));
+    const ks = g === '' ? null : GRUP[g];
+    sel.textContent = ''; sel.append(new Option('Bütün alt konular', ''));
+    B.forEach((t, k) => { if (!ks || ks.includes(k)) sel.append(new Option(t + ' (' + D.filter((x) => x.k === k).length + ')', String(k))); });
+    sel.disabled = !!ks && ks.length < 2;
+  }
+  function open(id) {
+    const x = D.find((y) => y.id === id); if (!x) return;
+    tab('sozluk');
+    if (!document.getElementById(id)) { $('#fq').value = ''; setGrup(''); sel.value = String(x.k); filter(); while (!document.getElementById(id) && shown < found.length) show(ADIM); }
+    const c = document.getElementById(id); document.querySelectorAll('.is-hedef').forEach((y) => y.classList.remove('is-hedef')); c.classList.add('is-hedef'); c.scrollIntoView();
+  }
+  const fromHash = () => { let id = ''; try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; } if (id) open(id); };
+
+  // Sekmeler ve telefonda alt gezinme
+  const tabs = [...document.querySelectorAll('[data-tab]')]; let bnav = null;
+  function tab(id) {
+    tabs.forEach((t) => { const on = t.dataset.tab === id; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+    $('#secSozluk').hidden = id !== 'sozluk'; $('#secSina').hidden = id !== 'sina'; if (bnav) bnav.setActive(id);
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => tab(t.dataset.tab));
+    t.addEventListener('keydown', (e) => { if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return; const n = tabs[(i + 1) % tabs.length]; tab(n.dataset.tab); n.focus(); });
+  });
+  if (UI) {
+    bnav = UI.initBottomNav([{ id: 'sozluk', label: 'Sözlük', icon: 'book-open' }, { id: 'sina', label: 'Kendini Sına', icon: 'help-circle' }], (id) => { tab(id); window.scrollTo(0, 0); });
+    UI.initFilterSheet({ triggerMount: '#fBar', nodes: ['#fSuz'], label: 'Konular' });
+  }
+  tab('sozluk');
+
+  // Günün farkı: seçme çiftler arasından, yerel tarihe göre
+  function gunun() {
+    const S = D.filter((x) => x.o), t = new Date(), x = S[Math.floor(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) / 864e5) % S.length], v = $('#fv');
+    const l = el('div'), m = el('div', 'tool-spotlight-meta'), r = el('div', 'row-g');
+    m.append(el('b', '', x.at + ' ile ' + x.bt), ' · ' + x.tr);
+    l.append(el('div', 'tool-spotlight-label', 'Günün farkı · ' + B[x.k]), pair('tool-spotlight-ar', x), m);
+    r.append(btn('pill-btn', 'Kopyala', () => copy(x)), btn('pill-btn', 'Sözlükte aç', () => open(x.id)));
+    v.append(l, r); v.hidden = false;
   }
   fetch('data.json?v=2').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
-    D = d.farklar.map((x) => ({ ...x, w: norm([x.a, x.b, x.at, x.bt].join(' ')), h: norm(x.tr + ' ' + x.q) }));
-    filter(); fromHash();
-    $('#fq').addEventListener('input', filter); $('#fk').addEventListener('change', filter);
+    B = d.bolumler; D = d.farklar.map((x) => ({ ...x, w: norm([x.a, x.b, x.at, x.bt].join(' ')), h: norm(x.tr + ' ' + x.q) }));
+    gunun(); setGrup(''); filter(); fromHash();
+    $('#fq').addEventListener('input', filter); sel.addEventListener('change', filter);
+    document.querySelectorAll('.f-kon [data-g]').forEach((b) => b.addEventListener('click', () => { setGrup(b.dataset.g); filter(); }));
     more.addEventListener('click', () => { const first = shown; show(ADIM); const c = grid.children[first]; if (c) { c.tabIndex = -1; c.focus({ preventScroll: true }); } });
     window.addEventListener('hashchange', fromHash);
   }).catch(() => { $('#fn').textContent = 'Sözlüğün tamamı yüklenemedi; seçme çiftler gösteriliyor.'; });
@@ -49,16 +95,16 @@
   let last = -1, ok = 0, all = 0;
   function ask() {
     let i; do { i = Math.floor(Math.random() * Q.length); } while (i === last); last = i;
-    const [t, a, b] = Q[i]; $('#qText').textContent = 'Hangisi? ' + t; $('#qRes').textContent = all ? ok + '/' + all + ' doğru' : '';
-    const box = $('#qOps'); box.textContent = '';
+    const [t, a, b] = Q[i], box = $('#qOps'), res = $('#qRes'); $('#qText').textContent = t; res.textContent = ''; box.textContent = '';
     (Math.random() < 0.5 ? [a, b] : [b, a]).forEach((w) => {
-      const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'pill-btn'; btn.lang = 'ar'; btn.textContent = w;
-      btn.onclick = () => {
+      const o = btn('', w, () => {
         all++; if (w === a) ok++;
-        [...box.children].forEach((x) => { x.disabled = true; if (x.textContent === a) x.classList.add('ok'); else if (x === btn) x.classList.add('bad'); });
-        $('#qRes').textContent = (w === a ? 'Doğru. ' : 'Doğrusu: ' + a + '. ') + ok + '/' + all + ' doğru';
-      };
-      box.appendChild(btn);
+        [...box.children].forEach((x) => { x.disabled = true; if (x.textContent === a) x.classList.add('ok'); else if (x === o) x.classList.add('bad'); });
+        $('#qPuan').textContent = ok + '/' + all;
+        const x = D.find((y) => (y.a === a && y.b === b) || (y.a === b && y.b === a));
+        res.append(el('b', '', w === a ? 'Doğru. ' : 'Bu kez değil. ')); if (x) { res.append(x.tr + ' '); const l = el('a', '', 'Sözlükte aç'); l.href = '#' + x.id; l.addEventListener('click', () => open(x.id)); res.append(l); }
+      });
+      o.lang = 'ar'; box.appendChild(o);
     });
   }
   $('#qNext').onclick = ask; ask();
