@@ -527,6 +527,7 @@ const idxHtml = pageShell({
         <a class="guide-mini-link" href="../lehce/">Lehçe</a>
         <a class="guide-mini-link" href="../harita/">Harita</a>
         <a class="guide-mini-link" href="../fark/">Mâ'l-fark</a>
+        <a class="guide-mini-link" href="../tarifat/">Ta'rîfât</a>
       </div>
     </div>
   </div>`

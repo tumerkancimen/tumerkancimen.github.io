@@ -1,0 +1,95 @@
+#41
+L|Basar (görme)|Birleşip sonra ayrılarak göze ulaşan içi boş iki sinire yerleştirilmiş, ışıkları, renkleri ve şekilleri idrak eden kuvvettir.
+T|Basîret|Kudsî nurla aydınlanmış kalbin, eşyanın hakikatlerini ve iç yüzlerini gördüğü kuvvettir. Nefsin, eşyanın sûretlerini ve dış yüzlerini gördüğü basar gibidir. Hakîmlerin "nazarî âkıle" ve "kudsî kuvvet" dedikleri budur.
+D|Bid'|Üçten dokuza kadar belirsiz bir sayının adıdır. "Üçün üstünde, dokuzun altında olandır" da denmiştir. Bazen "yedi" anlamına gelir; çünkü el-Mesâbîh'te "İman yetmiş küsur (bid') şubedir", yani yetmiş yedi şubedir, diye geçer.
+L|Ba'z (parça)|Bütünün, kendisinden ve başkasından oluştuğu parçanın adıdır.
+T|Berk (şimşek)|Kula nurlu parıltılardan ilk görünen ve onu, Allah'ta seyir için Rabbe yakınlık huzuruna girmeye çağıran şeydir.
+L|Bu'd (boyut)|Cisimde bulunan uzanımdan, yahut Eflâtun gibi boşluğun varlığını kabul edenlere göre uzanımın kendisinden ibarettir.
+B|Konuşanda belâgat|Beliğ söz kurmaya güç yetirilen melekedir. Bundan anlaşılır ki söz olsun konuşan olsun her beliğ fasihtir; çünkü fesahat belâgatın tarifine dahildir. Ama her fasih beliğ değildir.
+B|Sözde belâgat|Sözün, fasih olmakla birlikte muktezâ-yı hâle uygun olmasıdır. "Hâl"den maksat, belli bir biçimde konuşmayı gerektiren durumdur. Şöyle de denmiştir: Belâgat, ulaşmak ve son noktaya varmak anlamını bildirir; onunla tek kelime değil, yalnız söz ve konuşan nitelenir.
++
+N|Belâ (evet, aksine)|Olumsuzluktan sonrasını olumlu kılmaktır. "Neam" ise önceki olumsuzluğu onaylamaktır. Bu yüzden "Ben sizin Rabbiniz değil miyim?" âyetine "neam" denilseydi küfür olurdu.
+#42
+R|Benâniyye (Beyâniyye)|Benân b. Sem'ân et-Temîmî'nin taraftarlarıdır. O şöyle demiştir: Yüce Allah insan sûretindedir; Allah'ın ruhu Ali'ye, sonra oğlu Muhammed b. el-Hanefiyye'ye, sonra onun oğlu Ebû Hâşim'e, sonra da Benân'a hulûl etmiştir.
+U|Beyân|Konuşanın maksadını dinleyene açıklamasıdır. İzâfetle beş türdür.
+U|Beyânü't-takrîr|Sözü, mecaz ve tahsis ihtimalini kaldıracak bir şeyle pekiştirmektir. "Bunun üzerine meleklerin hepsi topluca secde etti" âyeti gibi: "Hepsi" denmekle "melekler"deki umum anlamı, tahsise ihtimali kalmayacak şekilde pekiştirilmiştir.
+U|Beyânü't-tefsîr|Müşterek, müşkil, mücmel veya hafî olandaki kapalılığı açıklamaktır. "Namazı kılın, zekâtı verin" âyeti gibi: Namaz mücmeldir, açıklaması sünnetle gelmiştir. Zekât da nisap ve miktar bakımından mücmeldir, açıklaması yine sünnetle gelmiştir.
+U|Beyânü't-tağyîr|Sözün gereğini değiştirmektir; ta'lîk (şarta bağlama), istisna ve tahsis gibi.
+U|Beyânü'z-zarûre|Bir zaruretten dolayı, beyan için konulmuş olmayan bir şeyle yapılan beyan türüdür; çünkü beyan için konulan konuşmadır, bu ise susmakla olur. Efendinin, kölesini alışveriş yaparken görüp menetmeyerek susması gibi. Onunla iş yapanları aldanmaktan korumak için bu, zorunlu olarak ticaret izni sayılır. Çünkü insanlar susmasını iznine delil sayarlar; izin sayılmasa onlara zarar verilmiş olurdu, zarar ise giderilir.
+U|Beyânü't-tebdîl|Nesihtir; yani şer'î bir hükmü, sonra gelen şer'î bir delille kaldırmaktır.
+B|Beyân|Fasih, açık, yani gönüldekini ortaya çıkaran konuşmadır.
+B|Beyân|Anlamı ortaya çıkarmak ve daha önce örtülü olanı açıklamaktır. "İşkâl sınırından çıkarmaktır" da denmiştir. Te'vîl ile beyân arasındaki fark: Te'vîl, ilk bakışta belirli bir anlam anlaşılmayan sözde, beyân ise anlaşılan, fakat bazılarına göre bir tür kapalılık taşıyan sözde kullanılır.
+#43
+S|Beyne beyne|Meşhur olanı, hemzeyi kendi mahreci ile harekesinin çıktığı harfin mahreci arasında okumaktır; "süile" gibi. Meşhur olmayanı, hemzeyi kendisi ile öncesinin harekesinin ait olduğu harf arasında okumaktır; "sü'ile" gibi.
+F|Bey' (satış)|Sözlükte mutlak değişimdir. Şeriatta mütekavvim malı mütekavvim malla, temlik ve temellük olarak değiştirmektir. Bil ki şarap ve domuz gibi mal olmayan her şeyin satışı, satılan veya bedel kılınması fark etmeksizin, bâtıldır. Mal olup mütekavvim olmayan şey ise paraya, yani dirhem ve dinara karşılık satılırsa satış bâtıldır; başka bir mala karşılık satılırsa o mal hakkında satış fâsittir. Bâtıl, aslı itibarıyla sahih olmayan; fâsit ise aslı itibarıyla sahih, vasfı itibarıyla sahih olmayandır. Şâfiî'ye göre fâsit ile bâtıl arasında fark yoktur.
++
+F|Bey'u'l-vefâ|Satıcının alıcıya "Bana olan alacağına karşılık şu malı sana sattım; borcu ödediğimde benim olacak" demesidir.
+F|el-Bey' bi'r-rakm (etiketle satış)|"Bu kumaşı sana üzerinde yazılı olan rakama sattım" demesi, alıcının da miktarını bilmeden kabul etmesidir. Bu durumda satış fâsit olarak kurulur. Alıcı mecliste miktarı öğrenip kabul ederse ittifakla câiz hâle gelir.
+F|Bey'u'l-garar|Satılan malın yok olmasıyla bozulma tehlikesi taşıyan satıştır.
+F|Bey'u'l-îne|Bir adamın tüccardan borç istemesi, onun da karz-ı hasen vermeyip bir mal (ayn) vermesi ve bunu borç isteyene değerinden fazlaya satmasıdır. Borçtan (deyn) mala (ayn) dönmek olduğu için bu adı almıştır.
+F|Bey'u't-telcie|İnsanın zaruretten dolayı, âdeta itilerek yaptığı akiddir. Şöyle olur: Kişi başkasına "Evimi sana görünüşte şu kadara satacağım, gerçekte satış olmayacak" der ve buna şahit tutar. Bu bir tür hezldir (ciddiyetsiz sözdür).
+#44
+T|Beyzâ|Akl-ı evveldir; çünkü o, amâ'nın merkezi ve gayb karanlığından ilk ayrılandır. Feleğinin en büyük ışığı olduğu için, beyazlığı gaybın siyahlığına karşılık gelsin ve zıddıyla tam açığa çıksın diye beyazlıkla nitelenmiştir. Ayrıca o ilk mevcuttur ve varlığı yokluğuna üstün gelir; varlık beyazlık, yokluk siyahlıktır. Bu yüzden âriflerden biri fakr hakkında "O, içinde her ma'dûmun belirdiği bir beyazlık ve içinde her mevcudun yok olduğu bir siyahlıktır" demiştir. Fakr ile imkân fakrını kastetmiştir. [Matbu metindeki "merkezü'l-amel" ibaresi "merkezü'l-amâ" olarak anlaşılmıştır.]
+R|Beyhesiyye|Ebû Beyhes Heysam b. Câbir'in taraftarlarıdır. "İman, Allah'ı ve Resûlullah'ın getirdiklerini ikrar etmek ve bilmektir" demişler, kulların fiillerini kendilerine isnat etmekte Kaderiyye'ye uymuşlardır.
+#45
+S|Tâü't-te'nîs|Üzerinde durulduğunda hâ olarak okunan tâdır.
+L|Teellüf ve te'lîf|Birçok şeyi, bazı parçalarının diğerlerine öncelik-sonralık nisbeti bulunsun veya bulunmasın, kendisine "bir" adı verilecek hâle getirmektir. Buna göre te'lîf tertipten daha geneldir.
+N|Tâbi'|Tek yönden, öncekinin i'râbını alan her ikinci kelimedir. Bu kayıtla mübtedânın haberi ve "alimtü" ile "a'lemtü" bâbının ikinci ve üçüncü mef'ûlleri dışarıda kalır; çünkü bunlarda âmil tek yönden amel etmez. Beş türdür: te'kîd, sıfat, bedel, atf-ı beyân ve harfle atıf.
+N|Te'kîd|Metbûun durumunu nisbette veya kapsamda pekiştiren tâbidir. "Daha önce hâsıl olan anlamı tekrar etmektir" de denmiştir.
+N|et-Te'kîdü'l-lafzî|İlk lafzın tekrar edilmesidir.
+B|Te'sîs|Daha önce hiç bulunmayan başka bir anlam ifade etmektir. Te'sîs te'kîdden hayırlıdır; çünkü sözü yeni anlam bildirmeye yormak, tekrara yormaktan iyidir.
+Q|Te'vîl|Aslında geri döndürmektir. Şeriatta, lafzı zâhir anlamından, Kitap ve Sünnet'e uygun görülen muhtemel bir anlama çevirmektir. "Ölüden diriyi çıkarır" âyeti gibi: Bununla kuşun yumurtadan çıkarılması kastedilirse tefsir, müminin kâfirden veya âlimin câhilden çıkarılması kastedilirse te'vîl olur.
+#46
++
+M|Tebâyün|İki şeyden biri diğerine nisbet edildiğinde, birinin, ötekinin doğru olduğu şeylere doğru olmamasıdır. Hiçbir şeyde birleşmiyorlarsa aralarında küllî tebâyün vardır; insan ile at gibi. Bu iki küllî olumsuz önermeye döner. Bazılarında birleşiyorlarsa cüz'î tebâyün vardır; canlı ile beyaz gibi. Aralarında bir yönden umum vardır ve bu iki cüz'î olumsuz önermeye döner.
+L|Tebâyünü'l-aded (aralarında asal olma)|İki sayıyı birlikte üçüncü bir sayının bölmemesidir; dokuz ile on gibi. Çünkü ikisini bölen "bir"dir, bir ise sayı değildir.
+D|Tebessüm|Kişinin kendisinin ve yanındakilerin işitmediği gülmedir.
+F|Tebvie|Kadını boş bir evde oturtmaktır.
+D|Tebşîr (müjdeleme)|İçinde sevinç bulunan haber vermektir.
+D|Tebzîr|Malı israf ederek dağıtmaktır.
+B|Tetmîm|Maksadın aksini vehmettirmeyen bir söze, mübalağa gibi bir nükte için bir fazlalık getirmektir. "Ona olan sevgilerine rağmen yemeği yedirirler" âyeti gibi; yani onu sevdikleri ve ona muhtaç oldukları hâlde yedirirler.
+T|Tecellî|Gaybların nurlarından kalplere açılan şeydir. "Gayblar" denmesi, tecelli kaynaklarının çok olmasındandır; çünkü her ilâhî ismin, kuşatması ve yönlerine göre çeşitli tecellileri vardır. Tecellilerin iç yüzlerinden göründüğü ana gayblar yedidir: (1) Hakk'ın ve hakikatlerinin gaybı; (2) "ev ednâ" hazretinde en gizli ayrımla mutlak gaybdan ayrılan hafâ gaybı; (3) "kābe kavseyn" hazretinde gizli ayrımla ilâhî gaybdan ayrılan sır gaybı; (4) emrî tâbide en gizli ve gizli ayrımla ayrılan vücûdî sır hazreti olan ruh gaybı; (5) ruh ile nefsin kucaklaştığı yer, vücûdî sırrın doğduğu mahal ve kemal toplamının ehadiyeti kisvesinde göründüğü makam olan kalp gaybı; (6) münâzaranın ünsü olan nefis gaybı; (7) toplu ve ayrıntılı olarak kendisine lâyık olanı keşfetmek için bakışlarının düştüğü yerler olan bedenî latîfeler gaybı.
+#47
++
+T|et-Tecelli'z-zâtî|Başlangıcı, beraberinde sıfatlardan hiçbiri itibara alınmaksızın zât olan tecellidir. Bununla birlikte ancak isimler ve sıfatlar aracılığıyla hâsıl olur; çünkü Hak, zâtı bakımından mevcutlara ancak isim perdelerinden bir perdenin ardından tecelli eder.
+T|et-Tecelli's-sıfâtî|Başlangıcı, zâttan taayyün edip ayrılması bakımından sıfatlardan bir sıfat olan tecellidir.
+T|Tecrîd|Mâsivâyı ve kevni sırdan ve kalpten gidermektir; çünkü kevnî sûretlerden ve kalbin özüne işlenmiş ağyârdan başka perde yoktur. Sır, bu ikisinde, ayna yüzeyindeki düzgünlüğünü bozan ve parlaklığını gideren çıkıntı ve çatlaklar gibidir.
+B|Belâgatta tecrîd|Bir sıfatla nitelenmiş bir şeyden, o sıfatın onda ne kadar kemalde olduğunu mübalağa ile anlatmak için, aynı sıfatta onun benzeri başka bir şey çıkarmaktır. "Falandan bana candan bir dost var" sözü gibi: Dostlukla nitelenen falandan, o sıfatta onun gibi olan başka biri, yani dost çıkarılmıştır. "Sadîk hamîm" yakın ve şefkatli dosttur. "Min fülân"daki "min"e tecrîdiyye denir.
+B|et-Tecnîsü'l-muzâri'|İki kelimenin yalnız mahreçleri yakın bir harfte farklı olmasıdır; "ez-zârî" ve "el-bârî" gibi.
+B|Tecnîsü't-tasrîf|İki kelimenin, bir harfin ya aynı mahreçten ya da ona yakın bir mahreçten olan harfle değişmesi bakımından farklı olmasıdır. Birincisi "ve hüm yenhevne anhü ve yen'evne anhü" âyeti gibi, ikincisi "el-müfîh" ile "el-mübîh" gibidir.
+#48
+B|Tecnîsü't-tahrîf|Farklılığın harekelenişte olmasıdır; "berd" ve "bürd" gibi.
+B|Tecnîsü't-tashîf|Farkın nokta olmasıdır; "enkā" ve "etkā" gibi.
+B|Tecâhülü'l-ârif|Bir nükte için bilineni bilinmeyen gibi söylemektir. Peygamberimizin sözünü hikâye eden "Biz veya siz, ya doğru yol üzerinde ya da apaçık bir sapıklık içindeyiz" âyeti gibi.
+F|Ticaret|Kârla satmak için bir şey satın almaktır.
+M|Tahkîk|Meseleyi deliliyle ispat etmektir.
+F|Taharrî|İki işten daha uygun ve daha lâyık olanını aramaktır.
+B|Tahrîf|Anlamı değil, lafzı değiştirmektir.
+D|Tuhfe|Kişiye ikram olarak sunulan iyilik ve armağandır.
+N|Tahzîr|Kendisinden sonrakinden sakındırmak için "ittakı (sakın)" takdiriyle ma'mûl olan kelimedir: "İyyâke ve'l-esede" gibi. Yahut sakındırılan şeyin tekrar edilerek söylenmesidir: "et-Tarîka't-tarîka" gibi.
+T|Tahallî|Halveti seçmek ve Hak'tan alıkoyan her şeyden yüz çevirmektir.
+L|Tahalhül (genleşme)|Dışarıdan bir şey eklenmeksizin hacmin artmasıdır; tekâsüfün zıddıdır.
+F|Tehârüc|Sözlükte "hurûc"dan tefâul bâbıdır. Terim olarak, vârislerin, içlerinden bazısının terekeden belirli bir şey karşılığında mirastan çıkması üzerine anlaşmalarıdır.
+U|Tahsîs|Âmmı, kendisine bitişik müstakil bir delille fertlerinin bir kısmına hasretmektir. "Müstakil" kaydıyla istisna, şart, gaye ve sıfat dışarıda kalır; çünkü bunlar âmma katılsa da ona "mahsûs" denmez. "Bitişik" kaydıyla nesih dışarıda kalır. "Her şeyin yaratıcısı" âyeti gibi; Yüce Allah'ın bundan tahsis edildiği zorunlu olarak bilinir.
+#49
+U|Tahsîsü'l-ille|Hükmün, bazı durumlarda bir engel sebebiyle illet olduğu iddia edilen vasıftan geri kalmasıdır. "İstihsân, illetlerin tahsisi türünden değildir" denir; yani kıyası tahsis eden bir delil değildir, bilakis illet bulunmadığı için kıyasın hükmü de bulunmaz.
+N|Tahsîs|Nahivcilere göre nekrelerdeki ortaklığı azaltmaktır; "racülün âlimün" gibi.
+L|Tedâhül|Bir şeyin, hacim ve miktar artışı olmaksızın başka bir şeye girmesidir.
+L|Tedâhulü'l-adedeyn|İki sayıdan küçüğün büyüğü tam bölmesi, yani bitirmesidir; üç ile dokuz gibi.
+M|Tedkîk|Meseleyi, yolu bakanlar için ince olan bir delille ispat etmektir.
+F|Tedbîr|Âzadı ölüme bağlamaktır.
+D|Tedbîr|Zor bir işte görüşü kullanmaktır. Şöyle de denmiştir: Hayrı bilerek sonuçlara bakmaktır. Yine: İşleri sonuçların bilgisine göre yürütmektir. Bu, hakikaten Yüce Allah'a, mecazen kula aittir.
+D|Tedebbür|İşlerin sonuçlarına bakmaktır. Tefekküre yakındır; şu var ki tefekkür kalbin delile bakmakla, tedebbür ise sonuçlara bakmakla tasarruf etmesidir.
+T|Tedellî|Mukarrebûnun, yollarının sonuna yükseldikten sonra ayıltan sahv hâliyle inmesidir. Ayrıca Hakk'ın, istidatlarının ayağının basamadığı zâtının kutsiyetinden, istidatlarının genişlik ve darlığının gerektirdiği ölçüde inmesine de denir.
+T|Tedânî|Mukarrebûnun mi'racıdır. Asaleten, yani veraset olmaksızın nihaî mi'raçları "kābe kavseyn" hazretinde, Muhammedî veraset hükmüyle ise "ev ednâ" hazretinde son bulur. Bu hazret, tedânî rakîkasının başlangıcıdır.
+H|Tedlîs|Hadiste iki kısımdır. Birincisi isnad tedlîsidir: Karşılaştığı kimseden işitmediği hâlde, ondan işittiğini vehmettirerek; veya çağdaşı olup karşılaşmadığı kimseden, karşılaştığını veya işittiğini vehmettirerek rivayet etmektir. Diğeri şeyh tedlîsidir: Bir şeyhten işittiği hadisi rivayet edip tanınmasın diye onu bilinmeyen bir isim, künye veya sıfatla anmaktır.
+#50
++
+T|Tedlîs [er-Rakîka]|Ruhânî latîfedir. Bazen iki şey arasını bağlayan ince vasıtaya da denir; Hak'tan kula ulaşan meded gibi. [Matbu metinde başlık "hadiste tedlîs"tir; tarif tasavvuftaki "rakîka" maddesine aittir.]
+B|Tezyîl|Bir cümlenin ardından, pekiştirmek için onun anlamını içeren bir cümle getirmektir: "Nankörlük ettikleri için onları böyle cezalandırdık. Biz nankörden başkasını cezalandırır mıyız?" âyeti gibi.
+D|Teznîb|İki taraftan birinin ihtiyacı olmaksızın, aralarındaki bir uygunluk sebebiyle bir şeyi bir şeyin ardına koymaktır.
+L|Tertîb|Sözlükte her şeyi kendi mertebesine koymaktır. Terim olarak, birçok şeyi, kendisine "bir" adı verilecek ve parçalarının birbirine öncelik-sonralık nisbeti bulunacak hâle getirmektir.
+Q|Tertîl|Harflerin mahreçlerine riayet etmek ve vakıfları gözetmektir. "Sesi alçaltmak ve hüzünlü okumaktır" da denmiştir.
+Q|Tertîl|Bir araya gelen harfler arasında peş peşeliği gözetmektir.
+A|Terfîl|Bir sebeb-i hafîf eklemektir. "Mütefâilün"ün nûnu elife çevrildikten sonra "tün" eklenip "mütefâilâtün" olması gibi. Buna "mürfel" denir.
+B|Tersî'|İki karîneden birindeki lafızların tamamının veya çoğunun, vezinde ve son harfte ötekindeki karşılıklarına uyduğu seci'dir. İki karîneden maksat, vezin ve kafiyede birbirine uyan iki parçadır. "Fe-hüve yatbau'l-escâa bi-zavâhiri lafzih, ve yakrau'l-esmâa bi-zevâciri va'zih" (Lafzının süsleriyle seci'leri basar, vaazının sarsıcılığıyla kulakları çalar) gibi. İkinci karînedeki her şey, birincideki karşılığına vezin ve kafiyede uyar. "Fe-hüve" lafzının ise ikincide karşılığı yoktur.

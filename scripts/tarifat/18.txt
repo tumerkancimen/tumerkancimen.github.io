@@ -1,0 +1,101 @@
+#182
+L|Kemâl|Türün, zâtında veya sıfatlarında kendisiyle tamamlandığı şeydir. Birincisi, yani türün zâtında kendisiyle tamamlandığı, türden önce geldiği için ilk kemaldir. İkincisi, yani türün sıfatlarında kendisiyle tamamlandığı, türe tâbi olan ârızî özelliklerdir; türden sonra geldiği için ikinci kemaldir.
+L|Kem (nicelik)|Zâtı gereği bölünmeyi gerektiren arazdır. Ya bitişik ya ayrıktır; çünkü parçaları ya her biri bir parçanın sonu ve diğerinin başı olan sınırlarda ortaktır, bu bitişiktir; ya da değildir, bu ayrıktır. Bitişik olan ya zâtı karar kılan, parçaları varlıkta bir arada bulunandır; bu, çizgi, yüzey ve kalınlığa, yani ta'lîmî cisme ayrılan miktardır. Ya da zâtı karar kılmayandır; bu zamandır. Ayrık olan yalnız sayıdır; yirmi ve otuz gibi.
+N|Künye [el-Kinâye]|Başına baba (eb), anne (üm), oğul (ibn) veya kız (bint) getirilen addır.
+U|Kinâye|Anlamı dilde açık olsa bile, kullanımda maksadı örtülü kalan sözdür; maksat hakikat de mecaz da olabilir. Bu yüzden ne kastedildiğinde tereddüt olur; tereddüdün kalkması için niyet veya talâk konuşulurkenki gibi hâlin delâleti gerekir. Beyân âlimlerine göre kinâye, bir amaçla, lafız olsun anlam olsun bir şeyi, ona delâleti açık olmayan bir lafızla ifade etmektir. Amaç, "falan geldi" gibi dinleyene kapalı bırakmak veya "falanın külü çoktur", yani misafiri çok ağırlar, sözündeki gibi bir tür fesahat olabilir.
+B|Kinâye|Anlamı örtülü olan ve ancak fazladan bir karîneyle bilinen şeydir. Bu yüzden "ente"deki tâya ve "innehû"daki hâya "kinâye harfi" demişlerdir; "hüve" de böyledir. "Kenevtü'ş-şey'e ve keneytühû", yani "onu örttüm" sözünden alınmıştır.
+F|Kenz|Yere konulmuş (gömülmüş) maldır.
+T|el-Kenzü'l-mahfî (gizli hazine)|Gaybda saklı olan ehadî hüviyettir; her bâtından daha bâtındır.
+#183
+D|Kenûd (nankör)|Musibetleri sayan, bağışları unutandır.
+L|Kevn (oluş)|Birden meydana gelenin adıdır; suyun havaya dönüşmesi gibi: Hava sûreti suda bilkuvve vardı, birden kuvveden fiile çıktı. Derece derece olursa harekettir. "Sûretin, maddede yokken onda hâsıl olmasıdır" da denmiştir. Tahkik ehline göre kevn, Hak olması bakımından değil, âlem olması bakımından âlemin varlığıdır. Nazar ehline göre ise mutlak genel varlıkla eş anlamlı olsa da onlara (tahkik ehline) göre "mükevven" (var edilen) anlamındadır.
+L|Kevâkib (yıldızlar)|Yüzükteki kaş gibi feleklere yerleşmiş, ay dışında, kendi kendine ışık veren basit cisimlerdir.
+L|Keyf (nitelik)|Bir şeyde yerleşik olan ve zâtı gereği bölünme de nisbet de gerektirmeyen hâldir. "Hâl" sözü bütün arazları kapsar. "Yerleşik" sözü hareket, zaman, fiil ve infiâl gibi yerleşik olmayanları; "bölünme gerektirmeyen" sözü niceliği; "nisbet gerektirmeyen" sözü diğer nisbî arazları dışarıda bırakır. "Zâtı gereği" sözü, mahallinin gerektirmesi aracılığıyla bölünme veya nisbet gerektiren nitelikler girsin diyedir. Dört türdür. Birincisi duyulur niteliklerdir: Balın tatlılığı, denizin tuzluluğu gibi yerleşik olanlara "infiâliyyât"; utanma kızarıklığı, korku sarılığı gibi yerleşik olmayanlara, nefsin etkilenmelerine sebep oldukları için "infiâlât" denir. Bunda harekete "istihâle" denir; üzümün kararması ve suyun ısınması gibi. İkincisi nefsânî niteliklerdir: Alışkın olanın yazı sanatı gibi yerleşik olanlara "melekât"; alışkın olmayanın yazması gibi yerleşik olmayanlara "hâlât" denir. Üçüncüsü niceliklere mahsus niteliklerdir: Üçgenlik, karelik, doğruluk ve eğrilik gibi bitişik niceliklere, veya çiftlik ve teklik gibi ayrık niceliklere mahsus olur. Dördüncüsü istidâdî niteliklerdir: Ya yumuşaklık ve hastalıklılık gibi kabule hazır olmaktır, "zaaf" ve "kuvvetsizlik" denir; ya da sertlik ve sağlamlık gibi kabul etmemeye hazır olmaktır, "kuvvet" denir.
++
+#184
++
+T|Kimyâü's-saâde (saadet kimyası)|Rezilliklerden kaçınıp nefsi onlardan arındırmak, faziletleri kazanıp nefsi onlarla süslemektir.
+T|Kimyâü'l-avâm (avamın kimyası)|Kalıcı âhiret metaını geçici dünya kırıntısıyla değiştirmektir.
+T|Kimyâü'l-havâs (havassın kimyası)|Mükevvini (Var Eden'i) tercih ederek kalbi kevnden kurtarmaktır.
+D|Keyd (tuzak)|Başkasına gizlice zarar vermek istemektir. Halktan olursa kötü hile, Allah'tan olursa halkın amellerine karşılık vermek için hak ile tedbirdir.
+#185
+M|Lâzım|Bir şeyden ayrılması imkânsız olandır.
+M|el-Lâzımü'l-beyyin (açık lâzım)|Melzûmuyla birlikte tasavvur edilmesi, aklın aralarındaki gerekliliğe kesin hükmetmesi için yeterli olandır. Dördün iki eşit parçaya bölünmesi gibi: Dördü ve iki eşit parçaya bölünmeyi tasavvur eden, yalnız bu tasavvurla dördün iki eşit parçaya bölündüğüne kesin hükmeder. Bazen de melzûmunun tasavvurundan kendisinin tasavvuru gereken lâzıma denir; ikinin birin iki katı olması gibi: İkiyi tasavvur eden, onun birin iki katı olduğunu idrak eder. Birinci anlam daha geneldir; çünkü yalnız melzûmun tasavvuru yeterli olunca, lâzımın melzûmla birlikte tasavvuru da yeterli olur. Bu yüzden ikinci anlama "daha özel anlamda açık lâzım" denir. İki tasavvurun yettiği her yerde tek tasavvur yetmez; buna da "daha genel anlamda açık lâzım" denir.
+M|el-Lâzımü gayrü'l-beyyin (açık olmayan lâzım)|Zihnin, aralarındaki gerekliliğe kesin hükmetmesi için bir vasıtaya muhtaç olandır. Üçgenin üç açısının iki dik açıya eşit olması gibi: (Yalnız tasavvur) zihnin buna kesin hükmetmesine yetmez, geometrik burhan demek olan bir vasıtaya ihtiyaç duyar. Kullanımda "lâzım", vâcip anlamındadır.
+M|Lâzımü'l-mâhiyye|Ârızî özelliklerden bağımsız olarak, ne ise o olması bakımından mâhiyetten ayrılması imkânsız olandır; insandan bilkuvve gülmenin ayrılmaması gibi.
+M|Lâzımü'l-vücûd|Belli bir ârızla birlikte mâhiyetten ayrılması imkânsız, ne ise o olması bakımından mâhiyetten ayrılması mümkün olandır; Habeşli için siyahlık gibi.
+#186
+S|Lâzım fiil|Faile mahsus olan fiildir.
+F|Lâzım|Kullanımda vâcip anlamındadır.
+R|Lâedriyye|Bir şeyin sabit olduğunun da olmadığının da bilinmesini inkâr edenlerdir. Kişi şüphe ettiğini, şüphe ettiğinden de şüphe ettiğini iddia eder; böyle sürüp gider.
+N|Lâmü'l-emr|Kendisiyle fiilin yapılması istenen lâmdır.
+N|Lâ en-nâhiye|Kendisiyle fiilin terk edilmesi istenendir. Fiilin (nehyetmenin) ona isnadı mecazdır; çünkü nehyeden, onun aracılığıyla konuşandır.
+T|Lübb (öz)|Kudsî nurla aydınlanmış, vehim ve hayal kabuklarından arınmış akıldır.
+Q|Kur'an ve ezanda lahn|Kısa okunacak yerde uzatmak, uzatılacak yerde kısaltmaktır.
+L|Lezzet|Uygun olanı, uygun olması bakımından idrak etmektir. Tatma duyusunda tatlılığın tadı, gözde ışık, vehim kuvvetinde umulanın hazır olması ve hâfıza kuvvetinde geçmiş şeyler gibi; hâfıza onları hatırlamakla haz alır. "Bakımından" kaydı, uygun olanı uygunluğu dışındaki bir yönden idrak etmeyi dışarıda bırakır; o lezzet değildir. Faydalı ama acı ilaç gibi: Faydalı olması bakımından uygundur ve lezzet olur, acı olması bakımından değil.
+M|Lüzûmiyye|Aralarında bunu gerektiren bir bağ sebebiyle, bir önermenin doğruluğuna, diğerinin (doğru olduğu) takdirine göre hükmedilen önermedir.
+M|el-Lüzûmü'z-zihnî|Adlandırılanın zihinde tasavvurundan onun da tasavvurunun gerekmesidir; böylece ondan ona geçiş gerçekleşir. İki için çiftlik gibi.
+M|el-Lüzûmü'l-hâricî|Adlandırılanın dışta gerçekleşmesinden onun da dışta gerçekleşmesinin gerekmesidir; bundan zihnin geçişi gerekmez. Güneşin doğmasıyla gündüzün bulunması gibi.
+F|Lüzûmü'l-vakf|Vakfedenin vakfından dönmesinin de başka bir kadının onu iptal etmesinin de sahih olmamasıdır.
+#187
+T|Lesn|Yüce Allah'ın hitabı sırasında âriflerin kulaklarına ilâhî açıklamanın kendisiyle gerçekleştiği şeydir.
+T|Lisânü'l-Hak|Mütekellim isminin mazharlığını gerçekleştirmiş insân-ı kâmildir.
+T|Latîfe|Anlayışa parıldayan, ibareye sığmayan, anlamı ince her işarettir; zevk ilimleri gibi.
+T|el-Latîfetü'l-insâniyye|Sûfîlerin "kalp" dediği nefs-i nâtıkadır. Gerçekte ruhun, nefse yakın, bir yönden nefse, bir yönden ruha uygun bir mertebeye inmesidir. Birinci yöne "sadr", ikincisine "fuâd" denir.
+D|Laib (oyun)|Faydası olmaksızın yorgunluk getiren, çocukların yaptığı iştir.
+K|La'n (lânet)|Allah'tan olursa, gazabıyla kulu uzaklaştırması; insandan olursa, Allah'ın gazabını isteyerek beddua etmesidir.
+F|Liân|Yeminlerle pekiştirilmiş, lânetle birlikte söylenen, koca hakkında kazf haddinin, kadın hakkında zina haddinin yerine geçen şehadetlerdir.
+D|Lugat (dil)|Her topluluğun maksatlarını kendisiyle ifade ettiği şeydir.
+B|Lugaz (bilmece)|Muammâ gibidir; ancak soru biçiminde gelir. Harîrî'nin şarap hakkındaki şu sözü gibi: "Nedir o şey ki bozulunca azgınlığı doğruluğa döner?"
++
++
+F|Yemîn-i lağv|Bir şey hakkında, öyle olduğunu sanarak yemin etmek, gerçekte ise sandığı gibi olmamasıdır. Bu Ebû Hanîfe'ye göredir. Şâfiî "Kişinin kalbini üzerine bağlamadığı yemindir; 'hayır vallahi', 'evet vallahi' sözü gibi" demiştir.
+B|Lağv|Söze, itibardan düşmüş bir şey eklemektir; hükmün sübûtu bakımından anlamı olmayan şeydir.
+N|Lafız|Anlamsız (mühmel) olsun kullanılan (müsta'mel) olsun, insanın veya onun hükmünde olanın telaffuz ettiği şeydir.
+S|el-Lefîfü'l-makrûn|Orta ve son harfi (ayn ve lâmı) illetli olandır; "kaviye" gibi.
+#188
+S|el-Lefîfü'l-mefrûk|İlk ve son harfi (fâ ve lâmı) illetli olandır; "vekā" gibi.
+B|Leff ü neşr|İki şeyi topluca söyleyip, dinleyenin her birine ait olanı ona vereceğine güvenerek, sonra ikisinin açıklamasını topluca getirmektir. "Rahmetinden dolayı, dinlenesiniz ve lütfundan arayasınız diye sizin için geceyi ve gündüzü yarattı" âyeti gibi. Nazımdan örneği: "Sen, nimetinin gülünden (vird) devşirdiğim ve haşmetinin pınarından (vird) avuçladığım kimse değil misin?" Buna bazen "tertîb" de denir.
++
++
++
+N|Lakab|İnsana özel isminden sonra, onda bulunan bir anlamdan dolayı övgüye veya yergiye delâlet eden bir lafızla verilen addır.
+F|Lakît|"Melkūt", yani yerden alınmış demektir. Şeriatta, geçim sıkıntısı korkusuyla veya zina töhmetinden kaçmak için yere bırakılan küçük çocuğun adıdır.
+F|Lukata|Yerde bulunan ve sahibi bilinmeyen maldır. "Duhake" vezninde failde mübalağa bildirir; rağbet edilen bir mal olduğu ve göreni kendisini almaya sevkettiği için mecazen "alan" sayılmıştır.
+L|Lems (dokunma)|Bütün bedene yayılmış, temas ve bitişme sırasında sıcaklık, soğukluk, yaşlık, kuruluk ve benzerini idrak eden kuvvettir.
+T|Levh|Kitâb-ı mübîn ve nefs-i külliyyedir. Levhalar dörttür: (1) Mahv ve isbâttan önce gelen kazâ levhası; akl-ı evvel levhasıdır. (2) Kader levhası, yani ilk levhanın küllîlerinin içinde ayrıntılandığı ve sebeplerine bağlandığı küllî nefs-i nâtıka levhası; bu Levh-i mahfûz'dur. (3) Bu âlemdeki her şeyin şekli, hâli ve miktarıyla nakşedildiği semavî cüz'î nefis levhası; buna "dünya semâsı" denir. Birincisi âlemin ruhu, ikincisi kalbi, bu da hayali gibidir. (4) Şehâdet âleminde sûretleri kabul eden heyûlâ levhası.
+#189
++
+T|Levâmi'|Zayıf nefis sahiplerinden başlangıç ehline parlayan ışıltılı nurlardır. Hayalden ortak duyuya yansır, dış duyularla görülür hâle gelir. Onlara kayan yıldız, ay ve güneş ışığı gibi nurlar görünür ve çevrelerini aydınlatır. Kahır ve tehdit nurlarının nefse galip gelmesinden olursa kırmızıya, lütuf ve vaat nurlarının galip gelmesinden olursa yeşile ve duruluğa çalar.
+D|Lehv (eğlence)|İnsanın haz aldığı ve onu oyalayıp sonra geçip giden şeydir.
+T|Leyletü'l-Kadr|Sâlikin, sevgilisine nisbetle değerini ve mertebesini kendisiyle tanıdığı özel bir tecelliye mahsus kılındığı gecedir. Sâlikin ayn-ı cem'e ve ma'rifette bulûğa ermişlerin makamına ulaşmaya başladığı vakittir.
+#190
+F|el-Mâü'l-mutlak (mutlak su)|Aslî yaratılışı üzere kalan, necaset karışmamış ve temiz bir şeyin de galip gelmediği sudur.
+F|el-Mâü'l-müsta'mel (kullanılmış su)|Kendisiyle hades giderilen veya ibadet niyetiyle bedende kullanılan her sudur.
+L|Bir şeyin maddesi|Şeyin kendisiyle birlikte bilkuvve hâsıl olduğu şeydir. "Madde, bitişik fazlalıktır" da denmiştir.
+M|Bir şeyin mâhiyeti|Şeyin kendisiyle o şey olduğu şeydir. Ne ise o olması bakımından ne mevcuttur ne ma'dûm, ne küllîdir ne cüz'î, ne hâstır ne âm. "Mâ"ya nisbet edildiği, aslının "mâiyye" olup "mâ" (su) lafzından alınan masdara benzemesin diye hemzenin hâya çevrildiği söylenmiştir. Daha açık olan, "mâ hüve"ye nisbet edilip iki kelimenin tek kelime gibi kılınmış olmasıdır.
+M|Mâhiyet|Çoğunlukla akledilen şeye denir; dış varlığa bakılmaksızın insandan akledilen "hayevân-ı nâtık" gibi. Akledilen şeye, "o nedir?"in cevabında söylenmesi bakımından "mâhiyet", dışta sübûtu bakımından "hakikat", başkalarından ayrılması bakımından "hüviyet", lâzımların ona yüklenmesi bakımından "zât", lafızdan çıkarılması bakımından "medlûl", hâdiselerin mahalli olması bakımından "cevher" denir.
+M|el-Mâhiyyetü'n-nev'iyye|Fertlerinde eşit olandır. Türsel mâhiyet, bir ferdinden gerektirdiğini diğerinden de gerektirir. İnsan gibi: Zeyd'de gerektirdiğini Amr'da da gerektirir. Cinsî mâhiyet böyle değildir.
+#191
++
+M|el-Mâhiyyetü'l-cinsiyye|Fertlerinde eşit olmayandır. Canlı, insanda nâtık ile birlikteliği gerektirir, başkasında gerektirmez.
+M|el-Mâhiyyetü'l-i'tibâriyye|Yalnız, itibar ettiği sürece itibar edenin aklında varlığı olandır. (Mâhiyet) "nedir?" sorusuna, nicelik (kemmiyet) de "kaç tanedir?" sorusuna kendisiyle cevap verilen şeydir.
+S|Mâzî|Bir olayın, senin zamanından önceki bir zamanla bağlantısına delâlet eden fiildir.
+N|Mâ udmira âmiluhû alâ şerîtati't-tefsîr|(İştiğal) Ardından, zamiriyle veya ona bağlı olanla meşgul olduğu için kendisinde amel etmeyen bir fiil veya benzeri gelen; o fiil veya uygun olanı ona yöneltilse onu nasbedecek olan her isimdir: "Zeyden darabtühû" gibi.
+F|Meûnet (nafaka yükü)|İnsanın, ailesinden ve çocuklarından kendisine bağlı olanlara harcadığı nafakanın ağırlığından yüklendiği şeyin adıdır. Kûfeliler "mef'ale veznindedir, mef'ûle değildir" demiştir. Bazılarına göre ağırlık anlamındaki "evn"den alınmıştır; "eyn"den (yorgunluk) olduğu da söylenmiştir.
+U|Müevvel|Müşterekin yönlerinden, galip rey ile ağır basandır. Çünkü lafzın konusunu düşünüp onu ihtimali olan yönlerden bir tür reyle belirli bir şeye çevirdiğinde onu ona te'vîl etmiş olursun. "Müşterekten" kaydı ittifâkîdir, lâzım değildir; müşkil ve hafî de reyle bilinirse (müevvel olur). Nasla ağır bassaydı müevvel değil müfesser olurdu.
+K|Mümin|Allah'ı, Resûlü'nü ve onun getirdiklerini tasdik edendir.
+F|Mirasa engel (mâni')|Sebep bulunduğu hâlde hükmün bulunmamasıdır.
+U|Mübâh|İki tarafı (yapılması ve terki) eşit olandır.
+#192
+K|Mübâşeret|Hareketin başka bir fiilin aracılığı olmaksızın olmasıdır; elin hareketi gibi.
+F|el-Mübâşeretü'l-fâhişe|Çıplak olarak bedeninin kadının bedenine değmesi, uyarılmanın bulunması ve cinsel organların birbirine temas etmesidir.
+F|Mübâree|(Hemze ile; terk edilmesi hatadır.) Kocanın karısına "Şu bedel karşılığında nikâhından berî oldum" demesi, onun da kabul etmesidir.
+M|Mebâdî (ilkeler)|İlmin meselelerinin kendisine bağlı olduğu şeylerdir; bahislerin belirlenmesi ve mezheplerin yerleştirilmesi gibi. Bahsin birbiri üzerine sıralanan üç parçası vardır: mebâdî, evâsıt ve makātı'. Makātı', delil ve hüccetlerin kendilerinde son bulduğu zarûriyyât ve müsellemât gibi öncüllerdir; devr ve teselsül gibi.
+M|Mebâdî|Burhana ihtiyaç duymayanlardır. Meseleler böyle değildir; onlar kesin burhanla sabit olur.
+D|Mâcin|Ne söylediğine ne yaptığına aldıran fâsıktır; fiilleri fâsıkların fiilleri tarzındadır.
+M|Mebhas|Olumlama veya olumsuzlama ile münazaranın kendisine yöneldiği şeydir.
+L|Mübdeât|Öncesinde madde ve süre bulunmayanlardır. "Madde" ile cisim, onun sınırı veya parçası kastedilir.
+N|Mübtedâ|Lafzî âmillerden soyutlanmış, müsnedün ileyh olan isim; yahut istifhâm elifinden veya nefiy harfinden sonra gelip açık bir ismi ref'eden sıfattır: "Zeydün kāimün", "e-kāimüni'z-Zeydân" ve "mâ kāimüni'z-Zeydân" gibi.
+N|Mebnî|Harekesi ve sükûnu bir âmil sebebiyle olmayandır.
+N|el-Mebniyyü'l-lâzım|Harf anlamını içerendir; "eyne, metâ, keyfe" ve "ellezî, elletî" gibi benzerleri böyledir.

@@ -1,0 +1,91 @@
+#211
++
+M|Müşekkek|Fertlerine doğruluğu eşit olmayan, bazılarında bulunması diğerlerinden daha lâyık, daha önce veya daha şiddetli olan küllîdir. Varlık gibi: Vâcipte, mümkindekinden daha lâyık, daha önce ve daha şiddetlidir.
+K|Meşîetullah|Zâtın tecellisi ve ma'dûmu var etme veya mevcudu yok etme için önceden geçen inayettir. İradesi ise ma'dûmu var etmek için tecellisidir. Meşîet bir yönden iradeden daha geneldir. Kur'an'da meşîet ve iradenin kullanıldığı yerleri inceleyen bunu anlar; dil bakımından ise her biri diğerinin yerine kullanılır.
+R|Müşebbihe|Yüce Allah'ı yaratılmışlara benzeten ve sonradan olanlara misal kılan topluluktur.
+N|Müşâbihü'l-muzâf (muzâfa benzeyen)|Kendisine, anlamını tamamlayan bir şeyin bağlandığı her isimdir; "yâ hayran min Zeydin" sözünde "min Zeydin"in "hayran"a bağlanması gibi.
+D|Mass (emme)|Yalnız dudağın yaptığı iştir.
+F|Mısr (şehir)|En büyük mescidlerine halkı sığmayan yerdir.
+S|Musaggar|Azlığa delâlet etsin diye kendisine bir şey eklenen lafızdır.
+S|Masdar|Fiilin kendisinden türetildiği ve çıktığı isimdir.
+M|el-Müsâdere ale'l-matlûb|Sonucu kıyasın parçası yapmak veya sonucun kıyasın parçasından lâzım gelmesidir. "İnsan beşerdir; her beşer gülendir; öyleyse insan gülendir" sözümüz gibi. Burada büyük öncül ile istenen aynı şeydir; çünkü beşer ve insan eş anlamlıdır, yani mefhumları birdir. Böylece büyük öncül ile sonuç tek şey olur.
+#212
+M|Bir şeyin misdâkı|Onun doğruluğuna delâlet eden şeydir.
+D|Musîbet|Ölüm ve benzeri gibi tabiata uygun olmayan şeydir.
+N|Muzmer (zamir)|Konuşan, muhatap veya önceden zikri geçmiş gāib için konulmuş isimdir. Zikri lafzen geçebilir: "Zeydün darabtü gulâmehû." Mânen, yani türevi zikredilmiş olabilir: "Adaletli olun; o, takvâya daha yakındır" âyetindeki gibi; yani "adalet"; çünkü "adaletli olun" ona delâlet eder. Hükmen, yani zihinde sabit olabilir; zamîr-i şe'nde olduğu gibi: "Hüve Zeydün kāimün."
+N|Muzmer (zamir)|Zikri gerçekte veya takdiren geçtikten sonra konuşana, muhataba veya başkalarına işareti içeren isimdir.
+N|el-Muzmerü'l-muttasıl (bitişik zamir)|Telaffuzda kendi başına müstakil olmayandır.
+N|el-Muzmerü'l-munfasıl (ayrı zamir)|Kendi başına müstakil olandır.
+N|Muzâf|Başka bir isme izâfe edilen her isimdir. Birincisi ikincisini cer eder; cer edene muzâf, cer edilene muzâfun ileyh denir.
+N|Muzâfun ileyh|Kendisine, harf-i cer aracılığıyla lafzen, "merartü bi-Zeydin" gibi, veya takdiren ve kastedilerek, "gulâmü Zeydin" ve "hâtemü fıddatin" gibi, bir şey nisbet edilen her isimdir. "Kastedilerek" kaydı "sumtü yevme'l-cumua" gibi zarfı dışarıda bırakır. "Yevme'l-cumua"ya, "fî" harf-i ceri aracılığıyla "sumtü" nisbet edilmiştir, ama o harf kastedilmemiştir; kastedilseydi mecrur olurdu.
+M|Mütezâyifân|Her biri ötekine kıyasla akledilen iki vücûdî karşıttır; babalık ve oğulluk gibi. Babalık ancak oğullukla birlikte akledilir, bunun tersi de böyledir.
+S|Muzâaf|Sülâsîde ve mezîdinde, orta ve son harfi aynı cinsten olan fiildir; "radde" ve "eadde" gibi. Rubâîde, ilk harfi ile birinci lâmı aynı cinsten, ortası ile ikinci lâmı da aynı cinsten olandır; "zelzele" gibi.
+#213
+S|Muzâri'|Başında hemze, nûn, yâ ve tâdan birinin bulunduğu fiildir.
+F|Mudârabe|Yeryüzünde yolculuk etmek anlamındaki "darb"dan "mufâale"dir. Şeriatta, bir adamdan mal, diğerinden emek ile kârda ortaklık akdidir. Başlangıçta îdâ' (emanet), çalışmaya başlayınca tevkîl, kâr edince şirket, aykırı davranınca gasb, kârın tamamı mal sahibine şart koşulursa bidâa, mudâribe şart koşulursa karzdır.
+U|Mutlak|Belirli olmayan bir tek şeye delâlet eden lafızdır.
+M|el-Mutlakatü'l-âmme|Yüklemin konu için bilfiil sabit olduğuna veya ondan bilfiil olumsuzlandığına hükmedilen önermedir. Olumlusu: "Her insan genel ıtlakla (bilfiil) nefes alır." Olumsuzu: "Hiçbir insan genel ıtlakla nefes almaz."
+M|el-Mutlakatü'l-i'tibâriyye|İtibar edenin itibar ettiği, işin aslında gerçekliği olmayan mâhiyettir.
+B|Mutâbaka [mukābele]|Birbirine uygun iki şeyi ve bunların zıtlarını bir araya getirmek, sonra o ikisine bir şart koşunca zıtlarına da o şartın zıddını şart koşmaktır. "Kim verir, sakınır ve en güzeli tasdik ederse..." âyeti gibi: Vermek, sakınmak ve tasdik, vermemenin, müstağni saymanın ve yalanlamanın zıddıdır. Birinci bütün kolaylığın, ikincisi zorluğun şartıdır.
+S|Mutâvaat|Müteaddî fiilin mef'ûlüne taalluk etmesinden eserin hâsıl olmasıdır: "Kabı kırdım, o da kırıldı" gibi. "Kırıldı (tekessera)" mutâvi'dir, yani "kırdım" müteaddî fiilinin failine uyandır. Fakat ona delâlet eden fiile, şeyi ilgilisinin adıyla adlandırarak mutâvi' denir.
+T|Mutâlaa|Hilâfet yüklerini taşımayı üstlenen âriflere, başlangıçta, yani onların isteği ve sorusu olmaksızın Hakk'ın verdiği tevfiklerdir.
+B|Mutarraf|İki fâsılası vezinde farklı olan seci'dir: "Mâ leküm lâ tercûne lillâhi vakārâ, ve kad halakaküm atvârâ" âyeti gibi; "vakāran" ve "atvâran" vezince farklıdır.
+#214
++
+M|Maznûnât|Çelişiği câiz görülmekle birlikte ağır basan bir hükümle hükmedilen önermelerdir: "Falan geceleyin dolaşıyor; geceleyin dolaşan herkes hırsızdır" gibi. Makbûlât ve maznûnâttan oluşan kıyasa "hatâbe" denir.
+H|Muallak hadis|İsnadının başından bir veya daha çok râvi hazfedilen hadistir. Hazif isnadın başındaysa muallak, ortasındaysa munkatı', sonundaysa mürseldir.
+K|Mûcize|Hayra ve saadete çağıran, nübüvvet davasıyla birlikte olan ve Allah'ın elçisi olduğunu iddia edenin doğruluğunu göstermek için kastedilen hârikulâde iştir.
+L|Muiddât (hazırlayıcılar)|Bir şeyin kendilerine bağlı olduğu ve onunla varlıkta bir araya gelmeyen şeylerdir; maksada ulaştıran adımlar gibi. Onlar maksatla bir araya gelmez.
+K|Maûnet|Sıkıntı ve belâlardan kurtulmaları için avamdan ortaya çıkan (hârikulâde) şeydir.
+M|Muâraza|Sözlükte engelleme yoluyla karşı koymaktır. Terim olarak, hasmın delil getirdiğinin aksine delil getirmektir. Muârızın delili ta'lîl edenin delilinin aynısıysa "kalb", sûreti onunki gibiyse "misliyle muâraza", değilse "gayrıyla muâraza" denir. Bunun izahı şudur: Biri istenene delil getirdiğinde, hasım delilin öncüllerinden birini veya her birini belirleyerek men ederse buna "mücerred men'", "münâkaza" ve "nakz-ı tafsîlî" denir; bunda şahide ihtiyaç yoktur. Güçlendirmek için bir şey zikrederse "men'in senedi" denir. "Delilin bütün öncülleriyle sahih değildir" diyerek belirsiz bir öncülü men ederse, yani onda bir bozukluk vardır derse, "nakz-ı icmâlî" denir; burada bozukluğa bir şahit gerekir. Belirli belirsiz hiçbir öncülü men etmeyip iddianın çelişiğine bir delil getirirse "muâraza" denir.
+#215
++
+M|Muarrif (tarif eden)|Tasavvuru, bir şeyin künhüyle veya başka her şeyden ayrılmasıyla tasavvurunun kazanılmasını gerektiren şeydir. Tarif, hadd-i nâkısı ve resmi de kapsar; çünkü bunların tasavvuru şeyin hakikatinin değil, bütün başkalarından ayrılmasının tasavvurunu gerektirir. "Tasavvuru gerektiren" sözü tasdikleri, "kazanılması" sözü açık lâzımlarına nisbetle melzûmu dışarıda bırakır.
+M|Meânî (anlamlar)|Karşılarına lafızların konulması bakımından zihnî sûretler ve akılda hâsıl olan sûretlerdir. Lafızla kastedilmesi bakımından "mefhûm", "o nedir?"in cevabında söylenmesi bakımından "mâhiyet", dışta sübûtu bakımından "hakikat", başkalarından ayrılması bakımından "hüviyet" denir.
+M|Muallil|Hükmü delille ispat etmeyi üstlenen kimsedir.
+D|Ma'nâ|Bir şeyle kastedilendir.
+N|Ma'nevî|Dilin kendisinde payı bulunmayan, yalnız kalple bilinen anlamdır.
+M|Ma'dûle|Olumlu olsun olumsuz olsun, olumsuzluk edatının bir şeyin parçası olduğu önermedir. Konunun parçasıysa "ma'dûletü'l-mevzû'" denir: "Canlı-olmayan cansızdır." Yüklemin parçasıysa "ma'dûletü'l-mahmûl" denir: "Cansız, âlim-olmayandır." İkisinin birdense "ma'dûletü't-tarafeyn" denir: "Canlı-olmayan, âlim-olmayandır."
+M|Muânede|Kendi sözünü ve muhatabının sözünü bilmeden ilmî bir meselede çekişmektir.
+#216
+N|Ma'rife|Belirli bir şeye delâlet etsin diye konulan isimdir. Zamirler, alemler, mübhemler (işaret ve mevsul isimleri), lâm ile belirli kılınanlar ve bunlardan birine muzâf olanlardır. Ma'rifet ayrıca, bir şeyi olduğu hâl üzere idrak etmektir; ilmin aksine, öncesinde cehil bulunur. Bu yüzden Yüce Hakk'a "Âlim" denir, "Ârif" denmez.
+N|Mu'rab|Sonunda, âmil aracılığıyla, lafzen veya takdiren, sûreten veya mânen harekelerden veya harflerden biri bulunandır. "Âmillerin değişmesiyle sonu değişen kelimedir" de denmiştir.
+D|Ma'rûf|Şeriatta güzel olan her şeydir.
+S|Mu'tel|Aslî harflerinden biri illet harfi, yani vav, yâ veya elif olan kelimedir. İlk harfteyse "mu'tellü'l-fâ", ortadaysa "mu'tellü'l-ayn", sondaysa "mu'tellü'l-lâm" denir.
+B|Muammâ|Sevgilinin adını veya başka bir şeyi, tashîf, kalb, hesap veya başka bir yolla bir beyte katmaktır. Vatvât'ın "berk" hakkındaki şu sözü gibi: "'Kurb'u al, sonra bütün harflerini ters çevir; işte bu, yakınlığı kalbe en uzak olanın adıdır."
++
++
+M|el-Ma'kūlâtü'l-ûlâ (ilk akledilirler)|Karşılığında dışta bir mevcut bulunanlardır; canlının ve insanın tabiatı gibi. Bunlar dış varlığa yüklenir: "Zeyd insandır, at canlıdır."
+M|el-Ma'kūlâtü's-sâniye (ikinci akledilirler)|Karşılığında dışta bir şey bulunmayanlardır; tür, cins ve fasıl gibi. Bunlar dış varlıklardan hiçbirine yüklenmez.
+M|el-Ma'kūlü'l-küllî|Dışta bir sûrete uyandır; insan, canlı ve gülen gibi.
+F|Ma'tûh (bunak)|Anlayışı az, sözü karışık, tedbiri bozuk olan kimsedir.
+#217
+R|Mu'tezile|Hasan-ı Basrî'nin meclisinden ayrılan (i'tizâl eden) Vâsıl b. Atâ el-Gazzâl'in taraftarlarıdır.
+R|Ma'meriyye (Muammeriyye)|Ma'mer b. Abbâd es-Sülemî'nin taraftarlarıdır. Şöyle demişlerdir: Yüce Allah cisimlerden başka bir şey yaratmamıştır. Arazları cisimler, ya ateşin yakması gibi tabiatla ya da canlının renkleri(ni değiştirmesi) gibi iradeyle meydana getirir. Allah kadîm olmakla nitelenmez; çünkü bu zaman bakımından önceliğe delâlet eder, Allah ise zamana bağlı değildir. O kendini de bilmez; yoksa bilen ile bilinen birleşir ki bu imkânsızdır.
+R|Ma'lûmiyye|Hâzimiyye gibidir; ancak onlara göre mümin, Allah'ı bütün isim ve sıfatlarıyla bilendir. O'nu böyle bilmeyen câhildir, mümin değildir.
+L|el-Ma'lûlü'l-ahîr (son ma'lûl)|Hiçbir şeye asla illet olmayandır.
+F|Ma'siyet (günah)|Emre kasten aykırı davranmaktır.
+M|Mugālata (yanıltmaca)|Ya sûret ya madde bakımından bozuk kıyastır. Sûret bakımından bozukluk, nitelik, nicelik veya cihette bir şartın bozulması sebebiyle sonuç veren biçimde olmamasıdır; birinci şeklin büyük öncülünün cüz'î, küçüğünün olumsuz veya mümkine olması gibi. Madde bakımından bozukluk, ya istenen ile bazı öncüllerin aynı şey olmasıdır, bu müsâdere ale'l-matlûbdur: "Her insan beşerdir; her beşer gülendir; öyleyse her insan gülendir." Ya da bazı öncüllerin doğruya benzeyen yanlış olmasıdır. Bu, sûret bakımından olabilir: Duvardaki at resmi için "Bu attır; her at kişner; öyleyse bu resim kişner" demek gibi. Anlam bakımından olabilir: Olumlu önermede konunun varlığını gözetmemek gibi: "Her insan ve at insandır; her insan ve at attır; öyleyse bazı insanlar attır." Buradaki yanlış, iki öncülün konusunun mevcut olmamasıdır; çünkü hem insan hem at olan bir varlık yoktur. Yahut tabiî önermeyi küllînin yerine koymak gibi: "İnsan canlıdır, canlı cinstir; öyleyse insan cinstir." Şöyle de denmiştir: Mugālata, hakka benzeyen ama hak olmayan öncüllerden oluşursa "safsata", meşhur öncüllere benzeyenlerden oluşursa "müşâgabe" adını alır. Yine: Kat'î, zannî veya meşhur olana benzeyen önermelerden oluşan sözdür.
+#218
++
+M|Mugālata|Kat'î, zannî veya meşhur olana benzeyen önermelerden oluşan sözdür.
+K|Mağfiret|Güç sahibinin, kudreti altındakinden çıkan çirkinliği örtmesidir. Bu yüzden köle, azarlanma korkusuyla efendisinin kusurunu örterse "onu mağfiret etti" denmez.
+F|Mağrûr (aldatılan)|Câriyelik mülkiyetine veya nikâha inanarak bir kadınla birleşen, kadın doğurduktan sonra başkasının hakkı olduğu ortaya çıkan adamdır. Bu adı alması, satıcının onu aldatıp mülkü olmayan bir câriyeyi satmış olmasındandır.
+R|Mugīriyye|Mugīre b. Saîd el-İclî'nin taraftarlarıdır. Şöyle demişlerdir: Yüce Allah nurdan, insan sûretinde bir cisimdir; başında nurdan bir taç vardır, kalbi hikmetin kaynağıdır.
+N|Müfred|Lafzının parçası anlamının parçasına delâlet etmeyendir.
+N|Müfred|Konulmuş lafzının parçası (anlamının) parçasına delâlet etmeyendir. Müfred ile vâhid arasındaki fark: Müfred hakikî de itibarî de olabilir ve bütün cinsler için kullanılabilir; vâhid ise yalnız hakikî bir için kullanılır.
+L|Müfârakāt|Maddeden soyut ve kendi başlarına kāim cevherlerdir.
+F|Mufâvada|Mal, tasarruf ve din bakımından eşit iki kişinin ortaklığıdır.
+F|Müfevvida|Mehir zikredilmeden veya mehir olmamak üzere nikâhlanan kadındır.
+R|Müfevvida (Mufavvıda)|"Dünyanın yaratılışı Muhammed'e (s.a.v.) bırakılmıştır" diyen topluluktur.
+F|el-Müfti'l-mâcin|İnsanlara hileleri öğreten müftüdür. "Bilgisizce fetva verendir" de denmiştir.
+#219
+U|Mefhûmü'l-muvâfaka|Sözden mutâbakat yoluyla anlaşılandır.
+U|Mefhûmü'l-muhâlefe|Sözden iltizam yoluyla anlaşılandır. "Hakkında susulanda, söylenende sabit olanın aksine hükmün sabit olmasıdır" da denmiştir.
+U|Müfesser|Nasstan daha açık olan, öyle ki âm ise tahsis, hâs ise te'vîl ihtimali kalmayan sözdür. Bunda nassın, zâhir gibi, ikisine de ihtimali olduğuna işaret vardır. "Bunun üzerine meleklerin hepsi topluca secde etti" âyeti gibi: "Melekler" âm bir isimdir, tahsise ihtimali vardır; nitekim "Hani melekler 'Ey Meryem' demişti" âyetinde Cebrâil kastedilmiştir. "Hepsi" sözüyle tahsis ihtimali kesilmiş, fakat te'vîle ve ayrı ayrı (secde ettiklerine) yorulmaya ihtimal kalmıştır; "topluca" sözüyle bu ihtimal de kesilmiş ve müfesser olmuştur.
+F|Mefkûd|Yeri ve sağ mı ölü mü olduğu bilinmeyen gāibdir.
+N|Mef'ûlü mâ lem yüsemme fâiluh (nâib-i fâil)|Faili hazfedilip onun yerine geçirilen her mef'ûldür.
+N|el-Mef'ûlü'l-mutlak|Zikredilen fiilin failinden çıkan ve o fiilin anlamında olan şeyin ismidir. "Fiilin failinden çıkan" sözüyle Zeyd, Amr gibi ondan çıkmayanlar; "zikredilen" sözüyle "a'cebenî kıyâmük" gibisi; "anlamında" sözüyle "kerihtü kıyâmî" dışarıda kalır. Çünkü "kıyâmî", zikredilen fiilin failinden çıkmış olsa da onun anlamında değildir.
+N|el-Mef'ûlü bih|Failin fiilinin, harf-i cer aracılığıyla veya onsuz üzerinde gerçekleştiği şeydir. (Harf-i cerle olana) âmili zikredilmişse zarf-ı lağv, istikrar veya husul takdir edilmişse zarf-ı müstekar da denir.
+N|el-Mef'ûlü fîh|İçinde, lafzen veya takdiren zikredilen bir fiilin yapıldığı şeydir.
+N|el-Mef'ûlü leh|Fiile girişmenin sebebidir: "Darabtühû te'dîben leh" gibi.

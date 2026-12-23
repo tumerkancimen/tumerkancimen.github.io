@@ -1,0 +1,119 @@
+#151
+L|el-İlmü'l-ilâhî|Varlığında maddeye muhtaç olmayan mevcutların hâllerini araştıran ilimdir.
+L|el-İlmü'l-ilâhî|Varlığında heyûlâya muhtaç olmayandır.
+L|el-İlmü'l-intıbâî|Bir şeyin sûreti zihinde hâsıl olduktan sonra o şey hakkında ilmin hâsıl olmasıdır; bu yüzden "husûlî ilim" denir.
+L|el-İlmü'l-huzûrî|Bir şeyin sûreti zihinde hâsıl olmaksızın onun hakkında ilmin hâsıl olmasıdır; Zeyd'in kendisini bilmesi gibi.
+B|İlmü'l-meânî|Arapça lafzın, muktezâ-yı hâle uygun düşen hâllerinin kendisiyle bilindiği ilimdir.
+B|İlmü'l-beyân|Tek bir anlamı, ona delâletin açıklığı bakımından farklı yollarla ifade etmenin kendisiyle bilindiği ilimdir.
+B|İlmü'l-bedî'|Sözün muktezâ-yı hâle uygunluğu ve delâletin açıklığı, yani mânevî ta'kīdden uzak olması gözetildikten sonra, sözü güzelleştirme yollarının kendisiyle bilindiği ilimdir.
+T|İlme'l-yakîn|İşleri oldukları gibi tasavvur ederek delilin verdiği ilimdir.
+K|İlmü'l-kelâm|İslâm kaidesi üzere, mevcut olması bakımından mevcudun zâtî arazlarını araştıran ilimdir.
+L|el-İlmü't-tabîî|Tabiî cismi, kendisi hakkında sahih olan hareket ve sükûn yönünden araştıran ilimdir.
+M|el-İlmü'l-istidlâlî|Bakış ve düşünme olmaksızın hâsıl olmayan ilimdir. "Elde edilmesi kulun gücünde olmayandır" da denmiştir.
+M|el-İlmü'l-iktisâbî|Sebeplere girişmekle hâsıl olan ilimdir.
+N|Alem (özel isim)|Bir şey için konulan, ki kasdî alemdir; yahut galebe yoluyla olan, ki ittifâkī alemdir. Bu ikincisi, bir koyanın koymasıyla değil, izâfet veya lâm ile birlikte, dışta veya zihinde belirli bir şey için çok kullanılmakla alem olur.
+#152
++
+N|Alemü'l-cins (cins alemi)|Zihinde belirli bir şey için konulandır; "üsâme" (aslan) gibi. O, zihinde bilinen için konulmuştur.
+M|Alâka|Kendisi sebebiyle birincinin ikinciyi beraberinde getirdiği şeydir; illet olma ve karşılıklı izâfet gibi.
+T|el-Aliyyü li-nefsih (zâtıyla yüce)|Örfen, aklen ve şer'an övülmüş veya yerilmiş olsun, bütün vücûdî işleri ve ademî nisbetleri kaplayan kemale sahip olandır.
+F|Umrâ|Kendisine bağışlanan öldükten sonra geri almak şartıyla, bir şeyi bağışlananın veya bağışlayanın ömrü süresince hibe etmektir. "Evim ömrün boyunca senindir" demek gibi. Temliki sahih, şartı bâtıldır.
+L|Umk (derinlik)|Uzunluğu ve genişliği kesen boyuttur.
+R|Amriyye|Vâsıliyye gibidir; ancak Osman b. Affân ve Ali olayında iki tarafı da fâsık saymışlardır. Amr b. Ubeyd'e nisbet edilirler. O, hadis râvilerindendi ve zühdüyle tanınırdı; kaidelerde Vâsıl b. Atâ'ya uymuş, ona fâsık saymanın genelleştirilmesini eklemiştir.
+U|Umûm|Sözlükte fertleri birden kuşatmaktır. Hak ehlinin ıstılahında, sıfatlarda ortaklığı sağlayan şeydir; ister hayat ve ilim gibi Hakk'ın, ister öfke ve gülme gibi halkın sıfatlarında olsun. Bu ortaklıkla cem' tamamlanır; Hakk'a ve insana nisbeti sahih olur.
+T|Amâ|Ehadiyet mertebesidir.
+L|Unsur|Tabiatları farklı cisimlerin kendisinden oluştuğu asıldır. Dörttür: toprak, su, ateş ve hava.
+#153
+L|el-Unsuru'l-hafîf (hafif unsur)|Hareketlerinin çoğu yukarı yönde olandır. Bütün hareketi yukarıya ise mutlak hafiftir, o da ateştir; değilse izâfî hafiftir, o da havadır.
+L|el-Unsuru's-sakīl (ağır unsur)|Hareketi aşağıya olandır. Bütün hareketi aşağıya ise mutlak ağırdır, o da topraktır; değilse izâfî ağırdır, o da sudur.
+R|İnâdiyye|Eşyanın hakikatlerini inkâr edip onların, su üzerindeki nakışlar gibi vehim ve hayal olduğunu iddia edenlerdir.
+R|İndiyye|Eşyanın hakikatlerinin inançlara bağlı olduğunu söyleyenlerdir; öyle ki bir şeyin cevher olduğuna inanırsak cevher, araz olduğuna inanırsak araz, kadîm olduğuna inanırsak kadîm, hâdis olduğuna inanırsak hâdistir.
+F|İnnîn (iktidarsız)|Hastalık veya yaşlılıktan dolayı cinsel birleşmeye gücü yetmeyen yahut dulla birleşebilip bâkireyle birleşemeyen kimsedir.
+T|Ankā|Allah'ın, içinde âlemin cesetlerini açtığı hebâdır. Bununla birlikte, içinde açılan sûret olmadıkça varlıkta aynı yoktur. Ankā denmesi, adının işitilip akledilmesi, ama aynında varlığının bulunmamasındandır.
+M|İnâdiyye|Gerçeklikten bağımsız olarak, iki parçanın zâtı gereği birbirine aykırı olduğuna hükmedilen önermedir. Tek ile çift, taş ile ağaç, Zeyd'in denizde olması ile boğulmaması arasında olduğu gibi.
+U|Bir şeyin, konusunu bozarak geri dönmesi|Kulların faydası için meşrû kılınanın onlara zarar olmasıdır. Alışveriş ve avlanma emri gibi: Bunlar kulların faydası için meşrû kılınmıştır, dolayısıyla emir mübahlık içindir. Vücûb için olsaydı, terkiyle günah ve ceza gerekeceğinden emir, konusunu bozarak geri dönmüş olurdu.
+#154
+M|el-Avârizu'z-zâtiyye|Bir şeye ya bizzat kendisi sebebiyle, insanın zâtına ârız olan şaşma gibi; ya parçası sebebiyle, canlı olması aracılığıyla insana ârız olan iradeli hareket gibi; ya da dışında olup ona eşit bir şey aracılığıyla, şaşma aracılığıyla insana ârız olan gülme gibi, katılanlardır.
+M|el-Avârizu'l-garîbe|Dışında olup kendisinden daha genel bir şey sebebiyle ârız olandır; cisim olması aracılığıyla beyaza ârız olan hareket gibi; cisim beyazdan ve başkasından daha geneldir. Yahut dışında olup daha özel bir şey sebebiyle ârız olandır; insan olması aracılığıyla canlıya ârız olan gülme gibi. Yahut ayrı (mübâyin) bir şey sebebiyle ârız olandır; ateş sebebiyle suya ârız olan sıcaklık gibi.
+U|el-Avârizu'l-müktesebe|Kulların kazanmasının etkisi bulunan ârızî hâllerdir; ya sarhoşluk gibi sebeplere girişmekle, ya da cehalet gibi onu gidereni yapmamakla olur.
+U|el-Avârizu's-semâviyye|Kulun seçiminin etkisi bulunmayan, yani gökten inmiş sayılan ârızî hâllerdir; küçüklük, delilik ve uyku gibi.
+F|Avl|Sözlükte haksızlığa meyletmek ve yükseltmektir. Şeriatta payların (mirasın paydasından) fazla olmasıdır. Mesele payların toplamına yükseltilir ve eksiklik, vârislere payları oranında dağılır.
+F|Uhde|Satılan malda başkasının hakkı çıkarsa veya kusur bulunursa alıcı için bedelin tazmin edilmesidir.
+D|Ahd|Bir şeyi her hâlde korumak ve gözetmektir; aslı budur. Sonra gözetilmesi gereken sağlam söz için kullanılmıştır; kastedilen de budur.
+N|el-Ahdü'z-zihnî|Kendisinden önce bir şey zikredilmemiş olandır.
+N|el-Ahdü'l-hâricî|Kendisinden önce bir şey zikredilmiş olandır.
+#155
+F|Îne|Bir adamın diğerine borç istemek için gelmesi, onun da borçla elde edilemeyecek fazlalığa tamah ederek borç vermek istememesi ve "Bu kumaşı sana vadeli on iki dirheme satarım" demesidir; hâlbuki değeri ondur. Borç veren, borçtan ayn satışına döndüğü için "îne" denir.
+T|Ayne'l-yakîn|Müşâhede ve keşfin verdiği ilimdir.
+T|el-Aynü's-sâbite|İlmî hazrette bir hakikattir; dışta mevcut değildir, aksine ma'dûmdur ve Yüce Allah'ın ilminde sabittir.
+F|Iyâlü'r-racül (kişinin ailesi)|Onunla birlikte oturan ve nafakası ona vâcip olanlardır; hizmetçisi, karısı ve küçük çocuğu gibi.
+F|el-Aybü'l-yesîr (az kusur)|Değer biçenlerin takdirine giren miktarda eksilten kusurdur. Ticaret mallarında onda yarım, hayvanda bir dirhem, taşınmazda iki dirhem fazlalıkla takdir etmişlerdir.
+F|el-Aybü'l-fâhiş (aşırı kusur)|Az kusurun aksidir; eksikliği değer biçenlerin takdirine girmeyendir.
+#156
+L|Gâye|Bir şeyin varlığının kendisi için olduğu şeydir.
+F|el-Gabnü'l-yesîr (az aldanma)|Bir değer biçenin değer biçebileceği farktır.
+F|el-Gabnü'l-fâhiş (aşırı aldanma)|Değer biçenlerin takdirine girmeyendir. "İnsanların birbirini (o kadar) aldatmadığı miktardır" da denmiştir.
+D|Gıbta|Başkasında bulunan nimetin, ondan gitmesini istemeksizin sende de olmasını temenni etmektir.
+B|Garâbet|Kelimenin vahşi, anlamı açık olmayan ve kullanımına alışılmamış olmasıdır.
+T|Gurâb (karga)|Küllî cisimdir. Hebâî cevherin kabul ettiği ilk sûrettir; boşluk onunla dolmuştur. Boşluk, cisim olmaksızın vehmedilen bir uzanımdır. Küllî cisim şekillerden daireselliği kabul ettiği için boşluğun dairesel olduğu bilinmiştir. Bu cisim, imkân karanlığının ve siyahlığının galip olduğu cismanî sûretin aslı olup kudsî âlemden ve ehadiyet hazretinden son derece uzak olduğu için, uzaklık ve siyahlıkta örnek verilen gurâb adını almıştır.
+T|Gurûr (aldanış)|Nefsin, hevâya uygun olana ve tabiatın meylettiğine ısınıp yatışmasıdır.
+F|Garar|Sonucu bilinmeyen, olup olmayacağı bilinmeyen şeydir.
+F|Gurre|Kölelerden, değeri diyetin yirmide biri olandır.
+#157
+H|Garîb hadis|İsnadı Resûlullah'a bitişik olmakla birlikte, tâbiînden veya tebe-i tâbiînden tek bir kişinin rivayet ettiği hadistir.
+R|Gurâbiyye|Şöyle diyen bir topluluktur: Muhammed ile Ali, karganın kargaya, sineğin sineğe benzemesinden daha çok birbirine benziyordu; Allah Cebrâil'i Ali'ye gönderdi, Cebrâil yanıldı. Bu yüzden, Cebrâil'i kastederek "tüylü olana" lânet ederler.
+T|Gışâve|Kalp aynasının yüzünde biriken, basîret gözünü zayıflatan ve aynasının yüzünü kaplayan pastır.
+F|Gasb|Sözlükte mal olsun olmasın bir şeyi zulmen almaktır. Şeriatta, mütekavvim ve muhterem bir malı, malikinin izni olmaksızın, açıktan almaktır. Bu yüzden mal olmadığı için meytede (leşte), hür kimsede; mütekavvim olmadığı için Müslümanın şarabında; muhterem olmadığı için harbînin malında gasb gerçekleşmez. "Malikinin izni olmaksızın" kaydı vedîayı, "gizlice olmaksızın" kaydı hırsızlığı dışarıda bırakır.
+M|Gasb (münazarada)|Âdâbü'l-bahste, delil getiren kişi delilin öncülünün sübûtuna delil getirmeden önce, onun yanlışlığına delil getirerek öncülü men etmektir; bundan zımnen tartışılan hükmün ispatı gerekse de gerekmese de böyledir.
+D|Gazab (öfke)|Kalp kanı kaynadığında, göğsün ferahlaması için hâsıl olan değişmedir.
+T|Gaflet|Nefse, arzuladığı şeyde uymaktır. Sehl "Gaflet, vakti boş şeylerle heder etmektir" demiştir. "Bir şeyden gaflet, onun akla gelmemesidir" de denmiştir.
+F|Galle|Beytülmâlin geri çevirdiği, tüccarların aldığı dirhemlerdir.
+F|Galle|Efendinin köleye koyduğu günlük ödemedir.
+F|Ganîmet|Yüce Allah'ın kelimesini yüceltecek şekilde, gazilerin kuvveti ve kâfirlerin yenilmesiyle kâfirlerin mallarından alınanın adıdır. Hükmü, beşte birinin ayrılması, kalanının yalnız ganimeti alanlara ait olmasıdır.
+#158
++
+D|Gūl|Helâk edendir; bir şeyi ansızın yakalayıp helâk eden her şey gūldür.
+T|Gavs|Kendisine sığınıldığı zamanki kutubdur; bunun dışındaki vakitte gavs denmez.
+N|Gayr-i munsarıf|Dokuz illetten ikisi veya ikisinin yerini tutan biri bulunan, cer ve tenvin almayan isimdir.
+T|Gaybet|Gelen vârid büyüyüp hakikatin hâkimiyeti kişiyi kapladığında, Hak'tan gelen sebebiyle kalbin, halkın hâllerinden, hatta kendi hâllerinden olup bitenin bilgisinden kaybolmasıdır. O kişi Hak ile hazır, kendinden ve halktan gāibdir. Yûsuf'u gördüklerinde ellerini kesen kadınların kıssası buna şahittir. Yûsuf'un güzelliğini görmek böyle olursa celâl sahibinin nurlarını görmek nasıl olur!
+D|Gıybet|(Gaynın kesresiyle) kardeşini hoşlanmadığı bir şeyle anmandır. Onda varsa gıybet etmiş, yoksa ona iftira (bühtân) etmiş, yani yapmadığı şeyi söylemiş olursun.
+D|Gıybet|İnsanın, kendisinde bulunan kötülüklerini yokluğunda anmaktır. Onda yoksa bühtân, yüzüne karşı söylenirse şetm olur.
+T|Gaybü'l-hüviyye ve gaybü'l-mutlak|Taayyünsüzlük itibarıyla Hakk'ın zâtıdır.
+T|el-Gaybü'l-meknûn ve'l-gaybü'l-masûn|Yalnız O'nun bildiği zâtî sır ve künhüdür. Bu yüzden ağyârdan korunmuş, akıllardan ve gözlerden saklanmıştır.
+T|Gayn|Reynden (rândan) aşağıdır; o da pastır. Pas, iman onunla birlikte kaldığı için arınma ve tecelli nuruyla kaybolan ince bir perdedir. Reyn ise kalp ile iman arasına giren kalın perdedir. Bu yüzden "Gayn, inanç sahih olmakla birlikte şühûddan perdelenmektir" demişlerdir.
+D|Gayret (kıskançlık)|Hakkında başkasının ortaklığından hoşlanmamaktır.
+#159
+F|Fie|Bozgun hâlinde kendilerine sığınılmak üzere ordunun arkasında duran birliktir.
+F|Fâsid|Aslı itibarıyla sahih, vasfı itibarıyla sahih olmayandır. Teslim alma bitiştiğinde mülkiyet ifade eder; öyle ki şarap karşılığında köle satın alıp teslim alsa ve âzat etse âzat olur. Şâfiî'ye göre fâsid ile bâtıl arasında fark yoktur.
+F|Fâsid|Kendi içinde meşrû olup, cuma ezanı sırasındaki satış gibi, bütünüyle ayrılması düşünülebilmekle birlikte hâlin hükmüyle meşrû olmayan şeyin bitişmesi yönünden anlamı bozulmuş olandır.
+K|Fâsık|Şehadet getiren ve inanan, ama amel etmeyendir.
+N|Fâil|Fiilin veya fiile benzeyenin, kendisiyle kāim olması yönünden isnad edildiği isimdir. Bu kayıt, faili zikredilmeyenin mef'ûlünü (nâib-i fâili) dışarıda bırakmak içindir.
+K|el-Fâilü'l-muhtâr|Fiilin kendisinden kasıt ve iradeyle çıkması sahih olandır.
+A|el-Fâsıletü's-suğrâ|Ardında bir sâkin bulunan üç harekeli harftir; "beleğâ" ve "yedüküm" gibi.
+A|el-Fâsıletü'l-kübrâ|Ardında bir sâkin bulunan dört harekeli harftir; "beleğaküm" ve "yeidüküm" gibi.
+#160
+T|Fütüvvet|Sözlükte cömertlik ve kerem sahibi olmaktır. Hakikat ehlinin ıstılahında dünya ve âhirette halkı kendine tercih etmendir.
+T|Fetret|Talep gücünü uyuşturan tabiat eserlerinin gelip gitmesiyle, başlangıçtaki yakıcı ateşin sönmesidir.
+D|Fitne|İnsanın hayır ve şer bakımından hâlinin kendisiyle ortaya çıktığı şeydir. Saf mı karışık mı olduğunu anlamak için altını ateşte yakınca "fetentü'z-zehebe bi'n-nâr" denir. Altın ve gümüşün denendiği taş olan "fettâne" de bundandır.
+T|Fütûh|Bir şeyin, kendisinden beklenmediği yerden hâsıl olmasıdır.
+D|Fücûr|Nefiste hâsıl olan ve kişinin şeriata ve mürüvvete aykırı işler yapmasına yol açan hâldir.
+D|Fahşâ'|Sağlam tabiatın nefret ettiği ve doğru aklın kusurlu bulduğu şeydir.
+D|Fahr|Meziyetlerini sayarak insanlara karşı büyüklenmektir.
+F|Fidâ'|Kumandanın kâfir esiri bırakıp karşılığında mal veya Müslüman esir almasıdır.
+F|Fidye ve fidâ'|Mükellefin, kendisine yönelen hoşa gitmeyen bir şeyden kurtulduğu bedeldir.
+U|Farz|Kendisinde şüphe bulunmayan kat'î delille sabit olandır. İnkâr eden tekfir edilir, terk eden azap görür.
+U|Farîza|"Farz"dan "faîle" veznindedir; sözlükte takdir etmektir. Şeriatta, Kitap, sünnet ve icmâ gibi kat'î delille sabit olandır. İki türdür: Farz-ı ayn, herkesin yerine getirmesi gereken ve bazılarının yapmasıyla diğerlerinden düşmeyendir; iman ve benzeri gibi. Farz-ı kifâye, bütün Müslümanların yerine getirmesi gereken ve bazılarının yapmasıyla diğerlerinden düşendir; cihad ve cenaze namazı gibi.
+#161
+F|Ferâiz (miras ilmi)|Terekenin hak edenlere nasıl dağıtılacağının kendisiyle bilindiği ilimdir.
+T|Firâset|Sözlükte teenni ile bakmaktır. Hakikat ehlinin ıstılahında yakînin keşfi ve gaybın görülmesidir.
+D|Ferah (sevinç)|Arzulanana ermekten dolayı kalpte olan lezzettir.
+F|Firâş|Kadının tek bir kişi için doğurmak üzere belirlenmiş olmasıdır.
+L|Ferd|Başkasını değil, yalnız tek bir şeyi içine alandır.
+U|Fer'|Aslın aksidir; başkasının üzerine kurulan şeyin adıdır.
+T|el-Farku'l-evvel (birinci fark)|Halk sebebiyle Hak'tan perdelenmek ve halkıyet resimlerinin olduğu gibi kalmasıdır.
+T|el-Farku's-sânî (ikinci fark)|Halkın Hak ile kāim olduğunu müşâhede etmek; biriyle diğerinden perdelenmeksizin çoklukta birliği, birlikte çokluğu görmektir.
+T|Farku'l-vasf|Ehadî zâtın, vâhidiyet hazretinde vasıflarıyla ortaya çıkmasıdır.
+T|Farku'l-cem'|Bir olanın, ehadî zâtın şe'nlerinin zuhurları olan mertebelerde ortaya çıkmasıyla çoğalmasıdır. O şe'nler gerçekte sırf itibarlardır; ancak bir olanın onların sûretleriyle ortaya çıkması sırasında gerçeklik kazanırlar.
+T|Furkān|Hak ile bâtılı ayıran tafsîlî ilimdir.
+F|Fesâd|Hâsıl olduktan sonra sûretin maddeden ayrılmasıdır. Fakihlere göre, aslı itibarıyla meşrû, vasfı itibarıyla meşrû olmayandır. Şâfiî'ye göre butlân ile eş anlamlıdır; bize göre sıhhat ve butlândan ayrı üçüncü bir kısımdır.
+U|Fesâdü'l-vaz'|İlletin, nas veya icmâ ile hükmün çelişiğinde muteber olmasıdır; Şâfiî'nin arkadaşlarının, eşlerden birinin Müslüman olması sebebiyle ayrılığın gerektiğini ta'lîl etmeleri gibi.

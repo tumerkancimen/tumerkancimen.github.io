@@ -31,6 +31,7 @@ Services offered: Arabic–Turkish translation and editing (academic and general
 - Aibic İ'râb Motoru: installable PWA web app that analyzes Arabic words and sentences for morphology (sarf), syntax (nahw), semantics and rhetoric, with favorites and optional cloud sync (https://tumerkancimen.com/irab-motoru/)
 - Aibic YDS Arapça: offline-capable PWA and Android app with 1,076 leveled questions (A1–C1, category-chunked lazy loading), timed 180-min mock exams, click-to-translate Arabic readings, SRS vocabulary and cloud sync for YDS and YÖKDİL Arabic (https://tumerkancimen.com/yds-yokdil-arapca/)
 - Mâ'l-fark: free dictionary of 928 distinctions between near-synonymous Arabic words (e.g. ḥamd/shukr, khawf/khashya) explained in Turkish, each with a page reference to Abū Hilāl al-ʿAskarī's al-Furūq al-lughawiyya (https://tumerkancimen.com/fark/)
+- Ta'rîfât Library: all 2,022 definitions of al-Sharīf al-Jurjānī's al-Taʿrīfāt (d. 816/1413) with the Arabic text, a Turkish rendering (AI-assisted, not yet expert-reviewed) and page references; search by letter and discipline, flashcards and quiz (https://tumerkancimen.com/tarifat/)
 - Claude skills: [academic research assistant](https://github.com/tumerkancimen/akademik-arastirma-asistani) (İSNAD 2 citation style), [YDS–YÖKDİL study assistant](https://github.com/tumerkancimen/yds-arapca-calisma-asistani), [question bank generator](https://github.com/tumerkancimen/question-bank)
 
 ## Study guides (Turkish)

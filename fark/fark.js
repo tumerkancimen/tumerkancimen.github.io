@@ -2,7 +2,7 @@
   'use strict';
   const $ = (s) => document.querySelector(s), grid = $('#fg'), more = $('#fm'), sel = $('#fk'), ADIM = 40, UI = window.AIBIC_UI, GRUP = window.FARK_GRUP || [];
   const norm = (s) => String(s).toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f\u064B-\u0652\u0670'’]/g, '').replace(/ı/g, 'i').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
-  let D = [], B = [], found = [], shown = 0, grup = '';
+  let D = [], B = [], T = {}, found = [], shown = 0, grup = '';
   const el = (tag, cls, text, lang) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; if (lang) e.lang = lang; return e; };
   const btn = (cls, text, fn) => { const b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', fn); return b; };
 
@@ -17,7 +17,9 @@
     const h = el('h2', '', x.at + ' '); h.append(el('i', '', 'ile'), ' ' + x.bt);
     const bas = el('div', 'f-bas'); bas.append(h, pair('f-pair', x));
     const a = el('a', 'f-btn', 'Şâmile ↗'); a.href = 'https://shamela.ws/book/10414/' + x.p; a.target = '_blank'; a.rel = 'noopener';
-    const foot = el('div', 'f-foot'), ops = el('div'); ops.append(btn('f-btn', 'Kopyala', () => copy(x)), a); foot.append(el('span', 'f-src', 'el-Furûk, s. ' + x.s), ops);
+    const foot = el('div', 'f-foot'), ops = el('div'); ops.append(btn('f-btn', 'Kopyala', () => copy(x)), a);
+    // Cürcânî'nin aynı kelimeye verdiği tarif
+    (T[x.id] || []).forEach((m, i) => { if (!m) return; const t = el('a', 'f-btn', "Ta'rîfât: " + (i ? x.bt : x.at)); t.href = '../tarifat/#m' + m; ops.append(t); }); foot.append(el('span', 'f-src', 'el-Furûk, s. ' + x.s), ops);
     c.append(el('span', 'f-cat', B[x.k]), bas, el('p', '', x.tr), el('blockquote', '', x.q, 'ar'), foot);
     return c;
   }
@@ -75,9 +77,11 @@
     r.append(btn('pill-btn', 'Kopyala', () => copy(x)), btn('pill-btn', 'Sözlükte aç', () => open(x.id)));
     v.append(l, r); v.hidden = false;
   }
-  fetch('data.json?v=2').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+  const baglar = fetch('../tarifat/baglar.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  Promise.all([fetch('data.json?v=2').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }), baglar]).then(([d, b]) => {
+    T = b.fark || {};
     B = d.bolumler; D = d.farklar.map((x) => ({ ...x, w: norm([x.a, x.b, x.at, x.bt].join(' ')), h: norm(x.tr + ' ' + x.q) }));
-    gunun(); setGrup(''); filter(); fromHash();
+    gunun(); setGrup(''); $('#fq').value = new URLSearchParams(location.search).get('q') || ''; filter(); fromHash();
     $('#fq').addEventListener('input', filter); sel.addEventListener('change', filter);
     document.querySelectorAll('.f-kon [data-g]').forEach((b) => b.addEventListener('click', () => { setGrup(b.dataset.g); filter(); }));
     more.addEventListener('click', () => { const first = shown; show(ADIM); const c = grid.children[first]; if (c) { c.tabIndex = -1; c.focus({ preventScroll: true }); } });

@@ -1,0 +1,104 @@
+#105
+K|Rahmet|Hayrı ulaştırmayı irade etmektir.
+U|Ruhsat|Sözlükte kolaylıktır. Şeriatta, ârızî hâllere bağlı olarak meşrû kılınan, yani haram kılan delil ayakta olmakla birlikte bir özürden dolayı mübah kılınan şeyin adıdır. "Kulların özürleri üzerine bina edilendir" de denmiştir.
+F|Red|Sözlükte geri çevirmektir. Terim olarak, pay sahiplerinin paylarından artan ve asabeden hak edeni bulunmayan miktarı, hakları oranında pay sahiplerine geri vermektir.
+T|Ridâ'|Şeyhlerin ıstılahında, Hakk'ın sıfatlarının kul üzerinde ortaya çıkmasıdır.
+K|Rızık|Allah'ın canlıya sevkettiği ve onun yediği şeyin adıdır; helâli de haramı da kapsar. Mu'tezile'ye göre malikin yediği mülktür; buna göre haram rızık olmaz.
+D|er-Rızku'l-hasen|Aramakta yorulmaksızın sahibine ulaşandır. "Beklenmeden, hesaba katılmadan ve kazanılmadan bulunandır" da denmiştir.
+R|Rizâmiyye|Hz. Ali'den sonra imâmetin Muhammed b. el-Hanefiyye'ye, sonra oğlu Abdullah'a ait olduğunu söylemiş ve haramları helâl saymışlardır.
+D|Risâle|Tek türden az sayıda meseleyi içeren mecelledir. Mecelle, içinde hüküm bulunan sayfadır.
+K|Resûl|Allah'ın, hükümleri tebliğ etmek için insanlara gönderdiği insandır.
+K|Resûl|Sözlükte, gönderenin, teslim etmek veya teslim almak suretiyle elçiliği yerine getirmesini emrettiği kimsedir. Kelbî ve Ferrâ şöyle demiştir: Her resûl nebîdir, tersi doğru değildir. Mu'tezile "aralarında fark yoktur; çünkü Yüce Allah Muhammed'e bir kez nebî, bir kez resûl diye hitap etmiştir" demiştir.
+T|Resm|Ezelde, yani Yüce Allah'ın önceki ilminde cereyan edenle ebedde cereyan eden sıfattır.
+#106
+M|er-Resmü't-tâm|Yakın cins ve hâssadan oluşan tariftir; insanı "gülen canlı" diye tarif etmek gibi.
+M|er-Resmü'n-nâkıs|Yalnız hâssayla veya onunla birlikte uzak cinsle yapılan tariftir; insanı "gülen" veya "gülen cisim" diye tarif etmek gibi. Yahut bütünü tek hakikate mahsus arazî özelliklerle yapılır: "İnsan iki ayağı üzerinde yürüyen, tırnakları geniş, derisi açık, boyu dik, tabiatıyla gülendir" gibi.
+F|Rüşvet|Bir hakkı iptal etmek veya bir bâtılı hak göstermek için verilen şeydir.
+T|Rızâ|Kazânın acısıyla kalbin sevinmesidir.
+F|Radâ' (süt emme)|Süt çocuğunun, emme süresi içinde bir kadının memesinden emmesidir.
+L|Rutûbet|Kolayca şekil almayı, ayrılmayı ve birleşmeyi gerektiren niteliktir.
+T|Ruûnet|Nefsin hazlarına ve tabiatının gereğine takılıp kalmaktır.
+F|Rık (kölelik)|Sözlükte zayıflıktır; "rikkatü'l-kalb" (kalp yumuşaklığı) bundandır. Fakihlerin örfünde, aslında küfre ceza olarak konulmuş hükmî bir âcizliktir. Âcizliktir; çünkü köle, hürün malik olduğu şahitlik, hâkimlik ve benzerlerine malik değildir. Hükmîdir; çünkü köle, duyularla bakıldığında işlerde hürden daha güçlü olabilir.
+F|Rukbâ|"Senden önce ölürsem bu senindir; benden önce ölürsen bana döner" demektir. Sanki her biri ötekinin ölümünü gözetleyip beklemektedir.
+T|Rakîka|Ruhânî latîfedir. Bazen iki şeyi birbirine bağlayan ince vasıtaya da denir. Hak'tan kula ulaşan meded gibi; buna "rakîkatü'n-nüzûl" denir. Kulun, ilimler, ameller, yüce ahlâk ve yüksek makamlarla Hakk'a yaklaştığı vesile gibi; buna "rakîkatü'r-rücû'" ve "rakîkatü'l-irtikā'" denir. "Rakāik", genel olarak tarikat ve sülûk için, kulun sırrını incelten ve nefsin yoğunluklarını gideren her şey için de kullanılır.
+#107
+F|Rikâz|İster yaratılıştan (maden) ister konulmuş (define) olsun, yere yerleşmiş maldır.
+U|Bir şeyin rüknü|Sözlükte onun kuvvetli tarafıdır; dolayısıyla onun aynı olur. Terim olarak, o şeyin kendisiyle kıvam bulduğu şeydir. Bu "kıyâm"dan değil "takavvüm"dendir; çünkü bir şeyin kıvamı rüknüyledir. Aksi hâlde failin fiile, cismin araza, mevsûfun sıfata rükün olması gerekirdi. Şöyle de denmiştir: Bir şeyin rüknü, kendisiyle tamamlandığı ve içinde bulunan şeydir; şartı ise dışındadır.
+F|Remel|Tavafta, iki saf arasında meydan okuyan savaşçı gibi omuzlarını sallayarak hızlı yürümektir.
+Q|Ravm|Harekeyi, sağır olanın fark edemeyeceği şekilde hafifçe söylemektir.
+T|er-Rûhu'l-insânî|İnsanın, bilen ve idrak eden, hayvanî ruha binmiş latîfesidir. Emir âleminden inmiştir; akıllar onun künhünü idrakten âcizdir. Bu ruh bazen soyut, bazen bedene yerleşik olur.
+L|er-Rûhu'l-hayvânî|Kaynağı cismanî kalbin boşluğu olan ve atardamarlar aracılığıyla bedenin diğer parçalarına yayılan latif bir cisimdir.
+T|er-Rûhu'l-a'zam|İnsanî ruh olup rubûbiyeti bakımından ilâhî zâtın mazharıdır. Bu yüzden kimse onun çevresinde dolaşamaz, kimse ona ulaşmayı umamaz; künhünü yalnız Yüce Allah bilir ve bu arzuya O'ndan başkası eremez. O, akl-ı evvel, hakîkat-i Muhammediyye, nefs-i vâhide ve esmâî hakikattir. Allah'ın kendi sûretinde yarattığı ilk mevcut ve en büyük halifedir. Nuranî bir cevherdir: cevherliği zâtın, nuraniliği zâtın ilminin mazharıdır. Cevherlik itibarıyla "nefs-i vâhide", nuranilik itibarıyla "akl-ı evvel" denir. Büyük âlemde akl-ı evvel, kalem-i a'lâ, nur, nefs-i külliyye, levh-i mahfûz gibi mazharları ve isimleri olduğu gibi, küçük insanî âlemde de ehlullahın ve başkalarının ıstılahında zuhur ve mertebelerine göre mazharları ve isimleri vardır: sır, hafâ, ruh, kalp, kelime, rû', fuâd, sadr, akıl ve nefis.
+#108
++
+A|Revî|Kasidenin üzerine kurulduğu ve kendisine nisbet edildiği harftir; "dâliyye" veya "tâiyye" kaside denir.
+F|Rehin|Sözlükte mutlak alıkoymaktır. Şeriatta, borç gibi kendisinden alınması mümkün olan bir hak karşılığında bir şeyi alıkoymaktır. Mef'ûle masdar adı verilerek rehnedilen mala da denir.
+T|Riyâzet|Nefsî ahlâkı arındırmaktır; onu arındırmak, tabiatın karışımlarından ve dürtülerinden temizlemektir.
+T|Riyâ|Amelde Allah'tan başkasını gözeterek ihlâsı terk etmektir.
+#109
+T|Zâcir|Allah'ın müminin kalbindeki öğütçüsüdür. O, kalbe atılmış, onu Hakk'a çağıran nurdur.
+A|Zihâf|Beytin sekiz cüzünde, sadrda, ibtidâda veya haşvde olduğunda meydana gelen değişikliktir.
+R|Zürâriyye|Zürâre b. A'yen'in taraftarlarıdır. Allah'ın sıfatlarının hâdis olduğunu söylemişlerdir.
+R|Za'ferâniyye|Şöyle demişlerdir: Yüce Allah'ın kelâmı O'ndan başkadır; O'ndan başka olan her şey mahlûktur; "Allah'ın kelâmı mahlûk değildir" diyen kâfirdir.
+M|Za'm|Delilsiz sözdür.
+F|Zekât|Sözlükte artmaktır. Şeriatta, belirli bir malda, belirli bir malik için, malın bir kısmının (verilmesinin) vâcip kılınmasıdır.
+L|Zaman|Hakîmlere göre atlas feleğinin hareketinin miktarıdır. Kelâmcılara göre, vehmedilen (belirsiz) başka bir yenilenenin kendisiyle ölçüldüğü bilinen bir yenilenendir. "Sana güneş doğarken gelirim" denmesi gibi: Güneşin doğuşu bilinir, geliş belirsizdir; belirsiz olan bilinene bağlanınca kapalılık ortadan kalkar.
+T|Zümrüd|Nefs-i külliyyedir. Hem varlığının sebebi olan akıl hem de kendisi bakımından imkânîlik onda katlandığı için, yeşil ile siyah karışımı renkle nitelenen bir cevherin adıyla anılmıştır.
+#110
+F|Zina|Mülkiyetten ve şüpheden hâlî olarak önden cinsel birleşmedir.
+F|Zünnâr|Bele bağlanan, parmak kalınlığında ipek iptir. Küstîcden (zimmînin elbise üstüne bağladığı kuşaktan) başkadır.
+T|Zühd|Sözlükte bir şeye meyli bırakmaktır. Hakikat ehlinin ıstılahında dünyaya buğzetmek ve ondan yüz çevirmektir. "Âhiretin rahatını isteyerek dünyanın rahatını bırakmaktır" ve "elinin boş olduğu şeyden kalbinin de boş olmasıdır" da denmiştir.
+L|Zevc (çift)|Kendisiyle bir sayının iki eşit parçaya bölündüğü şeydir.
+T|Zeytûn|Fikir gücüyle kudsî nurla tutuşmaya hazır nefistir.
+T|Zeyt|O nefsin aslî istidadının nurudur.
+F|Zeyf|Beytülmâlin geri çevirdiği dirhemlerdir.
+#111
+S|Sâlim|Sarfçılara göre, fâ, ayn ve lâma karşılık gelen aslî harfleri illet harflerinden, hemzeden ve şeddeden (tekrardan) uzak olandır. Nahivcilere göre, başka yerinde bulunsun bulunmasın, aslî olsun zâid olsun, sonunda illet harfi bulunmayandır. Buna göre "nasara" iki grup için de sâlimdir; "ramâ" ikisine göre de değildir; "bâa" sarfçılara göre sâlim değil, nahivcilere göre sâlimdir; "islenkā" sarfçılara göre sâlim, nahivcilere göre değildir.
+T|Sâlik|Makamlarda ilmiyle ve tasavvuruyla değil, hâliyle yürüyendir. Onun elde ettiği ilim ayn (görme) hâline gelir ve kendisini saptıracak şüphelerin gelmesini engeller.
+S|Sâkin|Kendi şekli dışında üç harekeye ihtimali olan harftir; "Amr"ın mîmi gibi.
+D|Sâde (seyyidler)|"Seyyid"in çoğuludur; büyük kitlenin yönetimine sahip olan kimsedir.
+F|Sâime|Yılın çoğunda otlamakla yetinen hayvanlardır.
+U|Sebr ve taksîm|İkisi birdir. Aslın, yani kendisine kıyas edilenin vasıflarını sıralamak ve kalanı illet olmak üzere belirlensin diye bazılarını iptal etmektir. "Evdeki hudûsün illeti ya terkiptir ya imkândır" denmesi gibi. İkincisi, hükmün geri kalmasıyla (tahallüf) bâtıldır; çünkü Vâcib'in sıfatları zâtları bakımından mümkündür, ama hâdis değildir. Böylece birincisi belirlenir.
+U|Sebr ve taksîm|Asıldaki vasıfları sınırlayıp, kalanı illet olarak belirlensin diye bazısını hükümsüz kılmaktır. "Şarabın haramlığının illeti ya sarhoş ediciliktir ya üzüm suyu olmasıdır ya da ikisinin toplamıdır" denmesi gibi. Üzüm suyu olması ve toplam, vasfın illetliğini iptal eden yolla illet olamaz; böylece sarhoş edicilik illet olarak kesinleşir.
+#112
++
+U|Sebeb|Sözlükte maksada kendisiyle ulaşılan şeyin adıdır. Şeriatta, hükümde tesiri olmaksızın hükme ulaşma yolu olan şeydir.
+U|es-Sebebü't-tâm|Müsebbebin, yalnız onun varlığıyla var olduğu sebeptir.
+U|es-Sebebü gayrü't-tâm|Müsebbebin varlığının kendisine bağlı olduğu, ama yalnız onun varlığıyla var olmadığı sebeptir.
+A|es-Sebebü'l-hafîf|Kendisinden sonra sâkin bulunan harekeli harftir; "kum" ve "men" gibi.
+A|es-Sebebü's-sakīl|İki harekeli harftir; "leke" ve "lime" gibi.
+R|Sebeiyye|Abdullah b. Sebe'nin taraftarlarıdır. O, Hz. Ali'ye "Sen gerçekten ilâhsın" demiş, Ali de onu Medâin'e sürmüştür. İbn Sebe şöyle demiştir: Ali ölmedi, öldürülmedi de; İbn Mülcem, Ali sûretine girmiş bir şeytanı öldürdü. Ali buluttadır; gök gürültüsü sesi, şimşek kırbacıdır. Bundan sonra yeryüzüne inecek ve orayı adaletle dolduracaktır. Bunlar gök gürültüsünü işitince "Selâm sana ey müminlerin emîri" derler.
+T|Sebha|Hebâdır. Allah'ın, içinde mahlûkatı yarattığı karanlıktır. Sonra üzerlerine nurundan serpmiştir; o nurdan kendisine isabet eden hidayet bulmuş, isabet etmeyen sapmış ve azmıştır.
+F|Settûka|Karışımı (kalpı) ağır basan dirhemlerdir.
+B|Seci'|Nesirde iki fâsılanın sonda tek harf üzerinde birleşmesidir.
+B|es-Sec'u'l-mutarraf|İki kelimenin vezinde değil, seci' harfinde uyuşmasıdır; "er-remîm" ve "el-ümem" gibi.
+#113
+B|es-Sec'u'l-mütevâzî|İki kelimede hem veznin hem seci' harfinin gözetilmesidir; "el-mahyâ" ile "el-mecrâ", "el-kalem" ile "en-nesem" gibi.
+S|Südâsî|Mâzîsi altı aslî harfli olandır. [Metinde "aslî" geçer; altı harfin bir kısmı zâittir.]
+T|Sır|Ruhun bedende bulunması gibi, kalbe konulmuş bir latîfedir. Ruh muhabbetin, kalp ma'rifetin mahalli olduğu gibi, o da müşâhedenin mahallidir.
+T|Sırru's-sır|Hakk'ın kuldan ayrı olarak tek başına sahip olduğu şeydir. Ehadiyetin icmâlinde ve toplamında, oldukları hâl üzere hakikatlerin ayrıntısını bilmek gibi: "Gaybın anahtarları O'nun katındadır; onları O'ndan başkası bilmez."
+F|Sirkat (hırsızlık)|Sözlükte bir şeyi başkasından gizlice almaktır. Şeriatta el kesme bakımından, mükellefin, bir yerde veya bekçiyle korunan, basılmış on dirhem miktarı malı şüphesiz ve gizlice almasıdır. Çalınanın değeri basılmış on dirhemden az ise el kesme haddinde sirkat olmaz; ancak kölenin bu sebeple satıcıya geri verilmesi bakımından şer'an sirkat sayılır. Şâfiî'ye göre hırsızın sağ eli çeyrek dinar için kesilir. Hatta şair el-Maarrî, İmam Muhammed'e şöyle sormuştur: "Beş yüz altın diyeti olan el, neden çeyrek dinar için kesildi?" Muhammed cevaben "Emin olduğunda değerliydi, hıyanet edince değersizleşti" demiştir. [Maarrî (ö. 449) ile İmam Muhammed (ö. 189) çağdaş değildir; metinde böyle nakledilir.]
++
++
+L|Sermedî|Başı ve sonu olmayandır.
+L|es-Sathu'l-müstevî (düz yüzey)|Bütün parçaları eşit olan, biri yüksek öbürü alçak olmayan yüzeydir.
+L|es-Sathu'l-hakîkī|Uzunluk ve genişlikte bölünmeyi kabul eden, derinlikte kabul etmeyen, sınırı çizgi olan şeydir.
+M|Safsata|Vehmî öncüllerden oluşan kıyastır. Amacı hasmı yanıltmak ve susturmaktır. "Cevher zihinde mevcuttur; zihinde mevcut olan her şey zihinle kāim bir arazdır" deyip cevherin araz olduğu sonucunu çıkarmak gibi.
+#114
++
+T|Sefer|Sözlükte mesafe katetmektir. Şer'an, deve yürüyüşü ve yaya gidişiyle üç gün üç gecelik ve daha fazla yolu kastederek çıkmaktır. Hakikat ehline göre, kalbin zikirle Hakk'a yönelmeye başladığındaki yürüyüşüdür. Seferler dörttür.
+T|Birinci sefer|Vahdetin yüzünden çokluk perdelerini kaldırmaktır. Kul kalp makamının sonu olan ufuk-ı mübîne ulaşıncaya kadar, mazharlara ve ağyâra aşkı gidererek nefis menzillerinden Allah'a doğru yürümektir.
+T|İkinci sefer|Bâtınî ilmî çokluğun yüzlerinden vahdet perdesini kaldırmaktır. O'nun sıfatlarıyla nitelenip isimlerini gerçekleştirerek Allah'ta yürümektir. Vâhidiyet hazretinin sonu olan ufuk-ı a'lâya kadar Hak ile Hak'ta seyirdir.
+T|Üçüncü sefer|Ayn-ı cem'in ehadiyetine ererek zâhir ve bâtın zıtlarıyla kayıtlanmanın ortadan kalkmasıdır. Ayn-ı cem'e ve ehadiyet hazretine yükselmektir. İkilik kaldığı sürece "kābe kavseyn" makamıdır; ikilik kalkınca "ev ednâ" makamıdır ki velâyetin sonudur.
+T|Dördüncü sefer|Hak'tan halka dönüştedir. Hakk'ın halkta münderic, halkın Hak'ta silinmiş olduğunu müşâhede ederek cem' ile farkın birliğidir. Öyle ki kul, vahdetin aynını çokluk sûretinde, çokluğun sûretini vahdetin aynında görür. Bu, tamamlamak için Allah ile Allah'tan (halka) seyirdir; fenâdan sonra bekā, cem'den sonra fark makamıdır.
+F|Sefeh|İnsana sevinç ve öfkeden ârız olan ve onu aklın gidişine ve şeriatın gereğine aykırı davranmaya sevkeden hafifliktir.
+#115
+F|Sefâtic (süftece)|"Süftece"nin çoğuludur; "sağlam" anlamındaki Farsça "süfte"nin Arapçalaşmışıdır. Yol tehlikesinden kurtulmak için borç vermektir.
+H|Hadiste sakīm|Sahihin aksidir. Râvinin, rivayet ettiğinin aksine amel etmesi hadisin sakīm olduğunu gösterir.
+T|Sekîne|Gaybın inmesi sırasında kalbin bulduğu huzurdur. Kalpte bir nurdur; kalp onun şahidiyle sükûn ve itminan bulur. Ayne'l-yakînin başlangıcıdır.
+F|Seker|Hurma suyundan, yani taze hurmadan yapılan, kaynayıp keskinleşerek köpük attığında (haram olan) içkidir. Hükümlerinde bâzak gibidir.
+T|Sükr (sarhoşluk)|Yemek ve içmekten onu gerektireni almakla, sevincin akla galip gelmesi sonucu ârız olan gaflettir. Hak ehline göre, kuvvetli bir vâridle kendinden geçmektir; coşku ve haz verir, gaybetten daha kuvvetli ve daha tamdır. Şarap sarhoşluğu Ebû Hanîfe'ye göre yeri gökten ayıramamak; Ebû Yûsuf, Muhammed ve Şâfiî'ye göre sözünün karışması; bazılarına göre yürürken gidişinin karışmasıdır.
+L|Sükûn|Hareket etmesi şanından olan şeyde hareketin bulunmamasıdır. Hareket şanından olmayanda hareketin yokluğu sükûn olmaz; böyle olan şey ne hareketli ne sâkindir.
+D|Sükût|Güç yettiği hâlde konuşmayı terk etmektir.
+F|Selem|Sözlükte öne almak ve teslim etmektir. Şeriatta, satıcı için bedelde peşin, alıcı için satılan malda [matbu metinde "bedelde"] vadeli mülkiyet gerektiren akdin adıdır. Satılana "müslemün fîh" [matbu metinde "müslemün bih"], bedele "re'sü'l-mâl", satıcıya "müslemün ileyh", alıcıya "rabbü's-selem" denir.
+D|Selâm|Nefsin iki cihanda mihnetten soyulmasıdır.

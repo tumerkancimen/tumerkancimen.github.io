@@ -1,0 +1,106 @@
+#2
+N|İbtidâ|Beytin ikinci mısraının ilk parçasıdır. Nahivcilere göre ise ismin, isnad için lafzî âmillerden soyutlanmasıdır; "Zeydün muntalikun" gibi. Bu mânevî durum her iki isimde de âmildir. Birincisine mübtedâ, müsnedün ileyh ve muhaddesün anh; ikincisine haber, hadîs ve müsned denir.
+D|el-İbtidâü'l-örfî (örfî başlangıç)|Asıl maksattan önce gelen şeye denir; bu yüzden besmeleden sonraki hamdeleyi de kapsar.
+S|İbdâl|Ağırlığı gidermek için bir harfi başka bir harfin yerine koymaktır.
+L|Ebed|Varlığın, gelecek yönünde sonu olmayan farazî zamanlar boyunca sürmesidir. Ezel de varlığın geçmiş yönünde sonu olmayan farazî zamanlar boyunca sürmesidir.
+L|Ebed|Düşünmekle ve derin derin tefekkür etmekle asla sona ereceği tasavvur edilemeyen süredir.
+L|Ebed|Sonu olmayan şeydir.
+L|İbn (oğul)|Kendi türünden başka bir ferdin nutfesinden doğan canlıdır.
+L|Eb (baba)|Nutfesinden kendi türünden başka bir ferdin doğduğu canlıdır.
+L|Ebedî|Yok olmayan şeydir.
+F|Âbık|Efendisinden kasten kaçan köledir.
+#3
+D|İbtilâ' (yutma)|Dudakların değil, boğazın yaptığı iştir.
+L|İbtidâ' (örneksiz var etme)|Bir şeyi, öncesinde ne madde ne de zaman bulunmaksızın var etmektir; akıllar gibi. Öncesinde madde bulunan tekvînin ve öncesinde zaman bulunan ihdâsın karşıtıdır. İkisi de vücûdî sayılırsa aralarındaki karşıtlık zıtlık karşıtlığıdır: İbtidâ' maddenin öncelemesinden uzak olmak, tekvîn ise maddenin öncelemesi demek olur. Biri vücûdî, diğeri ademî sayılırsa aralarındaki karşıtlık olumluluk-olumsuzluk karşıtlığıdır. Bu, "mütekābilân"ın tarifinden anlaşılır.
+L|İbdâ'|Bir şeyi yoktan var etmektir. Şöyle de denmiştir: İbdâ' bir şeyi bir şeyden kurmak, halk ise bir şeyi bir şeyden var etmektir. Yüce Allah "Göklerin ve yerin bedîi" ve "İnsanı yarattı" buyurmuştur. İbdâ' halktan daha geneldir; bu yüzden "Göklerin ve yerin bedîi" ve "İnsanı yarattı" buyurmuş, "insanın bedîi" dememiştir.
+R|İbâzıyye|Abdullah b. İbâz'a nisbet edilenlerdir. Şöyle derler: Kıble ehlinden bize muhalif olanlar kâfirdir; büyük günah işleyen, amellerin imana dahil olmasına binaen, muvahhiddir ama mümin değildir. Hz. Ali'yi ve sahâbenin çoğunu tekfir etmişlerdir.
+U|İbâha|Failin dilediği şekilde fiili yapmasına izin verilmesidir.
+L|İttihâd|İki zâtın tek kılınmasıdır; yalnızca sayıda, iki ve daha fazlasında olur.
+M|İttihâd|Cinste olursa mücânese, türde mümâsele, hâssada müşâkele, nitelikte müşâbehe, nicelikte müsâvât, uçlarda mutâbakat, izâfette münâsebet, parçaların konumunda muvâzene adını alır.
+T|İttihâd|Her şeyin kendisiyle var olduğu tek ve mutlak Hak varlığın müşâhede edilmesidir. Her şey, O'nunla mevcut, kendi başına ise yok olması bakımından O'nunla birleşir; yoksa O'nunla birleşen özel bir varlığı bulunması bakımından değil, çünkü bu imkânsızdır. Şöyle de denmiştir: İttihâd, iki şeyin, uçları bitişerek tek bir şey oluncaya kadar karışıp kaynaşmasıdır. Bir de "düşünüp taşınmadan söylenen söz" olduğu söylenmiştir.
+#4
++
+D|İtkān|Delilleri illetleriyle bilmek ve küllî kaideleri cüz'iyyâtıyla zaptetmektir. "Bir şeyi yakîn ile bilmektir" de denmiştir.
+M|İttifâkıyye|Aralarında bunu gerektiren bir bağ olmaksızın, sırf ikisi de doğru olduğu için, mukaddemin doğruluğu takdirinde tâlînin doğruluğuna hükmedilen önermedir: "İnsan nâtık ise eşek anırandır" sözümüz gibi. Bazen de yalnız tâlînin doğruluğuna hükmedilen önermeye denir; bunda mukaddem doğru da yanlış da olabilir. Bu anlamda "ittifâkıyye-i âmme", ilk anlamda "ittifâkıyye-i hâssa" adını alır; çünkü aralarında umum-husus ilişkisi vardır: Mukaddem doğru olunca tâlî de doğrudur, fakat tersi geçerli değildir.
+F|İttisâlü't-terbî'|Bir duvarın başka bir duvara, birinin kerpiçleri ötekininkilere girecek şekilde bitişmesidir. Bu adı alması, ikisinin diğer iki duvarla birlikte dörtgen bir yeri kuşatmak için yapılmasındandır.
+D|Eser|Üç anlamı vardır: Birincisi "sonuç", yani bir şeyden hâsıl olan; ikincisi "alâmet"; üçüncüsü "parça".
+D|Âsâr|Bir şeyin illet olduğu lâzımlardır (gerekli sonuçlardır).
+M|İsbât|Başka bir şeyin sübûtuna hükmetmektir.
+F|İsm (günah)|Şer'an ve tab'an sakınılması gereken şeydir.
+S|Ecvef|Orta harfi (aynü'l-fiili) illetli olan kelimedir; "kāle" ve "bâa" gibi.
+U|İcmâl|Sözü birçok hususa ihtimali olacak biçimde söylemektir. Tafsîl ise bu ihtimallerin bir kısmını veya tamamını belirlemektir.
+#5
+L|İctimâ'|Cisimlerin birbirine yaklaşmasıdır.
+S|İctimâu's-sâkineyn alâ haddih (iki sâkinin kuralına uygun birleşmesi)|Câizdir. Birincisinin med harfi, ikincisinin de idgam edilmiş olduğu birleşmedir; "dâbbe" ve "hâssa"nın küçültmesi olan "huveyssa" gibi. [Matbu metinde "veya ikincisi idgam edilmemiş olur" ibaresi geçer; örnekler idgam edilmiş olmasını gerektirir.]
+S|İctimâu's-sâkineyn alâ gayri haddih (iki sâkinin kural dışı birleşmesi)|Câiz değildir. Kurala uygun birleşmenin aksine, ya birincisinin med harfi olmadığı ya da ikincisinin idgam edilmediği birleşmedir.
+U|İcmâ'|Sözlükte azmetmek ve ittifak etmektir. Terim olarak, Muhammed ümmetinden müctehidlerin bir asırda dinî bir iş üzerinde ittifak etmeleridir.
+U|İcmâ'|Ehlü'l-hal ve'l-akd topluluğunun bir iş üzerinde tam olarak azmetmesidir.
+U|el-İcmâu'l-mürekkeb|Dayanakta ihtilaf edilmekle birlikte hükümde ittifak edilmesidir. Ancak iki dayanaktan biri geçersiz olunca hüküm ihtilaflı hâle gelir. Örneği: Kusma ile (kadına) dokunma birlikte bulunduğunda abdestin bozulduğunda icmâ vardır. Fakat bozulmanın dayanağı bize göre kusma, Şâfiî'ye göre dokunmadır. Kusmanın abdesti bozmadığı varsayılsa biz bozulduğunu söylemeyiz, icmâ kalmaz; dokunmanın bozmadığı varsayılsa Şâfiî bozulduğunu söylemez, yine icmâ kalmaz.
+U|İctihâd|Sözlükte bütün gücü harcamaktır. Terim olarak, fakihin şer'î bir hüküm hakkında zan elde etmek için bütün gücünü ortaya koymasıdır.
+U|İctihâd|Delil getirme yönünden maksadı elde etmek için bütün çabayı harcamaktır.
+F|İcâre|Mal olan bir bedel karşılığında menfaatler üzerine yapılan akiddir. Menfaatleri bedel karşılığı temlik etmek icâre, bedelsiz temlik etmek iâredir.
+F|el-Ecîru'l-hâs (özel işçi)|Çalışsın veya çalışmasın, belirlenen sürede kendisini teslim etmekle ücrete hak kazanan kimsedir; koyun çobanı gibi.
+#6
+F|el-Ecîru'l-müşterek (ortak işçi)|Birden çok kişiye çalışan kimsedir; boyacı gibi.
+A|Eczâü'ş-şi'r (şiirin cüzleri)|Şiirin kendilerinden oluştuğu parçalardır, sekiz tanedir: fâilün, feûlün, mefâîlün, müstef'ilün, fâilâtün, mef'ûlâtü, müfâaletün ve mütefâilün.
+L|el-Ecrâmü'l-felekiyye|Unsurların üstünde bulunan cisimlerdir: felekler ve yıldızlar.
+T|el-Ecsâmü't-tabîiyye|Keşif ehline göre arş ve kürsîden ibarettir.
+T|el-Ecsâmü'l-unsuriyye|Bu ikisi (arş ve kürsî) dışında kalan her şeydir: gökler ve onlardaki ustukuslar.
+L|el-Ecsâmü'l-muhtelifetü't-tabâi' (tabiatları farklı cisimler)|Unsurlar ve onlardan oluşan üç mevâliddir (maden, bitki, hayvan). Hareketi doğrusal olan ve tabiî yerleri ay feleğinin içinde bulunan basit cisimlere, bileşiklerin parçaları olmaları bakımından "rükünler" denir; çünkü bir şeyin rüknü onun parçasıdır. Kendilerinden oluşan şeylerin asılları olmaları bakımından "ustukuslar" ve "unsurlar" denir; çünkü ustukus Yunancada, unsur da Arapçada "asıl" demektir. Şu var ki bunlara ustukus denmesi bileşiklerin onlardan oluşması, unsur denmesi ise bileşiklerin onlara çözülmesi itibarıyladır. Böylece ustukus lafzında oluş (kevn), unsur lafzında bozuluş (fesâd) anlamı gözetilmiştir.
+U|İcmâl|Sözü birden çok hususa ihtimali olacak biçimde söylemektir.
+U|İcmâl|Sözü kapalı bir biçimde söylemektir.
+D|İhâta|Bir şeyi dışıyla ve içiyle, bütünüyle kavramaktır.
+F|İhtikâr|Fiyatı yükselsin diye yiyecek maddesini stoklamaktır.
+D|Eh / üh|Elifin fethası veya zammesi ve noktasız hâ ile, göğüs ağrısını bildiren sestir. Kişi öksürdüğünde "ehha'r-racülü" denir.
+#7
+F|İhtiyât|Sözlükte korumaktır. Terim olarak, nefsi günahlara düşmekten korumaktır.
+B|İhtibâk|Sözde birbirine karşılıklı iki çift unsurun bulunması ve her birinden, diğeri ona delâlet ettiği için, mukabilinin hazfedilmesidir. "Ona saman ve soğuk su yedirdim" sözü gibi; yani "ona saman yedirdim ve soğuk su içirdim".
+L|İhdâs|Öncesinde zaman bulunan bir şeyi var etmektir.
+F|İhsâr|Sözlükte engellemek ve hapsetmektir. Şeriatta, ister düşman, ister hapis, ister hastalık sebebiyle olsun, hac fiillerini sürdürmekten alıkonmaktır.
+F|İhsâr|İhramlının tavaf ve vakfe yapmaktan âciz kalmasıdır.
+F|İhsân (muhsan olma)|Kişinin akıllı, ergen, hür ve Müslüman olup ergen, akıllı, hür ve Müslüman bir kadınla sahih nikâhla birleşmiş olmasıdır.
+T|İhsân|Rubûbiyet huzurunu basîret nuruyla müşâhede ederek kulluğu gerçekleştirmektir; yani Hakk'ı sıfatlarıyla muttasıf olarak, O'nun sıfatının aynıyla görmektir. Kul O'nu yakînen görür, hakikaten görmez. Hz. Peygamber bunun için "O'nu görüyormuşsun gibi" buyurmuştur; çünkü kul O'nu sıfatlarının perdeleri ardından görür, hakikati hakikatle görmez. Zira Yüce Allah, kulun vasfı için bizzat çağıran ve niteleyendir. Bu mertebe, ruh makamındaki müşâhede makamının altındadır.
+F|İhsân|Sözlükte yapılması gereken hayrı yapmaktır. Şeriatta, Allah'a O'nu görüyormuşsun gibi kulluk etmendir; sen O'nu görmüyorsan da O seni görmektedir.
+L|İhsâs (duyumsama)|Bir şeyi duyulardan biriyle idrak etmektir. Dış duyuyla olursa "müşâhedât", iç duyuyla olursa "vicdâniyyât" adını alır.
+T|İhtimâl|İyilikler uğruna nefsi yormaktır.
+M|İhtimâl|İki tarafının tasavvuru (hüküm için) yeterli olmayan, zihnin aralarındaki nisbette tereddüt ettiği şeydir. Bununla zihnî imkân kastedilir.
+#8
+F|Ahsenü't-talâk (en güzel boşama)|Kocanın karısını, kendisiyle birleşmediği bir temizlik döneminde (bir kez) boşaması ve iddeti bitinceye kadar bırakmasıdır.
+T|Ehad|Sıfatların, isimlerin, gaybın ve ehadî taayyünlerin çokluğu itibarıyla zâtın ismidir. Bu itibar, onların düşürülmesi ve ispatı olmaksızın ne iseler o olmaları bakımındandır; öyle ki tek bir hazret altında toplanırlar. [Metnin son ibaresi matbu nüshada bozuktur.]
+T|Ehadiyyetü'l-cem'|Çokluğun kendisine aykırı düşmediği birlik demektir.
+T|Ehadiyyetü'l-kesre|Kendisinde nisbî bir çokluğun düşünüldüğü bir demektir. Buna "makāmü'l-cem'" ve "ehadiyyetü'l-cem'" de denir.
+T|Ehadiyyetü'l-ayn|O'nun bizden ve isimlerden müstağni olması bakımındandır. Buna "cem'u'l-cem'" denir.
+B|İhtirâs|Maksadın aksini vehmettiren bir söze, bu vehmi giderecek bir şey eklemektir. Yüce Allah'ın "Allah öyle bir kavim getirecek ki O onları sever, onlar da O'nu severler; müminlere karşı alçak gönüllü, kâfirlere karşı onurludurlar" âyeti gibi. Onları yalnız müminlere karşı alçak gönüllü olmakla niteleseydi bunun zayıflıklarından ileri geldiği vehmedilirdi; bu ise maksadın aksidir. Bu yüzden tamamlama yoluyla "kâfirlere karşı onurludurlar" buyurmuştur.
+T|İhlâs|Sözlükte ibadetlerde riyâyı terk etmektir. Terim olarak, kalbi, saflığını bulandıran karışıklıktan arındırmaktır. İşin aslı şudur: Kendisine başka bir şeyin karışması düşünülebilen her şey, karışıklıktan arınıp kurtulduğunda "hâlis", bu arındırma işi de "ihlâs" adını alır. Yüce Allah "dışkı ile kan arasından hâlis bir süt" buyurmuştur; sütün hâlis olması, içinde dışkı ve kan karışığı bulunmamasıdır. Fudayl b. İyâz şöyle demiştir: İnsanlar için ameli terk etmek riyâ, onlar için amel etmek şirktir; ihlâs ise bu ikisinden kurtulmaktır.
+#9
+T|İhlâs|Amelin için Allah'tan başka şahit aramamandır. Şöyle de denmiştir: Amelleri bulanıklıklardan arındırmaktır. Yine denmiştir ki: Kul ile Yüce Allah arasında bir örtüdür; onu ne bir melek bilip yazabilir, ne bir şeytan bilip bozabilir, ne de bir hevâ bilip saptırabilir. İhlâs ile sıdk arasındaki fark şudur: Sıdk asıldır ve öncedir, ihlâs ise ona bağlı bir fer'dir. Bir başka fark: İhlâs ancak amele girdikten sonra olur.
+L|İhtisâsu'n-nâit (niteleyenin özgülüğü)|Birbirine bağlı iki şeyden birinin ötekini niteleyen, ötekinin de onunla nitelenen olmasını sağlayan özel bağdır. Niteleyen hâl, nitelenen mahaldir. Beyaz renk ile cisim arasındaki bağ gibi: Beyazlığın cisme sıfat, cismin de onunla nitelenmiş olmasını gerektirir ve "beyaz cisim" denir.
+K|İhtibâr (sınama)|Bir şeyin ortaya çıkmasını sağlayan şeyi yapmaktır. Allah hakkında ise yarattıklarının bildiği sırlarını açığa çıkarmasıdır. Çünkü Yüce Allah'ın ilmi iki kısımdır: Bir kısmı şeyin Levh'teki varlığından öncedir, bir kısmı da yaratılmışların mazharlarında bulunmasından sonradır. Sınama demek olan belâ, birincisi değil, bu ikinci kısımdır.
+S|İdgâm|Sözlükte bir şeyi bir şeyin içine sokmaktır; elbiseleri kaba koyunca "edgamtü's-siyâbe fi'l-viâ'" denir. Terim olarak, birinci harfi sâkin kılıp ikincisine katmaktır. Birincisine müdgam, ikincisine müdgamün fîh denir. "Bir harfi mahrecinde iki harf kadar bekletmektir" de denmiştir; "medde" ve "adde" gibi.
+L|İdrâk|Bir şeyi bütünüyle kuşatmaktır.
+L|İdrâk|Sûretin nefs-i nâtıkada hâsıl olmasıdır.
+M|İdrâk|Bir şeyin hakikatinin, hakkında olumlu veya olumsuz hüküm verilmeksizin tek başına zihinde canlanmasıdır; buna "tasavvur" denir. Bu ikisinden biriyle hüküm verilirse "tasdik" adını alır.
+#10
+F|Edâ|Gerektirici sebeple zimmette sabit olan şeyin aynını, o vâcibi hak edene teslim etmektir. Sebep, namaz için vakit, oruç için ay gibidir.
+F|Edâ|Vâcibin aynını vaktinde yerine getirmektir.
+F|el-Edâü'l-kâmil (tam edâ)|İnsanın emrolunduğu şekilde yerine getirdiği şeydir; imama baştan yetişen kimsenin (müdrikin) edâsı gibi.
+F|el-Edâü'n-nâkıs (eksik edâ)|Bunun aksidir; tek başına kılanın ve mesbûkun yetişemediği rekâtlardaki edâsı gibi.
+F|Edâün yüşbihu'l-kazâ (kazâya benzeyen edâ)|İmam namazı bitirdikten sonra lâhikın yaptığı edâdır. Çünkü vakit itibarıyla edâ etmektedir; tahrîmeyi imamla alıp namazı onunla edâ etmeyi üstlenmiş olması itibarıyla ise imamla kaçırdığını kazâ etmektedir.
+D|Edeb|Her türlü hatadan sakınmayı sağlayan şeyi bilmektir.
+M|Âdâbü'l-bahs|İnsana münazaranın nasıl yapılacağını ve şartlarını öğreten nazarî bir sanattır. Gayesi, onu bahiste gelişigüzel konuşmaktan korumak, hasmı ilzam edip susturmaktır. Kutb el-Kîlânî'de böyledir.
+F|Edebü'l-kādî|Kadının, adaleti yaymak, zulmü kaldırmak ve taraf tutmamak gibi şeriatın teşvik ettiği hususlara bağlı kalmasıdır.
+D|el-Ed'ıyetü'l-me'sûre (me'sûr dualar)|Sonra gelenlerin öncekilerden naklettiği dualardır.
+B|İdmâc|Sözlükte sarmaktır. Terim olarak, övgü veya başka bir anlam için söylenmiş sözün ikinci bir anlamı da içermesidir. İstitbâ'dan daha geneldir; çünkü idmâc övgüyü de başkasını da kapsar, istitbâ' ise övgüye mahsustur.
+B|İdmâc|Sözlükte bir şeyi bir şeyin içine sokmaktır; bir şeyi elbiseye sarınca "edmece'ş-şey'e fi's-sevb" denir.
+#11
+F|Ezân|Sözlükte mutlak olarak ilan etmektir. Şeriatta, namaz vaktini nakledilmiş belli lafızlarla bildirmektir.
+K|İz'ân|Kalbin azmetmesidir. Azim ise iradenin tereddütsüz kesinleşmesidir.
+F|İzin|Sözlükte bildirmektir. Şeriatta, şer'an kısıtlı olan kimse için hacri kaldırmak ve tasarrufu serbest bırakmaktır.
+A|İzâle|Veted-i mecmûa bir sâkin harf eklemektir. "Müstef'ilün"ün nûnu elife çevrildikten sonra sonuna bir nûn daha eklenip "müstef'ilân" olması gibi. Buna "müzâl" denir.
+K|İrâde|Diride, fiilin kendisinden bir yönde değil de başka bir yönde meydana gelmesini gerektiren bir hâl doğuran sıfattır. Hakikatte irade yalnız ma'dûma (henüz var olmayana) taalluk eder; çünkü o, bir şeyi meydana gelmeye ve var olmaya tahsis eden sıfattır. Yüce Allah'ın buyurduğu gibi: "Bir şeyi dilediğinde O'nun emri ona yalnızca 'ol' demektir, o da oluverir."
+K|İrâde|Fayda inancının ardından gelen meyildir.
+T|İrâde|Kalbin, nefsin hoşluğundan ruhun gıdasını istemesidir. Şöyle de denmiştir: Nefsi isteklerinden alıkoyup Yüce Allah'ın emirlerine ve rızaya yönelmektir. Yine denmiştir ki: Kalpte, hakikat çağrılarına icabeti gerektiren muhabbet ateşinden bir kordur.
+H|Hadiste irsâl|İsnadın (tam) bulunmamasıdır. Râvinin "Bize falan, Resûlullah'tan rivayet etti" demeden "Resûlullah şöyle buyurdu" demesi gibi.
+K|İrhâs|Hz. Peygamber'in zuhurundan önce ondan görülen hârikulâde hâllerdir; Peygamberimizin atalarının alnındaki nur gibi.
+K|İrhâs|Bir peygamberin gönderilişine, gönderilmesinden önce delâlet eden hârikulâde bir işin meydana getirilmesidir.
+K|İrhâs|Hz. Peygamber'den nübüvvetten önce sâdır olan hârikulâde iştir. Bunun keramet türünden olduğu da söylenmiştir; çünkü peygamberler nübüvvetten önce velîlerin derecesinden aşağı değildir.

@@ -224,7 +224,8 @@
   if (!['sozluk', 'kaynakca', 'okuma', 'kitaplar', 'yeterlilik'].includes(activeTab)) activeTab = 'sozluk';
 
   /* =================== 1. BÖLÜMLERE GÖRE GRUPLU KAVRAMLAR & HIZLI TEST =================== */
-  let gCat = 'all', gQuery = '', gQuiz = null, gExpandAll = false;
+  // Öteki araçlardan ?q=الاستعارة ile gelinebilir
+  let gCat = 'all', gQuery = new URLSearchParams(location.search).get('q') || '', gQuiz = null, gExpandAll = false;
   const GROUP_ORDER = [
     'Meânî',
     'Beyân',
@@ -247,6 +248,10 @@
   };
   const gCats = GROUP_ORDER.filter((c) => CORE.glossary.some((x) => x.cat === c));
   const STARTER_TERMS = new Set(['belâgat','fesâhat','beyân','muktezâ-yı hâl','nazm','i‘câz','ilm-i meânî','haber','inşâ','haberin kısımları','takdim ve tehir','kasr','îcâz','ilm-i beyân','teşbih','mecâz-ı mürsel','istiâre','kinâye','ilm-i bedî‘','tıbâk (mutâbaka)','cinas (tecnîs)','tevriye']);
+
+  // Cürcânî'nin aynı kavrama verdiği tarif (tarifat/baglar.json)
+  let tarifat = {};
+  fetch('../tarifat/baglar.json').then((r) => (r.ok ? r.json() : null)).then((d) => { if (d) { tarifat = d.belagat || {}; if (activeTab === 'sozluk' && !gQuiz) renderGlossary(); } }).catch(() => {});
 
   function startTermQuiz() {
     const indexed = CORE.glossary.map((item, idx) => ({ item, idx }));
@@ -373,6 +378,7 @@
                       : '';
                     return `<div class="g-ex"><div class="g-ex-row"><span class="ar" lang="ar" dir="rtl">${esc(x.ex)}</span><span class="row-g" style="gap:6px;flex-shrink:0"><button type="button" class="g-spk-btn" data-ex-spk="${esc(x.ex)}" aria-label="${esc(T('listenEx'))}">${spkIco}<span>${esc(T('listen'))}</span></button>${exIrab ? `<a class="g-spk-btn g-irab-btn" href="${esc(exIrab)}" target="_blank" rel="noopener" title="${esc(T('irabTitle'))}" style="text-decoration:none">${esc(T('irabShort'))}</a>` : ''}</span></div></div>`;
                   })() : ''}
+                  ${tarifat[x.ar] ? `<a class="g-spk-btn" style="width:fit-content;text-decoration:none;margin-top:auto" href="../tarifat/#m${tarifat[x.ar]}">Ta'rîfât ↗</a>` : ''}
                 </article>`).join('')}
               </div>
             </div>

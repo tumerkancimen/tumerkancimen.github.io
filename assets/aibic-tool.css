@@ -652,6 +652,8 @@ footer.site-footer a{
 footer.site-footer a:hover{color:var(--accent);text-decoration:underline}
 
 /* 768 px altı mobil düzen: üstte yalnız Logo + Dil + Tema + Menü, altta ortak gezinme çubuğu */
+/* Yedi araç bağlantısı tablette sığmaz; Menü düğmesine geçer */
+@media (max-width:960px){.eco-links{flex-wrap:nowrap}.eco-links > a{display:none}.aibic-menu-btn{display:inline-flex}}
 @media (max-width:768px){
   .brandbar .in{padding:8px 12px;gap:8px;flex-wrap:nowrap}
   .brand{flex:1 1 auto;min-width:0}

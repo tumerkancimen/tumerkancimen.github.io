@@ -1,0 +1,97 @@
+#141
++
+N|el-Âmilü'l-ma'nevî|Dilin kendisinde payı bulunmayan, yalnız kalple bilinen bir anlam olan âmildir.
+F|Âşir|Vâcip olma şartları bir araya geldiğinde, yanından mallarıyla geçen tüccarlardan zekâtları almak üzere imamın yol üzerine diktiği kimsedir.
+F|Âriyye (ödünç)|(Yânın şeddesiyle) bir menfaati bedelsiz temlik etmektir. Temlikler dört türdür: Aynı bedelle temlik satış, bedelsiz temlik hibe; menfaati bedelle temlik icâre, bedelsiz temlik âriyyedir.
+F|Âkıle|Kendilerinden olan kimse için dîvân ehli ve onu kendilerinden olmayanlardan koruyan kabilesidir.
+D|Âdet|İnsanların aklın hükmüne uygun olarak sürdürdükleri ve tekrar tekrar döndükleri şeydir.
+R|Âziriyye|Fürûda bilgisizliklerinden dolayı insanları mazur görenlerdir.
+F|İbâdet|Mükellefin, Rabbini yüceltmek için nefsinin hevâsına aykırı olarak yaptığı fiildir.
+T|Ubûdiyyet (kulluk)|Ahitlere vefa göstermek, sınırları korumak, var olana razı olmak ve yitirilene sabretmektir.
+U|İbâretü'n-nas|Sözün kendisi için sevkedildiği anlamlı nazımdır. Bu adı alması, delil getirenin nazımdan anlama, konuşanın da anlamdan nazma geçmesindendir; böylece o, geçiş (ubûr) yeri olmuştur. Sözün emir ve nehiy gereğince amel edilirse buna "nassın ibaresiyle istidlâl" denir.
+D|Abes|Faydası bilinmeyen bir işi yapmaktır. "Yapanı için doğru bir amacı bulunmayan şeydir" de denmiştir.
+#142
+F|Ateh (bunaklık)|Zâttan doğan ve akılda bozukluğa yol açan bir âfettir. Sahibinin aklı karışır; sözünün bir kısmı akıllıların, bir kısmı delilerin sözüne benzer. Sefeh böyle değildir: Sefih deliye benzemez, ama sevinç veya öfkeden dolayı hafiflik gösterir.
+F|Itk (âzatlık)|Sözlükte kuvvettir. Şeriatta, kişinin kendisiyle şer'î tasarruflara ehil olduğu hükmî bir kuvvettir.
+S|Ucme|Kelimenin Arapların vezinlerinden olmamasıdır.
+T|Ucb (kendini beğenme)|Kişinin, hak etmediği bir mertebeyi hak ettiğini tasavvur etmesidir.
+D|Aceb (şaşma)|Sebebi gizli olan ve benzeri âdet dışına çıkan şeyden dolayı nefsin değişmesidir.
+R|Acâride|Abdülkerîm b. Acred'in taraftarlarıdır. "Müşriklerin çocukları cehennemdedir" demişlerdir.
+F|Adâlet|Sözlükte doğruluktur. Şeriatta, dinen yasak olandan kaçınarak hak yol üzerinde doğru olmaktır.
+F|Adl|İfrât ve tefrît uçları arasında orta olan iştir. Nahivcilerin ıstılahında, ismin aslî sîgasından başka bir sîgaya çıkmasıdır. Fakihlerin ıstılahında, büyük günahlardan kaçınan, küçüklerde ısrar etmeyen, doğrusu ağır basan ve yolda yemek, (yolda) bevletmek gibi düşük fiillerden uzak duran kimsedir. Şöyle de denmiştir: Adl, "adâlet" anlamında masdardır; itidal, doğruluk ve hakka meyletmektir.
+N|el-Adlü'l-hakîkī|İsme bakıldığında, gayr-i munsarıflıktan başka, aslının başka bir şey olduğuna delâlet eden bir kıyasın bulunmasıdır; "sülâs" ve "mesles" gibi.
+#143
+N|el-Adlü't-takdîrî|İsme bakıldığında, aslının başka bir şey olduğuna delâlet eden bir kıyas bulunmaması; ancak ismin gayr-i munsarıf bulunması ve onda alemlikten başka (sebep) olmaması sebebiyle, kaideyi korumak için onda adlin takdir edilmesidir; "Umer" gibi.
+D|Adâvet (düşmanlık)|Kalpte yerleşen zarar verme ve intikam alma kastıdır.
+L|Add (sayma)|Bir şeyi ayrıntılı olarak saymaktır.
+L|Aded (sayı)|Birliklerden oluşan niceliktir; bu yüzden bir, sayı değildir. Sayı "sayı mertebelerinin kendisiyle oluştuğu şey" diye açıklanırsa bir de girer. Sayı ya zâiddir: Kesirlerinin toplamı kendisinden fazladır. On iki gibi: Yarısı altı, üçte biri dört, dörtte biri üç, altıda biri ikidir; toplamı on beş olur ve on ikiden fazladır. Ya nâkıstır: Kesirlerinin toplamı kendisinden eksiktir; dört gibi. Ya da müsâvîdir (tamdır): Kesirleri kendisine eşittir; altı gibi.
+F|İddet|Pekişmiş nikâhın veya nikâh şüphesinin ortadan kalkmasıyla kadına lâzım gelen bekleme süresidir.
+F|Özür|Kişinin, fazladan bir zarara katlanmadıkça şeriatın gereğini sürdürmesinin mümkün olmadığı durumdur.
+L|Araz|Varlığında, kendisiyle kāim olacağı bir konuya, yani mahalle muhtaç olan mevcuttur; varlığında, içinde bulunacağı bir cisme muhtaç olan renk gibi. Arazlar iki türdür: Zâtı karar kılan, parçaları varlıkta bir araya gelendir; beyazlık ve siyahlık gibi. Zâtı karar kılmayan, parçaları varlıkta bir araya gelmeyendir; hareket ve sükûn gibi.
+M|el-Arazu'l-lâzım|Mâhiyetten ayrılması imkânsız olandır; insana nisbetle bilkuvve yazıcı gibi.
+#144
+M|el-Arazu'l-müfârik|Şeyden ayrılması imkânsız olmayandır. Ya çabuk kaybolur; utanma kızarıklığı ve korku sarılığı gibi. Ya da yavaş kaybolur; yaşlılık ve gençlik gibi.
+M|el-Arazu'l-âm|Tek bir hakikatin fertleri ve başkaları hakkında arazî olarak söylenen küllîdir. "Ve başkaları" sözüyle tür, fasıl ve hâssa çıkar; çünkü bunlar yalnız tek hakikat hakkında söylenir. "Arazî olarak" sözüyle cins çıkar; çünkü onun söylenmesi zâtîdir.
+A|Arûz|Beytin birinci yarısının son cüzüdür.
+L|Arz (en)|Uzunluk yönünün aksine yayılmadır.
+L|Araz|Renkler, tatlar, tatma, dokunma ve benzeri gibi cevherde ârız olan, var olduktan sonra kalması imkânsız olan şeydir.
+U|Örf|Akılların şahitliğiyle nefislerin üzerinde karar kıldığı ve tabiatların kabulle karşıladığı şeydir. O da hüccettir, ancak anlaşılması daha çabuktur. Âdet de böyledir; insanların aklın hükmüne göre sürdürdükleri ve tekrar tekrar döndükleri şeydir.
+D|Örfî|Övgü ve senâ gibi bir fiile bağlı olandır.
+M|el-Örfiyyetü'l-âmme|Konunun zâtı unvan (vasıf) ile nitelendiği sürece, yüklemin konu için sürekli sabit olduğuna veya ondan sürekli olumsuzlandığına hükmedilen önermedir. Olumlusu: "Her yazan, yazdığı sürece parmaklarını hareket ettirir." Olumsuzu: "Hiçbir yazan, yazdığı sürece parmakları hareketsiz değildir."
+M|el-Örfiyyetü'l-hâssa|Zât bakımından "devamlı değil" kaydıyla birlikte örfiyye-i âmmedir. Olumluysa, "Her yazan yazdığı sürece parmaklarını hareket ettirir, devamlı değil" gibi, bir olumlu örfiyye-i âmmeden (birinci parça) ve bir olumsuz mutlaka-i âmmeden ("devamlı değil"in mefhumu) oluşur. Olumsuzsa, "Hiçbir yazan yazdığı sürece parmakları hareketsiz değildir, devamlı değil" gibi, bir olumsuz örfiyye-i âmmeden ve bir olumlu mutlaka-i âmmeden oluşur.
+#145
++
+L|Arş|Bütün cisimleri kuşatan cisimdir. Yüksekliğinden dolayı veya hüküm verirken hükümdarın üzerine oturduğu tahta benzetildiği için bu adı almıştır; çünkü Allah'ın kazâ ve kader hükümleri oradan iner. Orada ne sûret ne cisim vardır.
+U|Azîmet|Sözlükte pekiştirilmiş iradedir. Yüce Allah "Onda bir azim bulmadık" buyurmuştur; yani emrolunduğu şeyi yapmada pekişmiş bir kastı yoktu. Şeriatta, ârızî hâllere bağlı olmaksızın meşrû kılınanların aslı olan şeyin adıdır.
+F|Azil|Gebelikten sakınarak suyu (meniyi) kadından uzaklaştırmaktır.
+T|Uzlet|Bir kenara çekilip kesilerek insanlarla konuşmaktan çıkmaktır.
+F|Asabe bi-nefsih|Ölüye nisbetinde araya kadın girmeyen her erkektir.
+F|Asabe bi-gayrih|Payları yarım ve üçte iki olan, erkek kardeşleriyle asabe olan kadınlardır.
+F|Asabe maa gayrih|Başka bir kadınla birlikte asabe olan her kadındır; kız ile birlikte kız kardeş gibi.
+A|Asb|Harekeli beşinci harfi sâkin kılmaktır; "müfâaletün"ün lâmı sâkin kılınınca "müfâaltün" kalır ve "mefâîlün"e nakledilir. Buna "ma'sûb" denir.
+K|İsmet|Güç yettiği hâlde günahlardan kaçınma melekesidir.
+F|el-İsmetü'l-müessime|Çiğneyeni günahkâr kılan dokunulmazlıktır.
+F|el-İsmetü'l-mukavvime|İnsanın kendisiyle bir kıymet kazandığı dokunulmazlıktır; öyle ki onu çiğneyene kısas veya diyet gerekir.
+#146
+D|İsyân|Boyun eğmeyi terk etmektir.
+A|Adb|"Müfâaletün"den mîmi hazfetmektir; "fâaletün" kalır ve "müfteilün"e nakledilir. Buna "ma'dûb" denir.
+N|Atıf|Metbûuyla birlikte nisbetle kastedilen bir anlama delâlet eden tâbidir. Onunla metbûu arasına on harften biri girer: "Kāme Zeydün ve Amrun" gibi. "Amr", kıyamın kendisine nisbetiyle Zeyd'le birlikte kastedilen tâbidir.
+N|Atf-ı beyân|Metbûunu açıklayan, sıfat olmayan tâbidir. "Tâbi" sözü bütün tâbileri kapsar; "sıfat olmayan" sözüyle sıfat, "metbûunu açıklayan" sözüyle diğer tâbiler çıkar; çünkü onlar metbûlarını açıklamaz. "Aksama billâhi Ebû Hafsın Umer" gibi: "Umer", metbûunu açıklayan, sıfat olmayan tâbidir.
+N|Atf-ı beyân|Sıfattaki gibi, onda bulunan bir anlama delâlet itibarıyla, öncekinin kendisini açıklamak için gelen tâbidir. "Tefsir yerine geçen, sıfat olmayan isimdir" de denmiştir.
+A|Akl|"Müfâaletün"ün beşinci harekeli harfini, yani lâmı hazfetmektir; "müfâatün" kalır ve "mefâilün"e nakledilir. Buna "ma'kūl" denir.
+D|İffet|Şehvet kuvvetinin, ifrâtı olan fücûr ile tefrîti olan humûd arasındaki orta hâlidir. İffetli kimse, işleri şeriata ve mürüvvete uygun yapandır.
+L|Akıl|Zâtında maddeden soyut, fiilinde maddeyle birlikte olan cevherdir; herkesin "ben" diyerek işaret ettiği nefs-i nâtıkadır. Şöyle de denmiştir: Yüce Allah'ın, insan bedenine bağlı olarak yarattığı ruhânî bir cevherdir. Yine: Kalpte, hakkı ve bâtılı tanıyan bir nurdur. Yine: Bedene yönetme ve tasarruf bağıyla bağlı, maddeden soyut bir cevherdir. Yine: Nefs-i nâtıkanın bir kuvvetidir; bu, âkıle kuvvetinin nefs-i nâtıkadan başka olduğunu, gerçekte failin nefis, aklın ise, kesene nisbetle bıçak gibi, onun âleti olduğunu açıkça ifade eder. Yine: Akıl, nefis ve zihin birdir; idrak eden olduğu için akıl, tasarruf eden olduğu için nefis, idrake hazır olduğu için zihin denmiştir.
+#147
++
+L|Akıl|Eşyanın hakikatlerinin kendisiyle akledildiği şeydir. Yerinin baş olduğu da kalp olduğu da söylenmiştir.
+L|el-Aklü'l-heyûlânî|Ma'kūlâtı idrak etmeye sırf istidattır. Çocuklarda olduğu gibi, fiilden hâlî, sırf bir kuvvedir. Heyûlâya nisbet edilmesi, nefsin bu mertebede, zâtı bakımından bütün sûretlerden hâlî olan ilk heyûlâya benzemesindendir.
+L|Akıl|Deveyi bağlayan ip (ıkāl) sözünden alınmıştır; akıl sahiplerini doğru yoldan sapmaktan alıkoyar. Doğrusu, fânîleri [bir okuyuşa göre gāib olanları] vasıtalarla, duyulurları müşâhedeyle idrak eden soyut bir cevher olduğudur.
+L|el-Akl bi'l-meleke|Zarûriyyâtı bilmek ve nefsin bununla nazariyyâtı kazanmaya hazır olmasıdır.
+L|el-Akl bi'l-fi'l|Nazariyyâtın, kazanmanın tekrarıyla âkıle kuvvetinde depolanmasıdır; öyle ki yeni bir kazanma zahmetine katlanmadan dilediğinde hazır etme melekesi hâsıl olur, ama onları bilfiil müşâhede etmez.
+L|el-Aklü'l-müstefâd|İdrak ettiği nazariyyâtın, kendisinden kaybolmayacak şekilde yanında hazır bulunmasıdır.
+K|Akāid|Kendisinde amel değil, bizzat inanmanın kastedildiği şeylerdir.
+#148
+T|Ukāb (kartal)|Kalemdir; o da akl-ı evveldir. Bir sebeple olmaksızın ilk var olandır; çünkü ilk olarak bu ilk mevcutla ortaya çıkan zâtî feyzin, inayetten başka gerektiricisi yoktur ve karşısında kabul edenin istidadının bir talebi de kesinlikle bulunmaz; çünkü o, yaratılan ilk ibdâî varlıktır. Akl-ı evvel, kudsî âlemde var olanların en yücesi ve en yükseği olduğu için, göğe doğru uçuşunda kuşların en yükseğe çıkanı olan ukāb adını almıştır.
+F|Ukr|Zina helâl olsaydı birleşmenin ücreti ne olacaksa o miktardır. "Kadının mehr-i mislidir" de denmiştir. Yine denmiştir ki: Hür kadında, bâkire ise mehr-i mislinin onda biri, dul ise yirmide biri; câriyede, bâkire ise kıymetinin onda biri, dul ise yirmide biridir.
++
+F|Akid|Tasarrufun parçalarını şer'an îcâb ve kabulle birbirine bağlamaktır.
+F|Akār (taşınmaz)|Arazi ve ev gibi, aslı ve sabitliği olan şeydir.
+U|Aks|Sözlükte bir şeyi kendi yoluna, yani ilk yoluna geri çevirmektir; berraklığıyla bakışını, gözünün nuruyla yüzüne çeviren aynanın aksi gibi. Fakihlerin ıstılahında, zikredilen hükmün çelişiğini, başka bir asla döndürerek, zikredilen illetinin çelişiğine bağlamaktır. "Adakla lâzım gelen, başlamakla da lâzım gelir; hac gibi. Aksi: Adakla lâzım gelmeyen, başlamakla da lâzım gelmez" sözümüz gibi. Buna göre aks, tardın zıddıdır.
+M|Aks|Yoklukta birbirini gerektirmedir; yani tanım doğru olmadıkça tanımlanan da doğru olmaz. "İlletin yokluğu sebebiyle hükmün yokluğudur" da denmiştir.
+M|el-Aksü'l-müstevî (düz döndürme)|Doğruluk ve nitelik olduğu gibi kalmak üzere önermenin birinci parçasını ikinci, ikincisini birinci yapmaktır. "Her insan canlıdır"ı aksetmek istersek iki parçasını değiştirip "Bazı canlılar insandır" deriz. "Hiçbir insan taş değildir"i aksedersek "Hiçbir taş insan değildir" deriz.
+#149
+M|Aks-i nakîz (ters döndürme)|Nitelik ve doğruluk olduğu gibi kalmak üzere, ikinci parçanın çelişiğini birinci, birincinin çelişiğini ikinci parça yapmaktır. "Her insan canlıdır"ın aksi "Canlı olmayan her şey insan değildir" olur.
+M|Aks-i nakîz|Yüklemin çelişiğini konu, konunun [matbu metinde "merfûun"] çelişiğini yüklem yapmaktır.
+U|İllet|Sözlükte, bir mahalle yerleşip onun hâlini iradesi olmaksızın değiştiren anlamdır. Hastalığa bu yüzden "illet" denir; çünkü yerleşmesiyle kişinin hâli kuvvetten zayıflığa döner. Şeriatta, kendisiyle birlikte hükmün vâcip olduğu şeydir. Aruzda illet, aruz ve darbda olduğunda sekiz cüzdeki değişikliktir.
+L|İllet|Bir şeyin varlığının kendisine bağlı olduğu, onun dışında olup onda müessir olan şeydir.
+L|Bir şeyin illeti|O şeyin kendisine bağlı olduğu şeydir. İki kısımdır. Birincisi, mâhiyetin parçalarından kendisiyle kāim olduğu şeydir; "mâhiyet illeti" denir. İkincisi, parçalarıyla kāim olan mâhiyetin dış varlıkla nitelenmesinin bağlı olduğu şeydir; "varlık illeti" denir. Mâhiyet illeti, ma'lûlün varlığı onunla bilfiil değil bilkuvve gerekiyorsa maddî illet, bilfiil gerekiyorsa sûrî illettir. Varlık illeti, ma'lûl ondan meydana geliyorsa, yani onda müessir ise fâilî illettir. Değilse, ma'lûl onun için ise gāî illettir. Bu da değilse, vücûdî ise şart, ademî ise engellerin kalkmasıdır.
+L|el-İlletü't-tâmme (tam illet)|Kendisi bulunduğunda ma'lûlün varlığı gereken şeydir. Şöyle de denmiştir: Bir şeyin varlığının bağlı olduğu şeylerin toplamıdır. Yine: Varlığın bağlı olduğu şeylerin tamamıdır; yani ötesinde bağlı olduğu bir şey kalmaz.
+L|el-İlletü'n-nâkısa (eksik illet)|Bunun aksidir.
+#150
+L|el-İlletü'l-muidde (hazırlayıcı illet)|Ma'lûlün varlığının kendisine bağlı olduğu, ama ma'lûlle birlikte bulunması gerekmeyen illettir; adımlar gibi.
+L|İllet (dört illet)|Sûrî illet, şeyin kendisiyle bilfiil var olduğu; maddî illet, bilkuvve var olduğu; fâilî illet, sebebiyle var olduğu; gāî illet, kendisi için var olduğu şeydir.
+D|Alâka|Aynın kesresiyle (ilâka) duyulurlarda, fethasıyla (alâka) anlamlarda kullanılır. es-Sıhâh'ta şöyledir: Kesreyle, yay, kamçı ve benzerinin askısı; fethayla, husumet, sevgi ve benzerinin bağıdır.
+M|İlim|Gerçeğe uygun kesin inançtır. Hakîmler "bir şeyin sûretinin akılda hâsıl olmasıdır" demiştir; birincisi ikincisinden daha özeldir. Şöyle de denmiştir: Bir şeyi olduğu hâl üzere idrak etmektir; bilinenden gizliliğin kalkmasıdır, cehil onun çelişiğidir; tariften müstağnidir; küllîlerin ve cüz'îlerin kendisiyle idrak edildiği yerleşik bir sıfattır; nefsin bir şeyin anlamına ulaşmasıdır; akleden ile akledilen arasında özel bir izâfettir; sıfatı olan bir sıfattır.
+K|İlim|Kadîm ve hâdis olmak üzere ikiye ayrılır. Kadîm ilim, Yüce Allah'ın zâtıyla kāimdir ve kulların muhdes ilimlerine benzemez. Muhdes ilim üç kısımdır: bedîhî, zarûrî ve istidlâlî. Bedîhî, öncül getirmeye ihtiyaç duymayandır; kişinin kendi varlığını ve bütünün parçadan büyük olduğunu bilmesi gibi. Zarûrî, beş duyuyla hâsıl olan ilim gibi öncüle ihtiyaç duymayandır. İstidlâlî ise öncüle ihtiyaç duyandır; Yaratıcı'nın varlığını ve arazların hâdis olduğunu bilmek gibi. [Matbu metinde zarûrî ile istidlâlînin tarifi birbirine karışmıştır; örnek istidlâlîye aittir.]
+L|el-İlmü'l-fi'lî|Başkasından alınmayan ilimdir.
+L|el-İlmü'l-infiâlî|Başkasından alınan ilimdir.

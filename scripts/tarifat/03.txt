@@ -1,0 +1,114 @@
+#21
+S|İsm-i fâil|Hudûs (sonradan meydana gelme) anlamında, fiilin kendisiyle kāim olduğu kimse için "yef'alü"den türetilen isimdir. Son kayıtla sıfat-ı müşebbehe ve ism-i tafdîl tarifin dışında kalır; çünkü onlar hudûs değil sübût anlamındadır.
+S|İsm-i mef'ûl|Fiilin üzerinde gerçekleştiği kimse için "yef'alü"den türetilen isimdir.
+S|İsm-i tafdîl|Başkasından fazlalıkla nitelenen için fiilden türetilen isimdir.
+S|İsm-i zamân ve mekân|Fiilin gerçekleştiği zaman veya yer için "yef'alü"den türetilen isimdir.
+S|İsm-i âlet|Failin, etkisini ulaştırarak mef'ûlü kendisiyle işlediği şeydir.
+N|İsm-i işâret|İşaret edilen şey için konulmuş isimdir. Bu tarif devrî (döngüsel), daha kapalı veya eşit kapalılıkta bir şeyle yapılmış olmaz; çünkü terim olan ism-i işâret, bilinen sözlük anlamındaki "işaret edilen" ile tarif edilmiştir.
+S|el-İsmü'l-mensûb|Nisbet alâmeti olarak sonuna, öncesi kesreli şeddeli yâ eklenen isimdir; müenneslik alâmeti olarak tâ eklenmesi gibi. "Basrî" ve "Hâşimî" böyledir.
+R|Esvâriyye|el-Esvârî'nin taraftarlarıdır. Nazzâmiyye'ye görüşlerinde uymuş, şunu eklemişlerdir: Allah, olmayacağını haber verdiği veya olmayacağını bildiği şeye kādir değildir; insan ise ona kādirdir.
+R|İskâfiyye|Ebû Ca'fer el-İskâfî'nin taraftarlarıdır. "Yüce Allah akıllılara zulmetmeye kādir değildir; çocuklara ve delilere zulmetmeye ise kādirdir" demişlerdir.
+R|İshâkıyye|Nusayriyye gibidir; "Allah, Ali'ye hulûl etti" demişlerdir.
+R|İsmâiliyye|İmâmeti İsmâil b. Ca'fer es-Sâdık için kabul edenlerdir. Mezheplerine göre Yüce Allah ne mevcuttur ne ma'dûm, ne âlimdir ne câhil, ne kādirdir ne âciz; bütün sıfatlarda da böyledir. Çünkü gerçek ispat O'nunla mevcutlar arasında ortaklığı gerektirir ki bu teşbihtir; mutlak nefiy ise ma'dûmlarla ortaklığı gerektirir ki bu ta'tîldir. O, bu sıfatları bağışlayan ve zıtların Rabbidir.
+#22
++
+Q|İşmâm|Öncesinin zammeli olduğuna veya üzerinde durulan harfin zammesine dikkat çekmek için, dudakları zammeyi telaffuza hazırlamak, fakat telaffuz etmemektir. Görme engelli kişi bunu fark edemez.
+T|İştiyâk|Kavuşma hâlinde, lezzetin artmasına veya sürmesine ermek için, sevenin içinin sevgiliye çekilmesidir.
+F|Eşribe (içecekler)|"Şerâb"ın çoğuludur. İster haram ister helâl olsun, çiğnenmesi mümkün olmayan, içilen her ince sıvıdır.
+U|İşâret|Söz kendisi için sevkedilmeksizin, bizzat sîganın kendisiyle sabit olandır.
+U|İşâretü'n-nas|Sözün nazmıyla dil bakımından sabit olan, fakat kastedilmeyen ve nassın kendisi için sevkedilmediği anlamla amel etmektir. "Onların rızkı, çocuk kendisine ait olan (babaya) düşer" âyeti gibi: Nafakayı ispat için sevkedilmiştir, nesebin babalara ait olduğuna da işaret vardır.
+S|İştikāk|Anlam ve terkip bakımından uygunluk, sîga bakımından farklılık bulunması şartıyla bir lafzı başka bir lafızdan çıkarmaktır.
+S|el-İştikāku's-sagīr (küçük iştikāk)|İki lafız arasında harflerde ve tertipte uygunluk bulunmasıdır; "darb"dan "darabe" gibi.
+S|el-İştikāku'l-kebîr (büyük iştikāk)|İki lafız arasında tertip dışında lafız ve anlam uygunluğu bulunmasıdır; "cezb"den "cebeze" gibi.
+S|el-İştikāku'l-ekber (en büyük iştikāk)|İki lafız arasında mahreç bakımından uygunluk bulunmasıdır; "nehk"ten "neaka" gibi.
+F|el-Eşhürü'l-hurum (haram aylar)|Dörttür: Receb, Zilkade, Zilhicce ve Muharrem. Biri tek, üçü peş peşedir.
+#23
+U|Asl|Başkasının üzerine kurulduğu şeydir.
+U|Usûl|"Asl"ın çoğuludur. Sözlükte, kendisine ihtiyaç duyulan, kendisi başkasına muhtaç olmayan şeydir. Şeriatta, başkası kendisine dayanan, kendisi başkasına dayanmayan şeydir. Asl, hükmü bizzat sabit olan ve başkasının kendisine dayandığı şeydir.
+U|Usûlü'l-fıkh|Kendileriyle fıkha ulaşılan kaideleri bilmektir. "Usûl rivayetinde böyledir" sözlerindeki usûl ile el-Câmiu's-sagīr, el-Câmiu'l-kebîr, el-Mebsût ve ez-Ziyâdât kastedilir.
+T|Isrâr|Günah üzerinde durmak ve benzerini yapmaya azmetmektir.
+D|Istılâh|Bir topluluğun, bir şeyi ilk konulduğu anlamdan nakledilen bir isimle adlandırmakta ittifak etmesidir.
+D|Istılâh|Aralarındaki uygunluk sebebiyle lafzı bir sözlük anlamından başka bir anlama çıkarmaktır. Şöyle de denmiştir: Bir topluluğun lafzı anlamın karşısına koymakta ittifak etmesidir. Yine: Maksadı açıklamak için bir şeyi sözlük anlamından başka anlama çıkarmaktır. Yine: Belli bir topluluk arasında belli bir lafızdır.
++
++
+F|Ashâbü'l-ferâiz|Mirasta takdir edilmiş payları olanlardır.
+N|Asvât (ses isimleri)|Bir sesin taklit edildiği her lafızdır; karganın sesini taklit eden "gāk" gibi. Yahut hayvanlara seslenilen lafızdır; deveyi çöktürmek için "nah", koyunları sürmek için "kā'" gibi.
+H|Ashâb|Resûlullah'ı gören veya O'na iman etmiş olarak O'nunla oturan kimselerdir.
+L|İzâfet|Karşılıklı tekrar eden nisbî bir hâldir; öyle ki biri ancak diğeriyle birlikte düşünülebilir. Babalık ve oğulluk gibi.
+L|İzâfet|Bir şeye, başka bir nisbete kıyasla ârız olan nisbettir; babalık ve oğulluk gibi. [Matbu metinde "nübüvvet"; doğrusu "bünüvvet" (oğulluk) olmalıdır.]
+N|İzâfet|İki ismin, ta'rîf veya tahsis ifade edecek şekilde birleşmesidir.
+#24
+A|Aruzda ızmâr|İkinci harfi sâkin kılmaktır. "Mütefâilün"ün tâsı sâkin kılınınca "mütfâilün" kalır ve "müstef'ilün"e nakledilir; buna "muzmer" denir.
+N|Izmâr|Bir şeyi (lafızda) düşürmektir, anlamda değil.
+N|Izmâr|Etkisi kalmakla birlikte bir şeyi terk etmektir.
+N|el-Izmâr kable'z-zikr (zikirden önce zamir getirme)|Beş yerde câizdir. Birincisi, zamîr-i şe'nde: "Hüve Zeydün kāimün." İkincisi, "rubbe"nin zamirinde: "Rubbehû racülen." Üçüncüsü, "ni'me"nin zamirinde: "Ni'me racülen Zeydün." Dördüncüsü, iki fiilin tenâzuunda: "Darabenî ve ekramenî Zeydün." Beşincisi, açık ismin zamirden bedel olmasında: "Darabtühû Zeyden."
+F|Udhiyye (kurban)|Yüce Allah'a yakınlık niyetiyle kurban günlerinde kesilen hayvanın adıdır.
+N|İdrâb|Bir şeye yöneldikten sonra ondan vazgeçmektir: "Zeyd'i dövdüm, hayır Amr'ı."
+B|İtnâb|Maksadı alışılmış ibareden daha fazlasıyla ifade etmektir.
+B|İtnâb|İstenilenin, yani mâşukun uzun bir sözle haber vermesidir; çünkü matlûbun yanında sözün çokluğu istenir, sözün çokluğu bakışın çokluğunu gerektirir. "Lafzın, kastedilen asıl anlamdan fazla olmasıdır" da denmiştir.
+B|Ittırâd|Övülenin veya başkasının ve atalarının isimlerini, zorlama olmaksızın doğum sırasına göre söylemektir. Şairin şu sözü gibi: "Seni öldürürlerse (gam değil), sen onların tahtlarını devirdin, ey Utbe b. el-Hâris b. Şihâb!" "Sellellâhü urûşehüm", yani Allah onların mülkünü yıktı, denir.
++
++
+R|Etrâfiyye|Uzak bölgelerde yaşayanları, şeriattan bilmedikleri şeylerde mazur görenlerdir. Asıllarında Ehl-i sünnet'e uymuşlardır.
+#25
+D|İ'mâl|İşte çırpınıp durmaktır; "amel"den daha vurguludur.
+L|A'yân|Kendi zâtıyla kāim olan şeylerdir. Zâtıyla kāim olması, başka bir şeyin yer tutmasına tâbi olmaksızın kendi başına yer tutmasıdır. Araz böyle değildir; onun yer tutması, konusu, yani kendisini ayakta tutan mahalli olan cevherin yer tutmasına tâbidir.
+T|el-A'yânü's-sâbite|Mümkinlerin Hak Teâlâ'nın ilmindeki hakikatleridir. İlmî hazrette ilâhî isimlerin hakikatlerinin sûretleridir. Hak'tan zaman bakımından değil, yalnız zât bakımından sonradırlar; bu yüzden ezelî ve ebedîdirler. İzâfetten maksat, başka değil, zât bakımından sonralıktır.
+F|el-A'yânü'l-mazmûne bi-enfüsihâ (kendisiyle tazmin edilen mallar)|Helâk olduğunda, mislî ise mislinin, kıyemî ise kıymetinin gerektiği mallardır; satın almak üzere alınan mal (sevm-i şirâ) ve gasbedilen mal gibi.
+F|el-A'yânü'l-mazmûne bi-gayrihâ (başkasıyla tazmin edilen mallar)|Bunun aksidir; satılan mal ve rehin gibi.
+F|İ'tâk (âzat)|Kölede şer'î kuvveti sabit kılmaktır.
+T|İ'tibâr (ibret alma)|Dünyayı fânilik, onda çalışanları ölüm, mâmurluğunu harap olmak için görmektir. Şöyle de denmiştir: İ'tibâr ibretten gelir; dünyanın bir parçasının yok oluşuna bakarak bütününün yok olacağını görmektir. Yine denmiştir ki: Nehir ve denizin yakasını ifade eden "abr"den gelir; ibret alan, kendini dünya makamlarının kıyısında görür.
+U|İ'tibâr|Sabit hükmün hangi anlamdan dolayı sabit olduğuna bakıp benzerini ona katmaktır; bu, kıyasın ta kendisidir.
+D|İ'tizâr (özür dileme)|Günahın izini silmektir.
+F|İâre|Malî bir bedel olmaksızın menfaatleri temlik etmektir.
+B|İ'tirâz|Kapalılığı gidermek dışında bir nükte için, bir sözün arasında veya anlamca bitişik iki söz arasında, i'râbdan mahalli olmayan bir veya daha çok cümle getirmektir. Buna "haşv" de denir. "Allah'a kızlar isnat ederler -O bundan münezzehtir- kendilerine ise hoşlandıklarını" âyetindeki tenzih gibi. "Sübhânehû" sözü, takdir edilen fiille birlikte, söz arasında gelen bir mu'tarıza cümlesidir; çünkü "kendilerine hoşlandıkları" sözü "kızlar"a atıftır. Buradaki nükte, Allah'ı kendisine nisbet ettiklerinden tenzih etmektir.
+#26
++
+F|İ'tikâf|Sözlükte durmak ve kendini alıkoymaktır. Şeriatta, oruçlu kimsenin cemaatle namaz kılınan bir mescidde niyetle kalmasıdır.
+T|İ'tikâf|Kalbi dünya meşguliyetinden boşaltıp nefsi Mevlâ'ya teslim etmektir. Şöyle de denmiştir: İ'tikâf ve ukûf ikamet etmektir; anlamı "Beni bağışlayıncaya kadar kapından ayrılmam" demektir.
+N|İ'râb|Âmillerin değişmesiyle kelimenin sonunun lafzen veya takdiren değişmesidir.
+D|A'râbî (bedevî)|Araplardan câhil olan kimsedir.
+T|A'râf|Muttala'dır (yüksek bakış yeridir). Hakk'ın, mazharı olduğu sıfatlarıyla tecelli ederek her şeyde müşâhede edildiği makamdır; etrafa yukarıdan bakma makamıdır. Yüce Allah "A'râf üzerinde, herkesi simalarından tanıyan adamlar vardır" buyurmuştur. Hz. Peygamber de "Her âyetin bir zâhiri, bir bâtını, bir haddi ve bir maktaı vardır" buyurmuştur.
+S|İ'lâl|Hafifletmek için illet harfini değiştirmektir. "Değiştirmek" sözümüz i'lâli, hemzenin hafifletilmesini ve ibdâli kapsar. "İllet harfini" deyince hemzenin hafifletilmesi ve illet harfi olmayanlardaki bazı ibdâller dışarıda kalır; mahreç yakınlığından dolayı "usaylân"ın "usaylâl" olması gibi. "Hafifletmek için" deyince de "âlem"in "a'lem" okunması gibisi çıkar. Buna göre hemzenin hafifletilmesi ile i'lâl arasında tam ayrılık, ibdâl ile i'lâl arasında bir yönden umum-husus vardır: İkisi "kāle"de birlikte bulunur, "yekūlü"de ibdâlsiz i'lâl, "usaylân"da i'lâlsiz ibdâl vardır.
+B|İ'câz|Sözde, anlamı, diğer bütün yollardan daha beliğ bir yolla ifade etmektir.
+#27
+B|İ'nât|Buna tazyîk, teşdîd ve lüzûm-i mâ lâ yelzem de denir. Kişinin redif, dahîl, revîden önce belli bir harf veya belli bir hareke tutturmakta kendini zorlamasıdır. "Öyleyse yetimi ezme (takhar), isteyeni de azarlama (tenhar)" âyeti, "Allah'ım, seninle çabalar (uhâvilü), seninle saldırırım (usâvilü)" ve "Sultan öfkelenince (isteşâta) şeytan musallat olur" sözleri gibi.
+F|İğmâ' (baygınlık)|Uyuşturucuyla olmayan, aslî de olmayan, kuvvelerin işleyişini gideren gevşekliktir. "Aslî olmayan" kaydı uykuyu, "uyuşturucuyla olmayan" kaydı uyuşturuculardan doğan gevşekliği, "kuvvelerin işleyişini gideren" kaydı bunaklığı (ateh) dışarıda bırakır.
+F|İftâ'|Meselenin hükmünü açıklamaktır.
+D|İfrât|İfrât ile tefrît arasındaki fark şudur: İfrât, sınırın fazlalık ve kemal yönünden, tefrît ise eksiklik ve kusur yönünden aşılmasında kullanılır.
+T|el-Ufuku'l-a'lâ|Ruh makamının sonudur; vâhidiyet hazreti ve ulûhiyet hazretidir.
+T|el-Ufuku'l-mübîn|Kalp makamının sonudur.
+N|Ef'âlü'l-mukārebe|Haberin yakınlığını ümit, gerçekleşme veya başlama yönünden bildirmek için konulmuş fiillerdir.
+N|el-Ef'âlü'n-nâkısa|Faili bir sıfat üzere yerleştirmek için konulmuş fiillerdir.
+N|Ef'âlü't-taaccüb|Şaşma inşâ etmek için konulmuş fiillerdir. İki sîgası vardır: "mâ ef'alehû" ve "ef'il bihî".
+N|Ef'âlü'l-medh ve'z-zem|Övgü veya yergi inşâ etmek için konulmuş fiillerdir; "ni'me" ve "bi'se" gibi.
+L|İftirâk|İki cevherin, aralarına başka bir şey girebilecek şekilde iki ayrı yerde bulunmasıdır.
+N|Ef'alü't-tafdîl|Ma'rifeye muzâf olursa muzâfun ileyhin kendisine, nekreye muzâf olursa muzâfun ileyhin fertlerine üstünlük kastedilir.
+#28
++
+F|İkdâm|Akdi var etmeye başlamak ve meydana getirmeye girişmektir.
+F|İkrâr|Şeriatta, kişinin başkasının kendi üzerindeki bir hakkını haber vermesidir.
+F|İkrâr|Geçmiş bir şeyi haber vermektir.
+B|İktibâs|Nesir veya nazım bir söze Kur'an'dan veya hadisten bir şey katmaktır. Şem'ûn'un vaazındaki şu sözü gibi: "Ey kavmim! Haramlara karşı sabredin, farzlarda sebat edin, murakabelerle gözetin, yalnızken Allah'tan sakının; dereceleriniz yükseltilir." Şu beyit de böyledir: "Bizi başkasıyla değiştirdiysen, Allah bize yeter, O ne güzel vekildir."
++
+U|İktizâ|Terki yasaklayarak bir fiili istemektir ki bu îcâbdır; yasaklamadan istemek nedbdir. Yapılmasını yasaklayarak terki istemek tahrîm, yasaklamadan istemek kerâhettir.
+U|İktizâü'n-nas|Nassın, ancak kendisinden önce bulunan bir şartla işlediği husustur. Nas, kapsadığı şeyin sahih olması için bunu gerektirir; sahih olmasaydı nassa izâfe edilemezdi. Böylece muktezâ, nasla sabit olan gibi olur. Örneği: Biri diğerine "Şu köleni benim adıma bin dirheme âzat et" dese, o da âzat etse, âzat emredenden gerçekleşir. Sanki "Köleni bana bin dirheme sat, sonra âzat etmede vekilim ol" demiştir.
+F|İkrâh|Başkasını, istemediği şeye tehditle zorlamaktır.
+F|İkrâh|İnsanın tabiatça veya şer'an hoşlanmadığı şeye mecbur edilmesidir; kişi de daha zararlı olanı gidermek için rıza göstermeksizin buna girişir.
+#29
+F|Ekl (yeme)|Çiğnenmesi mümkün olan şeyi, çiğnenmiş veya çiğnenmemiş olarak karna ulaştırmaktır. Bu yüzden süt ve sevîk "yenilen" sayılmaz.
+L|Âlet|Failin etkisinin münfaile ulaşmasında aralarındaki vasıtadır; marangoz için testere gibi. Son kayıt, dede ile oğul arasındaki baba gibi aracı illeti dışarıda bırakmak içindir. O da faili ile münfaili arasında vasıtadır, ama uzak illetin etkisinin ma'lûle ulaşmasında vasıta değildir. Çünkü uzak illetin etkisi ma'lûle ulaşmaz ki başka bir şey buna aracı olsun; ulaşan, aracı illetin etkisidir; çünkü ma'lûl ondan, o da uzak illetten sâdır olmuştur.
+L|Elem|Aykırı olanı, aykırı olması bakımından idrak etmektir. Bir şeye aykırı olan, ona uygun olanın karşıtıdır. "Bakımından" kaydı, aykırı olanı aykırı olmasından başka bir yönden idrak etmeyi dışarıda bırakır; o elem değildir.
+S|İlhâk|Bir kalıbı, onun gibi işlem görmesi için daha fazla harfli bir kalıba uydurmaktır. Şartı iki masdarın bir olmasıdır.
+D|Ülfet|Geçimin düzenlenmesinde yardımlaşma konusunda görüşlerin birleşmesidir.
+T|İlhâm|Feyiz yoluyla kalbe bırakılan şeydir. Şöyle de denmiştir: Kalbe düşen, bir âyetle istidlâl etmeksizin ve bir delile bakmaksızın amele çağıran ilimdir. Sûfîler dışındaki âlimlere göre delil değildir. İ'lâmdan farkı: İlhâm i'lâmdan daha özeldir; çünkü i'lâm bazen kesb yoluyla, bazen de tenbih yoluyla olur.
+B|İltimâs|Emreden ile emredilen arasında rütbe eşitliği varken istemektir.
+K|Allah|Hak ilâha, bütün esmâ-i hüsnânın anlamlarını toplayan bir delâletle delâlet eden özel isimdir.
+#30
+T|İlâhiyye|Bütün vücûdî hakikatlerin toplamının ehadiyetidir; Âdem'in, bütün beşerî sûretlerin toplamının ehadiyeti olması gibi. Çünkü kemâlî toplayıcı ehadiyetin iki mertebesi vardır. Biri tafsîlden öncedir; zira her çokluktan önce, onun kuvve hâlinde içinde bulunduğu bir "bir" vardır. "Hani Rabbin Âdemoğullarının sırtlarından zürriyetlerini almış ve onları kendilerine şahit tutmuştu" âyetini hatırla. Bu, ayrıntılı olanın mücmelde ayrıntılı olarak müşâhede edilmesinin dillerinden biridir. Bir âlimin, tek çekirdekte kuvve hâlinde gizli hurmalıkları görmesi gibi değildir; o, ayrıntılı olanın mücmelde ayrıntılı değil, mücmel olarak müşâhedesidir. Ayrıntılı olanı mücmelde ayrıntılı müşâhede etmek Hakk'a ve Hak ile gelen kâmillerden O'nun müşâhede ettirdiğine mahsustur; bu da peygamberlerin sonuncusu ve velîlerin sonuncusudur.
+T|İlyâs|Kabz hâli bununla ifade edilir; çünkü o İdrîs'tir. Ruhânî âleme yükseldiği için mizacî kuvveleri gaybda yok olmuş ve orada kabzedilmiştir. Bu yüzden kabz onunla ifade edilmiştir.
+T|Ülü'l-elbâb|Her kabuktan özünü alan ve sözün zâhirinden sırrını arayan kimselerdir.
+B|İltifât|Gāib sîgasından hitaba veya tekellüme yahut bunun aksine geçmektir.
+T|Ümmü'l-kitâb|Akl-ı evveldir.
+T|el-İmâmân (iki imam)|İki şahıstır. Biri gavsın, yani kutbun sağındadır ve bakışı melekûttadır. Kutbî merkezden ruhânî âleme yönelen, varlığın ve bekānın maddesi olan imdatların aynasıdır. Diğeri solundadır ve bakışı mülktedir. Kutuptan mahsûsâta yönelen hayvanî maddenin aynasıdır; bu onun aynası ve mahallidir. Bu, arkadaşından daha yücedir ve kutup öldüğünde onun yerine geçen de budur.
+K|İmâm|Hem din hem dünya işlerinde genel reisliğe sahip olan kimsedir.
