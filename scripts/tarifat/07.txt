@@ -1,0 +1,110 @@
+#61
+B|Telmîh|Sözün içinde, açıkça zikretmeden bir kıssaya veya şiire işaret edilmesidir.
+D|Telbîs|Hakikati örtmek ve onu olduğundan başka türlü göstermektir.
+Q|Telhîn|Sesi güzelleştirmek için kelimeyi değiştirmektir. Bid'at olduğu için mekruhtur.
+B|Temennî|İster mümkün ister imkânsız olsun, bir şeyin meydana gelmesini istemektir.
+M|Temsîl (analoji)|Aralarındaki ortak bir anlamdan dolayı, bir cüz'îde sabit olan hükmü başka bir cüz'îde de ispat etmektir. Fakihler buna kıyas, birinci cüz'îye fer', ikincisine asl, ortak olana illet ve câmi' derler. "Âlem mürekkebdir, öyleyse ev gibi hâdistir" denmesi gibi. Yani ev mürekkeb olduğu için hâdistir; bu illet âlemde de vardır, o hâlde âlem de hâdistir.
+L|Temâsülü'l-adedeyn|İki sayıdan birinin diğerine eşit olmasıdır; üç ile üç, dört ile dört gibi.
+N|Temyîz|Zikredilen bir zâttaki yerleşik kapalılığı kaldıran isimdir: "Menevâni semnen" (iki batman yağ) gibi. Yahut takdir edilen bir zâttaki kapalılığı kaldırır: "Lillâhi derruhû fârisen" gibi. "Fârisen", "derruhû"daki, önceden belirli bir şeye dönmeyen zamirin temyizidir.
+F|Temettu'|Aynı yılın hac aylarında, umre fiillerini öne alarak, ailesine sahih bir dönüşle (ilmâm) dönmeden, iki ayrı ihramla hac ve umre fiillerini birleştirmektir. Hedy sevketmeden umre yapan kimse memleketine dönünce ilmâmı sahih, temettuu bâtıl olur. "Ailesine dönmeden" sözüyle melzûm zikredilmiş, lâzım, yani temettuun bâtıl olması kastedilmiştir. Hedy sevkettiyse ilmâmı sahih olmaz; çünkü ihramdan çıkması câiz değildir, (Mekke'ye) dönmesi vâciptir. Dönüp hac için ihrama girerse mütemetti' olur.
+T|Temkîn|İstikamet üzerinde kök salma ve yerleşme makamıdır. Kul yolda olduğu sürece telvîn sahibidir; çünkü bir hâlden bir hâle yükselir, bir vasıftan bir vasfa geçer. Ulaşıp bitişince temkîn hâsıl olur. [Matbu metinde "yolda olduğu sürece temkîn sahibidir" yazılıdır; bağlam "telvîn" olmasını gerektirir.]
+#62
++
+F|Borcu, borçlu olmayana temlik etmek|Şöyle olur: Terekede alacaklar varken vârisler, alacaklar kendilerine kalmak üzere vârislerden birini sulh ile çıkarırlarsa bu sulh câiz olmaz; çünkü sulh yapanın payı olan alacağı, borçlu olmayanlara, yani vârislere temlik etmek vardır, bu da bâtıldır. Sulh yapanın alacaktaki payından borçluların ibrâ edilmesini şart koşarlarsa câiz olur; çünkü bu, alacağı borçlusuna temlik etmektir ve câizdir.
+M|Tenâfî|İki şeyin, siyahlık ile beyazlık, varlık ile yokluk arasında olduğu gibi, bir zamanda bir şeyde bir araya gelmesi(nin imkânsızlığı)dır.
+D|Tenâhüd|Yol arkadaşlarından her birinin, arkadaşının harcaması kadar harcama ortaya koymasıdır.
+D|Tenbîh|Konuşanın gönlündekini muhataba bildirmektir.
+D|Tenbîh|Sözlükte, muhatabın gafil olduğu şeyi göstermektir. Terim olarak, konuşanın gönlündekini muhataba bildirmek üzere, mücmel bir sözden en küçük düşünmeyle anlaşılan şeydir. "Gelecek bahislerin kendisiyle toplu olarak bilindiği kaidedir" de denmiştir.
+K|Tenzîh|Rabbi beşer vasıflarından uzak tutmaktır.
+B|Tenkîh|Anlam açık kalmakla birlikte lafzı kısaltmaktır.
+N|Tenvîn|Fiili te'kîd için olmaksızın, son harfin harekesini izleyen sâkin nûndur.
+A|Tenvînü't-terennüm|Mutlak kafiyeye ıtlak harfinin yerine katılan tenvindir. Mutlak kafiye, harekesinden med ve lîn harflerinden biri doğan harekeli kafiyedir.
+N|Tenvînü'l-mukābele|Cem'-i müzekker sâlimin nûnuna karşılık gelen tenvindir; "müslimâtün" gibi.
+N|Tenvînü't-temekkün|Üzerine geldiği kelimenin isimlikte yerleşik olduğunu gösteren tenvindir; "Zeydün" gibi.
+A|Tenvînü't-terennüm|Kafiyelerde yerine med harfi getirilen tenvindir.
+N|Tenvînü't-tenkîr|Ma'rife ile nekreyi ayıran tenvindir; "sah" ve "sahin" gibi.
+#63
+N|Tenvînü'l-ivaz|Muzâfun ileyhin yerine gelen tenvindir; "yevmeizin" gibi. Aslı "yevme iz kâne kezâ"dır.
+A|Tenvînü'l-gālî|Mukayyed, yani sâkin kafiyeye katılan tenvindir.
+M|Tenâkuz (çelişki)|İki önermenin olumluluk ve olumsuzlukta, zâtı gereği birinin doğru, diğerinin yanlış olmasını gerektirecek şekilde farklı olmasıdır: "Zeyd insandır, Zeyd insan değildir" gibi.
+B|Tenâfür|Kelimede, dile ağır gelmesini ve telaffuzunun zor olmasını gerektiren bir vasıftır; "hu'hu'" ve "müsteşzirât" gibi.
+Q|Tenzîl|Kur'an'ın, ihtiyaca göre Cebrâil aracılığıyla Hz. Peygamber'in kalbine zuhur etmesidir.
+Q|Tenzîl|İnzâl ile tenzîl arasındaki fark: İnzâl toptan, tenzîl ise derece derece indirmede kullanılır.
+K|Tenâsüh|Ruh ile ceset arasındaki zâtî aşktan dolayı, ruhun bir bedenden ayrıldıktan sonra, iki bağlanma arasına zaman girmeksizin başka bir bedene bağlanmasıdır.
+B|Tensîku's-sıfât|Bedî' sanatında, bir şeyi peş peşe sıfatlarla anmaktır. Övgü için olabilir: "O, çok bağışlayandır, çok sevendir, arşın sahibidir, yücedir, dilediğini yapandır" âyeti gibi. Yergi için de olabilir: "Fâsık, fâcir, mel'un, hırsız Zeyd" sözü gibi.
+K|Tevlîd|Fiilin failinden, başka bir fiil aracılığıyla hâsıl olmasıdır; elin hareketiyle anahtarın hareket etmesi gibi.
+L|Tevellüd|Hayvanın baba ve anne olmaksızın meydana gelmesidir; yazın durgun sudan türeyen hayvan gibi.
+N|Tavzîh|Ma'rifelerde bulunan kapalılığı kaldırmaktır.
+#64
+K|Tevfîk|Allah'ın, kullarının fiilini sevdiği ve razı olduğu şeye uygun kılmasıdır.
+B|Tevşî'|Sözün sonunda, ikincisi birincisine atfedilen iki isimle açıklanmış bir tesniye getirmektir: "Âdemoğlu yaşlanır, onda iki huy yaşlanmaz: hırs ve uzun emel" gibi.
+B|Tevcîh|Sözü birbirinden farklı iki yöne ihtimali olacak biçimde söylemektir. Amr adında tek gözlü bir adama şöyle diyenin sözü gibi: "Amr bana bir kaftan dikti; keşke iki gözü bir olsaydı."
++
++
+M|Tevcîh|Sözü, hasmın sözünü savuşturacak biçimde söylemektir. "Hasmın sözüne aykırı düşen bir ifadedir" de denmiştir.
+K|Tevhîd|Sözlükte bir şeyin bir olduğuna hükmetmek ve bir olduğunu bilmektir. Hakikat ehlinin ıstılahında, ilâhî zâtı, anlayışlarda tasavvur edilen, vehimlerde ve zihinlerde hayal edilen her şeyden soyutlamaktır.
+K|Tevhîd|Üç şeydir: Yüce Allah'ı rubûbiyetiyle tanımak, birliğini ikrar etmek ve O'ndan bütün denkleri nefyetmek.
+L|Bir şeyin bir şeye bağlı olması (tevakkuf)|Başlama yönünden ise "mukaddime", bilinme yönünden ise "muarrif" denir. Varlık yönünden olup o şeye dahil ise "rükün" denir; namaza nisbetle kıyam ve oturuş gibi. Dahil değil de onda müessir ise "illet-i fâiliyye" denir; namaza nisbetle namaz kılan gibi. Böyle değilse "şart" denir; ister namaza nisbetle abdest gibi vücûdî, ister necaseti gidermek gibi ademî olsun.
+L|Tevâfuku'l-adedeyn|İki sayıdan küçüğün büyüğü bölmemesi, ama ikisini üçüncü bir sayının bölmesidir. Sekiz ile yirmi gibi: İkisini de dört böler; dörtte birde (rub') uyuşurlar. Çünkü bölen sayı, uyuşma kesrinin paydasıdır.
+#65
+T|Tevâcüd|Vecdi, bir tür iradeyle ve zorlanarak çağırmaktır. Sahibinde tam vecd yoktur; çünkü tefâul bâbı çoğunlukla bulunmayan bir sıfatı göstermek içindir; "tegāfül" ve "tecâhül" gibi. Zorlama ve yapmacıklık bulunduğu için bir topluluk bunu reddetmiş, bir topluluk da onunla vecdi elde etmeyi amaçlayan için câiz görmüştür. Dayanağı "Ağlayamıyorsanız ağlar gibi yapın" hadisidir; bununla gafil ve eğlenceye dalmış kimsenin değil, ağlamaya hazır olanın ağlar gibi yapması kastedilmiştir.
+T|Tevekkül|Allah katındakine güvenmek, insanların elindekinden ümit kesmektir.
+F|Tevkîl|Tasarrufa malik olan kimsenin, tasarrufta başkasını kendi yerine geçirmesidir.
+T|Tevbe|Kalpten ısrar düğümünü çözerek Allah'a dönmek, sonra Rabbin bütün haklarını yerine getirmektir.
+T|et-Tevbetü'n-nasûh|Benzerine dönmemek üzere azmi sağlamlaştırmaktır. İbn Abbas şöyle demiştir: Nasûh tövbe, kalp ile pişmanlık, dil ile istiğfar, beden ile vazgeçmek ve dönmemeye gizlice niyet etmektir. Şöyle de denmiştir: Tevbe sözlükte günahtan dönmektir, "tevb" de böyledir; Yüce Allah "günahı bağışlayan, tevbeyi (tevb) kabul eden" buyurmuştur. "Tevb, tevbenin çoğuludur" da denmiştir. Şeriatta tevbe, yerilen fiillerden övülenlere dönmektir. Âlimlerin geneline göre derhal yapılması vâciptir. Vâcip oluşu "Ey müminler, hep birlikte Allah'a tövbe edin" âyetinden; derhal oluşu, geciktirmede haram olan ısrar bulunmasındandır. İnâbe sözlükte ve şeriatta tevbeye yakındır. Yine denmiştir ki: Nasûh tövbe, amelinde gizli ve açık günahtan iz bırakmamandır; sahibine dünyada ve âhirette kurtuluş kazandırandır; yüz çevirmek, pişman olmak ve vazgeçmektir. Tevbe üç anlam üzeredir: Birincisi pişmanlık, ikincisi Yüce Allah'ın yasakladığına dönmemeye azmetmek, üçüncüsü haksızlıkları ödemeye çalışmaktır.
+F|Tev'emân (ikizler)|Doğumları arasında altı aydan az süre bulunan, aynı karından iki çocuktur.
+H|Tevâtür|Yalan üzerinde birleşmeleri düşünülemeyen bir topluluğun dillerinde sabit olan haberdir.
+#66
+N|Tevâbi'|İ'râbı başkasına tâbi olma yoluyla olan isimlerdir. Beş türdür: te'kîd, sıfat, bedel, atf-ı beyân ve harflerle atıf.
+N|Tevâbi'|Tek yönden, öncekinin i'râbıyla i'râblanan her ikinci kelimedir.
+D|Teveddüd|Denk olanların sevgisini, bunu gerektiren şeyle istemektir. Sevgiyi gerektiren şeyler çoktur.
+B|Tevriye|Konuşanın, sözüyle zâhirinin aksini kastetmesidir. Savaşta "İmamınız öldü" deyip öncekilerden birini kastetmesi gibi.
+F|Tevliye|Satın alınan malı, fazlalık olmaksızın alış fiyatına satmaktır.
+D|Tehevvür|Gazap kuvvetinde hâsıl olan ve kişinin girişmemesi gereken işlere girişmesine yol açan hâldir; Müslümanların iki katından fazla olduklarında kâfirlerle savaşmak gibi.
+L|Tevehhüm|Duyulurlara bağlı cüz'î anlamı idrak etmektir.
+F|Teyemmüm|Sözlükte mutlak kasıttır. Şeriatta, temiz toprağa yönelip hadesi gidermek için onu belli bir şekilde kullanmaktır.
+#67
+A|Serm|"Feûlün"den fâ ve nûnu hazfetmektir; "ûlü" kalır ve "fa'lü"ye nakledilir. Buna "esrem" denir.
+H|Sika|Sözlerinde ve fiillerinde kendisine güvenilen kimsedir.
+A|Selm|"Feûlün"den fâyı hazfetmektir; "ûlün" kalır ve "fa'lün"e nakledilir. Buna "eslem" denir.
+S|Sülâsî|Mâzîsi üç aslî harfli olan fiildir.
+R|Sümâmiyye|Sümâme b. Eşres'in taraftarlarıdır. "Yahudiler, Hıristiyanlar ve zındıklar âhirette toprak olurlar; ne cennete ne cehenneme girerler" demişlerdir.
+D|Senâ (övgü)|Bir şeyi yücelttiğini hissettiren bir fiil yapmaktır.
+K|Sevâb|Kendisiyle Yüce Allah'tan rahmet ve mağfiret, Resûlullah'tan şefaat hak edilen şeydir. "Tabiata uygun olanı vermektir" de denmiştir.
+#68
+R|Câhıziyye|Amr b. Bahr el-Câhız'ın taraftarlarıdır. Şöyle demişlerdir: Cevherin yok olması imkânsızdır; hayır ve şer kulun fiilindendir; Kur'an bazen erkeğe, bazen kadına dönüşen bir cesettir.
+R|Cârûdiyye|Ebü'l-Cârûd'un taraftarlarıdır. Hz. Peygamber'in, Ali'nin imâmetini isim vererek değil, vasfını söyleyerek nas ile belirttiğini söylemişlerdir. Buna aykırı davranıp Peygamber'den sonra Ali'ye uymayı bıraktıkları için sahâbeyi tekfir etmişlerdir.
+R|Câzimiyye (Hâzimiyye)|Câzim b. Âsım'ın taraftarlarıdır. Şuaybiyye'ye uymuşlardır.
+F|Akar su|Saman çöpünü götüren sudur.
+B|Câmiu'l-kelim|Lafzı az, anlamı bol olan sözdür: "Cennet hoşa gitmeyen şeylerle, cehennem şehvetlerle kuşatılmıştır" ve "İşlerin hayırlısı orta olanıdır" hadisleri gibi.
+D|Cübn (korkaklık)|Gazap kuvvetinde hâsıl olan ve kişinin gerekeni de gerekmeyeni de yapmaktan geri durmasına yol açan hâldir.
+T|Ceberût|Ebû Tâlib el-Mekkî'ye göre azamet âlemidir; bununla ilâhî isimler ve sıfatlar âlemini kasteder. Çoğunluğa göre ise orta âlemdir; bu da birçok emrî şeyi kuşatan berzahtır.
+#69
+R|Cübbâiyye|Basra Mu'tezilesi'nden Ebû Ali Muhammed b. Abdülvehhâb el-Cübbâî'nin taraftarlarıdır. Şöyle demişlerdir: Allah, bir cisimde yarattığı, harf ve seslerden oluşan bir kelâmla konuşandır; âhirette görülmez; kul fiilinin yaratıcısıdır; büyük günah işleyen ne mümin ne kâfirdir, tövbesiz ölürse ebedî cehennemde kalır; velîlerin kerameti yoktur.
+R|Cebriyye|"Cebr"den gelir; cebr, kulun fiilini Yüce Allah'a isnat etmektir. Cebriyye iki türlüdür: Mutavassıta, kula fiilde bir kesb tanır; Eş'ariyye gibi. Hâlise ise tanımaz; Cehmiyye gibi.
+S|Cahd|Geçmişi olumsuz kılmak için "lem" ile cezmedilen fiildir. Geçmişte fiilin terk edildiğini haber vermekten ibarettir; bu yüzden nefiy ondan daha geneldir. "Anlamca mâzîyi nefiy için konulmuş 'lem' ile cezmedilen muzâri fiildir; mâzînin zıddıdır" da denmiştir.
+F|el-Ceddü's-sahîh (sahih dede)|Ölüye nisbetinde araya anne girmeyen dededir; yukarı doğru gitse de babanın babası gibi.
+F|el-Ceddü'l-fâsid (fâsid dede)|Bunun aksidir; yukarı doğru gitse de babanın annesinin babası gibi.
+F|el-Ceddetü's-sahîha (sahih nine)|Ölüye nisbetinde araya fâsid dede girmeyen ninedir; yukarı doğru gitse de annenin annesi ve babanın annesi gibi.
+F|el-Ceddetü'l-fâside (fâsid nine)|Bunun zıddıdır; yukarı doğru gitse de annenin babasının annesi gibi.
+U|Cid (ciddiyet)|Lafızla hakikî veya mecazî anlamının kastedilmesidir; hezlin zıddıdır.
+M|Cedel|Meşhûrât ve müsellemâttan oluşan kıyastır. Amacı hasmı ilzam etmek ve burhanın öncüllerini idrak edemeyen kimseyi susturmaktır.
+M|Cedel|Kişinin, hasmını bir hüccet veya şüphe ile sözünü bozmaktan uzaklaştırmasıdır; yahut bununla kendi sözünü doğrulamayı amaçlar. Gerçekte bu husumettir.
+#70
+M|Cidâl|Mezhepleri ortaya koyma ve yerleştirmeyle ilgili çekişmedir.
+T|Ceres (çan)|Kalbe bir tür kahr ile gelen ilâhî hitabın icmâlidir. Bu yüzden Hz. Peygamber vahyi çan sesine ve kaya üzerindeki zincir sesine benzetmiş ve "O vahyin en şiddetlisidir" buyurmuştur. Çünkü hükümlerin tafsîlini icmâlin kapalılığının derinliklerinden açmak son derece zordur.
+F|el-Cerhu'l-mücerred|Şahidin fâsık sayılmasına yol açan, fakat ne şeriat için bir hak doğuran; iki şahidin şarap içtiğine, üzerinden zaman geçmemiş olduğu hâlde, şahitlik edilmesi gibi; ne de kul için bir hak doğuran; onların bir kimseyi kasten öldürdüğüne şahitlik edilmesi gibi, cerhtir. Şahidin fâsık olduğuna, faiz yediğine veya davacının onu ücretle tuttuğuna şahitlik edilmesi buna örnektir.
+L|Cüz'|Bir şeyin, kendisinden ve başkasından oluştuğu parçadır. Aruz âlimlerine göre, şiirin kendisiyle takti' edildiği şeydir.
+K|el-Cüz'ü'llezî lâ yetecezzâ (bölünmeyen parça)|Konum sahibi olup ne vehim ne aklî varsayım bakımından asla bölünme kabul etmeyen cevherdir. Kelâmcıların görüşüne göre cisimler, bunların fertlerinin birbirine eklenmesiyle oluşur.
+M|el-Cüz'iyyü'l-hakîkī|Bizzat tasavvuru ortaklığın bulunmasını engelleyen şeydir; Zeyd gibi. Cüz'î denmesi, bir şeyin cüz'îliğinin küllîye nisbetle olmasındandır. Küllî, cüz'înin parçasıdır (cüz'); o hâlde cüz'î parçaya nisbet edilir, parçaya nisbet edilen de cüz'îdir. Karşısında küllî-i hakîkī vardır.
+M|el-Cüz'iyyü'l-izâfî|Daha genel olanın altındaki her daha özel olandır; canlıya nisbetle insan gibi. Cüz'îliği başka bir şeye izâfetle olduğu için bu adı alır. Karşısında küllî-i izâfî vardır ki o, bir şeyden daha genel olandır. Cüz'î-i izâfî, cüz'î-i hakîkîden daha geneldir. Bir şeyin cüz'ü, o şeyin kendisinden ve başkasından oluştuğu şeydir. Mesela canlı, Zeyd'in cüz'üdür; Zeyd, canlı ve ondan başkasından, yani "nâtık"tan oluşur. Buna göre Zeyd küll, canlı cüz' olur. Canlı Zeyd'e nisbet edilirse canlı küllî, Zeyd canlıya nisbet edilirse Zeyd cüz'î olur.
+#71
++
+A|Cez'|(Cîmin fethasıyla) iki mısradan birer cüzü, yani aruz ve darbı hazfetmektir. Buna "meczû'" denir.
+L|Cisim|Üç boyutu kabul eden cevherdir. "Cevherden oluşan bileşiktir" de denmiştir.
+L|el-Cismü't-ta'lîmî|Uzunluk, genişlik ve derinlik yönünden bölünmeyi kabul edendir. Sınırı yüzeydir; kendisi de tabiî cismin sınırıdır. Ta'lîmî ilimlerde, yani bitişik ve ayrık niceliğin hâllerini araştıran riyâzî ilimlerde incelendiği için bu adı alır; ta'lîm ve riyâzete nisbet edilmiştir. Çünkü idraki daha kolay olduğundan çocukların nefislerini eğitip alıştırmaya onlarla başlarlardı.
+T|Cesed|Munfasıl hayalin tasarrufuyla temessül edip ya cinler gibi ateşten, ya da melekî ve insanî ruhlar gibi nurdan bir cisimde görünen her ruhtur. Zâtî kuvvetleri sûret çıkarıp giymeyi verdiğinden, berzahların hapsi onları sınırlamaz.
+F|Cu'l|Çalışana işi karşılığında verilen ücrettir.
+R|Ca'feriyye|Ca'fer b. Mübeşşir b. Harb'in taraftarlarıdır. İskâfiyye'ye uymuş, şunları eklemişlerdir: Ümmetin fâsıkları içinde zındıklardan ve Mecûsîlerden daha kötüsü vardır; ümmetin içki haddi üzerindeki icmâı hatadır, çünkü hadlerde itibar nassadır; bir taneyi çalan fâsıktır ve imandan çıkmıştır.
+F|Celd (kırbaç)|Deriye (cild) vurmaktır. Muhsan olmayana mahsus bir hükümdür; çünkü muhsanın haddinin recm olduğuna delil vardır.
+T|Celvet|Kulun halvetten ilâhî sıfatlarla çıkmasıdır. Zira kulun aynı ve uzuvları benlikten silinmiştir; uzuvlar, kul olmaksızın Hakk'a izâfe edilir. "Attığında sen atmadın, fakat Allah attı" ve "Sana biat edenler ancak Allah'a biat etmektedirler" âyetleri gibi.

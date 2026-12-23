@@ -1,0 +1,117 @@
+#128
+S|Sarf|Kelimelerin hâllerinin i'lâl bakımından kendisiyle bilindiği ilimdir.
+U|Sarîh|İster hakikat ister mecaz olsun, çok kullanıldığı için maksadı açık olan sözün adıdır. "Sattım" ve "satın aldım" gibi. Bu son kayıtla (çok kullanım) beyan kısımları dışarıda kalır. Hükmü, niyete ihtiyaç olmaksızın gereğinin sabit olmasıdır.
+T|Sa'k|Allah'tan başkasının içinde yandığı parıltılarla gelen zâtî tecelli sırasında Hak'ta fânî olmaktır.
+N|Sıfat|Zâtın bazı hâllerine delâlet eden isimdir; uzun, kısa, akıllı, ahmak gibi. Nitelenenin zâtına bağlı olan ve onunla tanındığı alâmettir.
+S|es-Sıfatü'l-müşebbehe|Fiilin sübût anlamında kendisiyle kāim olduğu kimse için lâzım fiilden türetilen kelimedir; "kerîm" ve "hasen" gibi.
+K|es-Sıfâtü'z-zâtiyye|Allah'ın kendileriyle nitelendiği, zıtlarıyla nitelenmediği sıfatlardır; kudret, izzet, azamet ve benzeri gibi.
+K|es-Sıfâtü'l-fi'liyye|Allah'ın zıddıyla da nitelenmesi câiz olan sıfatlardır; rıza, rahmet, öfke, gazap ve benzeri gibi.
+T|es-Sıfâtü'l-cemâliyye|Lütuf ve rahmete taalluk edenlerdir.
+T|es-Sıfâtü'l-celâliyye|Kahır, izzet, azamet ve genişliğe taalluk edenlerdir.
+N|Sıfat|Nitelenenin zâtına bağlı olan ve onunla tanındığı alâmettir.
+F|Safka|Sözlükte akid sırasında ele vurmaktır. Şeriatta akidden ibarettir.
+M|Safâü'z-zihn (zihin berraklığı)|Nefsin, istenen sonucu yorulmaksızın çıkarmaya hazır olmasıdır.
+#129
+T|Safve|Başkalık (gayriyyet) bulanıklığından arınmış olmakla nitelenenlerdir.
+F|Safiyy|Kılıç, at veya câriye gibi, Hz. Peygamber'in (ganimetten) kendisi için seçtiği değerli şeydir.
+F|Sulh|Sözlükte "musâlaha"dan isimdir; çekişmeden sonra barışmaktır. Şeriatta, anlaşmazlığı ortadan kaldıran akiddir.
+F|Salât (namaz)|Sözlükte duadır. Şeriatta, belirlenmiş vakitlerde, sınırlı şartlarla yerine getirilen belli rükünler ve bilinen zikirlerdir. Salât ayrıca, dünyada ve âhirette Resûlullah için yüceltme istemektir.
+A|Salm|Veted-i mefrûku hazfetmektir; "mef'ûlâtü"den "lâtü" düşünce "mef'û" kalır ve "fa'lün"e nakledilir. Buna "aslem" denir.
+R|Saltiyye|Osman b. Ebü's-Salt'ın taraftarlarıdır. Acâride gibidirler; ancak şöyle demişlerdir: Müslüman olup bize sığınanı dost ediniriz, ama ergen olup İslâm'a çağrılıncaya ve kabul edinceye kadar çocuklarından uzak dururuz.
+D|Sınâat (sanat)|İhtiyarî fiillerin düşünüp taşınmadan kendisinden çıktığı nefsânî melekedir. "Amelin nasıl yapılacağıyla ilgili olandır" da denmiştir.
+B|San'atü't-tesmît|Mensur kelimelerden veya yarım beyitlerden sonra, sonuna kadar gözetilen başka bir kafiye getirmektir. İbn Düreyd'in(e nisbet edilen) "Ağarmanın izi belirip gençlik çağından uzaklık ortaya çıkınca, gözyaşım akarken ona dedim: Başımın rengini görmüyor musun; karanlığın etekleri altındaki sabah perçemine benziyor..." diye başlayan kasidesi gibi. Sâgānî'nin el-Meşârık'ın dîbâcesindeki sözü de böyledir: "Çürümüş kemikleri dirilten, kalemi yürüten, ümmetleri var eden, canları yaratan; O'na kulluk etsinler ve O'na ortak koşmasınlar diye..."
++
++
++
++
+#130
++
+F|Sıhr|Akrabadan ve akraba olmayandan sana nikâhı helâl olandır; bu el-Kelbî'nin sözüdür. Dahhâk şöyle demiştir: Sıhr süt emmedir; nesepten haram olan sıhrdan da haram olur. "Nesepten haram olandır" da denir.
+L|Savt (ses)|Havada bulunan ve havanın kulak deliğine taşıdığı niteliktir.
+M|Savâb|Sözlükte doğruluktur. Terim olarak, inkârı câiz olmayan sabit iştir. "Hakka isabet etmektir" de denmiştir. Savâb, sıdk ve hak arasındaki fark: Savâb, işin aslında sabit olan ve inkârı câiz olmayandır. Sıdk, zihindekinin dıştakine uygun olmasıdır. Hak, dıştakinin zihindekine uygun olmasıdır.
+U|Savâb|Hatanın aksidir. Bu ikisi ictihadî konularda, hak ve bâtıl ise itikadî konularda kullanılır. Fürûda kendi mezhebimiz ve bize muhalif olanın mezhebi sorulduğunda "Mezhebimiz hataya ihtimali olan bir doğru, muhalifimizin mezhebi doğruya ihtimali olan bir hatadır" diye cevap vermemiz gerekir. İtikadî konularda kendi inancımız ve muhalifimizin inancı sorulduğunda ise "Hak bizim üzerinde olduğumuz, bâtıl hasımlarımızın üzerinde olduğudur" dememiz gerekir. Meşâyihten böyle nakledilmiştir; meselenin tamamı usûl-i fıkıhtadır.
+L|Bir şeyin sûreti|Şahsîleştiren özellikler hazfedildiğinde ondan alınandır. "Şeyin kendisiyle bilfiil hâsıl olduğu şeydir" de denir.
+L|es-Sûretü'l-cismiyye|Bitişik ve basit bir cevherdir; mahalli onsuz var olamaz; cisimden ilk bakışta idrak edilen üç boyutu kabul eder.
+L|es-Sûretü'l-cismiyye|Bütün boyutlara uzanan ve ilk bakışta duyuyla idrak edilen cevherdir.
+#131
+L|es-Sûretü'n-nev'iyye|Bilfiil varlığı, içine hulûl ettiği şeyin varlığı olmaksızın tamamlanmayan basit cevherdir.
+F|Savm (oruç)|Sözlükte mutlak olarak kendini tutmaktır. Şeriatta özel bir tutmadır: Niyetle birlikte, sabahtan akşama kadar yemekten, içmekten ve cinsel birleşmeden uzak durmaktır.
+F|Sayd (av)|Eti yensin yenmesin, kanadıyla veya ayaklarıyla vahşi olan (kaçan) ve ancak bir hileyle yakalanandır.
+#132
+F|Dâll|Kasıt olmaksızın efendisinin evinin yolunu kaybeden köledir.
+H|Zabt|Sözlükte sağlam tutmaktır. Terim olarak, sözü işitilmesi gerektiği gibi işitmek, sonra kastedilen anlamını anlamak, sonra bütün gayretiyle ezberlemek ve başkasına aktarıncaya kadar müzakere ederek onu korumaktır.
+D|Dıhk (gülme)|Gülende hâsıl olan bir şaşma sebebiyle, ruhun birden dışarıya hareketinden doğan, yerleşik olmayan niteliktir. Gülmenin sınırı, yanındakilerin değil kendisinin işitmesidir.
+D|Duhke|"Sufra" vezninde (duhke) insanların kendisine güldüğü kimse, "hümeze" vezninde (duhake) insanlara gülen kimsedir.
+M|Zıddân (iki zıt)|Bir yerde peş peşe gelen, ama bir araya gelmeleri imkânsız olan iki vücûdî sıfattır; siyahlık ve beyazlık gibi. Zıtlar ile çelişikler arasındaki fark: Çelişikler, yokluk ve varlık gibi, ne bir araya gelir ne de ikisi birden kalkar; zıtlar, siyahlık ve beyazlık gibi, bir araya gelmez ama ikisi birden kalkabilir.
+A|Aruzda darb|Beytin ikinci mısraının son cüzüdür.
+L|Sayıda darb (çarpma)|İki sayıdan birini diğeri kadar katlamaktır.
+M|ez-Zarûriyyetü'l-mutlaka|Konunun zâtı mevcut olduğu sürece, yüklemin konu için zorunlu olarak sabit olduğuna veya ondan zorunlu olarak olumsuzlandığına hükmedilen önermedir. Zorunlu sübûta hükmedileni olumlu zarûriyyedir: "Her insan zorunlu olarak canlıdır"; insanın bütün varlık vakitlerinde canlılığın onun için zorunlu sabit olduğuna hükmedilir. Zorunlu selbe hükmedileni olumsuz zarûriyyedir: "Hiçbir insan zorunlu olarak taş değildir"; insanın bütün varlık vakitlerinde taşın ondan zorunlu olarak olumsuzlandığına hükmedilir.
+#133
++
+F|Zarûret|"Zarar"dan türemiştir; savuşturulması mümkün olmayan bir şekilde başa gelendir.
+S|Zayıf|Sübûtunda söz bulunandır; kāfın kesresiyle "kırtâs"ın, zammesiyle "kurtâs" söylenmesi gibi.
+H|Zayıf hadis|Hasenden aşağı derecede olan hadistir. Zayıflığı bazen adaletsizlik, hıfz bozukluğu veya itikadî töhmet gibi râvilerden birinin zayıflığından, bazen de irsâl, inkıtâ' ve tedlîs gibi başka illetlerden olur.
+K|Dalâlet|İstenene ulaştıranı kaybetmektir. "İstenene ulaştırmayan bir yola girmektir" de denmiştir.
+F|Dımâr|Aynı mevcut olduğu hâlde kendisinden yararlanma umulmayan maldır; gasbedilmiş mal ve üzerinde delil bulunmayan inkâr edilmiş mal gibi.
+F|Damânü'd-derek|Satılan malda başkasının hakkı çıktığında bedeli alıcıya geri vermektir; "Bu satışta sana ulaşacak (zararı) üstlendim" demekle olur.
+F|Damânü'l-gasb|Kıymetiyle tazmin edilendir. [Matbu metinde "el-adb" yazılıdır.]
+F|Damânü'r-rehn|(Borç ile kıymetten) az olanıyla tazmin edilendir.
+#134
+F|Damânü'l-mebî'|Az olsun çok olsun, bedeliyle (semen) tazmin edilendir.
+T|Danâin|Allah katındaki değerlerinden dolayı esirgenip saklanan, ehlullahın seçkinleridir. Hz. Peygamber'in şöyle buyurduğu gibi: "Allah'ın yarattıkları içinde sakladığı kimseler vardır; onlara parlak nuru giydirmiştir; onları âfiyet içinde yaşatır, âfiyet içinde öldürür."
+T|Ziyâ (ışık)|Ağyârı Hakk'ın gözüyle görmektir. Hak, zâtıyla, ne kendisi idrak edilen ne de kendisiyle idrak edilen bir nurdur; isimleri bakımından ise hem idrak edilen hem kendisiyle idrak edilen bir nurdur. Kalbe, kendisiyle idrak edilmesi bakımından tecelli edince, aydınlanmış basîret ağyârı O'nun nuruyla görür. Çünkü isim nurları, kevne taalluk etmeleri bakımından onun karanlığıyla karışır; böylece göz kamaştırıcılığı örtülür ve onunla ağyâr idrak edilir. Güneş diskinin, önüne ince bir bulut gelince idrak edilebilmesi gibi.
+#135
+T|Tâhir (temiz)|Yüce Allah'ın aykırılıklardan koruduğu kimsedir.
+T|Tâhirü'z-zâhir (dışı temiz)|Allah'ın günahlardan koruduğu kimsedir.
+T|Tâhirü'l-bâtın (içi temiz)|Yüce Allah'ın vesveselerden ve kuruntulardan koruduğu kimsedir.
+T|Tâhirü's-sır (sırrı temiz)|Göz açıp kapayıncaya kadar bile Allah'tan gafil olmayan kimsedir.
+T|Tâhirü's-sır ve'l-alâniyye (sırrı ve açığı temiz)|İki tarafı da gözetecek genişliği bulunduğu için Hakk'ın da halkın da haklarını tam olarak yerine getiren kimsedir.
+K|Tâat (itaat)|İsteyerek emre uymaktır. Bize göre Allah'tan başkası için de kullanılması câizdir. Mu'tezile'ye göre iradeye uymaktır.
+T|et-Tıbbü'r-rûhânî|Kalplerin kemallerini, âfetlerini, hastalıklarını, ilaçlarını, sağlık ve itidallerinin nasıl korunacağını bilmektir.
+T|et-Tabîbü'r-rûhânî|Bu tıbbı bilen, irşada ve kemale erdirmeye muktedir şeyhtir.
+D|Tab'|İnsanın başına iradesi olmaksızın gelendir. "Tab' (sükûnla), insanın üzerinde yaratıldığı huydur" da denmiştir.
+L|Tabîat|Cisimlere yayılmış olan ve cismin kendisiyle tabiî kemaline ulaştığı kuvvettir.
+#136
+M|Tarîk (yol)|Üzerinde doğru düşünmekle istenene ulaşmanın mümkün olduğu şeydir. Hakikat ehlinin ıstılahında, Yüce Allah'ın, kendilerinde ruhsat bulunmayan meşrû teklîfî hükümleri ve resimleridir. Çünkü ruhsatların peşine düşmek, yolda duraklama ve gevşemeyi gerektiren tabiatı rahatlatmaya sebep olur.
+M|et-Tarîku'l-limmî|Orta terimin, zihinde illet olduğu gibi dışta da hükmün illeti olmasıdır: "Bu hummalıdır; çünkü ahlâtı bozulmuştur; ahlâtı bozulan herkes hummalıdır; öyleyse bu hummalıdır" sözü gibi.
+M|et-Tarîku'l-innî|Orta terimin hükmün illeti olmamasıdır; iddiayı, çelişiğini iptal ederek ispat etmektir. Aklın kıdemini, hudûsünü iptal ederek ispat eden kimsenin "Akıl kadîmdir; hâdis olsaydı maddî olurdu; çünkü her hâdisten önce madde bulunur" demesi gibi.
+T|Tarîkat|Menzilleri katetmek ve makamlarda yükselmek gibi, Yüce Allah'a gidenlere (sâliklere) özgü gidiştir.
+D|Tarab|Şiddetli hüzün veya sevinçten dolayı insana gelen hafifliktir (coşkudur).
+U|Tard|İlletin varlığı sebebiyle hükmü gerektirendir; sübûtta birbirini gerektirmedir.
+D|Tuğyân|İsyanda sınırı aşmaktır.
+F|Talâk|Sözlükte bağı kaldırmak ve serbest bırakmaktır. Şeriatta nikâh mülkiyetini gidermektir.
+F|Talâku'l-bid'a (bid'î boşama)|Kadını bir temizlik döneminde tek sözle üç kez boşamasıdır.
+F|Talâku's-sünne (sünnî boşama)|Kocanın kadını üç temizlik döneminde üç kez boşamasıdır.
+#137
+F|Talâku'l-ahsen|Kocanın kadını, kendisiyle birleşmediği bir temizlik döneminde bir kez boşaması ve iddeti bitinceye kadar başka bir boşama yapmadan bırakmasıdır.
+F|Tılâ'|Pişirilip üçte ikisinden azı gitmiş üzüm suyudur.
+T|Tams|Seyreden kimsenin izlerinin, nurlar nurunun sıfatlarında tamamen gitmesidir; böylece kulun sıfatları Yüce Hakk'ın sıfatlarında fânî olur.
+T|Tavâli'|İlâhî isimlerin tecellilerinden kulun iç âleminde ilk görünenlerdir; bâtınını aydınlatarak ahlâkını ve sıfatlarını güzelleştirir.
+F|Tahâret|Sözlükte temizliktir. Şeriatta, belli uzuvları belli bir şekilde yıkamaktır.
+A|Tayy|Dördüncü sâkin harfi hazfetmektir; "müstef'ilün"ün fâsı düşünce "müsteilün" kalır ve "müfteilün"e nakledilir. Buna "matvî" denir.
+S|Tıyara (uğursuzluk sayma)|"Hıyera" gibi "tayyera"dan masdardır; masdarlardan bu vezinde ikisinden başkası gelmemiştir.
+#138
+U|Zâhir|Dinleyen için maksadı bizzat sîgayla açık olan, te'vîl ve tahsise de ihtimali bulunan sözün adıdır.
+U|Zâhir|Dinleyen için maksadı bizzat sözle açık olandır; "Allah alışverişi helâl kıldı" ve "Size helâl olanlarla evlenin" âyetleri gibi. Zıddı hafîdir; o, maksadına ancak araştırmayla ulaşılandır; "ribâyı haram kıldı" âyeti gibi.
+T|Zâhirü'l-ilm|Tahkik ehline göre mümkinlerin aynlarından ibarettir.
+T|Zâhirü'l-vücûd|İsimlerin tecellilerinden ibarettir. Zâhirü'l-ilmde ayrılık hakikî, birlik nisbîdir; zâhirü'l-vücûdda ise birlik hakikî, ayrılık nisbîdir.
+T|Zâhirü'l-mümkinât|Hakk'ın, onların aynlarının ve sıfatlarının sûretleriyle tecelli etmesidir. Buna "ilâhî vücûd" denir; bazen "zâhirü'l-vücûd" da denir. "Zâhirü'l-mezheb" ve "zâhirü'r-rivâye" ile ise el-Mebsût, el-Câmiu'l-kebîr, el-Câmiu's-sagīr ve es-Siyerü'l-kebîr'dekiler kastedilir. Zâhirü'l-mezheb ve zâhirü'r-rivâyenin dışındakilerle el-Cürcâniyyât, el-Keysâniyyât ve el-Hârûniyyât kastedilir.
+N|Zarfiyyet|Bir şeyin başka bir şeyin içinde, "testideki su" gibi hakikaten veya "kurtuluş doğruluktadır" gibi mecazen bulunmasıdır.
+N|ez-Zarfü'l-lağv|Âmili zikredilmiş olan zarftır: "Zeydün hasale fi'd-dâr" gibi. [Matbu metinde "el-lugavî" yazılıdır.]
+#139
+N|ez-Zarfü'l-müstekar|Âmili takdir edilmiş olan zarftır: "Zeydün fi'd-dâr" gibi.
+L|Zulmet (karanlık)|Aydınlık olması şanından olan şeyde ışığın bulunmamasıdır. Yoğun cisimlerden doğan gölge(ye de denir). Bazen ilâhî zâtı bilmeye de denir; çünkü ilim onunla birlikte başkasını açmaz. Zira zâtı bilmek, hiçbir şeyin idrak edilemediği bir karanlık verir. Gözün, güneş diskinin kaynağı olan ortasına yöneldiğinde onun ışığıyla kamaşıp hiçbir görüneni idrak edememesi gibi.
+D|Zulüm|Bir şeyi yerinden başka yere koymaktır. Şeriatta haktan bâtıla geçmektir; bu da cevrdir. "Başkasının mülkünde tasarruf etmek ve sınırı aşmaktır" da denmiştir.
+T|Zıll (gölge)|Güneşin giderdiği şeydir; doğuştan zevale kadar olur. Şeyhlerin ıstılahında, mümkin a'yânın ve hükümlerinin taayyünleriyle görünen izâfî varlıktır. Bu a'yân, kendilerine nisbet edilen dış varlık demek olan O'nun Nûr ismiyle görünmüş ma'dûmlardır. Onların sûretleriyle görünen nur, yokluk karanlıklarını örttüğü için gölge olmuştur; çünkü gölge nurla görünür, kendi başına ise yoktur. Yüce Allah "Rabbinin gölgeyi nasıl uzattığını görmedin mi?" buyurmuştur; yani izâfî varlığı mümkinlere yaydı.
+T|ez-Zıllü'l-evvel|Akl-ı evveldir; çünkü o, Yüce Allah'ın nuruyla görünen ilk aynıdır.
+T|Zıllü'l-ilâh|Vâhidiyet hazretini gerçekleştirmiş insân-ı kâmildir.
+F|Zulle|Kirişlerinin bir ucu bu evin duvarı, öteki ucu karşı komşunun duvarı üzerinde olan (sokak üstü) örtüdür.
+M|Zan|Karşıtına ihtimal bulunmakla birlikte ağır basan inançtır. Yakîn ve şek için de kullanılır. "Tercih sıfatıyla şekkin iki tarafından biridir" de denmiştir.
+F|Zıhâr|Kişinin karısını, onu ifade eden bir şeyi veya ondan yaygın bir parçayı, annesi, kızı ve kız kardeşi gibi nesep veya süt yoluyla mahremlerinin bakması haram olan bir uzvuna benzetmesidir.
+#140
+L|Bir şeye ârız olan|Ona yüklenen ve onun dışında olandır. Ârız arazdan daha geneldir; çünkü heyûlâya ârız olan sûret gibi cevhere de "ârız" denir, ama "araz" denmez.
+K|Âlem|Sözlükte bir şeyin kendisiyle bilindiği şeydir. Terim olarak, Allah'tan başka bütün mevcutlardır; çünkü onunla Allah, isimleri ve sıfatları bakımından bilinir.
+U|Âmm|Sayısı sınırlanmamış birçok şey için tek bir vaz' ile konulmuş, kendisine elverişli olanların hepsini kapsayan lafızdır. "Tek vaz' ile" sözü, birden çok vaz'ı olduğu için müşterekleri; "birçok şey için" sözü, Zeyd ve Amr gibi çok için konulmayanları; "sınırlanmamış" sözü sayı isimlerini dışarıda bırakır. Mesela yüz, tek vaz' ile çok için konulmuştur ve elverişli olanların hepsini kapsar, ama çokluk sınırlıdır. "Hepsini kapsayan" sözü "adamlar gördüm" gibi nekre çoğulu dışarıda bırakır; çünkü bütün adamlar görülmüş değildir. Âmm ya "er-ricâl" gibi hem sîgası hem anlamıyla, ya da "raht" ve "kavm" gibi yalnız anlamıyla âmmdır.
+N|Âmil|Kelimenin sonunun i'râbdan belli bir şekilde olmasını gerektirendir.
+N|el-Âmilü'l-kıyâsî|"Şöyle olan her şey şu ameli yapar" denmesi sahih olan âmildir. "Gulâmü Zeydin" sözünde birincinin ikincideki etkisini görüp illetini bilince "darbü Zeydin" ve "sevbü Bekrin"i ona kıyas etmen gibi.
+N|el-Âmilü's-semâî|"Bu şu ameli, şu da şu ameli yapar" denmesi sahih olan, ama aşılması uygun olmayan âmildir: "Bâ cer eder, lem cezmeder" ve benzeri sözümüz gibi.

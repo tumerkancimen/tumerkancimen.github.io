@@ -5,7 +5,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath }
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const person = { '@type': 'Person', '@id': 'https://tumerkancimen.com/#person', name: 'Cevdet Tümerkan Çimen', url: 'https://tumerkancimen.com/' };
-const LINKS = [['../yds-yokdil-arapca/', 'YDS Arapça'], ['../irab-motoru/', "İ'râb Motoru"], ['../belagat/', 'Belâgat'], ['../lehce/', 'Lehçe'], ['../harita/', 'Harita'], ['../fark/', "Mâ'l-fark"], ['../index.html', 'Site']];
+const LINKS = [['../yds-yokdil-arapca/', 'YDS Arapça'], ['../irab-motoru/', "İ'râb Motoru"], ['../belagat/', 'Belâgat'], ['../fark/', "Mâ'l-fark"], ['../tarifat/', "Ta'rîfât"], ['../lehce/', 'Lehçe'], ['../harita/', 'Harita'], ['../index.html', 'Site']];
 const abs = (h) => (/yds-yokdil|irab-motoru/.test(h) ? h.replace('../', 'https://tumerkancimen.com/') : h);
 
 function page({ slug, title, desc, name, sub, h1, lead, css, tabs = '', body, scripts, ld }) {
@@ -27,7 +27,7 @@ function page({ slug, title, desc, name, sub, h1, lead, css, tabs = '', body, sc
 <meta name="theme-color" content="#090604">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261235">
+<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261239">
 <link rel="stylesheet" href="../assets/tc-walnut.css?v=20261237">
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
@@ -52,7 +52,7 @@ ${body}
     <div class="footer-right">${links.map(([h, t]) => `<a href="${abs(h)}">${esc(t)}</a>`).join('')}</div>
   </footer>
 </main>
-<script src="../assets/aibic-ui.js?v=20261230"></script>
+<script src="../assets/aibic-ui.js?v=20261239"></script>
 <script>if(window.AIBIC_UI)AIBIC_UI.initHeaderMenu({current:${JSON.stringify(slug)},base:'..',links:${JSON.stringify(links.map(([h, t]) => ({ id: t, label: t, href: abs(h) })))}});</script>
 ${scripts}
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -125,7 +125,7 @@ ${SECME.map((x) => `    <article class="f-card" id="${esc(x.id)}">
     <section class="f-quiz" aria-label="Kendini sına"><div class="f-ust"><span class="f-cat">Hangi kelime?</span><span class="f-puan" id="qPuan">0/0</span></div><p id="qText"></p><div class="f-ops" id="qOps"></div><div class="f-cevap" id="qRes" role="status"></div><button type="button" class="pill-btn is-accent" id="qNext">Sonraki soru</button></section>
   </div>`,
   scripts: `<script>window.FARK_GRUP=${JSON.stringify(GRUP.map((g) => g[1]))}</script>
-<script src="fark.js?v=3"></script>`,
+<script src="fark.js?v=4"></script>`,
   ld: { '@context': 'https://schema.org', '@graph': [appLd('fark', "Mâ'l-fark", farkDesc), { '@type': 'DefinedTermSet', name: "Mâ'l-fark: Yakın Anlamlı Arapça Kelimeler", url: 'https://tumerkancimen.com/fark/', hasDefinedTerm: SECME.map((x) => ({ '@type': 'DefinedTerm', name: `${x.a} / ${x.b}`, alternateName: `${x.at} ile ${x.bt}`, description: x.tr })) }] }
 }));
 console.log(`Üretildi: fark/ (${D.length} fark)`);

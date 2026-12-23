@@ -1,0 +1,97 @@
+#229
++
+H|Munkatı' hadis|Tâbiîye ulaşmadan önce râvilerden birinin zikri düşen hadistir. Mürsel gibidir; çünkü ikisinin de isnadı bitişik değildir.
+H|Munfasıl hadis (mu'dal)|Tâbiîye ulaşmadan önce râvilerden birden fazlası düşen hadistir.
+H|Münker hadis|Bir kişinin tek kaldığı ve metni, onun rivayeti dışında, ne rivayet ettiği yoldan ne başka bir yoldan bilinen hadistir. Münker ayrıca, söz veya fiil olarak içinde Allah'ın rızası bulunmayan şeydir; ma'rûf bunun zıddıdır.
+S|Mensûb|Nisbet alâmeti olarak sonuna, öncesi kesreli şeddeli yâ eklenen isimdir; müenneslik alâmeti olarak tâ eklenmesi gibi. "Basrî" ve "Hâşimî" böyledir.
+#230
+K|Münâfık|İnanç olarak küfrü gizleyip sözle imanı gösterendir.
+R|Mansûriyye|Ebû Mansûr el-İclî'nin taraftarlarıdır. Şöyle demişlerdir: Peygamberler asla kesilmez; cennet, dost edinmekle emrolunduğumuz bir adamdır, o da imamdır; cehennem, buğzetmekle emrolunduğumuz bir adamdır, o da Ebû Bekir ve Ömer gibi imamın zıddı ve hasmıdır.
+S|Münşaibe|Harf ekleyerek veya tekrar ederek bir asıldan dallanan kalıplardır; "ekrame" ve "kerrame" gibi.
+F|Munassaf|Yarısı gidinceye kadar pişirilmiş üzüm suyudur; hükmü bâzakın hükmüdür.
+F|Münâseha|Nakletmek ve değiştirmek anlamındaki "nesh"ten "mufâale"dir. Terim olarak, taksimden önce ölen vârislerden birinin payını, ona vâris olana nakletmektir.
+H|Münâvele|(Hocanın) dinlediği kitabı kendi eliyle verip "Bu kitabı benden rivayet etmene izin verdim" demesidir; yalnız kitabı vermek yetmez.
+T|Muvaffık|Sapmadan sonra doğru yolu gösterendir.
+L|Mevcûd|Dışta eserlerin ilkesi ve hükümlerin mazharıdır. Hakîmler mevcudu "kendisinden haber verilmesi mümkün olan", ma'dûmu da çelişiğiyle "kendisinden haber verilmesi mümkün olmayan" diye tanımlamıştır.
+T|Mevt (ölüm)|Hayatın zıddı olarak yaratılmış vücûdî bir sıfattır. Hak ehlinin ıstılahında nefsin hevâsını bastırmaktır; hevâsından ölen, hidayetiyle dirilir.
+T|el-Mevtü'l-ahmer (kırmızı ölüm)|Nefse karşı çıkmaktır.
+T|el-Mevtü'l-ebyaz (beyaz ölüm)|Açlıktır; çünkü iç âlemi aydınlatır, kalbin yüzünü ağartır. Oburluğu ölenin anlayışı dirilir.
+#231
+T|el-Mevtü'l-ahdar (yeşil ölüm)|Atılmış, değersiz paçavralardan yamalı giysi giymektir; çünkü kanaatle yaşayışı yeşerir.
+T|el-Mevtü'l-esved (siyah ölüm)|Halkın eziyetine katlanmaktır. Bu, fiillerin sevgilisinin fiilinde fânî olduğunu görüp eziyeti O'ndan müşâhede ederek Allah'ta fânî olmaktır.
+F|Mevât (ölü arazi)|Suyu kesildiği, su bastığı veya yararlanmaya engel başka bir sebep bulunduğu için, maliki olmayan ve yararlanılmayan arazidir.
+D|Mev'iza (öğüt)|Katı kalpleri yumuşatan, kuru gözleri yaşartan ve bozuk amelleri düzelten sözdür.
+H|Mevkūf hadis|Sahâbeden, onların hâllerinden ve sözlerinden rivayet edilen, onlarda duran ve Resûlullah'a geçirilmeyen hadistir.
+F|Mûlî [metinde el-mevlâ]|Kendisine lâzım gelecek bir şey olmaksızın karısına yaklaşması mümkün olmayan (îlâ yapan) kimsedir.
+L|Mevzû'|Arazın kendisine özgü mahallidir. "Zihinde mevcut olan iştir" de denmiştir.
+M|Her ilmin konusu|O ilimde zâtî arazları araştırılan şeydir. Tıp ilmi için insan bedeni gibi; onda bedenin sağlık ve hastalık bakımından hâlleri araştırılır. Nahiv ilmi için kelimeler gibi; onda kelimelerin i'râb ve binâ bakımından hâlleri araştırılır.
+K|Kelâm ilminin konusu|Dinî akîdelerin ispatının yakından veya uzaktan kendisine bağlı olması bakımından ma'lûmdur (bilinen her şeydir). "Yüce Allah'ın zâtıdır; çünkü onda sıfatları ve fiilleri araştırılır" da denmiştir.
+D|Müvâsât|Fayda sağlamada ve zararı gidermede başkasını kendi yerine koymaktır. Îsâr ise ikisinde de başkasını kendine tercih etmektir; bu, kardeşliğin son noktasıdır.
+#232
+F|Mevle'l-müvâlât|Nesebi bilinmeyen bir kişinin, nesebi bilinen biriyle kardeşlik ve dostluk kurup "Elim bir cinayet işlerse diyeti senin âkılene, bana bir mal kalırsa ölümümden sonra sana ait olsun" demesi, onun da bunu kabul etmesidir. Bu söze "müvâlât", nesebi bilinen kişiye "mevle'l-müvâlât" denir.
+K|el-Mûcib bi'z-zât|Tam illeti olduğu fiilin, kasıt ve irade olmaksızın kendisinden çıkması zorunlu olandır; güneşten ışığın ve ateşten yakmanın çıkmasının zorunlu olması gibi.
+N|Mevsûl|Ancak bir sıla ve âid ile tam parça olan isimdir.
+S|el-Müennesü'l-lafzî|Müenneslik alâmeti lafzen bulunan, "dâribe, hublâ, hamrâ'" gibi; veya takdiren bulunan isimdir. Takdir edilen tâdır; küçültmede geri gelir: "arz", "ureyda" gibi.
+S|el-Müennesü'l-hakîkī|Karşılığında canlılardan erkeği bulunandır; kadın ve dişi deve gibi. Hakikî olmayan böyle değildir, vaz' ve ıstılaha bağlıdır; "zulmet" ve "arz" gibi.
+B|Muvâzene|İki fâsılanın kafiyede değil vezinde eşit olmasıdır: "Ve nemâriku masfûfe, ve zerâbiyyü mebsûse" âyeti gibi; "masfûfe" ile "mebsûse" kafiyede değil vezinde eşittir. Tâya itibar edilmez, çünkü zâittir.
+S|Mehmûz|Aslî harflerinden biri hemze olan kelimedir; ister "seele" gibi olduğu hâlde kalsın, ister "sâle" gibi çevrilsin, ister "sel" gibi hazfedilsin.
+N|Mühmelât|Konuluşla bir anlama delâlet etmeyen lafızlardır.
+F|Mühâyee|Menfaatleri peş peşe ve nöbetleşe bölüşmektir.
+L|Meyl|Cisme ârız olan, hareketten başka bir hâldir; bir engel olmasa tabiat, onun aracılığıyla hareketi gerektirir. Hareketten başka olduğu, elle engellenen taşta ve su altında tutulan şişirilmiş tulumda hareketsiz bulunmasıyla bilinir. Kelâmcılara göre bu "i'timâd"dır.
+#233
++
+L|Meyl|Cismin, kendisini engelleyene karşı koymasını sağlayan niteliktir. [Matbu metinde "muvâfık" yazılıdır; "müdâfi'" olmalıdır.]
+R|Meymûniyye|Meymûn b. İmrân'ın taraftarlarıdır. Kaderi, yani kulların fiillerini kendi kudretlerine isnat etmeyi savunmuşlardır; buna göre istitâat fiilden önce olur. Allah'ın şerri değil hayrı irade ettiğini, günahları irade etmediğini, kâfirlerin çocuklarının cennette olduğunu söylemişlerdir. Kızlarla [bir rivayete göre kız çocuklarının kızlarıyla] evlenmeyi câiz gördükleri ve Yûsuf sûresini inkâr ettikleri rivayet edilir.
+#234
+K|Nâmûs|Allah'ın koyduğu şeriattır.
+L|Nâr (ateş)|Latif, yakıcı bir cevherdir.
+S|Nâdir|Kıyasa aykırı olmasa da az bulunandır.
+S|Nâkıs|Son harfi (lâmı) illetli olan kelimedir; "deâ" ve "ramâ" gibi.
+K|Nebî|Kendisine bir melekle vahyedilen, kalbine ilham edilen veya sâlih rüya ile uyarılandır. Resûl, nübüvvet vahyinin üstünde olan özel vahiyle daha üstündür; çünkü resûl, Cebrâil'in Allah'tan kitap indirerek özel olarak vahyettiği kimsedir.
+L|Nebât (bitki)|Doğması, büyümesi ve beslenmesi yönünden, tabiî ve âletli (organlı) cismin ilk kemalidir.
+F|Nebehrece|Tüccarların geri çevirdiği dirhemlerdir.
+T|Nücebâ|Kırk kişidir; halkın yüklerini taşımakla meşguldürler. Yükler, bütünüyle, beşer gücünün taşımaya yetmediği her hâdisedir. Bu, onlara bol şefkat ve fıtrî merhamet verilmiş olmasındandır. Yalnız başkası hakkında tasarruf ederler; çünkü yükselmelerinde ancak bu kapıdan bir üstünlükleri vardır.
+#235
++
+F|Necş|Satın almaya isteğin olmadığı hâlde bir malın fiyatını artırmandır.
+R|Neccâriyye|Muhammed b. el-Hüseyn en-Neccâr'ın [kaynaklarda el-Hüseyn b. Muhammed] taraftarlarıdır. Fiillerin yaratılması, istitâatin fiille birlikte olması ve kulun fiilini kesbetmesi konularında Ehl-i sünnet'e; vücûdî sıfatları nefyetmede, kelâmın hâdis olmasında ve ru'yeti nefyetmede Mu'tezile'ye uyarlar.
+N|Nahiv|Arapça terkiplerin i'râb, binâ ve başka hâllerinin kendileriyle bilindiği kanunların ilmidir. "Kelimelerin i'lâl bakımından hâllerinin kendisiyle bilindiği ilimdir" ve "sözün doğruluğu ve bozukluğunun kendileriyle bilindiği asılların ilmidir" de denmiştir.
+D|Nedem (pişmanlık)|İnsana gelen ve yaptığının olmamış olmasını temenni ettiren üzüntüdür.
+F|Nezr (adak)|Yüce Allah'ı yüceltmek için mübah bir fiilin aynını kendine vâcip kılmaktır.
+D|Nüzül|Konuğun, yani misafirin rızkıdır.
+D|Nezâhet|Alçalmadan ve başkasına zulmetmeden mal kazanmaktır.
+U|Nesih|Sözlükte gidermek ve nakletmektir. Şeriatta, şer'î bir delilden sonra, onun hükmünün aksini gerektiren şer'î bir delilin gelmesidir. Bizim ilmimize göre değiştirme, Yüce Allah'ın ilmine göre hükmün süresini açıklamadır.
+U|Nesih|Sözlükte değiştirmek, kaldırmak ve gidermektir; "Güneş gölgeyi neshetti", yani giderdi, denir. Şeriatta, şeriat sahibi hakkında şer'î hükmün sona erdiğini açıklamaktır. Sona ermesi Yüce Allah katında bilinmekteydi; bizim bilgimizde ise sürüp gidecekti. Sona erdiğini nâsihle öğrendik; bu, bizim hakkımızda değiştirme ve başkalaştırma oldu.
+#236
+M|Nisbet|İki şey arasında bağ kurmaktır.
+M|en-Nisbetü's-sübûtiyye|Bir şeyin bir şey için, "o odur" biçiminde sabit olmasıdır.
+U|Nisyân (unutma)|Uyku (sine) hâli dışında, bilinen bir şeyden gafil olmaktır. Vücûba, yani ne vücûbun kendisine ne edânın vücûbuna aykırı düşer.
+U|Nas|Konuşandaki bir anlam sebebiyle zâhirden daha açık olandır; bu anlam, sözün o anlam için sevkedilmesidir. "Sevincimle sevinen, kederimle kederlenen falana iyilik edin" denildiğinde bu, ona olan sevgisini açıklamada nas olur.
+U|Nas|Yalnız tek bir anlama ihtimali olandır. "Te'vîle ihtimali olmayandır" da denmiştir.
+D|Nush|Ameli bozukluk karışımlarından arındırmaktır.
+D|Nasîhat|İçinde iyilik bulunana çağırmak, içinde bozukluk bulunandan menetmektir.
+R|Nusayriyye|"Allah, Ali'ye hulûl etti" demişlerdir.
+M|Nazarî|Hâsıl olması düşünmeye ve kazanmaya bağlı olandır; nefis ve aklın tasavvuru ve "âlem hâdistir" tasdiki gibi.
+U|Nazım|Sîga ve dil bakımından mushafların içerdiği ibarelerdir. Vaz'ı itibarıyla dört kısımdır: hâs, âm, müşterek ve müevvel. Sınırlamanın izahı şudur: Lafız tek bir anlam için konulmuşsa hâstır. Birden çok anlam için konulmuşsa, hepsini kapsıyorsa âmdır; kapsamıyorsa, anlamlarından biri ağır basmadıkça müşterek, ağır basarsa müevveldir. Lafzın maksadı ortaya çıkınca ona nisbetle "zâhir" denir. Sözün onun için sevkedilmesiyle açıklık artarsa "nas", te'vîl ve tahsis kapısı düşecek kadar artarsa "müfesser", nesih ihtimali kapısı da düşecek kadar artarsa "muhkem" denir.
+#237
+B|Nazım|Sözlükte inciyi ipe dizmektir. Terim olarak, kelimeleri ve cümleleri, aklın gerektirdiğine göre, anlamları sıralı ve delâletleri uygun olarak bir araya getirmektir. "Delâletleri aklın gerektirdiğine göre itibara alınan, sıralı ve sevkedilmiş lafızlardır" da denmiştir.
+M|en-Nazmü't-tabîî|İstenenin konusundan orta terime, sonra ondan yüklemine geçmektir; öyle ki dört şeklin birincisinde olduğu gibi ondan sonuç lâzım gelir.
+R|Nazzâmiyye|İbrâhim en-Nazzâm'ın taraftarlarıdır. O, Kaderiyye'nin şeytanlarındandır; filozofların kitaplarını incelemiş ve sözlerini Mu'tezile'nin sözüne karıştırmıştır. Şöyle demişlerdir: Allah, dünyada kullarına, onların yararına olmayan bir şey yapmaya kādir değildir; âhirette de cennet ve cehennem ehlinin sevap ve cezasını artırmaya veya eksiltmeye kādir değildir.
+N|Na't (sıfat)|Metbûundaki bir anlama mutlak olarak delâlet eden tâbidir. Bu kayıtla "darabtü Zeyden kāimen" gibisi dışarıda kalır. Bir anlama delâlet eden tâbi olduğu sanılsa da, buna mutlak olarak değil, fiilin ondan çıktığı sırada delâlet eder.
+D|Ni'met|Bir garaz ve karşılık olmaksızın iyilik ve fayda kastedilen şeydir.
+N|Neam (evet)|Önceki olumsuzluğu onaylamak içindir. Bil ki "neam", olumlu veya olumsuz, istek veya haber olsun, kaldırmaksızın ve iptal etmeksizin önceki sözü onaylamak ve tasdik etmek içindir. Bu yüzden "Ben sizin Rabbiniz değil miyim?" âyetine cevap olarak "neam" denilseydi küfür olurdu, demişlerdir. "Belâ" ise, lafzen veya mânen, istifhâm harfiyle birlikte olsun olmasın, önceki olumsuz sözü bozmak içindir.
++
+L|Nefs|Hayat, duyu ve iradeli hareket kuvvetini taşıyan, latif, buharî cevherdir; hakîm ona "hayvanî ruh" der. Bedeni aydınlatan bir cevherdir: Ölüm sırasında ışığı bedenin hem dışından hem içinden, uyku sırasında içinden değil dışından kesilir. Böylece uyku ile ölümün aynı cinsten olduğu sabit olur; çünkü ölüm tam kesilme, uyku eksik kesilmedir. Kādir ve Hakîm olan (Allah), nefis cevherinin bedenle bağını üç türlü düzenlemiştir: Işığı bedenin dış ve iç bütün parçalarına ulaşırsa uyanıklık, içinden değil dışından kesilirse uyku, tamamen kesilirse ölümdür.
+#238
++
+T|en-Nefsü'l-emmâre|Bedenî tabiata meyleden, duyusal lezzet ve şehvetleri emreden, kalbi aşağı yöne çeken nefistir. Kötülüklerin barınağı ve yerilen huyların kaynağıdır.
+T|en-Nefsü'l-levvâme|Gaflet uykusundan uyanacak kadar kalp nuruyla aydınlanmış nefistir. Karanlık yaratılışının hükmüyle kendisinden bir kötülük çıktıkça kendini kınamaya ve ondan tövbe etmeye başlar.
+T|en-Nefsü'l-mutmainne|Kalp nuruyla aydınlanması tamamlanmış, böylece yerilen sıfatlarından soyunup övülen huylarla ahlâklanmış nefistir.
+L|en-Nefsü'n-nebâtî|Doğması, büyümesi ve beslenmesi yönünden tabiî, âletli bir cismin ilk kemalidir. Kemalden maksat, türün kendisiyle tamamlandığı şeydir: Zâtında ise "ilk kemal" denir, demir için kılıç biçimi gibi. Sıfatlarında ise "ikinci kemal" denir; kılıç için kesmek, cisim için hareket, insan için ilim gibi türe tâbi olan diğer ârızî özellikler böyledir.
+L|en-Nefsü'l-hayvânî|Cüz'îleri idrak etmesi ve iradeyle hareket etmesi yönünden tabiî, âletli bir cismin ilk kemalidir.
+#239
+L|en-Nefsü'l-insânî|Küllî işleri idrak etmesi ve fikrî fiiller işlemesi yönünden tabiî, âletli bir cismin ilk kemalidir.
+L|en-Nefsü'n-nâtıka|Zâtında maddeden soyut, fiillerinde onunla birlikte olan cevherdir; felekî nefisler de böyledir. Nefis emir altında sükûn bulur ve şehvetlerin karşı koymasından doğan çalkantı ondan giderse "mutmainne" denir. Sükûnu tamamlanmayıp şehvanî nefse karşı koyar ve itiraz ederse "levvâme" denir; çünkü Mevlâ'sına ibadetteki kusurundan dolayı sahibini kınar. İtirazı bırakır, şehvetlerin gereğine ve şeytanın çağrılarına boyun eğip itaat ederse "emmâre" denir.
+L|en-Nefsü'l-kudsiyye|Tür için mümkün olan her şeyi veya buna yakınını yakînî bir şekilde hazır etme melekesine sahip nefistir. Bu, hadsin son noktasıdır.
+T|en-Nefesü'r-rahmânî|A'yân üzerine aynen yayılmış genel varlıktan ve mevcutların sûretlerini taşıyan heyûlâdan ibarettir; birincisi ikincisi üzerine sıralanır. Kendisi sade bir hava olduğu hâlde harflerin sûretleriyle çeşitlenen insan nefesine benzetilerek bu adı almıştır. Hakîmlere göre "tabiat" diye ifade edilir. A'yâna "kelimeler" denmesi, mahreçlere göre insan nefesinde oluşan lafzî kelimelere benzetilmelerindendir. Ayrıca kelimeler aklî anlamlara delâlet ettiği gibi, mevcutların a'yânı da kendilerini var edene, isimlerine, sıfatlarına ve zâtı ile mertebelerine göre O'nda sabit bütün kemallerine delâlet eder. Yine her biri "kün" kelimesiyle var olmuştur; sebebin adı sonuca verilerek onlara "kelime" denmiştir.
+L|Nefsü'l-emr (işin aslı)|Küllîsi ve cüz'îsi, küçüğü ve büyüğüyle, toplu ve ayrıntılı, aynî veya ilmî olsun, bütün şeylerin sûretlerini kuşatan zâtî ilimdir.

@@ -1,0 +1,105 @@
+#31
+M|Emâre|Sözlükte alâmettir. Terim olarak, bilinmesinden medlûlün varlığı hakkında zan gereken şeydir; yağmura nisbetle bulut gibi. Bulutun bilinmesinden yağmurun varlığı zannı gerekir. Emâre ile alâmet arasındaki fark: Alâmet, isimdeki elif-lâm gibi şeyden ayrılmaz; emâre ise yağmura nisbetle bulut gibi şeyden ayrılabilir.
+L|İmkân|Zâtın, varlığı da yokluğu da gerektirmemesidir.
+L|el-İmkânü'z-zâtî|Karşıt tarafı, başkasıyla vâcip olsa bile, zâtıyla vâcip olmayan şeydir.
+L|el-İmkânü'l-isti'dâdî|Buna el-imkânü'l-vukūî de denir. Karşıt tarafı ne zâtıyla ne başkasıyla vâcip olan şeydir; uygun tarafın gerçekleştiği varsayılsa hiçbir yönden muhal gerekmez. Birincisi (zâtî imkân) bundan mutlak olarak daha geneldir.
+M|el-İmkânü'l-hâs|Zorunluluğun iki taraftan da kaldırılmasıdır: "Her insan yazıcıdır" gibi. Yazmak da yazmamak da insan için zorunlu değildir.
+M|el-İmkânü'l-âm|Zorunluluğun iki taraftan birinden kaldırılmasıdır: "Her ateş sıcaktır" sözümüz gibi. Sıcaklık ateşe nisbetle zorunludur, yokluğu zorunlu değildir; aksi hâlde hâs olan mutlak olarak daha genel olurdu.
+L|İmtinâ'|Zâtın, dışta var olmamayı zorunlu olarak gerektirmesidir.
+F|Emr bi'l-ma'rûf|Kurtuluşa götüren doğru yolları göstermektir; nehiy ani'l-münker ise şeriata uygun düşmeyenden sakındırmaktır. Şöyle de denmiştir: Emr bi'l-ma'rûf Kitap ve Sünnet'e uygun olanı emretmek, nehiy ani'l-münker nefsin ve şehvetin meylettiğinden menetmektir. Yine denmiştir ki: Birincisi, kulun fiil ve sözlerinden Yüce Allah'ı razı edene işaret etmek; ikincisi, şeriatın ve iffetin nefret ettiği, Allah'ın dininde câiz olmayan şeyi çirkin göstermektir.
+#32
++
+U|Emir|Konuşanın, kendisinden aşağıda olana "yap" demesidir.
+S|el-Emrü'l-hâzır|Hazır bulunan failden fiili istemek için kullanılandır; bu adı bundan dolayı alır. Buna "el-emr bi's-sîga" da denir; çünkü gāib emrinde olduğu gibi lâm ile değil, özel sîga ile elde edilir.
+L|el-Emrü'l-i'tibârî|Yalnızca, itibar ettiği sürece itibar edenin aklında varlığı olan şeydir. Bu, soyutlanmış olma şartıyla mâhiyettir.
+K|el-Umûrü'l-âmme|Mevcudun kısımları olan vâcip, cevher ve arazdan yalnız birine mahsus olmayan hususlardır.
+D|Emn (güven)|Gelecek zamanda hoşa gitmeyen bir şey beklememektir.
+Q|İmâle|Fethayı kesreye doğru meylettirmektir.
+F|el-Emlâkü'l-mürsele|İki kişinin, mülkiyet sebebini söylemeksizin bir şey hakkında şahitlik etmesidir. O şey câriye ise onunla birleşmek helâl olmaz; ev ise şahitler kıymetini tazmin eder.
+R|İmâmiyye|Hz. Ali'nin imâmeti hakkında açık nas bulunduğunu söyleyen ve sahâbeyi tekfir edenlerdir. Bunlar tahkîm sırasında Ali'ye karşı çıkıp onu tekfir edenlerdir; namaz ve oruç ehli on iki bin kişiydiler. Hz. Peygamber onlar hakkında "Biriniz onların namazı yanında kendi namazını, orucu yanında kendi orucunu küçümser; fakat imanları köprücük kemiklerini geçmez" buyurmuştur. [İkinci cümleden itibaren anlatılanlar Hâricîler'e aittir; matbu metinde iki madde karışmış görünüyor.]
+T|İnâbe|Kalbi şüphelerin karanlığından çıkarmaktır. Şöyle de denmiştir: Her şeyden, her şeyin kendisine ait olduğu Zât'a dönmektir. Yine: Gafletten zikre, yalnızlık ürküntüsünden ünsiyete dönmektir.
+#33
+T|İnziâc|Vaaz ve semâın etkisiyle kalbin Allah'a doğru hareket etmesidir.
+T|İnsıdâ'|Çokluğun ortaya çıkması ve sıfatlarının itibara alınmasıyla, cem'den sonraki farktır.
+T|İntibâh|Hakk'ın, inayet yoluyla, kulu gaflet bağından çözen sarsıcı ilkalarla uyarmasıdır.
+N|el-Ân (şimdi)|İçinde bulunduğun vaktin adıdır. Gayr-i mütemekkin zarftır ve ma'rifedir. Elif-lâm ona ta'rîf için girmemiştir; çünkü ona ortak olan bir şey yoktur.
+L|Enniyyet|Aynî varlığın, zâtî mertebesi bakımından gerçekleşmesidir.
+D|Enîn (inleme)|Acı çekenin, acıdan dolayı çıkardığı sestir.
+M|İnsan|Hayevân-ı nâtıktır (konuşan/düşünen canlıdır).
+T|el-İnsânü'l-kâmil|Küllî ve cüz'î, ilâhî ve kevnî bütün âlemleri kendinde toplayandır; ilâhî ve kevnî kitapları toplayan bir kitaptır. Ruhu ve aklı bakımından Ümmü'l-kitâb denen aklî kitap, kalbi bakımından Levh-i mahfûz kitabı, nefsi bakımından mahv ve isbât kitabıdır. O, karanlık perdelerden temizlenenlerden başkasının dokunamayacağı ve sırlarını idrak edemeyeceği, değerli, yüce, tertemiz sayfalardır. Akl-ı evvelin büyük âleme ve hakikatlerine nisbeti, insan ruhunun beden ve kuvvelerine nisbetinin aynıdır. Nefs-i külliyye büyük âlemin kalbidir; nefs-i nâtıka da insanın kalbidir. Bunun için âleme "büyük insan" denir.
+B|İnşâ|Bazen, nisbetinin uyacağı veya uymayacağı bir dış gerçekliği bulunmayan söze, bazen de konuşanın fiiline, yani inşâî sözü söylemesine denir. İnşâ ayrıca, öncesinde madde ve süre bulunan şeyi var etmektir.
+L|İnhinâ' (eğrilik)|Çizginin, varsayılan parçaları her durumda örtüşmeyecek hâlde olmasıdır; yayın parçaları gibi. Bir yayın içbükey tarafı ötekinin dışbükey tarafına konulursa örtüşürler, başka bir durumda örtüşmezler.
+#34
++
+L|İn'itâf (sapma)|Tek yönde olan, fakat ilk hareketin mesafesinin aynında değil de onun dışında ve ondan eğilmiş olan harekettir; geri dönüş (rücû') böyle değildir.
+L|İnfiâl ve en yenfaile (edilgi)|Başkasından, onun etkilemesi sebebiyle etkilenende hâsıl olan hâldir; kesilmekte olanda, kesildiği sürece hâsıl olan hâl gibi.
+L|el-İnkısâmü'l-aklî, vehmî ve farazî|Birincisi, parçaları bilfiil hâsıl olan ve birbirinden ayrılan bölünmedir. Vehmî bölünme, vehmin ispat ettiği bölünmedir ve sonludur; çünkü vehim cismanî bir kuvvedir ve hiçbir vehim sonsuz fiillere güç yetiremez. Farazî bölünme, aklın ispat ettiği bölünmedir ve sonsuzdur; çünkü akıl maddeden soyuttur, soyut kuvve de sonsuz fiillere güç yetirir.
+L|En yef'ale (etki)|Bir şeyin etkileyen olmasıdır; kestiği sürece kesen gibi.
+D|İnfâk|Malı ihtiyaca harcamaktır.
+L|Evvel|Kendi cinsinden başka bir şeyin ne önünde ne de beraberinde olduğu ferttir.
+M|Evvelî|Aklın kendisine yönelmesinden sonra sezgi, tecrübe ve benzeri hiçbir şeye ihtiyaç duymayan bilgidir: "Bir, ikinin yarısıdır" ve "Bütün, parçasından büyüktür" gibi. Bu iki hüküm yalnız iki tarafın tasavvuruna bağlıdır. Zarûrîden mutlak olarak daha özeldir.
+M|Evâsıt|Davalara delil getirilen deliller ve hüccetlerdir.
+B|Evsât|Ne fesahat ve belâgatı, ne de dil tutukluğu ve ifade aczi olan kimselerdir.
+T|Evtâd|Dört kişidir; yerleri âlemin dört rüknünün, yani doğu, batı, kuzey ve güneyin yerleri üzerindedir.
+#35
+U|Ehliyyet|Meşrû hakların kişinin lehine veya aleyhine vâcip olmasına elverişli olmasıdır.
+K|Ehlü'l-hak|Kendilerini, delil ve burhanlarla Rableri katında hak olana nisbet eden topluluktur; yani Ehl-i sünnet ve'l-cemâat.
+T|Ehlü'z-zevk|Tecellilerinin hükmü, ruh ve kalp makamından nefis ve kuvveler makamına inen kimselerdir. Bunu sanki duyuyla bulur ve tadarak idrak ederler; hatta bu yüzlerinden belli olur.
+R|Ehlü'l-ehvâ'|İnançları Ehl-i sünnet'in inancı olmayan kıble ehlidir. Bunlar Cebriyye, Kaderiyye, Revâfız, Havâric, Muattıla ve Müşebbihe'dir. Her biri on iki fırkadır; böylece yetmiş iki ederler.
+F|İhâb|Tabaklanmamış derinin adıdır.
+K|Îmân|Sözlükte kalple tasdik etmektir. Şeriatta kalple inanmak ve dille ikrar etmektir. Denmiştir ki: Şehadet getirip amel eden, fakat inanmayan münafıktır; şehadet getirip inanan, fakat amel etmeyen fâsıktır; şehadeti ihlâl eden kâfirdir. İman beş türlüdür: Matbû' iman meleklerin, ma'sûm iman peygamberlerin, makbûl iman müminlerin, mevkūf iman bid'atçıların, merdûd iman münafıkların imanıdır.
++
+Q|Îhâ'|Anlamı nefse gizlice ve süratle bırakmaktır.
+K|Îkān|Bir şeyin hakikatini, düşünme ve istidlâlden sonra bilmektir. Bu yüzden Allah yakîn ile nitelenmez.
+T|Îsâr|Bir faydayı sağlamada ve bir zararı gidermede başkasını kendine tercih etmektir; kardeşliğin son noktasıdır.
+#36
+B|Îhâm|Buna "tahyîl" de denir. Biri yakın, öteki uzak iki anlamı olan bir lafzın zikredilmesidir. İnsan onu işitince aklına yakın anlam gelir, konuşanın maksadı ise uzak anlamdır. Müteşâbihlerin çoğu bu türdendir. "Gökler O'nun sağ elinde dürülmüştür" âyeti de böyledir.
+F|Îlâ'|Nikâhlı eşle bir süre birleşmemeye yemin etmektir: "Vallahi seninle dört ay birleşmeyeceğim" gibi.
+F|Îdâ'|Başkasını, malını korumaya yetkili kılmaktır.
+F|Âyise|Elli beş yaşına varıncaya kadar olan sürede hayız görmez olan kadındır.
+L|Eyn (nerede)|Bir şeye, mekânda bulunması sebebiyle ârız olan hâldir.
+M|Îcâb (olumlama)|Nisbeti gerçekleştirmektir.
+B|Îcâz|Maksadı alışılmış ibareden daha azıyla ifade etmektir.
+B|Îgāl|Beyti, mübalağayı artırmak için, anlamın onsuz da tamamlandığı bir nükteyi bildiren sözle bitirmektir. Hansâ'nın kardeşi Sahr'a mersiyesindeki gibi: "Yol gösterenler bile Sahr'a uyar; o, başında ateş yanan bir dağ gibidir." "Dağ gibidir" sözü maksat için yeterliydi; şair "başında ateş yanan" sözünü îgāl ve mübalağayı artırmak için getirmiştir.
++
++
+F|Satışta îcâb|Önce söylenen "sattım" veya "satın aldım" sözüdür. "Yûcibü" ile "yaktazî" arasındaki fark açıktır: Îcâb, iktizâdan kuvvetlidir. Çünkü hüküm ibare, işaret veya delâletle sabit olduğunda kullanılır ve "nas îcâb eder" denir. Hüküm iktizâ ile sabitse "îcâb eder" değil, "iktizâ eder" denir.
+Q|Âyet|Uzun olsun kısa olsun, kesildiği yere kadar birbirine bağlı Kur'an parçasıdır.
+#37
+T|Bâbü'l-ebvâb (kapılar kapısı)|Tövbedir; çünkü kulun, Rabbin katına yakınlık huzuruna girdiği ilk kapıdır.
+T|Bârika|En kutsal cânibten gelip çabucak sönen parıltıdır. Keşfin başlangıçlarındandır.
+F|Bâtıl|Aslı itibarıyla sahih olmayandır.
+F|Bâtıl|İtibar edilmeyen ve hiçbir şey ifade etmeyendir.
+F|Bâtıl|Sûreti bulunmakla birlikte, ehliyetin veya mahalliyetin yokluğu sebebiyle anlamı her yönden bulunmayandır; hür kimsenin satılması ve çocuğun satışı gibi.
+A|Betr|Bir sebeb-i hafîfi hazfedip kalandan da kesmektir. "Fâilâtün"den "tün" atılınca "fâilâ" kalır; sonra elif düşürülüp lâm sâkin kılınınca "fâil" kalır ve "fa'lün"e nakledilir. Buna "mebtûr" ve "ebter" denir.
+R|Bitriyye|el-Ebter es-Sevrî'nin taraftarlarıdır. Süleymâniyye'ye uymuş, ancak Hz. Osman hakkında tevakkuf etmişlerdir.
+M|Bahs|Sözlükte araştırmak ve incelemektir. Terim olarak, iki şey arasındaki olumlu veya olumsuz nisbeti istidlâl yoluyla ispat etmektir.
+D|Buhl (cimrilik)|Kişinin kendi malını esirgemesidir. Şuh ise kişinin başkasının malı konusunda cimrilik etmesidir. Hz. Peygamber "Şuhtan sakının; çünkü şuh sizden öncekileri helâk etmiştir" buyurmuştur. Şöyle de denmiştir: Buhl, ihtiyaç anında başkasını tercih etmeyi bırakmaktır. Bir hakîm de "insanlık sıfatlarını silip hayvanlık âdetlerini yerleştirmektir" demiştir.
+#38
++
+D|Büd|Kendisinde zorunluluk bulunmayan şeydir.
+K|Bedâ'|Önceden yokken bir görüşün ortaya çıkmasıdır.
+R|Bedâiyye|Yüce Allah hakkında bedâı câiz görenlerdir.
+N|Bedel|Metbûuna nisbet edilen şeyde, metbû değil, kendisi kastedilen tâbidir. "Metbûa nisbet edilenle kastedilen" sözü na'tı, te'kîdi ve atf-ı beyânı dışarıda bırakır; çünkü bunlar kastedilmez. "Metbû değil" sözü harflerle yapılan atfı dışarıda bırakır; çünkü onda ma'tûf kastedildiği gibi metbû da nisbetle kastedilir.
+K|Bid'at|Sünnete aykırı olan fiildir. Bu adı alması, onu söyleyenin bir imamın sözüne dayanmaksızın ortaya çıkarmasındandır.
+K|Bid'at|Sahâbe ve tâbiînin üzerinde bulunmadığı, şer'î delilin de gerektirmediği, sonradan çıkmış iştir.
+T|Büdelâ|Yedi kişidir. Bunlardan bir yerden ayrılan, orada kendi sûretinde, kendi hayatıyla diri ve aslının amellerini gösteren bir beden bırakır; öyle ki kimse onun kaybolduğunu anlamaz. Bedel işte budur. O, cesetlere ve kendi sûretindeki sûretlere bürünmesinde İbrâhim'in kalbi üzeredir.
+M|Bedîhî|Hâsıl olması düşünme ve kesbe bağlı olmayan şeydir. Sezgi, tecrübe gibi başka bir şeye ihtiyaç duysun duymasın aynıdır; bu anlamda zarûrî ile eş anlamlıdır. Bazen onunla, aklın yönelmesinden sonra hiçbir şeye ihtiyaç duymayan kastedilir; bu durumda zarûrîden daha özeldir. Sıcaklık ve soğukluğun tasavvuru, nefiy ile isbâtın bir arada bulunamayacağının ve ikisinin birden kalkamayacağının tasdiki gibi.
+#39
++
+M|Burhân|Yakînî öncüllerden oluşan kıyastır. Bunlar ya doğrudan yakînîdir ki zarûriyyâttır, ya da dolaylı yakînîdir ki nazariyyâttır. Burhanda orta terimin, büyük terimin küçüğe nisbetinin illeti olması gerekir. Bununla birlikte o nisbetin dışta bulunmasının da illeti ise burhân-ı limmîdir: "Bunun ahlâtı bozulmuştur; ahlâtı bozulan herkes hummalıdır; öyleyse bu hummalıdır." Ahlâtın bozulması, hummanın zihindeki sübûtunun illeti olduğu gibi dıştaki sübûtunun da illetidir. Böyle olmayıp nisbetin yalnız zihinde illeti ise burhân-ı innîdir: "Bu hummalıdır; [her hummalının] ahlâtı bozulmuştur; öyleyse bunun ahlâtı bozulmuştur." Humma, ahlâtın bozulmasının zihinde sübûtunun illeti olsa da dışta illeti değildir; aksine durum tersinedir. Bazen de illetten ma'lûle istidlâle burhân-ı limmî, ma'lûlden illete istidlâle burhân-ı innî denir.
++
+K|el-Burhânü't-tatbîkī|Son ma'lûlden sonsuza kadar bir dizi, ondan mesela bir önceki ma'lûlden sonsuza kadar başka bir dizi varsayıp iki diziyi örtüştürmendir. Birinci dizinin birincisini ikincinin birincisine, ikincisini ikincisine karşılık getirir ve böyle devam edersin. Birincinin her ferdine ikinciden bir fert karşılık gelirse eksik olan fazla olana eşit olur ki bu muhaldir. Gelmezse birincide, ikincide karşılığı bulunmayan bir şey var demektir. O zaman ikinci kesilir ve sonlu olur; birincinin de sonlu olması gerekir. Çünkü birinci ikinciden ancak sonlu bir miktar fazladır; sonludan sonlu miktarda fazla olan da zorunlu olarak sonludur.
+L|Bürûdet (soğukluk)|İşi, birbirine benzeyenleri ayırmak ve farklı olanları bir araya getirmek olan niteliktir.
+T|Berzah|Soyut mânâlar âlemi ile maddî cisimler arasındaki meşhur âlemdir. İbadetler oraya ulaştıklarında kendilerine uygun şekilde cisimleşirler. Bu, hayâl-i munfasıldır.
+#40
++
+T|Berzah|İki şey arasındaki engeldir. Bununla misâl âlemi, yani yoğun cisimlerle soyut ruhlar âlemi arasındaki, dünya ile âhiret arasındaki ara bölge ifade edilir.
+T|el-Berzahu'l-câmi'|Vâhidiyet hazreti ve bütün berzahların aslı olan taayyün-i evveldir. Bu yüzden "ilk, en yüce ve en büyük berzah" adını alır.
+B|Berâatü'l-istihlâl|Sözün başlangıcının maksada uygun olmasıdır. Kitapların dîbâcelerinde çok görülür.
+B|Berâatü'l-istihlâl|Müellifin, eserinin başında, meselelere girmeden önce, işleyeceği konuyu özetle gösteren bir ibareyle işaret etmesidir.
+R|Burgūsiyye|"Allah'ın kelâmı okunduğunda araz, yazıldığında cisimdir" diyenlerdir.
+F|Bustân (bahçe)|Etrafı duvarla çevrili, içinde ağaçları arasında ekim yapılabilecek dağınık hurmalıklar bulunan yerdir. Ağaçlar aralarında ekim yapılamayacak kadar sıksa "hadîka"dır.
+L|Basît|Üç kısımdır. Hakikî basit, hiç parçası olmayandır; Yüce Yaratıcı gibi. Örfî basit, tabiatları farklı cisimlerden oluşmayandır. İzâfî basit, parçaları diğerine nisbetle daha az olandır. Basit ayrıca ruhânî ve cismanî olur: Ruhânî, akıllar ve soyut nefisler gibi; cismanî, unsurlar gibi.
+D|Bişâret (müjde)|Yüz derisinin değişmesine yol açan her doğru haberdir. İyilikte de kötülükte de kullanılır, iyilikte kullanımı daha yaygındır.
+R|Bişriyye|Bişr b. el-Mu'temir'in taraftarlarıdır. O, Mu'tezile'nin ileri gelenlerindendi ve tevlîd görüşünü ortaya atan odur. Şöyle demişlerdir: Arazlar, tatlar, kokular ve benzerleri, sebepleri kişinin fiilinden olduğunda, başkasının fiilinden doğmuş olarak cisimde meydana gelir.

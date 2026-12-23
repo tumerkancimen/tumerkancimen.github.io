@@ -1,0 +1,79 @@
+#220
+N|el-Mef'ûlü maah|Bir fiilin ma'mûlüne eşlik ettiğini bildirmek için vavdan sonra zikredilendir. Fiil lafzen, "istevâ'l-mâü ve'l-haşebe" gibi, veya mânen, "mâ şe'nüke ve Zeyden" gibi, olabilir.
+M|Mukaddime|Bazen gelecek bahislerin kendisine bağlı olduğu şeye, bazen kıyasın parçası kılınan önermeye, bazen de delilin sahih olmasının bağlı olduğu şeye denir.
+D|Kitabın mukaddimesi|Bağlantısından dolayı, maksada başlamadan önce kitapta zikredilendir. İlmin mukaddimesi ise başlamanın kendisine bağlı olduğu şeydir. Kitabın mukaddimesi daha geneldir; aralarında mutlak umum-husus vardır. Mukaddime ile mebâdî arasındaki fark: Mukaddime mebâdîden daha geneldir. Mebâdî, meselelerin vasıtasız olarak kendisine bağlı olduğu; mukaddime, vasıtalı veya vasıtasız bağlı olduğu şeydir.
+M|el-Mukaddimetü'l-garîbe (yabancı öncül)|Kıyasta ne bilfiil ne bilkuvve zikredilen öncüldür. "A, B'ye eşittir; B, C'ye eşittir" deyince "A, C'ye eşittir" sonucu, "Bir şeye eşit olanın eşiti o şeye eşittir" yabancı öncülü aracılığıyla çıkar.
+U|Mukayyed|Bazı sıfatlarıyla kayıtlanan lafızdır.
+M|Makātı'|Delil ve hüccetlerin kendilerinde son bulduğu, zarûriyyât ve müsellemâttan olan öncüllerdir; devr, teselsül ve iki çelişiğin bir araya gelmesi gibi.
+M|Makbûlât|Kendisine inanılan kimseden alınan önermelerdir. Bu inanç ya peygamberler ve velîlerdeki gibi mûcize ve keramet cinsinden semavî bir iş sebebiyle, ya da ilim ve zühd ehlindeki gibi fazla akıl ve din sahibi olmasından dolayı olur. Allah'ın emrini yüceltmede ve Allah'ın yarattıklarına şefkatte çok faydalıdır.
+L|İçinde hareket bulunan makūlât (kategoriler)|Dörttür. Birincisi niceliktir; onda hareket dört şekilde olur: tahalhül, tekâsüf, büyüme ve solma. İkincisi niteliktir. Üçüncüsü konumdur; feleğin kendi etrafındaki hareketi gibi: Bu hareketle bir yerden bir yere çıkmaz ki hareketi mekânî olsun, yalnız konumu değişir. Dördüncüsü yerdir; bu, kelâmcının "hareket" dediği yer değiştirmedir. Diğer kategorilerde hareket olmaz. Kategoriler ondur; şu beyit onları toplamıştır: "Güzelliği bol bir ay, şehrinin en latifi; kalkıp gamımı açsaydı, vazgeçmezdi." [Beytin her kelimesi bir kategoriye işaret eder: cevher, nicelik, nitelik, izâfet, yer, zaman, konum, fiil, mülk, infiâl.]
++
+#221
++
++
+L|Mikdâr|Arazî bitişikliktir; cismanî ve türsel sûretten başkadır. Çünkü miktar ya tek uzanımdır, bu çizgidir; ya iki, bu yüzeydir; ya üç, bu ta'lîmî cisimdir. Mikdâr sözlükte nicelik, terim olarak cismi, çizgiyi, yüzeyi ve kalınlığı ortaklaşa içine alan bitişik niceliktir. Miktar, hüviyet, şekil ve ta'lîmî cisim, hakîmlerin ıstılahında hepsi bir anlamda arazlardır.
+U|Muktezâü'n-nas|Lafzın kendisine delâlet etmediği ve telaffuz edilmeyen, fakat şer'î veya aklî olarak lafzın zarureti gereği bulunan şeydir. "Söylenen sözü doğru kılmak için söylenmeyeni söylenmiş saymaktır" da denmiştir. Örneği: "Bir köle (boyun) âzat etmek" âyetidir. Şer'an, onun mülk edinilmiş olmasını gerektirir; çünkü insanın malik olmadığında âzat olmaz. Buna eklenir ve sözün takdiri "mülk edinilmiş bir köleyi âzat etmek" olur.
+F|Nesebi başkasına yüklenerek ikrar edilen|Bir adamın "Bu şahıs kardeşimdir" diye ikrar etmesidir; bu, başkası, yani babası aleyhine ikrardır.
+F|Mukāyaza (trampa)|Malı mal karşılığında satmaktır.
+U|Muktezâ|Sözün sahih olması zaruretiyle, ancak başka bir şey katılınca sahih olandır: "Kasabaya sor" âyeti gibi; yani kasaba halkına.
+T|Makzî|Kulun aynının, istidadıyla ilâhî hazretten istediği şeydir.
+#222
+H|Maktû' hadis|Tâbiînden, onlarda duran (mevkūf) söz ve fiilleri olarak gelen hadistir.
+T|Makām|Hakikat ehlinin ıstılahında, bir tür tasarrufla ulaşılan, bir çeşit arayış ve zahmete katlanmayla gerçekleştirilen şeydir. Herkesin makamı, o sırada durduğu yerdir.
+F|Muktedî|İmama iftitah tekbiriyle birlikte yetişen kimsedir.
+L|Mekân|Hakîmlere göre, kuşatan cismin, kuşatılan cismin dış yüzeyine değen iç yüzeyidir. Kelâmcılara göre, cismin işgal ettiği ve boyutlarının içine girdiği, vehmedilen boşluktur.
+N|el-Mekânü'l-mübhem (belirsiz mekân)|Adlandırılana dahil olmayan bir sebeple bir adı olan mekândır; "half" (arka) gibi. O yere "arka" denmesi, arkanın bir yönde bulunması sebebiyledir; bu ise adlandırılanına dahil değildir.
+N|el-Mekânü'l-muayyen (belirli mekân)|Adlandırılana dahil bir sebeple bir adı olan mekândır; ev gibi. Ona ev denmesi duvar, çatı ve başkaları sebebiyledir; bunların hepsi adlandırılana dahildir.
+T|Mekr|Yüce Hak tarafından, emre aykırılıkla birlikte nimetlerin ardı ardına verilmesi, edepsizlikle birlikte hâlin sürdürülmesi ve gayret olmaksızın kerametlerin gösterilmesidir. Kul tarafından, insana fark etmediği yerden hoşa gitmeyeni ulaştırmaktır.
+L|Mükaab (küp)|Altı yüzeyi olan cisimdir.
+M|Mükâbere|İlmî bir meselede, doğruyu ortaya çıkarmak için değil, hasmı ilzam etmek için çekişmektir. "Hakkı bildikten sonra ona [karşı çıkmaktır]" da denmiştir. [Matbu metinde "muvâfakat" yazılıdır; "müdâfaa" olmalıdır.]
+T|Mükâşefe|İyiliğe misliyle veya fazlasıyla karşılık vermektir. [Matbu metinde "mükâfât" tarifi burada tekrarlanmıştır; tasavvufta mükâşefe, beyanla nitelenemeyen huzurdur.]
+#223
+D|Mükâfât|İyiliğe misliyle veya fazlasıyla karşılık vermektir.
+R|Mükremiyye|Mükrem el-İclî'nin taraftarlarıdır. "Namazı terk eden kâfirdir; namazı terk ettiği için değil, Yüce Allah'ı bilmediği için" demişlerdir.
+U|Mekruh|Terki ağır basan şeydir. Harama daha yakınsa kerâheti tahrîmî, helâle daha yakınsa tenzîhî olur; (tenzîhî olanı) yapana ceza verilmez.
+F|el-Mükâri'l-müflis|Hayvan kiraya verip ücreti alan, yolculuk vakti gelince hayvanı olmadığı ortaya çıkan kimsedir. "Ücreti kabul edip deve kiraya veren, ama ne devesi ne yük taşıyacak bineği ne de hayvan alacak malı olan kimsedir" de denmiştir.
+T|Melekût|Ruhlara ve nefislere mahsus gayb âlemidir.
+L|el-Meleü'l-müteşâbih|En büyük feleğin dışbükey yüzeyi, yani dış yüzeyi dışında, felekler ve unsurlardır. Doluluktaki benzeşme, parçalarının tabiatlarının aynı olmasıdır.
+D|Melâl (bıkkınlık)|Bir şeyle çok uğraşmaktan insana ârız olan ve yorgunluğa ve ondan yüz çevirmeye yol açan gevşekliktir.
+T|Mülk|Tabiî duyulurların şehâdet âlemidir; arş ve kürsî gibi. Ayrıca munfasıl hayalin tasarrufuyla sıcaklık, soğukluk, yaşlık ve kuruluğun toplamından ayrışan, tenzîhî ve unsurî her cisimdir; bu da ustukuslardan oluşan her cisimdir.
+F|Milk|(Mîmin kesresiyle) kelâmcıların ıstılahında, bir şeyi kuşatan ve onun geçişiyle geçen şey sebebiyle ona ârız olan hâldir; sarık sarmak ve gömlek giymek gibi. Her biri, sarığın başını, gömleğin bedenini kuşatması sebebiyle bir şeyin hâlidir. Fakihlerin ıstılahında, insan ile bir şey arasında, onun o şeyde tasarrufunu serbest kılan ve başkasının tasarrufunu engelleyen şer'î bağdır. Bir şey memlûk olup köle (merkūk) olmayabilir; fakat köle olan ancak memlûk olur.
+#224
++
+K|Melek|Çeşitli şekillere giren latif, nuranî bir cisimdir.
+F|el-Milkü'l-mutlak|Belirli bir sebebi açıklamaktan soyutlanmış mülkiyettir; kişinin "Bu benim mülkümdür" diye iddia edip buna bir şey eklememesidir. "Ben onu satın aldım" veya "miras aldım" derse mutlak mülkiyet davası olmaz.
+L|Meleke|Nefiste yerleşmiş bir sıfattır. İşin aslı şudur: Bir fiil sebebiyle nefiste bir hâl hâsıl olur; buna nefsânî nitelik denir. Çabuk kaybolduğu sürece "hâl" adını alır. Tekrarlanıp nefis onu işleyerek yerleşir ve yavaş kaybolur hâle gelirse "meleke" olur; o fiile kıyasla "âdet" ve "ahlâk" denir.
+M|Mülâzeme (gereklilik)|Sözlükte bir şeyin bir şeyden ayrılmasının imkânsız olmasıdır; lüzûm ve telâzüm de bu anlamdadır. Terim olarak, bir hükmün diğerini gerektirmesidir; yani hüküm gerçekleşince diğerinin gerçekleşmesini zorunlu olarak gerektirmesidir. Gündüz dumanın ateşi, gece ateşin dumanı gerektirmesi gibi.
+M|el-Mülâzemetü'l-akliyye|Aklın, lâzımın aksini tasavvur etmesinin mümkün olmadığı gerekliliktir; beyaz, beyaz olduğu sürece beyazlık gibi.
+M|el-Mülâzemetü'l-âdiyye|Aklın, lâzımın aksini tasavvur etmesinin mümkün olduğu gerekliliktir; ilâhların birden çok olduğu varsayılsa âlemin bozulması gibi; çünkü anlaşmaları mümkündür.
+M|el-Mülâzemetü'l-mutlaka|Bir şeyin diğerini gerektirmesidir. Birinciye melzûm, ikinciye lâzım denir. Güneşin doğmasıyla gündüzün bulunması gibi: Güneşin doğması gündüzün varlığını gerektirir; güneşin doğması melzûm, gündüzün bulunması lâzımdır.
+#225
+M|el-Mülâzemetü'l-hâriciyye|Bir şeyin diğerini dışta gerektirmesidir; yani melzûm dışta sabit olunca lâzım da orada sabit olur. Zikredilen örnek ve iki için çiftlik gibi: İkinin mâhiyeti dışta sabit oldukça çiftliği de orada sabit olur.
+M|el-Mülâzemetü'z-zihniyye|Bir şeyin diğerini zihinde gerektirmesidir; yani melzûmun tasavvuru zihinde sabit olunca lâzımın tasavvuru da sabit olur. Körlüğün görmeyi gerektirmesi gibi: Zihinde körlüğün tasavvuru sabit oldukça görmenin tasavvuru da sabit olur.
+T|Melâmiyye|İçlerindekini dışlarına yansıtmayanlardır. İhlâsın kemalini gerçekleştirmeye çalışır, işleri gayb meydanında kararlaştırıldığı üzere yerli yerine koyarlar; iradeleri ve ilimleri Yüce Hakk'ın iradesine ve ilmine aykırı düşmez. Sebepleri ancak nefyi gereken yerde nefyeder, ancak ispatı gereken yerde ispat ederler. Çünkü sebebi, koyanın onu ispat ettiği yerden kaldıran sefihlik etmiş ve kadrini bilmemiş; nefyettiği yerde ona dayanan ise şirk ve ilhâda düşmüştür. Haklarında "Velîlerim kubbelerimin altındadır; onları benden başkası bilmez" sözü gelen kimseler bunlardır.
+K|el-Mümteni' bi'z-zât|Zâtı gereği yokluğunu gerektirendir.
+K|el-Mümkin bi'z-zât|Zâtı gereği varlık ve yokluktan hiçbirini gerektirmeyendir; âlem gibi.
+M|el-Mümkinetü'l-âmme|Hükme aykırı taraftan mutlak zorunluluğun kaldırıldığına hükmedilen önermedir. Hüküm olumluysa imkânın mefhumu olumsuzluğun zorunluluğunun, olumsuzsa olumluluğun zorunluluğunun kaldırılmasıdır. "Her ateş imkân-ı âm ile sıcaktır" deyince anlamı, sıcaklığın ateşten olumsuzlanması zorunlu değildir; "Hiçbir sıcak imkân-ı âm ile soğuk değildir" deyince anlamı, soğukluğun sıcak için olumlanması zorunlu değildir, demektir.
+#226
++
+M|el-Mümkinetü'l-hâssa|Hem olumluluk hem olumsuzluk tarafından mutlak zorunluluğun kaldırıldığına hükmedilen önermedir. "Her insan imkân-ı hâs ile yazıcıdır" veya "Hiçbir insan imkân-ı hâs ile yazıcı değildir" deyince anlamı, yazmanın insan için olumlanması da olumsuzlanması da zorunlu değildir, demektir. Olumluluğun zorunluluğunun kaldırılması olumsuz imkân-ı âm, olumsuzluğun zorunluluğunun kaldırılması olumlu imkân-ı âmdır. Bu yüzden mümkine-i hâssa, olumlu olsun olumsuz olsun, biri olumlu biri olumsuz iki mümkine-i âmmeden oluşur. Olumlusu ile olumsuzu arasında anlamda değil lafızda fark vardır: Olumlu ibareyle ifade edersen olumlu, olumsuz ibareyle ifade edersen olumsuz olur.
+M|Mümevveh (yaldızlı söz)|Dışı içine aykırı olandır.
+M|Mümânaa|Soranın, ta'lîl edenin delilsiz gerekli kıldığını kabul etmekten kaçınmasıdır.
+S|Memdûd|Eliften sonra hemze bulunan isimdir; "kisâ'" ve "ridâ'" gibi.
+N|Mansûbât|Mef'ûllük alâmetini taşıyanlardır.
+N|Cinsini nefyeden lâ ile mansub|Lâ girdikten sonraki müsnedün ileyhtir.
+N|Munsarıf|Tenvinle birlikte cer alan isimdir.
+N|Münâdâ|"Ed'û" (çağırıyorum) yerine geçen bir harfle, lafzen veya takdiren yönelmesi istenendir.
+N|Mendûb|"Yâ" veya "vâ" ile kendisine acınıp ağıt yakılandır. Fakihlere göre, Şâriin nazarında yapılması terkine ağır basan, terki de câiz olan fiildir.
+S|Menkūs|Sonunda öncesi kesreli yâ bulunan isimdir; "el-kādî" gibi.
+M|Münâzara|Sözlükte "nazîr" (benzer) veya basîretle "nazar" (bakmak) kökündendir. Terim olarak, doğruyu ortaya çıkarmak için iki tarafın, iki şey arasındaki nisbete basîretle bakmasıdır.
+#227
++
+M|Münâkaza|Sözlükte iki sözden birini diğeriyle iptal etmektir. Terim olarak, delilin öncüllerinden belirli birini men etmektir. Şartı, öncülün evveliyyât ve müsellemâttan olmamasıdır; onları men etmek câiz değildir. Tecrîbiyyât, hadsiyyât ve mütevâtirâttansa men etmek câizdir; çünkü bunlar başkasına karşı hüccet değildir.
+M|Mantık|Gözetilmesi zihni düşünmede hatadan koruyan kanunî bir âlettir. Âlet olan amelî bir ilimdir; hikmet ise âlet olmayan nazarî bir ilimdir. "Âlet" cins yerindedir. "Kanunî" sözü zanaat sahiplerinin cüz'î âletlerini; "gözetilmesi zihni düşünmede hatadan koruyan" sözü, Arap dili ilimleri gibi, gözetilmesi zihni düşünmede değil sözde hatadan koruyan kanunî ilimleri dışarıda bırakır.
++
+M|Munfasıla (ayrık şartlı önerme)|İki önerme arasında, ya hem doğrulukta hem yanlışlıkta (ne ikisi birden doğru ne ikisi birden yanlış olur), ya yalnız doğrulukta (ikisi birden doğru olmaz, ama yanlış olabilir), ya da yalnız yanlışlıkta (ikisi birden yanlış olmaz, ama doğru olabilir) aykırılık bulunduğuna veya bu aykırılığın kaldırıldığına hükmedilen önermedir. Aykırılığa hükmedilirse olumlu munfasıladır. Aykırılık hem doğrulukta hem yanlışlıkta ise "hakîkıyye" denir: "Bu sayı ya çifttir ya tektir." Yalnız doğrulukta ise "mâniatü'l-cem'"dir: "Bu şey ya ağaçtır ya taştır"; ikisi birden doğru olmaz, ama şey canlı ise ikisi de yanlış olabilir. Yalnız yanlışlıkta ise "mâniatü'l-hulû"dur: "Bu şey ya taş değildir ya ağaç değildir"; ikisi birden yanlış olmaz, yoksa şey hem ağaç hem taş olurdu; ama şey canlı ise ikisi de doğru olabilir. Aykırılığın kaldırıldığına hükmedilirse olumsuz munfasıladır. Hem doğrulukta hem yanlışlıkta kaldırılırsa olumsuz hakîkıyye: "Bu insan ya siyahtır ya yazıcıdır, değil"; ikisi bir arada bulunabilir de kalkabilir de. Yalnız doğrulukta kaldırılırsa olumsuz mâniatü'l-cem': "Bu insan ya canlıdır ya siyahtır, değil"; bir arada bulunabilir, ikisi birden kalkamaz. Yalnız yanlışlıkta kaldırılırsa olumsuz mâniatü'l-hulû: "Bu insan ya Rumdur ya zencidir, değil"; ikisi birden kalkabilir, bir arada bulunamaz.
+#228
++
+M|Münteşire|Yüklemin konu için, konunun varlık vakitlerinden belirsiz bir vakitte zorunlu sabit olduğuna veya ondan zorunlu olumsuzlandığına, zât bakımından "devamlı değil" kaydıyla hükmedilen önermedir. Olumluysa, "Zorunlu olarak her insan bir vakitte nefes alır, devamlı değil" gibi, bir olumlu münteşire-i mutlaka ("Zorunlu olarak her insan bir vakitte nefes alır") ile "devamlı değil"in mefhumu olan bir olumsuz mutlaka-i âmmeden ("Hiçbir insan bilfiil nefes almaz") oluşur. Olumsuzsa, "Zorunlu olarak hiçbir insan bir vakitte nefes almaz, devamlı değil" gibi, bir olumsuz münteşire (birinci parça) ile "devamlı değil" olan bir olumlu mutlaka-i âmmeden oluşur.
+U|Menkūl|Anlamlar arasında ortak olup birinci anlamda kullanımı terk edilen lafızdır; birinci anlamdan nakledildiği için bu adı alır. Nakleden şeriat ise "şer'î menkūl"dür; salât ve savm gibi: Sözlükte dua ve mutlak tutma iken şeriat onları belli rükünlere ve niyetle birlikte belli tutmaya nakletmiştir. Şeriattan başkası ise, ya genel örftür; "örfî menkūl" ve "örfî hakikat" denir. "Dâbbe" gibi: Dilin aslında yeryüzünde debelenen her şey içindir, sonra genel örf onu at, katır ve eşekten dört ayaklı hayvanlara nakletmiştir. Ya da özel örftür; "ıstılâhî menkūl" denir. Nahivcilerin ve nazar ehlinin ıstılahı gibi. Nahivcilerin ıstılahına örnek "fiil"dir: Failden çıkan yemek, içmek ve vurmak gibi işlerin adı iken nahivciler onu, kendi başına bir anlama delâlet eden ve üç zamandan biriyle bağlantılı kelimeye nakletmişlerdir. Nazar ehlinin ıstılahına örnek "deverân"dır: Aslında sokaklarda dolaşmak iken nazar ehli onu, eserin, illet olmaya elverişli olana bağlı olarak meydana gelmesine nakletmiştir; duman gibi: O, illet olmaya elverişli ateşe bağlı bir eserdir. Birinci anlamda kullanımı terk edilmemiş, onda da kullanılıyorsa, konulduğu birinci anlamda "hakikat", nakledildiği ikincide "mecaz" denir. "Esed" (aslan) gibi: Önce yırtıcı hayvan için konulmuş, sonra aralarındaki bağ, yani cesaret sebebiyle cesur adama nakledilmiştir.

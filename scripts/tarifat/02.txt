@@ -1,0 +1,91 @@
+#12
+F|Erş|Cana kastın altındaki yaralamalarda gereken malın adıdır.
+F|İrtisâs|Şeriatta, yaralının hayatın imkânlarından birinden yararlanması veya yemek, içmek, uyumak gibi yaşayanlara ait bir hükmün onun için sabit olmasıdır.
+L|Erîn|Şeylerde itidal yeridir. Yeryüzünde iki kutbun yüksekliğinin eşit olduğu noktadır; orada ne gece gündüzden ne gündüz geceden alır. Örfte mutlak olarak itidal yeri anlamına nakledilmiştir.
+L|Ezel|Varlığın geçmiş yönünde sonu olmayan farazî zamanlar boyunca sürmesidir. Ebed de varlığın gelecek yönünde sonu olmayan farazî zamanlar boyunca sürmesidir.
+L|Ezelî|Öncesinde yokluk bulunmayandır. Bil ki mevcut üç kısımdır, dördüncüsü yoktur: Ya ezelî ve ebedîdir, bu Allah Teâlâ'dır; ya ne ezelî ne ebedîdir, [bu dünyadır; ya da ebedîdir, ezelî değildir,] bu da âhirettir. Bunun aksi imkânsızdır; çünkü kıdemi sabit olanın yokluğu muhaldir. [Köşeli parantez içi, matbu metindeki eksikliği anlamca tamamlar.]
+L|Ezelî|"Yok" olmamış olandır; "yok" olmamış olanın ise varlığında illeti yoktur.
+R|Ezârika|Nâfi' b. Ezrak'ın taraftarlarıdır. Hz. Ali'nin tahkîm sebebiyle kâfir olduğunu, İbn Mülcem'in haklı olduğunu, sahâbenin kâfir olduğunu söylemiş ve onların ebedî cehennemde kalacaklarına hükmetmişlerdir.
+D|İstikbâl|İçinde bulunduğun zamandan sonra varlığı beklenen şeydir.
+F|İstiskā|Uzun süre kesildiğinde yağmur istemektir.
+M|İstidlâl|Medlûlü ispat için delili ortaya koymaktır. Bu, eserden müessire, müessirden esere veya iki eserin birinden diğerine olabilir.
+#13
+B|İsti'nâf|Mânen takdir edilen bir soruya cevap olarak gelen sözdür. Konuşan "Bana topluluk geldi" deyince, sanki biri "Onlara ne yaptın?" demiş, o da cevaben "Zeyd'e ikram ettim, Bişr'i hor gördüm, Bekr'den yüz çevirdim" demiştir.
+T|İstiğfâr|İyi amelleri az görüp onlara yönelmek, kötüleri çok görüp onlardan yüz çevirmektir. Kelâmcılar, "günahın çirkinliğini görüp ondan yüz çevirdikten sonra bağışlanma dilemektir" demiştir. Bir âlim de "bozulmuş işi söz ve fiille düzeltmek istemektir" demiştir; "ığfirû hâze'l-emr" denir, yani onu gerektiği gibi düzeltin.
+B|İstifhâm|Muhatabın zihnindekini öğrenmek istemektir. "Şeyin sûretinin zihinde hâsıl olmasını istemektir" de denmiştir. Bu sûret iki şey arasındaki nisbetin gerçekleşmesi veya gerçekleşmemesi ise hâsıl olması tasdik, değilse tasavvurdur.
+M|İstikrâ' (tümevarım)|Cüz'îlerinin çoğunda bulunduğu için küllî hakkında hüküm vermektir. "Çoğunda" denmesi, hüküm bütün cüz'îlerde bulunsaydı bunun istikrâ değil, taksimli kıyas olacağındandır. İstikrâ adını alması, öncüllerinin ancak cüz'îleri takip ederek elde edilmesindendir. "Her hayvan çiğnerken alt çenesini oynatır; çünkü insan, davar ve yırtıcılar böyledir" sözümüz gibi. Bu eksik istikrâdır, yakîn ifade etmez; çünkü incelenmemiş ve hükmü incelenenlere aykırı bir cüz'î bulunabilir. Timsah gibi: O, çiğnerken üst çenesini oynatır.
+U|İstihsân|Sözlükte bir şeyi güzel saymak ve güzel olduğuna inanmaktır. Terim olarak, dört delilden, celî kıyasa aykırı düşen ve ondan daha kuvvetli olduğunda kendisiyle amel edilen delilin adıdır. Çoğunlukla celî kıyastan daha kuvvetli olup güzel bulunan bir kıyas olduğu için bu adı vermişlerdir. Yüce Allah "Sözü dinleyip en güzeline uyan kullarımı müjdele" buyurmuştur.
+#14
+U|İstihsân|Kıyası bırakıp insanlara daha kolay olanı almaktır.
+F|İstihâza|Kadının hayızda üç günden az veya on günden çok, nifasta ise kırk günden çok gördüğü kandır.
+K|İstitâat|Yüce Allah'ın canlıda yarattığı, ihtiyarî fiilleri kendisiyle yaptığı arazdır.
+K|İstitâat, kudret, kuvvet, vüs' ve tâkat|Sözlükte yakın anlamlıdırlar. Kelâmcıların örfünde ise canlının kendisiyle yapmaya ve terk etmeye muktedir olduğu sıfattan ibarettir.
+K|el-İstitâatü'l-hakîkıyye|Fiilin kendisinden çıkmasını zorunlu kılan tam kudrettir; bu yüzden ancak fiille birlikte bulunur.
+K|el-İstitâatü's-sahîha|Hastalık ve benzeri engellerin kalkmış olmasıdır.
+L|İstihâle|Nitelikte harekettir; suyun, türsel sûreti kalmakla birlikte ısınması ve soğuması gibi.
+T|İstikāmet|Çizginin, varsayılan parçaları her durumda birbirine örtüşecek hâlde olmasıdır (doğruluk). Hakikat ehlinin ıstılahında bütün ahitlere vefa göstermek; yiyecek, içecek ve giyecekten her dinî ve dünyevî işe kadar her hususta orta yolu gözeterek sırât-ı müstakîme bağlı kalmaktır. İşte bu, âhiretteki sırât-ı müstakîm gibi bir sırât-ı müstakîmdir. Bunun için Hz. Peygamber "Beni Hûd sûresi kocattı" demiştir; çünkü onda "Emrolunduğun gibi dosdoğru ol" âyeti indirilmiştir.
+T|İstikāmet|İtaati yerine getirmekle günahlardan kaçınmayı birleştirmektir. "Eğriliğin zıddıdır; kulun, şeriatın ve aklın yol göstermesiyle kulluk yolunda yürümesidir" de denmiştir.
+T|İstikāmet|Devamlılıktır. "Allah'a hiçbir şeyi tercih etmemendir" de denmiştir.
+T|İstikāmet|Ebû Ali ed-Dekkāk şöyle demiştir: Üç basamağı vardır. Birincisi takvîm, nefsi terbiye etmek; ikincisi ikāme, kalpleri arındırmak; üçüncüsü istikāmet, sırları (Hakk'a) yaklaştırmaktır.
+#15
+L|İstidâre (dairesellik)|Yüzeyin, tek bir çizgiyle çevrili ve içinde, kendisinden o çizgiye çıkan bütün doğruların eşit olduğu bir nokta varsayılacak hâlde olmasıdır.
+T|İstidrâc|Yüce Allah'ın, belâ ve azaba düşürmek üzere, kulun dileklerini ömrünün sonuna kadar zaman zaman kabul etmesidir. "Sonuç itibarıyla aşağılamaktır" da denmiştir.
+T|İstidrâc|Yüce Allah'ın rahmetinden uzak, cezaya ise derece derece yakın olmandır.
+T|İstidrâc|Mühlet verilerek Allah'ın azabına azar azar yaklaşmaktır.
+T|İstidrâc|Şeytanın kişiyi basamak basamak yüksek bir yere çıkarması, sonra oradan düşüp helâk olmasıdır.
+T|İstidrâc|Allah'ın kulu, hesap gününde azaba, şiddete ve belâya yaklaştırmasıdır. Firavun'un, âhirette azap ve belâya uğratılmak üzere, Yüce Allah'tan istediği hâcetinin kabul edildiğinin anlatılması gibi.
+B|İstitrâd|Sözü, kendisinden başka bir söz çıkacak biçimde sevketmektir; bu ikincisi bizzat değil, dolaylı olarak kastedilir.
+B|İstiâre|Teşbihte mübalağa için, benzeyeni aradan çıkararak bir şeyde hakikat anlamının bulunduğunu iddia etmektir. Cesur adamı kastederek "Bir aslanla karşılaştım" demen gibi. Müşebbehün bih karîneyle birlikte zikredilirse "istiâre-i tasrîhiyye ve tahkîkiyye" denir: "Hamamda bir aslanla karşılaştım." "Ölüm falana tırnaklarını geçirdi" dediğimizde ise ölümü, faydalı zararlı ayırmadan canları helâk etmesinde yırtıcı hayvana benzetmiş, mübalağayı gerçekleştirmek için, yırtıcının helâk edişinin onsuz tamamlanmadığı tırnakları ona isnat etmiş oluruz. Ölümün yırtıcıya benzetilmesi istiâre-i mekniyye (bi'l-kinâye), ona tırnak isnat edilmesi istiâre-i tahyîliyyedir. Fiilde istiâre ancak tebeî olur: "Hâl konuştu" gibi.
+#16
+B|el-İstiâretü't-tahyîliyye [et-tebeiyye]|Fiilin masdarının, teşbih yoluyla başka bir masdarın anlamında kullanılması, sonra fiilin de bu nisbette ona tâbi olmasıdır. "Keşefe" gibi: Masdarı "keşf"tir; keşf, izâle (giderme) için istiâre edilir, sonra masdarına tâbi olarak "keşefe" fiili "ezâle" için istiâre edilir. Yani asıl istiâre masdarlardadır; fiiller onlardan türemiştir. Aslına tâbi olduğu için "istiâre-i tebeiyye" adını almıştır. [Matbu metinde başlık "tahyîliyye"dir; tarif ve sonuç cümlesi tebeiyyeye aittir.]
+B|el-İstiâretü't-tahyîliyye|Müşebbehün bihin lâzımını (gerekli özelliğini) müşebbehe izâfe etmektir.
+B|el-İstiâre bi'l-kinâye|Müşebbeh lafzını söyleyip mecazî anlamını, yani müşebbehün bihin lâzımını kastetmektir.
+B|el-İstiâretü'l-mekniyye|Bir şeyi kalpte (zihinde) başka bir şeye benzetmektir.
+B|el-İstiâretü't-terşîhiyye|Müşebbehün bihe uygun düşen bir özelliği müşebbehe isnat etmektir.
+N|İstidrâk|Sözlükte dinleyicinin (yanlışını) telâfi etmek istemektir. Terim olarak, önceki sözden doğan bir vehmi gidermektir. İdrâbdan farkı: İstidrâk, önceki sözden doğan vehmi istisnaya benzer şekilde gidermektir; "Bana Zeyd geldi, fakat Amr..." sözü, aralarındaki ilgi ve uygunluktan dolayı muhatabın Amr'ın da geldiğini sanmasını giderir. İdrâb ise metbûu, hakkında susulmuş hükmünde bırakmaktır; hüküm ona ait olabilir de olmayabilir de. "Bana Zeyd, hayır Amr geldi" sözünde Zeyd'in gelmiş olması da gelmemiş olması da muhtemeldir. İbnü'l-Hâcib'in sözünden ise kesin olarak gelmediği anlaşılır.
+B|İstitbâ'|Bir şeyle, başka bir şeyle övmeyi de peşinden getirecek biçimde övmektir.
+B|İstihdâm|İki anlamı olan bir lafzı zikredip onunla bir anlamını, ona dönen zamirle öteki anlamını kastetmek; yahut ona dönen iki zamirden biriyle bir anlamını, öbürüyle diğer anlamını kastetmektir. Birincisinin örneği: "Gök bir kavmin toprağına indiğinde, kızgın olsalar da biz onu otlatırız." Şair "gök" ile yağmuru, "onu otlatırız"daki zamirle bitkiyi kastetmiştir; "semâ" ikisi için de kullanılır. İkincisinin örneği: "Gadâyı ve orada oturanları sulasın; onlar onu göğsümle kaburgalarım arasında tutuşturmuş olsalar da." Şair "gadâ"ya dönen iki zamirden "sâkinîhi"deki mecrur zamirle yeri, "şebbûhu"daki mansub zamirle ateşi kastetmiştir; yani "kaburgalarım arasında gadâ ateşini", gadâ ateşine benzeyen aşk ateşini yaktılar.
+#17
++
++
++
++
+B|İstiâne|Bedî' ilminde, söyleyenin maksadını tamamlamak için başkasının beytinden yararlanmasıdır.
+L|İsti'dâd|Bir şeyin fiile yakın veya uzak bir kuvve hâlinde bulunmasıdır.
+U|İstishâb|Değiştirici bir şey bulunmadığı için, olanı olduğu hâl üzere bırakmaktır.
+U|İstishâb|Birinci zamana dayanarak ikinci zamanda sabit olan hükümdür.
+D|İstinbât|Gözeden suyu çıkarmaktır. Su kaynağından çıkınca söylenen "nebeta'l-mâü" sözünden gelir.
+U|İstinbât|Terim olarak, zihnin yoğun gayreti ve yaratılış kabiliyetinin gücüyle naslardan anlam çıkarmaktır.
+F|İstîlâd|Câriyeden çocuk istemektir.
+F|İstihlâl|Yeni doğan çocukta, ağlama veya bir uzvunu ya da gözünü oynatma gibi hayatta olduğunu gösteren bir belirti bulunmasıdır.
+#18
+N|İsnâd|Muhataba, üzerinde susulması uygun bir fayda versin veya vermesin, iki parçadan birini diğerine nisbet etmektir.
+N|İsnâd|Nahivcilerin örfünde, iki kelimeden birini diğerine tam fayda verecek, yani üzerinde susulması güzel olacak şekilde eklemektir. Sözlükte bir şeyi bir şeye izâfe etmektir.
+H|Hadiste isnâd|Muhaddisin "Bize falan, falandan, o da Resûlullah'tan rivayet etti" demesidir.
+B|el-İsnâdü'l-haberî|Bir kelimeyi veya onun yerine geçeni, birinin mefhumunun ötekinin mefhumu için sabit olduğunu veya ondan nefyedildiğini bildirecek şekilde diğerine eklemektir. Doğruluğu gerçeğe uyması, yalanlığı uymamasıdır. "Doğruluğu inanca uyması, yalanlığı uymamasıdır" da denmiştir.
+N|İstisnâ|Çıkarılmasaydı dahil olması gerekecek bir şeyi bir şeyden çıkarmaktır. Bu tarif muttasılı hem hakikaten hem hükmen, munfasılı ise yalnız hükmen kapsar.
+B|Üslûbü'l-hakîm|Daha önemli olanı terk etmesine târizen, konuşana daha önemli olanı söylemektir. Selâmın o yerde bilinmemesi sebebiyle, Mûsâ kendisine selâm verince Hızır'ın bunu yadırgayarak "Senin yerinde selâm ne arar?" demesi, Mûsâ'nın da cevaben "Ben Mûsâ'yım" demesi gibi. Sanki Mûsâ'ya "sana yaraşanı cevapladım; o da selâmımı değil beni sormandır" demiş gibidir.
+K|İslâm|Resûlullah'ın haber verdiği şeylere boyun eğmek ve teslim olmaktır. el-Keşşâf'ta şöyledir: Kalp uymaksızın dille yapılan her ikrar İslâm, kalbin dile uyduğu ikrar ise imandır. Derim ki: Bu Şâfiî'nin mezhebidir; Ebû Hanîfe'nin mezhebine göre ise ikisi arasında fark yoktur.
+D|İsrâf|Çok malı değersiz bir amaç uğruna harcamaktır.
+#19
+D|İsrâf|Harcamada sınırı aşmaktır. Şöyle de denmiştir: Kişinin kendisine helâl olmayanı yemesi veya helâl olandan itidalin ve ihtiyaç miktarının üstünde yemesidir. Yine denmiştir ki: İsrâf nicelikte aşırılıktır; bu ise hakların miktarlarını bilmemektir.
+D|İsrâf|Bir şeyi, gereken yerde gerekenden fazla harcamaktır. Tebzîr ise gerekmeyen yerde harcamaktır.
+B|İstiğrâk|Hiçbiri dışarıda kalmayacak şekilde bütün fertleri kapsamaktır.
+L|Üstüvâne (silindir)|İki ucundan, tabanları olan paralel iki dairenin kuşattığı şekildir. Bu ikisini, ortasında, yüzeyi üzerinde iki taban arasında varsayılan her çizgiye paralel bir çizgi varsayılan yuvarlak bir yüzey birleştirir.
+L|Ustukus|"Dâhil" maddesinin tarifinden anlaşılır.
+L|Ustukus|Dört tabiattan birinden ibarettir.
+L|Ustukussât|"Asıl" anlamında Yunanca bir lafızdır. Su, toprak, hava ve ateşten ibaret dört unsur, bileşiklerin, yani hayvan, bitki ve madenlerin asılları oldukları için bu adı alır.
+N|İsim|Üç zamandan biriyle bağlantılı olmaksızın kendi başına bir anlama delâlet eden kelimedir. İkiye ayrılır: İsm-i ayn, kendi başına var olan bir anlama delâlet eder; Zeyd ve Amr gibi. İsm-i ma'nâ, kendi başına var olmayana delâlet eder; anlamı ister ilim gibi vücûdî, ister cehalet gibi ademî olsun.
+T|el-İsmü'l-a'zam|Bütün isimleri toplayan isimdir. "Allah" ismi olduğu söylenmiştir; çünkü o, bütün sıfatlarla nitelenen, bütün isimlerle adlandırılan zâtın ismidir. (Sûfîler) ilâhî hazreti, bütün isimlerle birlikte zât hazreti için kullanırlar. Bize göre ise o, ne ise o olması bakımından ilâhî zâtın, yani isimlerin hepsiyle, bir kısmıyla veya hiçbiriyle birlikte olmaksızın kendisine doğru olan mutlak zâtın ismidir. "De ki: O Allah'tır, tektir" âyeti gibi.
+#20
+N|el-İsmü'l-mütemekkin|Başındaki âmillerin değişmesiyle sonu değişen ve harfe benzemeyen isimdir: "Hâzâ Zeydün, raeytü Zeyden, merartü bi-Zeydin" gibi. "Harfe ve fiile benzemeyen isimdir" de denmiştir. Yine denmiştir ki: Mütemekkin, üzerinde i'râb cereyan eden; gayr-i mütemekkin, i'râb cereyan etmeyen isimdir.
+N|İsm-i cins|Bir şeye ve ona benzeyenlere konulmuş isimdir. "Racül" (adam) gibi; belirli oluşu gözetilmeksizin, bedel yoluyla dıştaki her fert için konulmuştur. Cins ile ism-i cins arasındaki fark: Cins aza da çoğa da denir; su, damlaya da denize de denir. İsm-i cins ise çoğa denmez, "racül" gibi bedel yoluyla tek bir şeye denir. Buna göre her cins ism-i cinstir, tersi doğru değildir.
++
+N|el-İsmü't-tâm|Tamam oluşu, yani izâfete ihtiyacı kalmayışı sebebiyle (temyizi) nasbeden isimdir. Tamamlanması dört şeyle olur: tenvin, izâfet, tesniye nûnu veya cem' nûnu.
+S|el-Esmâü'l-maksûra|Sonlarında tek bir elif bulunan isimlerdir; hublâ, asâ, rahâ gibi.
+S|el-Esmâü'l-menkūsa|Sonlarında, öncesi kesreli sâkin yâ bulunan isimlerdir; el-kādî gibi.
+N|İnne ve kardeşlerinin ismi|İnne veya kardeşlerinden biri girdikten sonraki müsnedün ileyhtir.
+N|Cinsini nefyeden lâ'nın ismi|Onun iki ma'mûlünden müsnedün ileyh olanıdır.
+N|Cinsini nefyeden lâ'nın ismi|Lâ'nın girmesinden sonra müsnedün ileyh olan, lâ'yı nekre, muzâf veya muzâfa benzer olarak izleyen isimdir: "lâ gulâme racülin" ve "lâ işrîne dirhemen leke" gibi.
+N|Esmâü'l-ef'âl (isim-fiiller)|Emir veya mâzî anlamında olan isimlerdir: "Ruveyden Zeyden", yani ona mühlet ver; "heyhâte'l-emr", yani iş uzak oldu.
+N|Esmâü'l-aded (sayı isimleri)|Şeylerin, yani sayılanların birimlerinin niceliği için konulmuş isimlerdir.

@@ -1,0 +1,76 @@
+#193
+L|Mütasarrife|Yeri beynin orta boşluğunun ön tarafı olan, işi birleştirme ve ayırma ile sûretlerde ve anlamlarda tasarruf etmek olan kuvvettir. Sûretleri birbiriyle birleştirir; iki başlı veya iki kanatlı bir insan tasavvur etmek gibi. Bu kuvveti bazen akıl, bazen vehim kullanır. Birincisi itibarıyla, fikrî maddelerde tasarruf ettiği için "müfekkire"; ikincisi itibarıyla, hayalî sûretlerde tasarruf ettiği için "mütehayyile" denir.
+M|el-Mütekābilân (iki karşıt)|Tek bir şeyde, tek bir yönden bir araya gelmeyen iki şeydir. Bu kayıt mütezâyifler de tarife girsin diyedir. Çünkü babalık ve oğulluk gibi mütezâyifler, mesela Zeyd'de bir araya gelebilir, ama tek yönden değil iki yönden: Babalığı oğluna, oğulluğu babasına kıyasladır. Kayıt konmasaydı, bütünüyle bir araya geldikleri için tarifin dışında kalırlardı. Karşıtlar dört kısımdır: zıtlar, mütezâyifler, yokluk-meleke karşıtları ve olumluluk-olumsuzluk karşıtları. Çünkü ikisi de ademî olamaz; yokluklar arasında karşıtlık yoktur. Ya ikisi de vücûdîdir ya biri vücûdî diğeri ademîdir. İkisi de vücûdîyse, her biri diğeri olmadan akledilebiliyorsa zıtlar, ancak birlikte akledilebiliyorsa mütezâyiflerdir. Biri ademîyse, ya vücûdî işin onu kabul edebilen konudan yokluğudur ki bunlar yokluk-meleke karşıtlarıdır; ya da mutlak yokluğudur ki bunlar olumluluk-olumsuzluk karşıtlarıdır.
+M|Yokluk ve meleke karşıtları|Biri vücûdî diğeri ademî olan iki şeydir; o vücûdî olan mutlak olarak değil, onu kabul edebilen bir konudandır. Görme ve körlük, ilim ve cehil gibi. Körlük, görmesi şanından olanda görmenin; cehil, bilmesi şanından olanda ilmin yokluğudur.
+#194
+M|Olumluluk ve olumsuzluk karşıtları|Biri diğerinin mutlak yokluğu olan iki şeydir; at olmak ve at olmamak gibi.
+F|Mukātile [metinde el-mütekābile]|Savaşmaya elverişli topluluktur.
+T|Müttakī|İman eden, hidayet üzere namaz kılan ve zekât verendir. "Bütün vâcipleri yapandır" da denmiştir. Burada vâcipten maksat, farz gibi kat'î veya zannî delille sabit olmasından daha geneldir.
+L|Metâ (ne zaman)|Zamanda bulunması sebebiyle bir şeye ârız olan hâldir.
+M|Muttasıla (bitişik şartlı önerme)|Bir önermenin, diğerinin takdiri üzerine doğruluğuna veya doğru olmadığına hükmedilen önermedir. Ya olumludur: "Bu insansa canlıdır"; insanlığın doğruluğu takdirinde canlılığın doğruluğuna hükmedilir. Ya olumsuzdur: "Bu insansa cansızdır, değil"; insanlık takdirinde cansızlığın doğruluğunun olumsuzluğuna hükmedilir.
+H|Mütevâtir|Çokluklarından veya adaletlerinden dolayı yalan üzerinde birleşmeleri düşünülemeyen bir topluluğun dillerinde sabit olan haberdir. Hz. Peygamber'in nübüvvet davasında bulunduğuna ve elinde mûcize gösterdiğine hükmetmek gibi. Birden değil, birbiri ardınca ve peş peşe geldiği için bu adı almıştır.
+M|Mütevâtı'|Anlamının hâsıl olması ve doğruluğu, zihindeki ve dıştaki fertlerinde eşit olan küllîdir; insan ve güneş gibi. İnsanın dışta fertleri vardır ve onlara eşit olarak doğrudur; güneşin zihinde fertleri vardır ve onlara da eşit olarak doğrudur.
+D|Müterâdif (eş anlamlı)|Anlamı bir, isimleri çok olandır; müşterekin zıddıdır. Birinin diğerinin arkasına binmesi demek olan "terâdüf"ten alınmıştır; sanki anlam binek, iki lafız ona binenlerdir. "Leys" ve "esed" gibi.
+#195
+M|Mütebâyin|Lafzı ve anlamı bir başkasına aykırı olandır; insan ve at gibi.
+U|Müteşâbih|Bizzat lafızla gizli kalan ve asla idrak edilmesi umulmayandır; sûrelerin başlarındaki mukattaa harfleri gibi.
+B|Mütevâzî|İki karîneden birindekilerin hepsi veya çoğu ötekindeki karşılığı gibi olmayan seci'dir; tersî'in zıddıdır. Ya hem vezinde hem kafiyede farklıdırlar: "sürurun merfûa ve ekvâbun mevdûa" gibi. Ya yalnız vezinde: "ve'l-mürselâti urfâ, fe'l-âsıfâti asfâ" gibi. Ya yalnız kafiyede: "hasale'n-nâtıku ve's-sâmit ve heleke'l-hâsidü ve'ş-şâmit" gibi. Yahut iki karîneden birinin her kelimesinin ötekinde karşılığı yoktur: "innâ a'taynâke'l-kevser, fe-salli li-rabbike venhar" gibi.
+L|Mütehayyile|Duyulur sûretlerde ve onlardan çıkarılmış cüz'î anlamlarda tasarruf eden kuvvettir. Tasarrufu bazen birleştirme, bazen ayırmadır; iki başlı veya başsız insan gibi. Bu kuvveti akıl kullanırsa "müfekkire", vehim kullanırsa "mütehayyile" denir [matbu metinde bu ayrım eksiktir]. Ortak duyu ve hayalin yeri, üç boşluğa ayrılan beynin ilk boşluğudur. En büyüğü birinci, sonra üçüncüdür; ikincisi ikisi arasında kurt şeklinde kıvrımlı bir geçit gibidir. Ortak duyu birincinin önünde, hayal arkasındadır; vehim ve hâfızanın yeri son boşluktur, vehim önünde, hâfıza arkasındadır. Mütehayyilenin yeri beynin ortasıdır.
+L|el-Mütekaddim bi'z-zamân|Zaman bakımından önceliği olandır; Nûh'un İbrâhim'den önce olması gibi.
+L|el-Mütekaddim bi't-tab'|Kendisi mevcut olmadan başka bir şeyin var olması mümkün olmayan, kendisinin ise öteki olmaksızın var olması mümkün olan şeydir. Birin ikiden önce olması gibi: İkinin varlığı birin varlığına bağlıdır; bir, tabiat bakımından ikiden öncedir. İllet bakımından önce olan dışarıda kalsın diye tarife "sonrakinde müessir olmama" kaydı eklenmelidir.
+#196
++
+L|el-Mütekaddim bi'ş-şeref|Şeref bakımından başkasına üstün olandır; önceliği bu üstünlüğüdür. Ebû Bekir'in Ömer'den önce olması gibi.
+L|el-Mütekaddim bi'r-rütbe|İkisi için belirlenmiş bir başlangıca ötekinden daha yakın olandır; rütbe bakımından önceliği bu yakınlıktır. Başlangıç, koyma ile değil tabiat bakımından belirlenmişse tabiîdir; cinsin türden önce gelmesi gibi. Koyma ile belirlenmişse vaz'îdir; mihraba nisbetle mesciddeki safların sırası, yani birinci safın ikinciden, ikincinin üçüncüden önce gelmesi gibi.
+L|el-Mütekaddim bi'l-illiyye|Ma'lûlüne nisbetle, gerektiren fâilî illettir; önceliği fâilî illet olmasıdır. Elin hareketi gibi: Zaman bakımından birlikte olsalar da illet olarak kalemin hareketinden öncedir.
+S|Müteaddî (geçişli)|Üzerinde gerçekleştiği şey olmaksızın anlaşılması tamamlanmayan fiildir. "Mef'ûlün bihi nasbeden fiildir" de denmiştir.
+S|Misâl|İlk harfi (fâsı) illetli olan kelimedir; "veade" ve "yesera" gibi. "Kaideyi, işaret ettiği şeyin tamamıyla açıklamak için zikredilendir" de denmiştir.
+S|Müsennâ (ikil)|Sonuna, öncesi fethalı elif veya yâ ile kesreli nûn eklenen isimdir.
+F|Müselles|Üzüm, kuru üzüm ve hurma suyundan, pişirilmekle [matbu metinde "bi't-tab'"] üçte ikisi gidip üçte biri kalandır. Tatlı kaldığı sürece temizdir, içilmesi helâldir. Kaynayıp keskinleşirse de eğlenmek için değil, yemeği sindirmek, güçlenmek ve tedavi için böyledir; ondan sarhoş olmak helâl değildir. Muhammed "Haram ve necistir; azında da çoğunda da had vurulur" demiştir.
+#197
+L|Mücerred (soyut)|Hikmet ehlinin ıstılahında, ne bir cevhere mahal olan, ne başka bir cevhere hulûl eden, ne de ikisinden oluşan şeydir.
+N|Mecrûrât|Muzâfun ileyh olma alâmetini taşıyanlardır.
+M|Mücerrebât|Aklın, kesin hüküm vermede tekrar tekrar müşâhedeye ihtiyaç duyduğu önermelerdir: "Sakamonya içmek safrayı söktürür" gibi; bu hüküm ancak çok sayıda müşâhede aracılığıyla hâsıl olur.
+T|Meczûb|Hakk'ın kendisi için seçtiği, ünsiyet huzuru için ayırdığı ve kutsiyet katına vâkıf kıldığı kimsedir. Kazanma külfeti ve yorgunluğu olmaksızın bütün makam ve mertebelere erişir.
+T|Mecmau'l-bahreyn (iki denizin birleştiği yer)|Vücûb ve imkân denizleri onda birleştiği için "kābe kavseyn" hazretidir. "İlâhî isimlerin ve kevnî hakikatlerin birleşmesi itibarıyla cem'u'l-vücûd hazretidir" de denmiştir.
+T|Mecmau'l-ezdâd (zıtların birleştiği yer)|Uçların kucaklaştığı hazret olan mutlak hüviyettir.
+S|Mecmû' (çoğul)|Tekilinin harfleriyle kastedilen birimlere delâlet eden isimdir. Bu kayıtla, kendi harflerinden tekili bulunmayan "nefer" ve "raht" gibileri dışarıda kalır. Harflerinin hepsi "câenî ricâlün"deki gibi telaffuz edilsin; "câriye"nin çoğulu "cevârin" ve "delv"in çoğulu "edlin" gibi edilmesin, aynıdır. "Fa'l" vezninde olmaması kaydı "temr" ve "rekb" gibileri dışarıda bırakmak içindir; çünkü "fa'l" çoğul kalıplarından değildir.
+B|Mecâz|Aralarındaki bir uygunluk sebebiyle, konulduğu anlamdan başkası kastedilen (lafzın) adıdır; cesur adama "aslan" demek gibi. Aşmak anlamındaki "câze"den, "vâlî" anlamındaki "mevlâ" gibi, fâil anlamında "mef'al"dir; hakikat yerinden mecaz yerine geçtiği için bu adı alır. "Uygunluk sebebiyle" sözü, uygunluk olmaksızın başka anlamda kullanılanı dışarıda bırakır; ona mecaz değil, "mürtecel" veya "hata" denir. Mecaz ya mürsel ya istiâredir. Onu geçerli kılan alâka benzerlikse "istiâre"dir; cesur adam için "aslan" lafzı gibi. Benzerlikten başkaysa "mürsel"dir; nimet için "el" lafzı gibi. "Onun elleri bende büyüktür", yani nimetleri çoktur, denir. El, sözlükte belli uzuvdur; alâka, o uzvun nimetin kaynağı olması ve nimetin ondan ulaşmasıdır. İstiâre birinci anlamda nakledilen lafzın, ikinci anlamda nakletmenin adıdır. İkinciye göre müşebbehün bihe (yırtıcı hayvana) "müsteârun minh", müşebbehe (cesur adama) "müsteârun leh", lafza ("aslan") "müsteâr", bu lafzı cesur için kullanana "müsteîr", benzetme yönüne (cesarete) "mâ bihi'l-istiâre" denir. Birinci anlamdaki istiârede bu türetmelerin doğru olmadığı açıktır.
+#198
++
+B|Mecâz|Aralarındaki bir uygunluk sebebiyle, konulduğu yeri aşıp başkasına geçen lafızdır. Uygunluk ya sûret bakımından, ya meşhur lâzım anlam bakımından, ya da yakınlık ve komşuluk bakımından olur; cesur adam için "aslan" ismi ve hadesin kinâye ile ifade edildiği lafızlar gibi.
+B|el-Mecâzü'l-aklî|Buna hükmî mecaz, isbâtta mecaz ve mecazî isnad da denir. Fiili veya anlamını, bir te'vîl ile, asıl ait olduğundan başka bir ilgilisine isnad etmektir; yani ma'lûm fiilde failden, meçhul fiilde mef'ûlden başkasına. Özü, isnadı ait olduğu şeyden çeviren bir karîne konulmasıdır. "Fî îşetin râdiye" (hoşnut bir hayat) böyledir: Ma'lûm kalıptadır ve mef'ûle isnad edilmiştir; çünkü hayat hoşnut olunandır. Tersi "seylün müf'am" (doldurulmuş sel)dir: "Kabı doldurdum" sözünden ism-i mef'ûl olup faile isnad edilmiştir.
+B|el-Mecâzü'l-lugavî|Konuşmanın yapıldığı ıstılahta, tahkik ile konulduğu anlamdan başkasında kullanılan ve o ıstılahtaki anlamının kastedilmesine engel bir karînesi bulunan kelimedir.
+#199
++
+B|el-Mecâzü'l-mürekkeb|Teşbihte mübalağa için, aslî anlamına, yani o lafzın mutâbakatla delâlet ettiği anlama benzetilen şeyde kullanılan lafızdır. Bir işte tereddüt edene "Seni bir ayağını ileri, diğerini geri atarken görüyorum" denmesi gibi.
+U|Mücmel|Maksadı, icmâl edenin açıklaması olmaksızın yalnız lafızla idrak edilemeyecek şekilde gizli kalandır. Bu, müşterekteki gibi eşit anlamların çatışmasından, "helû'"daki gibi lafzın garipliğinden veya açık anlamından bilinmeyen bir anlama geçmesinden olabilir. Bunda açıklama istemeye, sonra araştırmaya, sonra düşünmeye başvurulur. Salât, zekât ve ribâ gibi: Salât sözlükte duadır, ama bu kastedilmemiştir; Hz. Peygamber onu fiiliyle açıklamıştır. Sonra salâtın kendisi için salât kılındığı anlam araştırılır: Tevazu ve huşû' mudur, bilinen rükünler midir? Sonra düşünülür; yani cenaze namazına geçip geçmediğine bakılır.
+D|Mecelle|İçinde hüküm bulunan sayfadır.
+M|Mücânese|Cinste birliktir.
+U|Müctehid|Kitab'ın ilmini ve anlam yönlerini, sünnetin ilmini yolları, metinleri ve anlam yönleriyle kuşatan; kıyasta isabetli ve insanların örfünü bilen kimsedir.
+T|Mücâhede|Sözlükte savaşmaktır. Şeriatta, şeriatta istenen ve ona ağır gelen şeyleri yükleyerek, kötülüğü emreden nefisle savaşmaktır.
+R|Mechûliyye|Mezhepleri Hâzimiyye'ninki gibidir; ancak şöyle demişlerdir: Yüce Allah'ı bazı isimleriyle bilmek yeter; O'nu böyle bilen, O'nu tanımıştır ve mümindir.
+F|Mecnûn (deli)|Sözü ve fiilleri düzgün olmayandır. Sürekli olanı (mutbık), Ebû Hanîfe'ye göre orucu düşürdüğü için bir ay; Ebû Yûsuf'a göre beş vakit namazı düşürdüğü için bir günden fazla; Muhammed'e göre tam bir yıldır. Sahih olan sonuncusudur; çünkü oruç, namaz ve zekât gibi bütün ibadetleri düşürür.
+#200
++
+T|Mahk|Kulun varlığının Yüce Hakk'ın zâtında fânî olmasıdır. Mahv, fiillerinin Hakk'ın fiilinde; tams, sıfatlarının Hakk'ın sıfatlarında fânî olmasıdır. [Matbu metinde ikinci terim de "mahk" yazılıdır.]
+T|Mahvü'l-cem' ve'l-mahvü'l-hakîkī|Çokluğun birlikte fânî olmasıdır.
+T|Mahvü'l-ubûdiyye ve mahvü ayni'l-abd|Varlığın a'yâna izâfe edilmesini düşürmektir.
+L|Muhâl|Dışta varlığı imkânsız olandır; hareket ve sükûnun tek bir parçada bir araya gelmesi gibi.
+U|Muharrem (haram)|Bir ârız olmaksızın yasağın sabit olduğu şeydir. Hükmü, Allah için terk edilince sevap, yapılınca ceza, ittifak edilen haramda helâl saymakla küfürdür.
+T|Muhâdara|Yüce Allah'ın isimlerinden feyiz isterken kalbin Hak ile hazır bulunmasıdır.
+T|Muhâdese|Hakk'ın âriflere mülk ve şehâdet âleminden hitabıdır; Mûsâ'ya ağaçtan seslenmesi gibi.
+F|Muhâkale|Başaktaki buğdayı, tahminen aynı ölçekte buğday karşılığında satmaktır.
+T|Mahv|Âdet vasıflarının kalkmasıdır; öyle ki kul o sırada aklından gāib olur ve şarap sarhoşluğundaki gibi, aklının dahli olmayan fiil ve sözler ondan çıkar.
+F|Muhsan|Sahih nikâhla birleşmiş, hür, mükellef ve Müslüman kimsedir.
+F|Muhrez|İster ev ister bekçi sebebiyle olsun, başkasının elinin ulaşmasından korunan maldır.
+U|Muhkem|Maksadı, değiştirme ve bozmaya, yani tahsis, te'vîl ve neshe karşı sağlamlaştırılmış olandır. Sağlam ve bozulmayacağından emin olunan yapı anlamındaki "binâ-ı muhkem"den alınmıştır. "Allah her şeyi bilendir" âyeti ve Yüce Allah'ın zâtına ve sıfatlarına delâlet eden naslar gibi; bunlar neshe ihtimal taşımaz. Lafzın maksadı açık olduğunda, neshe ihtimali yoksa muhkem; varsa ve te'vîle ihtimali yoksa müfesser; varsa ve söz o maksat için sevkedilmişse nas; edilmemişse zâhirdir. Gizli olduğunda, ârızdan, yani sîga dışındaki bir sebepten gizliyse hafî; bizzat sîgadan gizli olup akılla idrak ediliyorsa müşkil; nakille ediliyorsa mücmel; hiç idrak edilmiyorsa müteşâbihtir.
+#201
++
+K|Muhdes [metinde el-hades]|Öncesinde madde ve süre bulunandır. "Varlığının başlangıcı olandır" da denmiştir.
+M|Muhassala|Olumlu olsun olumsuz olsun, olumsuzluk edatının konu ve yüklemden herhangi birinin parçası olmadığı önermedir: "Zeyd yazıcıdır" veya "yazıcı değildir" gibi.
+F|Mahdar|Hâkimin, iki hasmın davasını ayrıntılı olarak yazdığı, ama kendi yanında sabit olanla hükmetmeyip hatırlamak için kaydettiği belgedir.
+M|Mahmûl (yüklem)|Zihindeki iştir.
+M|Muhayyelât|Kendileriyle hayal kurulan ve nefsin daralma veya genişleme yönünden etkilenip nefret ettiği veya rağbet ettiği önermelerdir. "Şarap akan bir yakuttur" denince nefis genişler ve içmeye rağbet eder; "Bal acı bir kusmuktur" denince daralır ve ondan nefret eder. Bunlardan oluşan kıyasa "şiir" denir.
+B|Muhâlefet (kıyasa aykırılık)|Kelimenin, Arap dilinin incelenmesinden çıkarılan kanuna aykırı olmasıdır; "kāme" gibilerde i'lâlin, "medde" gibilerde idgamın vâcip olması gibi.
+L|el-Mahrûtü'l-müstedîr (dairesel koni)|Bir ucu tabanı olan daire, öteki ucu tepesi olan nokta olan ve ikisini, üzerinde birinden diğerine doğru çizgilerin varsayıldığı bir yüzeyin birleştirdiği cisimdir.

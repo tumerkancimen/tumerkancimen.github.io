@@ -1,0 +1,97 @@
+#83
++
+M|Hasr|Bir şeyi belirli bir sayı üzere getirmektir.
+M|Hasru'l-küll fî eczâih (bütünü parçalarına hasretmek)|Bütünün adının parçalarına verilmesinin sahih olmadığı hasrdır. Risâlenin beş şeye hasredilmesi gibi; çünkü beşin her birine "risâle" denmez.
+M|Hasru'l-küllî fî cüz'iyyâtih (küllîyi cüz'îlerine hasretmek)|Küllînin adının cüz'îlerinin her birine verilmesinin sahih olduğu hasrdır. Mukaddimenin, mantığın mâhiyetine, ona duyulan ihtiyacın açıklanmasına ve konusuna hasredilmesi gibi.
+M|Hasr üç kısımdır|Aklî hasr: sayının çift ve teke hasredilmesi gibi. Vukūî hasr: kelimenin üç kısma hasredilmesi gibi. Ca'lî (konulmuş) hasr: risâlenin bir mukaddime, üç makale ve bir hâtimeye hasredilmesi gibi.
++
+M|Hasr|Ya aklîdir: Nefiy ile isbât arasında dönen ve vücûdî ihtimal şöyle dursun, aklî ihtimalin bile zarar verdiği hasrdır; "Delâlet ya lafzîdir ya lafzî değildir" gibi. Ya da istikrâîdir: Nefiy ile isbât arasında dönmeyen, inceleme ve takiple elde edilen hasrdır. Buna aklî ihtimal zarar vermez, vukūî olan zarar verir; "Lafzî delâlet ya vaz'îdir ya tab'îdir" gibi.
+F|Hidâne|Çocuğu yetiştirmektir.
+T|el-Hadarâtü'l-hamsü'l-ilâhiyye (beş ilâhî hazret)|(1) Mutlak gayb hazreti; âlemi, ilmî hazretteki a'yân-ı sâbite âlemidir. Karşısında (2) mutlak şehâdet hazreti vardır; âlemi mülk âlemidir. İzâfî gayb hazreti ikiye ayrılır: (3) Mutlak gayba daha yakın olan; âlemi ceberûtî ve melekûtî ruhlar âlemi, yani soyut akıllar ve nefisler âlemidir. (4) Mutlak şehâdete daha yakın olan; âlemi misâl âlemidir ve melekût âlemi adını alır. (5) Bu dördünü toplayan hazret; âlemi, bütün âlemleri ve onlardakileri toplayan insan âlemidir. Mülk âlemi, melekût âleminin, yani mutlak misâl âleminin mazharıdır; o da ceberût, yani mücerredler âleminin; o da a'yân-ı sâbite âleminin; o da ilâhî isimlerin ve vâhidiyet hazretinin; o da ehadiyet hazretinin mazharıdır.
+#84
++
+U|Hazr (yasak)|Terk edilmesiyle sevap, yapılmasıyla ceza görülendir.
+R|Hafsıyye|Hafs b. Ebü'l-Mikdâm'ın taraftarlarıdır. İbâzıyye'ye şunu eklemişlerdir: İman ile şirk arasında Allah'ı bilmek vardır; o, ikisi arasında orta bir haslettir.
+L|Hıfz|İdrak edilen sûretleri zaptetmektir.
+K|Hak|Yüce Allah'ın isimlerinden biridir. "Hak şey", hakikaten sabit olan şeydir. Doğruluk ve isabet için de kullanılır; "hak ve doğru söz" denir.
+B|Hak|Sözlükte, inkârı câiz olmayan sabit şeydir. Meânî ehlinin ıstılahında gerçeğe uygun hükümdür. İçermeleri itibarıyla sözler, inançlar, dinler ve mezhepler için kullanılır; karşıtı bâtıldır. Sıdk ise özellikle sözlerde yaygınlaşmıştır; karşıtı kizbdir. İkisi arasında şu fark gözetilebilir: Uygunluk hakta gerçeklik yönünden, sıdkta hüküm yönünden itibara alınır. Hükmün sıdkı onun gerçeğe uyması, hakikati ise gerçeğin ona uymasıdır.
++
+B|Hakikat|Kendisiyle, konulduğu anlam kastedilen isimdir. "Hakka'ş-şey'" (sabit oldu) fiilinden "fâile" anlamında "faîle"dir, yani "hakîk". Sonundaki tâ, "allâme"deki gibi müenneslik için değil, sıfatlıktan isimliğe nakil içindir. Terim olarak, konuşmanın yapıldığı ıstılahta konulduğu anlamda kullanılan kelimedir. Bununla, konuşma ıstılahından başka bir ıstılahta konulduğu anlamda kullanılan mecaz dışarıda kalır. Şeriat örfüyle konuşan kimse "salât"ı dua anlamında kullanırsa mecaz olur; çünkü dua, şeriat ıstılahında konulduğu anlam değildir. Salât sözlük ıstılahında dua için, şeriat ıstılahında ise belli rükün ve zikirler için konulmuştur.
+#85
++
+B|Hakikat|Konulduğu anlam üzere kalan her lafızdır. "İnsanların kendisiyle konuşmakta anlaştıkları şeydir" de denmiştir.
+B|Hakikat|Kesin ve yakînî olarak sabit olan şeydir. Şey sabit olunca "hakka'ş-şey'" denir. Yerinde karar kılmış şeyin adıdır. Mutlak söylenince, dili koyanın aslında karşısına koyduğu şeyin kendisi kastedilir; hayvan için "aslan" ismi gibi. Hakikat yerinde duran, mecaz ise yerinden başkasında duran lafızdır.
+M|Bir şeyin hakikati|Şeyin kendisiyle o şey olduğu şeydir; insan için "hayevân-ı nâtık" gibi. İnsanın onsuz tasavvur edilebildiği "gülen" ve "yazan" böyle değildir. Şöyle de denir: Şeyin kendisiyle o şey olduğu şeye, gerçekleşmesi itibarıyla "hakikat", teşahhusu itibarıyla "hüviyet", bunlardan bağımsız olarak "mâhiyet" denir.
+B|el-Hakîkatü'l-akliyye|Fiilin, konuşana göre fail olana isnad edildiği cümledir. Müminin "Allah sebzeyi bitirdi" sözü gibi. "Gündüzü oruçludur" böyle değildir; çünkü oruç gündüze ait değildir.
+T|Hakka'l-yakîn|Kulun Hak'ta fânî olması ve O'nunla yalnız ilmen değil, ilmen, şühûden ve hâlen bâkī olmasıdır. Her akıllının ölümü bilmesi ilme'l-yakîn, melekleri görmesi ayne'l-yakîn, ölümü tatması hakka'l-yakîndir. Şöyle de denmiştir: İlme'l-yakîn şeriatın zâhiri, ayne'l-yakîn onda ihlâs, hakka'l-yakîn onda müşâhededir.
+T|Hakîkatü'l-hakāik|Bütün hakikatleri toplayan ehadiyet mertebesidir. "Hazretü'l-cem'" ve "hazretü'l-vücûd" denir.
+T|Hakāiku'l-esmâ|Zâtın taayyünleri ve nisbetleridir; ancak bunlar, insanın birini diğerinden ayırdığı sıfatlardır.
+T|el-Hakîkatü'l-Muhammediyye|Taayyün-i evvelle birlikte zâttır; o da ism-i a'zamdır.
+#86
+D|Hıkd (kin)|İntikam istemektir. İşin aslı şudur: Öfke, o anda dindirilmesinden âciz kalındığı için yutulmak zorunda kalınca içe döner, orada tıkanır ve kine dönüşür.
+D|Hıkd|Düşmanlık sebebiyle kalpte yaratılmışlara karşı kötü zan beslemektir.
+N|Hikâye|Harekesini değiştirmeden ve sîgasını başkalaştırmadan bir kelimeyi bir yerden başka bir yere nakletmektir. "Lafzı önceden bulunduğu hâl üzere getirmektir" de denmiştir.
+N|Hikâye|Kelimeyi, ilk hâlini ve sûretini koruyarak ilk yerinden başka bir yere nakledip kullanmaktır.
+L|Hikmet|Eşyanın hakikatlerinin, varlıkta oldukları hâl üzere, beşer gücü ölçüsünde araştırıldığı ilimdir; âlet ilmi olmayan nazarî bir ilimdir. Hikmet ayrıca, bu kuvvetin ifrâtı olan cerbeze ile tefrîti olan ahmaklık arasında ortada bulunan ilmî akıl kuvvetinin hâlidir. [Matbu metindeki "el-garîze", "el-cerbeze" olarak anlaşılmıştır.]
+L|Hikmet|Üç anlama gelir: Birincisi var etmek; ikincisi ilim; üçüncüsü güneş, ay ve benzeri gibi üçlü fiillerdir. İbn Abbas, Kur'an'daki hikmeti helâl ve haramı öğrenmek diye tefsir etmiştir. Şöyle de denmiştir: Hikmet sözlükte amelle birlikte ilimdir. Yine: İnsan gücü ölçüsünde, işin aslında hak olan şey ondan öğrenilir. Yine: Hakka uyan her söz hikmettir. Yine: Hikmet, haşvden korunmuş akla uygun sözdür.
+L|el-Hikmetü'l-ilâhiyye|Bizim kudret ve irademizle olmayan, maddeden soyut dış varlıkların hâllerinin araştırıldığı ilimdir. "Eşyanın hakikatlerini oldukları gibi bilmek ve gereğince amel etmektir" de denmiştir. Bu yüzden ilmî ve amelî diye ikiye ayrılmıştır.
+T|el-Hikmetü'l-mantûku bihâ (söylenen hikmet)|Şeriat ve tarikat ilimleridir.
+T|el-Hikmetü'l-meskûtü anhâ (susulan hikmet)|Zâhir âlimlerinin ve avamın gereğince vâkıf olamayacağı, kendilerine zarar verecek veya onları helâk edecek hakikat sırlarıdır. Rivayet edildiğine göre Resûlullah, ashabıyla Medine sokaklarından birinden geçerken bir kadın evine girmeleri için yemin vermiş, girince yanan bir ateş ve etrafında oynayan çocuklarını görmüşler. Kadın "Ey Allah'ın peygamberi! Allah kullarına mı daha merhametlidir, ben çocuklarıma mı?" demiş; o da "Elbette Allah; çünkü O merhametlilerin en merhametlisidir" buyurmuştur. Kadın "Çocuğumu ateşe atmak ister miyim dersin?" demiş, "Hayır" buyurmuştur. "O hâlde Allah, onlara daha merhametli olduğu hâlde kullarını nasıl ateşe atar?" demiş. Râvi der ki: Resûlullah ağladı ve "Bana böyle vahyedildi" buyurdu.
+#87
++
+M|Hüküm|Bir şeyi diğerine olumlu veya olumsuz isnad etmektir. Bununla, takyîdî nisbet gibi hüküm olmayanlar dışarıda kalır.
+U|el-Hükmü'ş-şer'î|Yüce Allah'ın, mükelleflerin fiillerine taalluk eden hükmüdür.
+D|Hükemâ (hakîmler)|Sözleri ve fiilleri sünnete uygun olanlardır.
+L|el-Hükemâü'l-İşrâkıyyûn|Reisleri Eflâtun'dur.
+L|el-Hükemâü'l-Meşşâûn|Reisleri Aristo'dur.
+D|Hilm|Öfkenin şiddeti anında sükûnettir. "Zalime karşılık vermeyi geciktirmektir" de denmiştir.
+F|Helâl|Kullanılmasından dolayı ceza görülmeyen her şeydir.
+F|Helâl|Şeriatın yapılmasını serbest bıraktığı şeydir; çözmek, açmak anlamındaki "hall"den alınmıştır.
+L|el-Hulûlü's-sereyânî|İki cismin, birine işaret ötekine işaret olacak şekilde birleşmesidir; gül suyunun güle hulûlü gibi. Yayılana "hâl", içine yayılınana "mahal" denir.
+L|el-Hulûlü'l-civârî|İki cisimden birinin diğerine zarf (kap) olmasıdır; suyun testiye hulûlü gibi.
+#88
+K|Hamd|Nimet veya başka bir sebeple, yüceltme yönünden güzel olanı övmektir.
+T|el-Hamdü'l-kavlî|Dilin hamdi ve Hakk'ı, peygamberlerinin diliyle kendisini övdüğü şeylerle övmesidir.
+T|el-Hamdü'l-fi'lî|Yüce Allah'ın rızasını arayarak bedenî ameller yapmaktır.
+T|el-Hamdü'l-hâlî|Ruh ve kalp bakımından olandır; ilmî ve amelî kemallerle nitelenmek ve ilâhî ahlâkla ahlâklanmak gibi.
+D|el-Hamdü'l-lugavî|Yalnız dille, yüceltmek ve ululamak üzere güzellikle nitelemektir.
+D|el-Hamdü'l-örfî|Nimet veren olması sebebiyle, nimet vereni yücelttiğini hissettiren fiildir; dilin veya uzuvların fiili olmasından daha geneldir.
+M|Hamlü'l-muvâtaa|Bir şeyin konuya hakikaten ve vasıtasız yüklenmesidir: "İnsan hayevân-ı nâtıktır" gibi. İştikāk hamli böyle değildir; onda yüklem, konunun (doğrudan) küllîsi olmaz: "İnsan beyazlık sahibidir, ev çatı sahibidir" denmesi gibi.
+D|Hamle|İnsan nefsinin, konuşma ve amel kuvvetine göre kendisi için mümkün olan kemale çıkmasıdır.
+D|Hamiyyet|Haremi ve dini töhmetten korumaktır.
+R|Hamziyye|Hamza b. Edrek'in taraftarlarıdır. Bid'atlerinde Meymûniyye'ye uymuş, ancak "Kâfirlerin çocukları cehennemdedir" demişlerdir.
+F|Havâle|Geçiş anlamındaki "tahavvül"den türemiştir. Şeriatta, borcu muhîlin (havale edenin) zimmetinden muhâlün aleyhin (havaleyi üstlenenin) zimmetine nakletmektir.
+#89
+L|Hayyiz|Kelâmcılara göre, cisim gibi uzanımlı veya cevher-i ferd gibi uzanımsız bir şeyin işgal ettiği, vehmedilen boşluktur. Hakîmlere göre, kuşatanın, kuşatılanın dış yüzeyine değen iç yüzeyidir.
+L|el-Hayyizü't-tabîî|Cismin, tabiatıyla içinde bulunmayı gerektirdiği yerdir.
+F|Hayız|Sözlükte akmaktır. Şeriatta, hastalıktan ve küçüklükten uzak, ergen kadının rahminin attığı kandır. "Kadının rahmi" sözüyle istihâza kanı ve başka yerden çıkan kanlar; "hastalıktan uzak" sözüyle nifas dışarıda bırakılmıştır. Çünkü nifas hastalık hükmündedir; hatta tasarrufu malın üçte birinden itibar edilir. "Küçüklük" ile dokuz yaşındaki(nden küçük) kızın gördüğü kan dışarıda bırakılmıştır; çünkü şeriatta muteber değildir.
+K|Hayât|Kendisiyle nitelenenin bilmesini ve güç yetirmesini gerektiren sıfattır.
+T|el-Hayâtü'd-dünyâ|Kulu âhiretten alıkoyan şeydir.
+F|Hîle|"İhtiyâl"den isimdir; kişiyi hoşlanmadığından sevdiğine çeviren şeydir.
+D|Hayâ|Kınanmaktan sakınarak nefsin bir şeyden çekinmesi ve onu terk etmesidir. İki türdür: Nefsânî hayâ, Yüce Allah'ın bütün nefislerde yarattığıdır; avret yerini açmaktan ve insanlar arasında cinsel birleşmeden utanmak gibi. İmânî hayâ, Yüce Allah'tan korkarak müminin günah işlemesine engel olandır.
+M|Hayvan (canlı)|Büyüyen, duyan ve iradeyle hareket eden cisimdir.
+#90
+M|Hâssa|Yalnız tek bir hakikatin fertleri hakkında arazî olarak söylenen küllîdir. İnsana nisbetle bilkuvve yazıcı gibi bütün fertlerinde, veya bilfiil yazıcı gibi bazı fertlerinde bulunsun aynıdır. ("Küllî" kaydı fazladandır.) "Yalnız" sözü cinsi ve araz-ı âmmı dışarıda bırakır; çünkü ikisi birden çok hakikat hakkında söylenir. "Arazî olarak" sözü türü ve faslı dışarıda bırakır; çünkü onların altlarındakiler hakkında söylenmesi arazî değil zâtîdir.
+M|Bir şeyin hâssası|O şey olmadan bulunmayan, ama şeyin onsuz bulunabildiği şeydir. Elif-lâm gibi: İsimsiz bulunmazlar, ama "Zeyd"de olduğu gibi isim onlarsız bulunur.
+U|Hâs|Tek başına bilinen bir anlam için konulmuş her lafızdır. "Anlam"dan maksat, ayn olsun araz olsun, lafzın konulduğu şey; "tek başına"dan maksat, lafzın o anlama özgü olmasıdır. Bu kayıt onu müşterekten ayırmak içindir.
+T|Hâşi'|Kalbiyle ve uzuvlarıyla Allah'a karşı alçak gönüllü olandır.
+T|Hâtır|Kalbe gelen hitap veya kulun bir dahli olmaksızın gelen vâriddir. Hitap olanı dört kısımdır: Rabbânî; hâtırların ilkidir, asla yanılmaz; kuvveti, hâkimiyeti ve defedilememesiyle tanınır. Melekî; mendup veya farza sevkedendir, "ilhâm" denir. Nefsânî; nefsin payı olandır, "hâcis" denir. Şeytânî; Hakk'a aykırılığa çağırandır. Yüce Allah "Şeytan sizi fakirlikle korkutur ve size çirkinliği emreder" buyurmuştur.
+#91
++
+N|Haber|Lafzî âmillerden soyutlanmış, kendinden öncekine lafzen "Zeydün kāimün" gibi, veya takdiren "e-kāimün Zeydün" gibi, isnad edilmiş lafızdır. "Üzerinde susmanın sahih olduğu şeydir" de denmiştir.
+B|Haber|Doğruya ve yalana ihtimali olan sözdür.
+N|Kâne ve kardeşlerinin haberi|Kâne ve kardeşleri girdikten sonraki müsneddir.
+N|İnne ve kardeşlerinin haberi|İnne ve kardeşleri girdikten sonraki müsneddir.
+N|Cinsini nefyeden lâ'nın haberi|Bu "lâ" girdikten sonraki müsneddir.
+N|"Leyse"ye benzeyen mâ ve lâ'nın haberi|İkisi girdikten sonraki müsneddir.
+H|Haber-i vâhid|Şöhret ve tevâtür derecesine ulaşmadıkça, bir, iki veya daha çok kişinin rivayet ettiği hadistir.
+H|el-Haberü'l-mütevâtir|Bir topluluğun bir topluluktan naklettiği haberdir. Mütevâtir ile meşhur arasındaki fark: Mütevâtir haberi inkâr eden ittifakla kâfirdir; meşhur haberi inkâr edende ihtilaf vardır, (metne göre) en doğrusu tekfir edilmesidir; haber-i vâhidi inkâr eden ittifakla tekfir edilmez.
+H|el-Haberü'l-mütevâtir|Yalan üzerinde birleşmeleri düşünülemeyen bir topluluğun dillerinde sabit olan haberdir.
+H|Haber üç kısımdır|Mütevâtir, meşhur ve vâhid. Mütevâtir haber, Resûlullah'tan bir topluluğun, onlardan başka bir topluluğun işittiği ve onu delil edinene kadar böyle gelen sözdür. Meşhur haber, Resûlullah'tan bir kişinin, ondan bir topluluğun, o topluluktan da bir topluluğun işittiği ve delil edinene kadar böyle gelen sözdür. Haber-i vâhid, Resûlullah'tan bir kişinin, ondan bir başkasının, ondan da bir başkasının işittiği ve delil edinene kadar böyle gelen sözdür. Fark: Mütevâtiri inkâr eden ittifakla kâfir olur; meşhuru inkâr edende ihtilaf vardır, (metne göre) en doğrusu tekfir edilmesidir; vâhidi inkâr eden ittifakla kâfir olmaz.
+#92
++
+H|Haber iki türdür|Mürsel ve müsned. Mürsel, râvinin başka bir râviye isnad etmeden irsâl ettiğidir. Bize göre müsned gibi hüccettir; Şâfiî, Saîd b. el-Müseyyeb'in irsâli dışında buna karşıdır. (Saîd,) Ebû Bekir'den mürsel olarak rivayet etmiştir. Müsned, râvinin, Hz. Peygamber'e ulaşıncaya kadar başka râviye isnad ettiğidir. Müsned de mütevâtir, meşhur ve âhâd diye ayrılır. Mütevâtir, yalan üzerinde birleşmeleri düşünülemeyen bir topluluğun yine böyle bir topluluktan naklettiği, Resûlullah'a ulaşan haberdir; hükmü kesin olarak ilim ve amel gerektirir, inkâr eden kâfir olur. Meşhur, birinci asırda âhâddan iken ikinci asırda yayılıp yalan üzerinde birleşmeleri düşünülemeyen bir topluluğun rivayet ettiği ve âlimlerin kabul ettiği haberdir; mütevâtirin iki kısmından biridir. Hükmü yakînî ilim değil, kalp huzuru gerektirir; inkâr eden sapkın olur, kâfir olmaz; sahih olan budur. Âhâd haber, birin birden naklettiği ve şöhret sınırına girmeyendir. Hükmü ilim değil, amel gerektirir; bu yüzden itikadî meselelerde hüccet olmaz.
+H|Haberü'l-kâzib|Tevâtürden geri kalandır.
+D|Hibre|İşlerin iç yüzlerini bilmektir.
+A|Habn|İkinci sâkin harfi hazfetmektir; "fâilün"ün elifinin düşüp "feilün" kalması gibi. Buna "mahbûn" denir.
+A|Habl|Habn ile tayyın birleşmesi, yani ikinci ve dördüncü sâkinin hazfedilmesidir. "Müstef'ilün"ün sîni ve fâsı düşünce "müteilün" kalır ve "feiletün"e nakledilir. Buna "mahbûl" denir.

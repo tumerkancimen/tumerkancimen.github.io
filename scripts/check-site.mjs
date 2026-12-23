@@ -29,7 +29,7 @@ function walk(dir, filterFn, out = []) {
 
 // 1. JS sözdizimi
 console.log('1) JS sözdizimi kontrolü');
-const jsDirs = ['assets', 'belagat', 'lehce', 'harita', 'fark', 'aruz', 'scripts'];
+const jsDirs = ['assets', 'belagat', 'lehce', 'harita', 'fark', 'aruz', 'tarifat', 'scripts'];
 let jsCount = 0;
 for (const d of jsDirs) {
   for (const f of walk(path.join(ROOT, d), (p) => /\.(js|mjs)$/.test(p))) {

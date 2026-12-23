@@ -1,0 +1,111 @@
+#116
+A|Aruzda selâmet|Cüzün aslî hâli üzere kalmasıdır.
+B|Selh|Bir beyti alıp her lafzın yerine aynı anlamda başka bir lafız koymaktır. Şairin "Bırak yüce işleri, onları aramak için yola çıkma; otur, çünkü sen yiyip giyinensin" sözünü, aynı anlamda bütün kelimelerini değiştirerek yeniden söylemen gibi.
++
++
+M|Selb (olumsuzlama)|Nisbeti çekip almaktır.
+R|Süleymâniyye|Süleyman b. Cerîr'in taraftarlarıdır. Şöyle demişlerdir: İmâmet halk arasında şûrâ iledir ve Müslümanların hayırlılarından iki kişiyle kurulur. Ali varken onlara biat etmekte ümmet hata etmiş olsa da Ebû Bekir ve Ömer imamdır; bu hata fısk derecesine varmaz. Böylece daha üstünü varken daha az üstün olanın imâmetini câiz görmüşlerdir. Osman, Talha, Zübeyr ve Âişe'yi ise tekfir etmişlerdir.
+L|Sem' (işitme)|Kulak deliğinin çukuruna yayılmış sinire konulan, sesin niteliğini almış havanın oraya ulaşmasıyla sesleri idrak eden kuvvettir.
+L|Semt|Üzerinde iki hayyizin bulunduğu tek bir doğru çizgidir.
+S|Semâî|Sözlükte işitmeye nisbet edilendir. Terim olarak, cüz'îlerini içeren küllî bir kaidesi zikredilmeyendir.
+D|Semâhat|Vâcip olmayanı lütuf olarak vermektir.
+T|Simsime|İbareye ve beyana sığmayacak kadar ince bir ma'rifettir.
+M|Sened|Men'in (itirazın) kendisine dayandığı şeydir; yani ister gerçekte ister soranın iddiasında olsun men'in yöneltilmesini doğrulayandır. Üç sîgası vardır: Birincisi "Bunu kabul etmiyoruz; niçin şöyle olması câiz olmasın?"; ikincisi "Bunun gerektiğini kabul etmiyoruz; ancak şöyle olsaydı gerekirdi"; üçüncüsü "Bunu kabul etmiyoruz; durum şöyleyken bu nasıl olur?"
+#117
++
+U|Sünnet|Sözlükte, beğenilsin beğenilmesin yoldur. Şeriatta, farz veya vâcip olmaksızın dinde takip edilen yoldur. Sünnet, Hz. Peygamber'in, bazen terk etmekle birlikte devam ettiği şeydir. Bu devam ibadet yoluyla ise sünen-i hüdâ, âdet yoluyla ise sünen-i zevâiddir. Sünen-i hüdâ, yerine getirilmesi dini tamamlayan ve terkine kerâhet veya isâet bağlananlardır. Sünen-i zevâid, yapılması güzel olup terkine kerâhet veya isâet bağlanmayanlardır; Hz. Peygamber'in kalkışı, oturuşu, giyimi ve yemesindeki tutumu gibi.
+U|Sünnet|Sözlükte âdettir. Şeriatta, Hz. Peygamber'den sâdır olan söz, fiil veya takrir ile, Hz. Peygamber'in vâcip olmaksızın devam ettiği şey arasında ortak bir lafızdır. İki türdür: Sünnet-i hüdâ, buna sünnet-i müekkede de denir; ezan, kāmet, revâtib sünnetler, bir görüşe göre ağza ve burna su vermek gibi. Hükmü, dünyada istenmesi bakımından vâcip gibidir; ancak vâcibi terk eden cezalandırılır, bunu terk eden cezalandırılmaz. Sünen-i zevâid, tek başına kılanın ezanı, misvak, namaz içinde ve dışında bilinen fiiller gibidir; terk eden cezalandırılmaz.
+D|Siyer|"Sîret"in çoğuludur; ister hayır ister şer olsun yol, tutum demektir. "Falanın sîreti övülür, falanın sîreti yerilir" denir.
+L|es-Senetü'ş-şemsiyye (güneş yılı)|Üç yüz altmış beş gündür.
+L|es-Senetü'l-kameriyye (ay yılı)|Üç yüz elli dört gün ve günün üçte biridir. Buna göre güneş yılı ay yılından on bir gün ve günün yirmi birde biri kadar fazladır.
+#118
+D|Suâl|Aşağıda olanın yukarıda olandan istemesidir.
+T|Sivâ|"Gayr"dır (başkadır). Taayyünleri bakımından a'yândır.
+T|Sevâ'|Hakk'ın halkta gizli olmasıdır; çünkü halkî taayyünler Yüce Hakk'ın örtüleridir ve Hak onların kendisinde onlara göre zâhirdir. Aynı zamanda halkın Hak'ta gizli olmasıdır; çünkü halkıyet, akledilen bir şey olup, kendisine göre zâhir olan müşâhede edilen Hakk'ın varlığında yokluğu üzere kalır.
+T|Sevâdü'l-vech fi'd-dâreyn (iki cihanda yüz karası)|Allah'ta tamamen fânî olmaktır; öyle ki sahibinin zâhirde ve bâtında, dünyada ve âhirette hiçbir varlığı kalmaz. Bu, hakikî fakr ve aslî yokluğa dönüştür. Bunun için "Fakr tamamlanınca o Allah'tır" demişlerdir.
+F|Sevm (pazarlık)|Satılacak malı, satışın karara bağlandığı bedelle istemektir.
+M|Önermede sûr|Konunun fertlerinin niceliğine delâlet eden lafızdır.
+#119
+T|Şâhid|Sözlükte hazır olandır. Sûfîlerin ıstılahında, insanın kalbinde hazır bulunan ve zikri ona galip gelen şeydir. Galip gelen ilim ise "şâhidü'l-ilm", Hak ise "şâhidü'l-Hak"tır.
+S|Şâz|Az veya çok bulunmasına bakılmaksızın, kıyasa aykırı olandır.
+H|Şâz hadis|Tek isnadı bulunan, sika olsun olmasın bir şeyhin tek kaldığı hadistir. Sika olmayandan gelen metrûktür, kabul edilmez; sikadan gelende tevakkuf edilir ve delil getirilmez.
+S|Şâz|İki türdür: Makbul şâz, kıyasa aykırı gelip fasih ve beliğ kimselerce kabul edilendir. Merdûd şâz, kıyasa aykırı gelip onlarca kabul edilmeyendir. Şâz, nâdir ve zayıf arasındaki fark: Şâz, Arap sözünde çok bulunur ama kıyasa aykırıdır; nâdir, az bulunur ama kıyasa uygundur; zayıf ise hükmü sübûta ulaşmayandır.
+F|Şübhe|Haram mı helâl mi olduğu kesin bilinmeyen şeydir.
+F|Fiilde şüphe|Delil olmayanı delil sanmakla sabit olan şüphedir; anne babasının ve eşinin câriyesiyle birleşmeyi helâl sanmak gibi.
+#120
+F|Mahalde şüphe|Zâtı itibarıyla haramlığı nefyeden bir delilin bulunmasıyla hâsıl olan şüphedir. Oğlunun câriyesiyle veya kinâyeli sözlerle boşanıp iddet bekleyen kadınla birleşmek gibi. Çünkü Hz. Peygamber "Sen ve malın babana aittir" buyurmuş, bazı sahâbîler de "Kinâyeler ric'î talâktır" demiştir. Yani engele bakmadan delile baktığımızda haramlığa aykırı olur.
+F|Mülkiyet şüphesi|Birleştiği kadını karısı veya câriyesi sanmasıdır.
+F|Öldürmede şibh-i amd|Silah olmayan ve silah yerine geçmeyen bir şeyle vurmayı kastetmektir. Bu Ebû Hanîfe'ye göredir. İki talebesine göre büyük taş veya büyük odunla vurursa amddir; şibh-i amd, kamçı, küçük değnek ve küçük taş gibi çoğunlukla öldürmeyen bir şeyle vurmayı kastetmektir.
+D|Şetm (sövme)|Başkasını, eksiklik ve hor görme içeren bir şeyle nitelemektir.
+T|Şecere (ağaç)|Küllî cisim heykelini yöneten insân-ı kâmildir. O, hakikati toplayan, incelikleri her şeye yayılandır. Ne vücûbî doğuya ne imkânî batıya ait, ikisi arasında bir ağaçtır. Kökü en aşağı yerde sabit, dalları en yüce göklerdedir. Cismanî parçaları kökleri, ruhânî hakikatleri dallarıdır. Hakikatinin cem' ehadiyetine mahsus olan ve onda "Ben, evet ben, âlemlerin Rabbi Allah'ım" sırrını doğuran zâtî tecelli de meyvesidir.
+D|Şecâat (yiğitlik)|Gazap kuvvetinde, tehevvür ile korkaklık arasında hâsıl olan hâldir. Kişi onunla girişmesi gereken işlere girişir; Müslümanların iki katını aşmadıkları sürece kâfirlerle savaşmak gibi.
+U|Şart|Bir şeyi bir şeye, birincisi bulununca ikincisi bulunacak şekilde bağlamaktır. Şöyle de denmiştir: Bir şeyin varlığının kendisine bağlı olduğu, mâhiyetinin dışında olan ve varlığında müessir olmayan şeydir. Yine: Hükmün sübûtunun kendisine bağlı olduğu şeydir.
+U|Şart|Sözlükte alâmettir; "eşrâtü's-sâa" (kıyamet alâmetleri) ve namazdaki "şurût" bundandır. Şeriatta, bulunduğunda hükmün, vâcip olma bakımından değil, bulunma bakımından kendisine izâfe edildiği şeydir.
+#121
++
+M|Şartıyye|İki önermeden oluşandır. Şöyle de denmiştir: Bir şeyin kendisine bağlı olduğu, mâhiyetine girmeyen ve onda müessir olmayan şeydir. Bağlı olana "meşrût", kendisine bağlı olunana "şart" denir. Namaz için abdest gibi: Abdest, namazın bağlı olduğu bir şarttır; namaza dahil değildir ve onda müessir değildir.
+F|Şirket|İki veya daha çok payın ayırt edilemeyecek şekilde karışmasıdır. Sonra bu isim, payların karışması bulunmasa da akid için kullanılmıştır.
+F|Şirketü'l-mülk|İki kişinin miras veya satın alma yoluyla bir mala (birlikte) malik olmasıdır.
+F|Şirketü'l-akd|Birinin "Seninle şu işte ortak oldum" demesi, diğerinin de kabul etmesidir. Dört türdür.
+F|Şirketü's-sanâi' ve't-tekabbül|İki terzi veya bir terzi ile bir boyacı gibi iki zanaatkârın ortak olup iş kabul etmeleridir; ücret aralarında olur.
+F|Şirketü'l-mufâvada|Vekâlet ve kefaleti içeren, mal, tasarruf ve din bakımından eşitlik bulunan ortaklıktır.
+F|Şirketü'l-inân|Kefaleti değil, yalnız vekâleti içeren ortaklıktır. Malda eşit olup kârda eşit olmamak veya tersi, malın bir kısmıyla ve farklı cinslerle sahih olur.
+F|Şirketü'l-vücûh|Malları olmaksızın, itibarlarıyla satın alıp satmak üzere ortak olmalarıdır; vekâleti içerir.
+F|Şer'|Sözlükte açıklamak ve ortaya çıkarmaktır. "Allah şunu şer' kıldı" denir; yani onu yol ve mezhep yaptı. "Meşraa" da bundandır.
+F|Şirb|Arazi ve başka şeyler için sudan düşen paydır.
+#122
+F|Şürb (içme)|(Şînin zammesiyle) çiğnenmesi mümkün olmayan bir şeyi aynıyla karnına ulaştırmaktır.
+D|Şer (kötülük)|Bir şeyin tabiata uygun olmamasıdır.
+K|Şerîat|Kulluğu üstlenmeyi emre uyarak yerine getirmektir. "Dindeki yoldur" da denmiştir.
+T|Şath|Üzerinde benlik ve iddia kokusu bulunan, ma'rifet ehlinden elde olmadan ve çalkantı içinde çıkan sözdür. Muhakkiklerin sürçmelerindendir. Çünkü ârifin açıkladığı hak bir iddiadır, ama ilâhî izin olmaksızın, kendini belli eden bir tarzdadır.
+A|Şatr|Beytin yarısını hazfetmektir; buna "meştûr" denir.
+A|Şiir|Sözlükte ilimdir. Terim olarak, kasıtlı olarak kafiyeli ve vezinli söylenen sözdür. Son kayıt "ellezî enkada zahrek ve refa'nâ leke zikrek" âyeti gibisini dışarıda bırakır; kafiyeli ve vezinlidir, ama şiir değildir, çünkü vezinli getirilmesi kasıtlı değildir. Mantıkçıların ıstılahında şiir, muhayyel öncüllerden oluşan kıyastır. Amacı, teşvik veya nefret ettirme yoluyla nefsin etkilenmesidir: "Şarap akan bir yakuttur, bal acı bir kusmuktur" gibi.
+L|Şuûr|Bir şeyi duyu yoluyla bilmektir.
+R|Şuaybiyye|Şuayb b. Muhammed'in taraftarlarıdır. Kader konusu dışında Meymûniyye gibidirler.
+F|Şüf'a|Ortaklık veya komşuluk sebebiyle, taşınmaza, alıcıya mal olduğu bedelle zorla malik olmaktır.
+K|Şefaat|Kendisine karşı suç işlenenden, günahları bağışlamasını istemektir.
+D|Şefkat|Himmeti insanlardan hoşa gitmeyen şeyi gidermeye harcamaktır.
+D|Şifâ|Hıltların itidale dönmesidir.
+#123
+D|Şükür|Dille, elle veya kalple olsun, nimete karşılık olan iyiliktir. Şöyle de denmiştir: İyilik edeni, iyiliğini anarak övmektir. Kul Allah'a şükreder, yani nimet olan ihsanını anarak O'nu över; Allah da kula şükreder, yani itaat olan iyiliğini kabul ederek onu över.
+D|eş-Şükrü'l-lugavî|Nimete karşılık dil, gönül ve uzuvlarla, yüceltmek ve ululamak üzere güzellikle nitelemektir.
+D|eş-Şükrü'l-örfî|Kulun, Allah'ın kendisine verdiği işitme, görme ve diğer bütün nimetleri yaratılış amacına harcamasıdır. Sözlükteki şükür ile örfî şükür arasında mutlak umum-husus vardır; örfî hamd ile örfî şükür arasında da böyledir. Sözlükteki hamd ile örfî hamd arasında bir yönden umum-husus vardır; sözlükteki hamd ile sözlükteki şükür ve örfî şükür ile sözlükteki hamd arasında da böyledir. Sözlükteki şükür ile örfî hamd arasında fark yoktur.
+L|Şekil|Küredeki gibi tek bir sınırın veya kare ve altıgen gibi çokgenlerde olduğu gibi birden çok sınırın miktarı kuşatması sebebiyle cisimde hâsıl olan hâldir. Aruzda şekl ise "fâilâtün"den ikinci ve yedinci harfi hazfetmektir; "feilâtü" kalır ve "eşkel" (meşkûl) denir.
++
+M|Şek|Şüphe edene göre biri diğerine tercih edilmeksizin iki çelişik arasında tereddüttür. Şöyle de denmiştir: İki tarafı eşit olandır; iki şey arasında durmak ve kalbin birine meyletmemesidir. Biri ötekine ağır basarsa zan, ötekini bırakırsa zann-ı gālibdir; bu da yakîn derecesindedir.
+T|Şekûr|Şükürden âciz olduğunu görendir. Şöyle de denmiştir: Kalbiyle, diliyle ve uzuvlarıyla, inanarak ve itiraf ederek şükrü yerine getirmek için gücünü harcayandır. Yine: Şâkir bollukta, şekûr belâda şükredendir; şâkir verilince, şekûr verilmeyince şükredendir.
+#124
++
+L|Şem (koklama)|Beynin ön tarafında, iki meme ucuna benzeyen iki çıkıntıya konulmuş, kokulu şeyin niteliğini almış havanın genze ulaşmasıyla kokuları idrak eden kuvvettir.
+L|Şems (güneş)|Gündüzleyin ışık veren bir gök cismidir.
+T|Şevk|Kalbin sevgiliye kavuşmayı şiddetle arzulamasıdır.
+T|Şevâhidü'l-Hak|Kâinatın hakikatleridir; çünkü onlar kendilerini var edene şahitlik ederler.
+F|Şehîd|Zulmen öldürülen, öldürülmesiyle mal (diyet) gerekmeyen ve irtisâs hâlinde olmayan (yaralandıktan sonra hayattan yararlanmayan) temiz ve ergen her Müslümandır.
+F|Şehâdet|Şeriatta, hâkim meclisinde, şehadet lafzıyla, başkasının bir diğeri üzerindeki hakkını görerek haber vermektir. Haber vermeler üçtür: Başkasının diğeri üzerindeki hakkını haber vermek şehadettir; haber verenin başkası üzerindeki hakkını haber vermesi davadır; bunun tersi ikrardır.
+T|Şühûd|Hakk'ı Hak ile görmektir.
+D|Şehvet|Nefsin, kendisine uygun olanı istemek üzere hareket etmesidir.
+D|Şehâmet|Güzel anılmayı getiren büyük işlere girişmeye düşkün olmaktır.
+T|Şeytanat|Mudill (saptıran) isminin mazharlarını kapsayan küllî bir mertebedir.
+R|Şîa|Hz. Ali'ye taraftar olanlardır. Resûlullah'tan sonra imamın o olduğunu söylemiş, imâmetin ondan ve evlâdından çıkmayacağına inanmışlardır.
+#125
+R|Şeybâniyye|Şeybân b. Seleme'nin taraftarlarıdır. Cebri savunmuş, kaderi (kulun kudretini) nefyetmişlerdir.
+K|Şey'|Sözlükte, Sîbeveyhi'ye göre bilinmeye ve hakkında haber verilmeye elverişli olandır. Şöyle de denmiştir: Varlıktan ibarettir; araz olsun cevher olsun bütün var edilenlerin adıdır, bilinmesi ve hakkında haber verilmesi sahihtir. Terim olarak, dışta gerçekleşmiş sabit mevcuttur.
+#126
+D|Sâlih|Her bozukluktan arınmış olandır.
+D|Sâika (yıldırım)|Ateşle birlikte olan sestir. "İnsanın bayılmasına veya ölmesine yol açabilecek şiddetli gök gürültüsüdür" de denmiştir.
+R|Sâlihiyye|es-Sâlihî'nin taraftarlarıdır. İlim, kudret, işitme ve görmenin ölüde bulunmasını ve cevherin bütün arazlardan hâlî olmasını câiz görmüşlerdir.
+T|Sabır|Belânın acısından Allah'a değil, Allah'tan başkasına şikâyeti terk etmektir. Çünkü Yüce Allah, Eyyûb'u, zararın giderilmesi için "Başıma bu dert geldi; sen merhametlilerin en merhametlisisin" diye dua etmesine rağmen "Biz onu sabırlı bulduk" diyerek sabırla övmüştür. Bundan anladık ki kulun, derdinin giderilmesi için Yüce Allah'a dua etmesi sabrına zarar vermez. (Dua etmelidir ki) Yüce Allah'a karşı direniyor ve zorluklarına dayanma iddiasında bulunuyor gibi olmasın. Yüce Allah "Andolsun, onları azapla yakaladık da Rablerine boyun eğmediler, yalvarmıyorlar da" buyurmuştur. Kazâya rızaya, ne Allah'a ne başkasına şikâyet zarar verir; o ancak hükmedilen şeye (makzî) rızaya zarar verir. Biz ise hükmedilen şeye razı olmakla muhatap kılınmadık. Zarar, hükmedilen şeydir; kul razı olsun olmasın ona hükmedilmiştir. Hz. Peygamber'in buyurduğu gibi: "Hayır bulan Allah'a hamdetsin, başkasını bulan kendinden başkasını kınamasın." Kazâya rıza ise, kulun efendisinin hükmüne razı olması gerektiği için lâzımdır.
+#127
+D|Sıhhat|Fiillerin, yerlerinden sağlam olarak çıkmasını sağlayan hâl veya melekedir. Fakihlere göre, ibadetlerde fiilin kazâyı düşürmesi, muamelelerde ise şer'an kendisinden istenen sonuçların ona bağlanmasıdır. Karşısında butlân vardır.
++
+T|Sahv (ayıklık)|Ârifin, gaybetinden ve duyumunun kaybolmasından sonra duyumsamaya dönmesidir.
+S|Sahîh|Fâ, ayn ve lâmın karşılığında illet harfi, hemze ve tekrar bulunmayan kelimedir. Nahivcilere göre sonunda illet harfi bulunmayan isimdir.
+F|İbadet ve muamelelerde sahih|Hüküm bakımından muteber olacak şekilde rükünleri ve şartları bir araya gelendir.
+D|Sahîh|Kendisine güvenilen şeydir.
+H|Hadisin sahihi|"el-Hadîsü's-sahîh" maddesinde geçmiştir.
+H|Sahâbî|Örfte, Hz. Peygamber'i gören ve ondan rivayet etmese bile onunla sohbeti uzun süren kimsedir. "Uzun sürmese de" denmiştir.
+D|Sıdk (doğruluk)|Sözlükte hükmün gerçeğe uymasıdır. Hakikat ehlinin ıstılahında, helâk olunacak yerlerde hakkı söylemektir. Şöyle de denmiştir: Seni yalandan başka bir şeyin kurtarmayacağı yerde doğru söylemendir. Kuşeyrî şöyle demiştir: Sıdk, hâllerinde karışıklık, inancında şüphe, amellerinde kusur bulunmamasıdır. Yine: Yalanın zıddıdır; haber verilen şeyi olduğu gibi açıklamaktır.
+T|Sıddîk|Diliyle ortaya koyduğu hiçbir şeyi, kalbi ve ameliyle gerçekleştirmeden bırakmayandır.
+F|Sadaka|Kendisiyle Yüce Allah'tan sevap aranan bağıştır.
+A|Sadr|Beytin birinci mısraının ilk cüzüdür.
+F|Sarf|Sözlükte itmek ve geri çevirmektir. Şeriatta, para cinslerinin birbiriyle satışıdır.
