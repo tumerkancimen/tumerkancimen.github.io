@@ -90,6 +90,7 @@ fs.writeFileSync(path.join(ROOT, 'fark/index.html'), page({
 .f-card blockquote{margin:0;padding:7px 12px;border-radius:8px;background:var(--bg);border-inline-start:3px solid var(--accent);font:400 1.12rem/1.9 var(--ar);color:var(--ink);direction:rtl;text-align:right}
 .f-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}.f-foot div{display:flex;gap:6px;flex-wrap:wrap}
 .f-src{font-size:.82rem;color:var(--muted)}
+.f-tdv{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;font-size:.86rem;color:var(--muted)}.f-tdv a{display:inline-flex;align-items:center;min-height:32px;color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--border-gold)}@media(pointer:coarse){.f-tdv a{min-height:40px}}
 .f-btn{cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);border-radius:7px;padding:4px 10px;min-height:32px;font:600 .78rem var(--ui);display:inline-flex;align-items:center;gap:4px;transition:border-color .15s ease,color .15s ease,background .15s ease}.f-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}@media(pointer:coarse){.f-btn{min-height:40px}}
 .f-ara{flex:1 1 100%}.f-ara .inp{flex:0 1 280px}.f-ara b{color:var(--ink)}@media(max-width:768px){.f-ara .inp{flex:1 1 100%}.f-kon .pill-btn{min-height:40px}}
 .tool-spotlight>div:first-child{flex:1 1 420px;min-width:0}.tool-spotlight-ar{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;width:fit-content}.tool-spotlight-ar i{font-style:normal;color:var(--accent);font-size:.7em}.tool-spotlight-meta b{color:var(--ink)}
@@ -125,7 +126,7 @@ ${SECME.map((x) => `    <article class="f-card" id="${esc(x.id)}">
     <section class="f-quiz" aria-label="Kendini sına"><div class="f-ust"><span class="f-cat">Hangi kelime?</span><span class="f-puan" id="qPuan">0/0</span></div><p id="qText"></p><div class="f-ops" id="qOps"></div><div class="f-cevap" id="qRes" role="status"></div><button type="button" class="pill-btn is-accent" id="qNext">Sonraki soru</button></section>
   </div>`,
   scripts: `<script>window.FARK_GRUP=${JSON.stringify(GRUP.map((g) => g[1]))}</script>
-<script src="fark.js?v=4"></script>`,
+<script src="fark.js?v=5"></script>`,
   ld: { '@context': 'https://schema.org', '@graph': [appLd('fark', "Mâ'l-fark", farkDesc), { '@type': 'DefinedTermSet', name: "Mâ'l-fark: Yakın Anlamlı Arapça Kelimeler", url: 'https://tumerkancimen.com/fark/', hasDefinedTerm: SECME.map((x) => ({ '@type': 'DefinedTerm', name: `${x.a} / ${x.b}`, alternateName: `${x.at} ile ${x.bt}`, description: x.tr })) }] }
 }));
 console.log(`Üretildi: fark/ (${D.length} fark)`);
