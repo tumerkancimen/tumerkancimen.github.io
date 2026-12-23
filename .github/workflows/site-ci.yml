@@ -22,5 +22,7 @@ jobs:
           python-version: "3.12"
       - name: JS, i18n, sitemap, JSON-LD ve iç link kontrolü
         run: node scripts/check-site.mjs
+      - name: Aruz aracı bilinen beyitlerle sınama
+        run: node scripts/test-aruz.mjs
       - name: aibic gönderi listesi eşleşmesi
         run: python3 aibic/uret.py --kontrol

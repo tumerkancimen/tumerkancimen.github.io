@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Gerçek verilerden (belagat/data-core.js, yds-yokdil-arapca KD.js & G.js)
-// Google'da indekslenebilir 4 statik rehber sayfası üretir:
+// Google'da indekslenebilir statik rehber sayfası üretir:
 //   rehber/index.html
 //   rehber/belagat-sanatlari.html
 //   rehber/yds-arapca-edatlar-baglaclar.html
@@ -378,7 +378,96 @@ const gHtml = pageShell({
 });
 fs.writeFileSync(path.join(OUT_DIR, 'yds-arapca-dilbilgisi-ozeti.html'), gHtml, 'utf8');
 
-// 4) rehber/index.html
+// 4) rehber/ucretsiz-yds-arapca-deneme.html
+const B = loadVm(path.join(YDS_DIR, 'js', 'data', 'META.js')).YDS_META;
+const TOTAL_Q = (B.Q_LEN + B.B_LEN).toLocaleString('tr-TR');
+const YDS = 'https://tumerkancimen.com/yds-yokdil-arapca/';
+const guideLd = (slug, headline, description, faq, extra = []) => ({
+  '@context': 'https://schema.org',
+  '@graph': [{ '@type': 'Article', headline, description, inLanguage: ['tr', 'ar'], datePublished: '2026-12-23', dateModified: '2026-12-23', mainEntityOfPage: `https://tumerkancimen.com/rehber/${slug}`, author: personRef, publisher: personRef }, makeFaqLd(faq), ...extra]
+});
+const dnFaq = [
+  ['Ücretsiz YDS Arapça denemesi nerede çözülür?', `Aibic YDS Arapça'da 80 soruluk, 180 dakikalık süreli deneme ve ${TOTAL_Q} açıklamalı soru ücretsizdir. Tarayıcıda açılır, üyelik istemez.`],
+  ['Sorular ÖSYM soruları mı?', "Hayır, uygulama ÖSYM ile bağlantılı değildir. Resmî çıkmış sorular ve sınav bilgisi için ÖSYM'nin sitesine bakılmalıdır."],
+  ['YÖKDİL Arapçaya da uygun mu?', 'Kelime, bağlaç, dil bilgisi ve paragraf çalışmaları YÖKDİL için de işe yarar. Süreli deneme YDS düzenindedir.'],
+  ['İnternetsiz çalışır mı?', 'Site bir kez açıldıktan sonra çevrimdışı da kullanılabilir. Android için ayrıca APK vardır.']
+];
+const dnDesc = `Ücretsiz YDS Arapça deneme: 80 soru, 180 dakika, ${TOTAL_Q} açıklamalı soru. Üyeliksiz, tarayıcıda. Deneme nasıl çözülür, yanlışlar nasıl çalışılır?`;
+fs.writeFileSync(path.join(OUT_DIR, 'ucretsiz-yds-arapca-deneme.html'), pageShell({
+  slug: 'ucretsiz-yds-arapca-deneme.html', title: 'Ücretsiz YDS Arapça Deneme Sınavı ve Soru Bankası', desc: dnDesc,
+  eyebrow: 'YDS & YÖKDİL Arapça', h1: 'Ücretsiz YDS Arapça deneme sınavı',
+  lead: `Aibic YDS Arapça'da 80 soruluk süreli deneme ve ${TOTAL_Q} açıklamalı soru var. Ücretsiz, üyelik istemez.`,
+  jsonLd: guideLd('ucretsiz-yds-arapca-deneme.html', 'Ücretsiz YDS Arapça Deneme Sınavı ve Soru Bankası', dnDesc, dnFaq),
+  bodyHtml: `  <div class="guide-cta"><div><strong>80 soru, 180 dakika</strong><p>Süreyi başlat, bitince yanlışlarının açıklamasını oku.</p></div><a class="guide-cta-btn" href="${YDS}#deneme">Denemeyi aç →</a></div>
+  <h2>Neler var?</h2>
+  <div class="guide-tbl-wrap"><table class="guide-tbl"><tbody>
+    <tr><th scope="row">Süreli deneme</th><td>YDS düzeninde 80 soru, 180 dakika</td></tr>
+    <tr><th scope="row">Soru bankası</th><td>A1'den C1'e ${TOTAL_Q} soru; her soruda doğru şıkkın açıklaması</td></tr>
+    <tr><th scope="row">Kalıp Avcısı</th><td>${KD.fiil.length} harf-i cerli fiil, ${KD.edat.length} edat ve ${KD.bag.length} bağlaç, sınavlardaki sıklığıyla</td></tr>
+    <tr><th scope="row">Yanlış defteri</th><td>Yanlışların aralıklı tekrarla yeniden önüne gelir</td></tr>
+  </tbody></table></div>
+  <h2>Denemeden en çok nasıl yararlanılır?</h2>
+  <ol>
+    <li><strong>İlk denemeyi eksiklerini görmek için çöz.</strong> Puana değil, hangi soru türünde zaman kaybettiğine bak.</li>
+    <li><strong>Süreyi durdurma.</strong> 80 soruya 180 dakika, soru başına ortalama 2 dakika 15 saniye demektir. Kelime sorularında kazandığın süreyi paragraflara bırak.</li>
+    <li><strong>Yanlışları türüne göre ayır.</strong> Kelime mi, bağlaç mı, yoksa paragrafı mı anlamadın? Her birinin çalışması farklıdır.</li>
+    <li><strong>Yeni denemeden önce yanlışları tekrar çöz.</strong> Aynı hatayı yapıyorsan sorun konudadır, sürede değil.</li>
+  </ol>
+  <h2>Önce neye çalışmalı?</h2>
+  <p>Başlangıç için <a href="yds-arapca-edatlar-baglaclar.html">en sık çıkan edatlar, bağlaçlar ve fiiller</a> ile <a href="yds-arapca-dilbilgisi-ozeti.html">17 dil bilgisi konusu</a> yeterlidir. Sonra soru bankasında seviyeni bul.</p>
+  ${faqBlock(dnFaq)}`
+}), 'utf8');
+
+// 5) rehber/arapca-irab-nasil-yapilir.html
+const irFaq = [
+  ["İ'râb nedir?", "İ'râb, kelimenin cümledeki görevine göre sonunun değişmesi ve bu değişimin gösterilmesidir. İ'râb yapmak, kelimenin görevini, hâlini ve alametini söylemektir."],
+  ["Harekesiz metnin i'râbı yapılabilir mi?", "Yapılabilir, ama önce cümleyi anlamak gerekir. Aynı yazılış birden çok okunuşa açıksa her okunuşun i'râbı ayrı olur."],
+  ["İ'râbı otomatik yapan ücretsiz araç var mı?", "Aibic İ'râb Motoru cümleyi öge öge çözümler ve ücretsizdir. Yapay zekâ ile çalıştığı için sonucu bir nahiv kaynağından kontrol etmek gerekir."]
+];
+const irEx = [
+  ['ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ', 'Öğrenci okula gitti.', [['ذَهَبَ', 'فعل ماضٍ مبني على الفتح', 'Fetha üzere mebnî mâzî fiil'], ['الطَّالِبُ', 'فاعل مرفوع وعلامة رفعه الضمة الظاهرة', 'Fâil; merfû, alameti görünen damme'], ['إِلَى', 'حرف جر مبني على السكون', 'Harf-i cer'], ['الْمَدْرَسَةِ', 'اسم مجرور بإلى وعلامة جره الكسرة الظاهرة', 'İlâ ile mecrûr, alameti kesre']]],
+  ['إِنَّ الْعِلْمَ نُورٌ', 'Şüphesiz ilim nurdur.', [['إِنَّ', 'حرف توكيد ونصب مبني على الفتح', 'Te\'kîd ve nasb harfi'], ['الْعِلْمَ', 'اسم إنّ منصوب وعلامة نصبه الفتحة الظاهرة', 'İnne\'nin ismi; mansûb, alameti fetha'], ['نُورٌ', 'خبر إنّ مرفوع وعلامة رفعه الضمة الظاهرة', 'İnne\'nin haberi; merfû, alameti damme']]],
+  ['كَانَ الْجَوُّ بَارِدًا', 'Hava soğuktu.', [['كَانَ', 'فعل ماضٍ ناقص مبني على الفتح', 'Nâkıs mâzî fiil'], ['الْجَوُّ', 'اسم كان مرفوع وعلامة رفعه الضمة الظاهرة', 'Kâne\'nin ismi; merfû, alameti damme'], ['بَارِدًا', 'خبر كان منصوب وعلامة نصبه الفتحة الظاهرة', 'Kâne\'nin haberi; mansûb, alameti fetha']]]
+];
+const irDesc = "Arapça i'râb nasıl yapılır? Dört adımda yöntem, i'râb alametleri tablosu ve kelime kelime çözülmüş üç örnek cümle. Ücretsiz İ'râb Motoru ile dene.";
+fs.writeFileSync(path.join(OUT_DIR, 'arapca-irab-nasil-yapilir.html'), pageShell({
+  slug: 'arapca-irab-nasil-yapilir.html', title: "Arapça İ'râb Nasıl Yapılır? Adım Adım, Örneklerle", desc: irDesc,
+  eyebrow: 'Nahiv', h1: "Arapça i'râb nasıl yapılır?",
+  lead: "Her kelimede dört soru sor: Türü ne, görevi ne, hâli ne, alameti ne?",
+  jsonLd: guideLd('arapca-irab-nasil-yapilir.html', "Arapça İ'râb Nasıl Yapılır?", irDesc, irFaq),
+  bodyHtml: `  <h2>Dört adım</h2>
+  <ol>
+    <li><strong>Türünü bul.</strong> Kelime isim mi, fiil mi, harf mi? Harflerin hepsi mebnîdir, sonları değişmez.</li>
+    <li><strong>Görevini bul.</strong> Fâil mi, mef'ûl mü, mübtedâ mı, haber mi? Bunun için önce cümlenin anlamını kur.</li>
+    <li><strong>Hâlini söyle.</strong> Görev hâli belirler: fâil merfû, mef'ûlün bih mansûb, muzâfun ileyh mecrûrdur.</li>
+    <li><strong>Alametini göster.</strong> Hâl hangi işaretle belli oluyor? Damme, fetha, kesre ya da onların yerine geçen bir harf.</li>
+  </ol>
+  <h2>İ'râb alametleri</h2>
+  <div class="guide-tbl-wrap"><table class="guide-tbl"><thead><tr><th>Kelime türü</th><th>Ref'</th><th>Nasb</th><th>Cer</th></tr></thead><tbody>
+    <tr><td>Müfred isim</td><td>Damme</td><td>Fetha</td><td>Kesre</td></tr>
+    <tr><td>Müsennâ</td><td>Elif</td><td>Yâ</td><td>Yâ</td></tr>
+    <tr><td>Cem'-i müzekker sâlim</td><td>Vâv</td><td>Yâ</td><td>Yâ</td></tr>
+    <tr><td>Cem'-i müennes sâlim</td><td>Damme</td><td>Kesre</td><td>Kesre</td></tr>
+    <tr><td>Beş isim (muzâf iken)</td><td>Vâv</td><td>Elif</td><td>Yâ</td></tr>
+    <tr><td>Gayr-i munsarif</td><td>Damme</td><td>Fetha</td><td>Fetha (el takısı almamış ve muzâf değilse)</td></tr>
+  </tbody></table></div>
+  <h2>Çözülmüş örnekler</h2>
+  ${irEx.map(([ar, tr, rows]) => `<h3 class="guide-ar" lang="ar" dir="rtl">${ar}</h3>
+  <p>${esc(tr)}</p>
+  <div class="guide-tbl-wrap"><table class="guide-tbl"><thead><tr><th>Kelime</th><th>İ'râbı</th><th>Türkçesi</th></tr></thead><tbody>
+    ${rows.map(([w, i, t]) => `<tr><td class="guide-ar" lang="ar" dir="rtl">${w}</td><td class="guide-ar" style="font-size:18px" lang="ar" dir="rtl">${i}</td><td>${esc(t)}</td></tr>`).join('\n    ')}
+  </tbody></table></div>`).join('\n  ')}
+  <div class="guide-cta"><div><strong>Kendi cümleni dene</strong><p>İ'râb Motoru ücretsizdir. Yapay zekâ ile çalışır; sonucu bir nahiv kaynağından kontrol et.</p></div><a class="guide-cta-btn" href="https://tumerkancimen.com/irab-motoru/">İ'râb Motoru'nu aç →</a></div>
+  <h2>Sık yapılan hatalar</h2>
+  <ul>
+    <li><strong>Cümleyi anlamadan i'râba başlamak.</strong> Görev anlamdan çıkar.</li>
+    <li><strong>Cem'-i müennes sâlime nasbda fetha vermek.</strong> Alameti kesredir: <span class="guide-ar" lang="ar" dir="rtl">رَأَيْتُ الطَّالِبَاتِ</span></li>
+    <li><strong>Mebnî kelimeye görünen alamet aramak.</strong> Zamirler ve işaret isimlerinin çoğu mahallen i'râb alır.</li>
+  </ul>
+  ${faqBlock(irFaq)}`
+}), 'utf8');
+
+// 6) rehber/index.html
 const idxHtml = pageShell({
   slug: 'index.html',
   title: 'Arapça Belâgat ve YDS/YÖKDİL Rehberleri — Tümerkan Çimen',
@@ -415,9 +504,21 @@ const idxHtml = pageShell({
       <p style="margin:0;font-size:15px">İnne ve kâne kardeşlerinden sayılara, şart üslubundan meçhul çatıya 17 çekirdek gramer konusu ve ipuçları.</p>
       <span class="guide-mini-link" style="width:fit-content;margin-top:4px">Rehberi aç →</span>
     </a>
+    <a class="guide-card" href="ucretsiz-yds-arapca-deneme.html">
+      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Deneme</span>
+      <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">Ücretsiz YDS Arapça Deneme</strong>
+      <p style="margin:0;font-size:15px">80 soruluk süreli deneme, açıklamalı soru bankası ve denemeden yararlanma yolu.</p>
+      <span class="guide-mini-link" style="width:fit-content;margin-top:4px">Rehberi aç →</span>
+    </a>
+    <a class="guide-card" href="arapca-irab-nasil-yapilir.html">
+      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Nahiv</span>
+      <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">Arapça İ'râb Nasıl Yapılır?</strong>
+      <p style="margin:0;font-size:15px">Dört adımda yöntem, i'râb alametleri tablosu ve çözülmüş üç cümle.</p>
+      <span class="guide-mini-link" style="width:fit-content;margin-top:4px">Rehberi aç →</span>
+    </a>
     <div class="guide-card" style="border-color:rgba(227,161,91,.28);background:rgba(227,161,91,.06)">
       <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Etkileşimli Ekosistem</span>
-      <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">5 Aibic Web Aracı</strong>
+      <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">8 Aibic Web Aracı</strong>
       <p style="margin:0;font-size:15px">Rehberlerdeki her Arapça örneği tek tıkla İ'râb Motoru'nda çözümleyin veya ilgili çalışma aracına geçin.</p>
       <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px">
         <a class="guide-mini-link" href="https://tumerkancimen.com/yds-yokdil-arapca/">YDS Arapça</a>
@@ -425,6 +526,9 @@ const idxHtml = pageShell({
         <a class="guide-mini-link" href="../belagat/">Belâgat</a>
         <a class="guide-mini-link" href="../lehce/">Lehçe</a>
         <a class="guide-mini-link" href="../harita/">Harita</a>
+        <a class="guide-mini-link" href="../fark/">Mâ'l-fark</a>
+        <a class="guide-mini-link" href="../aruz/">Aruz</a>
+        <a class="guide-mini-link" href="../kunnase/">Künnâşe</a>
       </div>
     </div>
   </div>`
