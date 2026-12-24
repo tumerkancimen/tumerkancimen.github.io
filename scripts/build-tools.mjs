@@ -69,9 +69,11 @@ const SECME = D.filter((x) => x.o);
 // Sekiz ana konu: kitabın bölümlerini (BOL sırası) düğmelerde toplar
 const GRUP = [['Dil ve yazı', [0, 27]], ['Bilgi ve düşünme', [1, 2]], ['Duygu ve irade', [5, 17, 18, 20, 21, 22]], ['Din ve ahlâk', [12, 14, 15, 16]], ['Güç ve yönetim', [3, 11, 13]], ['İnsan ve toplum', [10, 24, 25, 26]], ['Varlık ve zaman', [4, 6, 7, 8, 9, 19, 23, 28]], ['Çeşitli', [29]]];
 if (GRUP.flatMap((g) => g[1]).sort((a, b) => a - b).join() !== BOL.map((_, k) => k).join()) throw new Error('Konu grupları bölümlerle uyuşmuyor');
+// x.t: iki kelimenin kitaptaki tarifi, sırayla [Arapça ibare, Türkçesi, başka babdan alındıysa sayfası]; 0 = kitapta ayrı tarifi yok
+const tarifler = (x) => `<div class="f-tar">${[[x.at, x.a], [x.bt, x.b]].map(([t, a], i) => { const m = x.t[i]; return `<section><h3>${esc(t)} <span lang="ar">${a}</span></h3>${m ? `<blockquote lang="ar">${m[0]}</blockquote><p>${esc(m[1])}</p>${m[2] ? `<small>Aynı kitap, s. ${m[2]}</small>` : ''}` : '<p class="f-yok">Kitap bu kelimeyi ayrıca tarif etmiyor.</p>'}</section>`; }).join('')}</div>`;
 const farkIds = new Set();
 for (const x of D) {
-  if (!BOL[x.k] || !x.a || !x.b || !x.at || !x.bt || !x.q || !x.s || !x.p || !x.tr || !x.id) throw new Error('Eksik kayıt: ' + JSON.stringify(x));
+  if (!BOL[x.k] || !x.a || !x.b || !x.at || !x.bt || !(x.t?.length === 2 && x.t.some(Boolean) && x.t.every((t) => t === 0 || (t[0] && t[1]))) || !x.s || !x.p || !x.tr || !x.id) throw new Error('Eksik kayıt: ' + JSON.stringify(x));
   if (farkIds.has(x.id)) throw new Error('Yinelenen id: ' + x.id); farkIds.add(x.id);
 }
 const farkDesc = `Yakın anlamlı Arapça kelimeler arasında ${D.length} fark: ilim ile ma'rifet, hamd ile şükür, havf ile haşyet. Her fark Ebû Hilâl el-Askerî'nin el-Furûku'l-luğaviyye'sinden sayfa numarasıyla.`;
@@ -88,6 +90,10 @@ fs.writeFileSync(path.join(ROOT, 'fark/index.html'), page({
 .f-pair{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 10px;margin-left:auto;direction:rtl;font:400 1.5rem/1.7 var(--ar);color:var(--accent)}.f-pair i{font-style:normal;font-size:.8rem;color:var(--muted)}
 .f-card p{margin:0;font-size:.98rem;color:var(--ink-soft)}
 .f-card blockquote{margin:0;padding:7px 12px;border-radius:8px;background:var(--bg);border-inline-start:3px solid var(--accent);font:400 1.12rem/1.9 var(--ar);color:var(--ink);direction:rtl;text-align:right}
+.f-tar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(max-width:1100px){.f-tar{grid-template-columns:minmax(0,1fr)}}
+.f-tar section{display:flex;flex-direction:column;gap:6px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.f-tar h3{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0;font:700 1rem/1.35 var(--serif);color:var(--ink)}.f-tar h3 span{font:400 1.25rem/1.5 var(--ar);color:var(--accent);direction:rtl}
+.f-tar blockquote{padding:0 10px 0 0;border-radius:0;background:none;line-height:1.85}.f-tar small{font-size:.78rem;color:var(--muted)}.f-tar .f-yok{font-style:italic;color:var(--muted)}.f-ozet b{color:var(--ink)}
 .f-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}.f-foot div{display:flex;gap:6px;flex-wrap:wrap}
 .f-src{font-size:.82rem;color:var(--muted)}
 .f-tdv{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;font-size:.86rem;color:var(--muted)}.f-tdv a{display:inline-flex;align-items:center;min-height:32px;color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--border-gold)}@media(pointer:coarse){.f-tdv a{min-height:40px}}
@@ -114,19 +120,19 @@ fs.writeFileSync(path.join(ROOT, 'fark/index.html'), page({
 ${SECME.map((x) => `    <article class="f-card" id="${esc(x.id)}">
       <span class="f-cat">${esc(BOL[x.k])}</span>
       <div class="f-bas"><h2>${esc(x.at)} <i>ile</i> ${esc(x.bt)}</h2><div class="f-pair" lang="ar"><span>${x.a}</span><i aria-hidden="true">❖</i><span>${x.b}</span></div></div>
-      <p>${esc(x.tr)}</p>
-      <blockquote lang="ar">${x.q}</blockquote>
+      ${tarifler(x)}
+      <p class="f-ozet"><b>Fark:</b> ${esc(x.tr)}</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. ${x.s}</span><div><a class="f-btn" href="https://shamela.ws/book/10414/${x.p}" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>`).join('\n')}
   </div>
   <p class="f-more"><button type="button" class="pill-btn is-accent" id="fm" hidden>Daha fazla göster</button></p>
-  <p class="f-note">Türkçe açıklamalar özetle aktarımdır, birebir tercüme değildir. Arapça cümleler Şâmile'deki metinden harekesiz alındı; açık dizgi hataları eserin Şâmile'deki öteki baskısına bakılarak düzeltildi. Kelâm konularındaki ayrımlar müellifin kendi görüşüdür. el-Askerî'nin ayrımları her metinde aynen geçerli olmayabilir; kendisi de yakın kelimelerin birbirinin yerine kullanıldığını söyler. <a href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener">Merak ettiğin çifti @aibic.tr'ye yaz ↗</a></p>
+  <p class="f-note">Her kartta iki kelimenin tarifi kitaptaki ibaresiyle verilir. Kitap bir kelimeyi o babda tarif etmeyip başka babda tarif ediyorsa oradan alındı ve sayfası yazıldı; “…” atlanan yeri gösterir. Tariflerin Türkçesi ve “Fark” satırı özetle aktarımdır, birebir tercüme değildir. Arapça cümleler Şâmile'deki metinden harekesiz alındı; açık dizgi hataları eserin Şâmile'deki öteki baskısına bakılarak düzeltildi. Kelâm konularındaki ayrımlar müellifin kendi görüşüdür. el-Askerî'nin ayrımları her metinde aynen geçerli olmayabilir; kendisi de yakın kelimelerin birbirinin yerine kullanıldığını söyler. <a href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener">Merak ettiğin çifti @aibic.tr'ye yaz ↗</a></p>
   </div>
   <div id="secSina" role="tabpanel" aria-labelledby="tab-sina" hidden>
     <section class="f-quiz" aria-label="Kendini sına"><div class="f-ust"><span class="f-cat">Hangi kelime?</span><span class="f-puan" id="qPuan">0/0</span></div><p id="qText"></p><div class="f-ops" id="qOps"></div><div class="f-cevap" id="qRes" role="status"></div><button type="button" class="pill-btn is-accent" id="qNext">Sonraki soru</button></section>
   </div>`,
   scripts: `<script>window.FARK_GRUP=${JSON.stringify(GRUP.map((g) => g[1]))}</script>
-<script src="fark.js?v=5"></script>`,
+<script src="fark.js?v=6"></script>`,
   ld: { '@context': 'https://schema.org', '@graph': [appLd('fark', "Mâ'l-fark", farkDesc), { '@type': 'DefinedTermSet', name: "Mâ'l-fark: Yakın Anlamlı Arapça Kelimeler", url: 'https://tumerkancimen.com/fark/', hasDefinedTerm: SECME.map((x) => ({ '@type': 'DefinedTerm', name: `${x.a} / ${x.b}`, alternateName: `${x.at} ile ${x.bt}`, description: x.tr })) }] }
 }));
 console.log(`Üretildi: fark/ (${D.length} fark)`);
