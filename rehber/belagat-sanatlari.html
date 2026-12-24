@@ -14,34 +14,35 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0C0906">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261236">
+<script src="../assets/aibic-theme.js?v=20261240"></script>
+<link rel="stylesheet" href="../assets/style.css?v=20261240">
 <link rel="stylesheet" href="../assets/amiri.css?v=20261217">
 <style>
 .guide-body{color:var(--ink-soft);line-height:1.75;font-size:17px}
 .guide-body h2{font-family:var(--serif);color:var(--ink);font-size:clamp(24px,3vw,32px);margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.guide-body h3{font-family:var(--serif);color:var(--gold-bright,#F2C083);font-size:21px;margin:26px 0 8px}
-.guide-cta{margin:28px 0;padding:22px 24px;border-radius:16px;border:1px solid rgba(227,161,91,.35);background:rgba(227,161,91,.07);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.guide-body h3{font-family:var(--serif);color:var(--gold-bright);font-size:21px;margin:26px 0 8px}
+.guide-cta{margin:28px 0;padding:22px 24px;border-radius:16px;border:1px solid rgba(var(--gold-rgb), .35);background:rgba(var(--gold-rgb), .07);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
 .guide-cta p{margin:4px 0 0;color:var(--ink-soft);font-size:15px}
-.guide-cta-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:#E3A15B;color:#1A1008;font:600 14px/1.2 var(--ui,system-ui,sans-serif);text-decoration:none;white-space:nowrap}
-.guide-cta-btn:hover{background:#F2C083}
+.guide-cta-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:var(--gold);color:var(--on-gold);font:600 14px/1.2 var(--ui,system-ui,sans-serif);text-decoration:none;white-space:nowrap}
+.guide-cta-btn:hover{background:var(--gold-bright)}
 .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 28px}
 @media(max-width:760px){.guide-grid{grid-template-columns:1fr}}
-.guide-card{padding:18px 20px;border-radius:14px;border:1px solid var(--line,rgba(243,233,219,.13));background:var(--paper,#17100B);display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
-a.guide-card:hover{border-color:#E3A15B}
+.guide-card{padding:18px 20px;border-radius:14px;border:1px solid var(--line,rgba(var(--cream-rgb), .13));background:var(--paper);display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
+a.guide-card:hover{border-color:var(--gold)}
 .guide-card-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.guide-ar{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:22px;color:#F2C083;direction:rtl;line-height:1.8}
-.guide-ex{padding:10px 12px;border-radius:10px;border:1px solid rgba(243,233,219,.12);background:rgba(227,161,91,.06);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.guide-mini-link{display:inline-flex;align-items:center;padding:4px 10px;border-radius:7px;border:1px solid rgba(227,161,91,.35);color:#F2C083;font:600 12px/1.2 var(--ui,system-ui,sans-serif);text-decoration:none;white-space:nowrap}
-.guide-mini-link:hover{background:rgba(227,161,91,.16)}
-.guide-tbl-wrap{overflow-x:auto;margin:14px 0 28px;border:1px solid var(--line,rgba(243,233,219,.13));border-radius:14px;background:var(--paper,#17100B)}
+.guide-ar{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:22px;color:var(--gold-bright);direction:rtl;line-height:1.8}
+.guide-ex{padding:10px 12px;border-radius:10px;border:1px solid rgba(var(--cream-rgb), .12);background:rgba(var(--gold-rgb), .06);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.guide-mini-link{display:inline-flex;align-items:center;padding:4px 10px;border-radius:7px;border:1px solid rgba(var(--gold-rgb), .35);color:var(--gold-bright);font:600 12px/1.2 var(--ui,system-ui,sans-serif);text-decoration:none;white-space:nowrap}
+.guide-mini-link:hover{background:rgba(var(--gold-rgb), .16)}
+.guide-tbl-wrap{overflow-x:auto;margin:14px 0 28px;border:1px solid var(--line,rgba(var(--cream-rgb), .13));border-radius:14px;background:var(--paper)}
 .guide-tbl{width:100%;border-collapse:collapse;font-size:15px}
-.guide-tbl th,.guide-tbl td{padding:10px 12px;border-bottom:1px solid rgba(243,233,219,.09);text-align:left;vertical-align:middle}
-.guide-tbl th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#F2C083;background:rgba(227,161,91,.06)}
+.guide-tbl th,.guide-tbl td{padding:10px 12px;border-bottom:1px solid rgba(var(--cream-rgb), .09);text-align:left;vertical-align:middle}
+.guide-tbl th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-bright);background:rgba(var(--gold-rgb), .06)}
 .guide-tbl tr:last-child td{border-bottom:0}
 .guide-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 28px}
-.guide-toc a{padding:6px 12px;border-radius:999px;border:1px solid rgba(243,233,219,.16);color:var(--ink-soft);text-decoration:none;font-size:13px}
-.guide-toc a:hover{border-color:#E3A15B;color:#F2C083}
-.guide-faq details{border:1px solid rgba(243,233,219,.13);border-radius:12px;background:var(--paper,#17100B);margin-bottom:10px;padding:12px 16px}
+.guide-toc a{padding:6px 12px;border-radius:999px;border:1px solid rgba(var(--cream-rgb), .16);color:var(--ink-soft);text-decoration:none;font-size:13px}
+.guide-toc a:hover{border-color:var(--gold);color:var(--gold-bright)}
+.guide-faq details{border:1px solid rgba(var(--cream-rgb), .13);border-radius:12px;background:var(--paper);margin-bottom:10px;padding:12px 16px}
 .guide-faq summary{cursor:pointer;font-weight:600;color:var(--ink)}
 .guide-faq p{margin:8px 0 0;color:var(--ink-soft);font-size:15px}
 .guide-tip{padding:10px 13px;border-radius:10px;border:1px solid rgba(127,203,149,.28);background:rgba(127,203,149,.07);font-size:14px;color:var(--ink-soft)}
@@ -121,7 +122,7 @@ a.guide-card:hover{border-color:#E3A15B}
     </div>
     <p class="eyebrow">Arap Dili &amp; Belâgat Rehberi</p>
     <h1 class="display" style="margin:0 0 14px;font-size:clamp(28px,3.8vw,46px);line-height:1.15">Arapça Belâgat Sanatları (Meânî, Beyân ve Bedî‘)</h1>
-    <p style="margin:0;max-width:700px;font-size:17px;line-height:1.65;color:rgba(243,233,219,.88)">Klasik belâgat sistemindeki temel kavramlar, fesâhat kusurları ve sanatlar; kısa tanımları, Arapça karşılıkları, harekeli şâhid örnekleri ve tek tıkla İ&#39;râb Motoru bağlantılarıyla.</p>
+    <p style="margin:0;max-width:700px;font-size:17px;line-height:1.65;color:rgba(var(--cream-rgb), .88)">Klasik belâgat sistemindeki temel kavramlar, fesâhat kusurları ve sanatlar; kısa tanımları, Arapça karşılıkları, harekeli şâhid örnekleri ve tek tıkla İ&#39;râb Motoru bağlantılarıyla.</p>
   </div>
 </header>
 
@@ -142,7 +143,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ilm-i meânî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">علم المعاني</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">semantics-pragmatics of syntax</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">semantics-pragmatics of syntax</span>
       <p style="margin:0;font-size:15px">Sözün muktezâ-yı hâle uygunluğunu sağlayan halleri inceleyen ilim.</p>
       
     </article>
@@ -151,7 +152,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">haber</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الخبر</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">declarative</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">declarative</span>
       <p style="margin:0;font-size:15px">Doğru ya da yanlış olma ihtimali taşıyan söz.</p>
       
     </article>
@@ -160,7 +161,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">inşâ</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الإنشاء</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">performative / non-declarative</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">performative / non-declarative</span>
       <p style="margin:0;font-size:15px">Doğruluk-yanlışlık ihtimali taşımayan söz (emir, nehiy, soru, temenni, nidâ...).</p>
       
     </article>
@@ -169,7 +170,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">fâidetü’l-haber / lâzımü’l-fâide</strong>
         <span class="guide-ar" lang="ar" dir="rtl">فائدة الخبر / لازم الفائدة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">informative purpose</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">informative purpose</span>
       <p style="margin:0;font-size:15px">Haberle muhataba bilgi vermek ya da konuşanın o bilgiyi bildiğini bildirmek.</p>
       
     </article>
@@ -178,7 +179,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">haberin kısımları</strong>
         <span class="guide-ar" lang="ar" dir="rtl">أضرب الخبر</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">degrees of assertion</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">degrees of assertion</span>
       <p style="margin:0;font-size:15px">İbtidâî (te’kîdsiz), talebî (bir te’kîd), inkârî (birden çok te’kîd).</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">إِنَّ زَيْدًا لَقَائِمٌ (inkârî)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%A5%D9%90%D9%86%D9%8E%D9%91%20%D8%B2%D9%8E%D9%8A%D9%92%D8%AF%D9%8B%D8%A7%20%D9%84%D9%8E%D9%82%D9%8E%D8%A7%D8%A6%D9%90%D9%85%D9%8C" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -187,7 +188,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">inşâ-i talebî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الإنشاء الطلبي</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">requestive</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">requestive</span>
       <p style="margin:0;font-size:15px">Emir, nehiy, istifhâm, temennî, nidâ.</p>
       
     </article>
@@ -196,7 +197,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">isnad</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الإسناد</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">predication</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">predication</span>
       <p style="margin:0;font-size:15px">Bir hükmü bir şeye nispet etme; hakiki ve mecazi (aklî) olur.</p>
       
     </article>
@@ -205,7 +206,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">müsnedün ileyh / müsned</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المسند إليه / المسند</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">subject / predicate</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">subject / predicate</span>
       <p style="margin:0;font-size:15px">Hüküm verilen ve verilen hüküm; zikir-hazf, ta‘rîf-tenkîr, takdim-tehir halleri meânînin konusu.</p>
       
     </article>
@@ -214,7 +215,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">takdim ve tehir</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التقديم والتأخير</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">fronting and postponement</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">fronting and postponement</span>
       <p style="margin:0;font-size:15px">Öğelerin olağan sırasının bir amaçla değiştirilmesi.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">إِيَّاكَ نَعْبُدُ (Fâtiha 1/5)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%A5%D9%90%D9%8A%D9%8E%D9%91%D8%A7%D9%83%D9%8E%20%D9%86%D9%8E%D8%B9%D9%92%D8%A8%D9%8F%D8%AF%D9%8F" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -223,7 +224,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">zikir ve hazf</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الذكر والحذف</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">mention and ellipsis</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">mention and ellipsis</span>
       <p style="margin:0;font-size:15px">Bir öğeyi söylemek ya da karineye güvenerek söylememek.</p>
       
     </article>
@@ -232,7 +233,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ta‘rîf ve tenkîr</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التعريف والتنكير</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">definiteness</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">definiteness</span>
       <p style="margin:0;font-size:15px">Belirlilik ve belirsizliğin anlam amaçları (tazim, tahkir, teksir...).</p>
       
     </article>
@@ -241,7 +242,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">kasr</strong>
         <span class="guide-ar" lang="ar" dir="rtl">القصر</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">restriction</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">restriction</span>
       <p style="margin:0;font-size:15px">Bir hükmü belirli bir şeye özgülemek; yolları: nefy+illâ, innemâ, atıf, takdim.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ (Âl-i İmrân 3/144)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%88%D9%8E%D9%85%D9%8E%D8%A7%20%D9%85%D9%8F%D8%AD%D9%8E%D9%85%D9%8E%D9%91%D8%AF%D9%8C%20%D8%A5%D9%90%D9%84%D9%8E%D9%91%D8%A7%20%D8%B1%D9%8E%D8%B3%D9%8F%D9%88%D9%84%D9%8C" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -250,7 +251,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">fasl ve vasl</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الفصل والوصل</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">asyndeton and syndeton</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">asyndeton and syndeton</span>
       <p style="margin:0;font-size:15px">Cümleleri “ve” ile bağlamak ya da bağlamamak; kemâl-i ittisâl, kemâl-i inkıtâ vb. halleri.</p>
       
     </article>
@@ -259,7 +260,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">îcâz</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الإيجاز</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">concision</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">concision</span>
       <p style="margin:0;font-size:15px">Anlamı az sözle tam ifade etmek; îcâz-ı kasr ve îcâz-ı hazf.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ (Bakara 2/179)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%88%D9%8E%D9%84%D9%8E%D9%83%D9%8F%D9%85%D9%92%20%D9%81%D9%90%D9%8A%20%D8%A7%D9%84%D9%92%D9%82%D9%90%D8%B5%D9%8E%D8%A7%D8%B5%D9%90%20%D8%AD%D9%8E%D9%8A%D9%8E%D8%A7%D8%A9%D9%8C" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -268,7 +269,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ıtnâb</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الإطناب</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">amplification</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">amplification</span>
       <p style="margin:0;font-size:15px">Bir fayda için anlamdan fazla söz: ibhâmdan sonra îzâh, tekrir, i‘tirâz, tezyîl...</p>
       
     </article>
@@ -277,7 +278,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">müsâvât</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المساواة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">equivalence</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">equivalence</span>
       <p style="margin:0;font-size:15px">Sözün anlama tam denk olması.</p>
       
     </article>
@@ -286,7 +287,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">iltifât</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الالتفات</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">grammatical shift</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">grammatical shift</span>
       <p style="margin:0;font-size:15px">Konuşmada birinci, ikinci ve üçüncü şahıs arasında geçiş.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ... إِيَّاكَ نَعْبُدُ (gaibden muhataba — Fâtiha 1/2-5)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%A7%D9%84%D9%92%D8%AD%D9%8E%D9%85%D9%92%D8%AF%D9%8F%20%D9%84%D9%90%D9%84%D9%8E%D9%91%D9%87%D9%90%20%D8%B1%D9%8E%D8%A8%D9%90%D9%91%20%D8%A7%D9%84%D9%92%D8%B9%D9%8E%D8%A7%D9%84%D9%8E%D9%85%D9%90%D9%8A%D9%86%D9%8E%20%D8%A5%D9%90%D9%8A%D9%8E%D9%91%D8%A7%D9%83%D9%8E%20%D9%86%D9%8E%D8%B9%D9%92%D8%A8%D9%8F%D8%AF%D9%8F" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -295,7 +296,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">zâhirin gereğinin dışı</strong>
         <span class="guide-ar" lang="ar" dir="rtl">خلاف مقتضى الظاهر</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">departure from the expected</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">departure from the expected</span>
       <p style="margin:0;font-size:15px">Sözü bilerek dış görünüşün gerektirdiğinden farklı söylemek (iltifât, üslûb-i hakîm, taglîb...).</p>
       
     </article>
@@ -304,7 +305,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">üslûb-i hakîm</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الأسلوب الحكيم</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">wise redirection</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">wise redirection</span>
       <p style="margin:0;font-size:15px">Soruya, sorulandan daha önemli olana yönelerek cevap vermek.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">يَسْأَلُونَكَ عَنِ الْأَهِلَّةِ قُلْ هِيَ مَوَاقِيتُ لِلنَّاسِ (Bakara 2/189)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%8A%D9%8E%D8%B3%D9%92%D8%A3%D9%8E%D9%84%D9%8F%D9%88%D9%86%D9%8E%D9%83%D9%8E%20%D8%B9%D9%8E%D9%86%D9%90%20%D8%A7%D9%84%D9%92%D8%A3%D9%8E%D9%87%D9%90%D9%84%D9%8E%D9%91%D8%A9%D9%90%20%D9%82%D9%8F%D9%84%D9%92%20%D9%87%D9%90%D9%8A%D9%8E%20%D9%85%D9%8E%D9%88%D9%8E%D8%A7%D9%82%D9%90%D9%8A%D8%AA%D9%8F%20%D9%84%D9%90%D9%84%D9%86%D9%8E%D9%91%D8%A7%D8%B3%D9%90" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -318,7 +319,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ilm-i beyân</strong>
         <span class="guide-ar" lang="ar" dir="rtl">علم البيان</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">science of figurative expression</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">science of figurative expression</span>
       <p style="margin:0;font-size:15px">Bir anlamı açıklık derecesi farklı yollarla ifade etmeyi inceleyen ilim.</p>
       
     </article>
@@ -327,7 +328,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">teşbih</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التشبيه</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">simile</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">simile</span>
       <p style="margin:0;font-size:15px">İki şeyin ortak bir nitelikte birleştirilmesi; rükünleri: müşebbeh, müşebbehün bih, vech-i şebeh, edat.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">زَيْدٌ كَالْأَسَدِ فِي الشَّجَاعَةِ</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%B2%D9%8E%D9%8A%D9%92%D8%AF%D9%8C%20%D9%83%D9%8E%D8%A7%D9%84%D9%92%D8%A3%D9%8E%D8%B3%D9%8E%D8%AF%D9%90%20%D9%81%D9%90%D9%8A%20%D8%A7%D9%84%D8%B4%D9%8E%D9%91%D8%AC%D9%8E%D8%A7%D8%B9%D9%8E%D8%A9%D9%90" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -336,7 +337,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">vech-i şebeh</strong>
         <span class="guide-ar" lang="ar" dir="rtl">وجه الشبه</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">ground of similarity</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">ground of similarity</span>
       <p style="margin:0;font-size:15px">Benzetmenin dayandığı ortak nitelik.</p>
       
     </article>
@@ -345,7 +346,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">teşbîh-i belîğ</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التشبيه البليغ</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">eloquent (copular) simile</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">eloquent (copular) simile</span>
       <p style="margin:0;font-size:15px">Edat ve vech-i şebeh söylenmeyen teşbih.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">زَيْدٌ أَسَدٌ</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%B2%D9%8E%D9%8A%D9%92%D8%AF%D9%8C%20%D8%A3%D9%8E%D8%B3%D9%8E%D8%AF%D9%8C" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -354,7 +355,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">teşbîh-i temsîlî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التشبيه التمثيلي</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">analogical simile</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">analogical simile</span>
       <p style="margin:0;font-size:15px">Vech-i şebehin birden çok unsurdan oluşan bir tablo olduğu teşbih.</p>
       
     </article>
@@ -363,7 +364,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">teşbîh-i zımnî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التشبيه الضمني</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">implicit simile</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">implicit simile</span>
       <p style="margin:0;font-size:15px">Benzetmenin açıkça kurulmayıp anlamdan sezildiği teşbih.</p>
       
     </article>
@@ -372,7 +373,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">hakikat</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الحقيقة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">literal usage</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">literal usage</span>
       <p style="margin:0;font-size:15px">Kelimenin konulduğu anlamda kullanılması.</p>
       
     </article>
@@ -381,7 +382,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">mecâz</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المجاز</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">figurative usage</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">figurative usage</span>
       <p style="margin:0;font-size:15px">Kelimenin bir alâka ve karine ile konulduğu anlam dışında kullanılması.</p>
       
     </article>
@@ -390,7 +391,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">karîne</strong>
         <span class="guide-ar" lang="ar" dir="rtl">القرينة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">contextual indicator</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">contextual indicator</span>
       <p style="margin:0;font-size:15px">Hakiki anlamın kastedilmediğini gösteren işaret.</p>
       
     </article>
@@ -399,7 +400,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">alâka</strong>
         <span class="guide-ar" lang="ar" dir="rtl">العلاقة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">relation</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">relation</span>
       <p style="margin:0;font-size:15px">Hakiki ve mecazi anlam arasındaki bağ (benzerlik ya da başka ilgiler).</p>
       
     </article>
@@ -408,7 +409,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">mecâz-ı mürsel</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المجاز المرسل</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">metonymy/synecdoche</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">metonymy/synecdoche</span>
       <p style="margin:0;font-size:15px">Alâkası benzerlik dışında olan mecâz: sebebiyye, müsebbebiyye, külliyye, cüz’iyye, mahalliyye, hâliyye, i‘tibâru mâ kâne / mâ yekûn.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">رَعَيْنَا الْغَيْثَ (sebebiyye)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%B1%D9%8E%D8%B9%D9%8E%D9%8A%D9%92%D9%86%D9%8E%D8%A7%20%D8%A7%D9%84%D9%92%D8%BA%D9%8E%D9%8A%D9%92%D8%AB%D9%8E" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -417,7 +418,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">mecâz-ı aklî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المجاز العقلي</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">cognitive (predicative) trope</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">cognitive (predicative) trope</span>
       <p style="margin:0;font-size:15px">Fiilin ya da fiil anlamındakinin gerçek failinden başkasına isnadı.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">أَنْبَتَ الرَّبِيعُ الْبَقْلَ</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%A3%D9%8E%D9%86%D9%92%D8%A8%D9%8E%D8%AA%D9%8E%20%D8%A7%D9%84%D8%B1%D9%8E%D9%91%D8%A8%D9%90%D9%8A%D8%B9%D9%8F%20%D8%A7%D9%84%D9%92%D8%A8%D9%8E%D9%82%D9%92%D9%84%D9%8E" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -426,7 +427,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">istiâre</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الاستعارة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">metaphor</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">metaphor</span>
       <p style="margin:0;font-size:15px">Alâkası benzerlik olan mecâz; tarafları: müsteâr minh, müsteâr leh, müsteâr, câmi‘.</p>
       
     </article>
@@ -435,7 +436,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">istiâre-i tasrîhiyye</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الاستعارة التصريحية</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">explicit metaphor</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">explicit metaphor</span>
       <p style="margin:0;font-size:15px">Müşebbehün bihin açıkça söylendiği istiâre.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">رَأَيْتُ أَسَدًا يَرْمِي</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%B1%D9%8E%D8%A3%D9%8E%D9%8A%D9%92%D8%AA%D9%8F%20%D8%A3%D9%8E%D8%B3%D9%8E%D8%AF%D9%8B%D8%A7%20%D9%8A%D9%8E%D8%B1%D9%92%D9%85%D9%90%D9%8A" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -444,7 +445,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">istiâre-i mekniyye</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الاستعارة المكنية</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">implicit metaphor</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">implicit metaphor</span>
       <p style="margin:0;font-size:15px">Müşebbehün bihin söylenmeyip bir lâzımıyla ima edildiği istiâre.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">وَإِذَا الْمَنِيَّةُ أَنْشَبَتْ أَظْفَارَهَا (Ebû Züeyb el-Hüzelî)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%88%D9%8E%D8%A5%D9%90%D8%B0%D9%8E%D8%A7%20%D8%A7%D9%84%D9%92%D9%85%D9%8E%D9%86%D9%90%D9%8A%D9%8E%D9%91%D8%A9%D9%8F%20%D8%A3%D9%8E%D9%86%D9%92%D8%B4%D9%8E%D8%A8%D9%8E%D8%AA%D9%92%20%D8%A3%D9%8E%D8%B8%D9%92%D9%81%D9%8E%D8%A7%D8%B1%D9%8E%D9%87%D9%8E%D8%A7" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -453,7 +454,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">asliyye / tebe‘iyye</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الاستعارة الأصلية / التبعية</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">primary / derivative metaphor</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">primary / derivative metaphor</span>
       <p style="margin:0;font-size:15px">Câmid isimde yapılan ve fiil, türemiş isim, harfte yapılan istiâre.</p>
       
     </article>
@@ -462,7 +463,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">terşîh / tecrîd / ıtlâk</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الترشيح / التجريد / الإطلاق</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">nominated / stripped / absolute metaphor</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">nominated / stripped / absolute metaphor</span>
       <p style="margin:0;font-size:15px">İstiâreye müşebbehün bihe ya da müşebbehe uygun bir unsur eklenip eklenmemesine göre türler.</p>
       
     </article>
@@ -471,7 +472,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">istiâre-i temsîliyye</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الاستعارة التمثيلية</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">allegorical metaphor</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">allegorical metaphor</span>
       <p style="margin:0;font-size:15px">Bir hâl tablosunun benzeri başka bir tabloya aktarıldığı istiâre; atasözlerinin çoğu.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">أَرَاكَ تُقَدِّمُ رِجْلًا وَتُؤَخِّرُ أُخْرَى</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%A3%D9%8E%D8%B1%D9%8E%D8%A7%D9%83%D9%8E%20%D8%AA%D9%8F%D9%82%D9%8E%D8%AF%D9%90%D9%91%D9%85%D9%8F%20%D8%B1%D9%90%D8%AC%D9%92%D9%84%D9%8B%D8%A7%20%D9%88%D9%8E%D8%AA%D9%8F%D8%A4%D9%8E%D8%AE%D9%90%D9%91%D8%B1%D9%8F%20%D8%A3%D9%8F%D8%AE%D9%92%D8%B1%D9%8E%D9%89" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -480,7 +481,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">kinâye</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الكناية</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">kināya (metonymic allusion)</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">kināya (metonymic allusion)</span>
       <p style="margin:0;font-size:15px">Lâzımını söyleyip melzûmunu kastetmek; hakiki anlamın kastı da caizdir. Türleri: sıfattan, mevsûftan, nispetten.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">فُلَانٌ كَثِيرُ الرَّمَادِ (cömert)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%81%D9%8F%D9%84%D9%8E%D8%A7%D9%86%D9%8C%20%D9%83%D9%8E%D8%AB%D9%90%D9%8A%D8%B1%D9%8F%20%D8%A7%D9%84%D8%B1%D9%8E%D9%91%D9%85%D9%8E%D8%A7%D8%AF%D9%90" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -489,7 +490,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ta‘rîz</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التعريض</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">innuendo</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">innuendo</span>
       <p style="margin:0;font-size:15px">Sözü bir yöne söyleyip başka bir yönü kastetmek.</p>
       
     </article>
@@ -503,7 +504,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ilm-i bedî‘</strong>
         <span class="guide-ar" lang="ar" dir="rtl">علم البديع</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">embellishment</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">embellishment</span>
       <p style="margin:0;font-size:15px">Uygunluk ve açıklık sağlandıktan sonra sözü güzelleştiren yönler.</p>
       
     </article>
@@ -512,7 +513,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">tıbâk (mutâbaka)</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الطباق</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">antithesis</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">antithesis</span>
       <p style="margin:0;font-size:15px">İki zıt anlamı bir arada kullanmak.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">يُحْيِي وَيُمِيتُ</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%8A%D9%8F%D8%AD%D9%92%D9%8A%D9%90%D9%8A%20%D9%88%D9%8E%D9%8A%D9%8F%D9%85%D9%90%D9%8A%D8%AA%D9%8F" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -521,7 +522,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">mukâbele</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المقابلة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">parallel antithesis</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">parallel antithesis</span>
       <p style="margin:0;font-size:15px">İki ya da daha çok anlamı sonra karşıtlarıyla sırayla getirmek.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا (Tevbe 9/82)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%81%D9%8E%D9%84%D9%92%D9%8A%D9%8E%D8%B6%D9%92%D8%AD%D9%8E%D9%83%D9%8F%D9%88%D8%A7%20%D9%82%D9%8E%D9%84%D9%90%D9%8A%D9%84%D9%8B%D8%A7%20%D9%88%D9%8E%D9%84%D9%92%D9%8A%D9%8E%D8%A8%D9%92%D9%83%D9%8F%D9%88%D8%A7%20%D9%83%D9%8E%D8%AB%D9%90%D9%8A%D8%B1%D9%8B%D8%A7" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -530,7 +531,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">tevriye</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التورية</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">double entendre</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">double entendre</span>
       <p style="margin:0;font-size:15px">Yakın ve uzak iki anlamı olan kelimeyi uzak anlamı kastederek kullanmak.</p>
       
     </article>
@@ -539,7 +540,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">istihdâm</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الاستخدام</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">double reference</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">double reference</span>
       <p style="margin:0;font-size:15px">Bir kelimeyi bir anlamda, ona dönen zamiri başka anlamda kullanmak.</p>
       
     </article>
@@ -548,7 +549,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">leff ü neşr</strong>
         <span class="guide-ar" lang="ar" dir="rtl">اللف والنشر</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">convolution-unfolding</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">convolution-unfolding</span>
       <p style="margin:0;font-size:15px">Birkaç şeyi anıp sonra her birine ait olanı, eşleştirmeyi dinleyiciye bırakarak getirmek.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">وَمِنْ رَحْمَتِهِ جَعَلَ لَكُمُ اللَّيْلَ وَالنَّهَارَ لِتَسْكُنُوا فِيهِ وَلِتَبْتَغُوا مِنْ فَضْلِهِ (Kasas 28/73)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%88%D9%8E%D9%85%D9%90%D9%86%D9%92%20%D8%B1%D9%8E%D8%AD%D9%92%D9%85%D9%8E%D8%AA%D9%90%D9%87%D9%90%20%D8%AC%D9%8E%D8%B9%D9%8E%D9%84%D9%8E%20%D9%84%D9%8E%D9%83%D9%8F%D9%85%D9%8F%20%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%8A%D9%92%D9%84%D9%8E%20%D9%88%D9%8E%D8%A7%D9%84%D9%86%D9%8E%D9%91%D9%87%D9%8E%D8%A7%D8%B1%D9%8E%20%D9%84%D9%90%D8%AA%D9%8E%D8%B3%D9%92%D9%83%D9%8F%D9%86%D9%8F%D9%88%D8%A7%20%D9%81%D9%90%D9%8A%D9%87%D9%90%20%D9%88%D9%8E%D9%84%D9%90%D8%AA%D9%8E%D8%A8%D9%92%D8%AA%D9%8E%D8%BA%D9%8F%D9%88%D8%A7%20%D9%85%D9%90%D9%86%D9%92%20%D9%81%D9%8E%D8%B6%D9%92%D9%84%D9%90%D9%87%D9%90" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -557,7 +558,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">cem‘, tefrîk, taksîm</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الجمع والتفريق والتقسيم</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">combination, separation, division</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">combination, separation, division</span>
       <p style="margin:0;font-size:15px">Birkaç şeyi bir hükümde toplamak, bir türün iki ferdini ayırmak, bölümlere ayırmak.</p>
       
     </article>
@@ -566,7 +567,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">mübalağa</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المبالغة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">hyperbole</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">hyperbole</span>
       <p style="margin:0;font-size:15px">Bir niteliği imkânsız ya da uzak dereceye ulaştırmak (teblîğ, iğrâk, guluv).</p>
       
     </article>
@@ -575,7 +576,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">hüsn-i ta‘lîl</strong>
         <span class="guide-ar" lang="ar" dir="rtl">حسن التعليل</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">fanciful aetiology</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">fanciful aetiology</span>
       <p style="margin:0;font-size:15px">Bir duruma gerçek olmayan ama hoş bir sebep göstermek.</p>
       
     </article>
@@ -584,7 +585,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">te’kîdü’l-medh bimâ yüşbihü’z-zemm</strong>
         <span class="guide-ar" lang="ar" dir="rtl">تأكيد المدح بما يشبه الذم</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">praise in the guise of blame</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">praise in the guise of blame</span>
       <p style="margin:0;font-size:15px">Kusur sayılacak gibi görünen bir ifadeyle övgüyü pekiştirmek.</p>
       
     </article>
@@ -593,7 +594,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">tecâhül-i ârif</strong>
         <span class="guide-ar" lang="ar" dir="rtl">تجاهل العارف</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">feigned ignorance</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">feigned ignorance</span>
       <p style="margin:0;font-size:15px">Bildiği bir şeyi bir nükte için bilmiyormuş gibi sormak.</p>
       
     </article>
@@ -602,7 +603,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">müşâkele</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المشاكلة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">verbal assimilation</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">verbal assimilation</span>
       <p style="margin:0;font-size:15px">Bir şeyi başka bir şeyin lafzıyla, ona eşlik ettiği için anmak.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">تَعْلَمُ مَا فِي نَفْسِي وَلَا أَعْلَمُ مَا فِي نَفْسِكَ (Mâide 5/116)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%AA%D9%8E%D8%B9%D9%92%D9%84%D9%8E%D9%85%D9%8F%20%D9%85%D9%8E%D8%A7%20%D9%81%D9%90%D9%8A%20%D9%86%D9%8E%D9%81%D9%92%D8%B3%D9%90%D9%8A%20%D9%88%D9%8E%D9%84%D9%8E%D8%A7%20%D8%A3%D9%8E%D8%B9%D9%92%D9%84%D9%8E%D9%85%D9%8F%20%D9%85%D9%8E%D8%A7%20%D9%81%D9%90%D9%8A%20%D9%86%D9%8E%D9%81%D9%92%D8%B3%D9%90%D9%83%D9%8E" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -611,7 +612,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">mezheb-i kelâmî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المذهب الكلامي</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">dialectical argument</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">dialectical argument</span>
       <p style="margin:0;font-size:15px">Sözde kelâm usulünde bir delil getirmek.</p>
       
     </article>
@@ -620,7 +621,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">hüsn-i ibtidâ / tahallüs / intihâ</strong>
         <span class="guide-ar" lang="ar" dir="rtl">حسن الابتداء والتخلص والانتهاء</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">good opening / transition / ending</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">good opening / transition / ending</span>
       <p style="margin:0;font-size:15px">Söze güzel başlamak, konudan konuya güzel geçmek ve güzel bitirmek.</p>
       
     </article>
@@ -634,7 +635,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">cinas (tecnîs)</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الجناس</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">paronomasia</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">paronomasia</span>
       <p style="margin:0;font-size:15px">Telaffuzu benzer, anlamı farklı iki kelime; tam ve nâkıs türleri.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">وَيَوْمَ تَقُومُ السَّاعَةُ يُقْسِمُ الْمُجْرِمُونَ مَا لَبِثُوا غَيْرَ سَاعَةٍ (Rûm 30/55)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%88%D9%8E%D9%8A%D9%8E%D9%88%D9%92%D9%85%D9%8E%20%D8%AA%D9%8E%D9%82%D9%8F%D9%88%D9%85%D9%8F%20%D8%A7%D9%84%D8%B3%D9%8E%D9%91%D8%A7%D8%B9%D9%8E%D8%A9%D9%8F%20%D9%8A%D9%8F%D9%82%D9%92%D8%B3%D9%90%D9%85%D9%8F%20%D8%A7%D9%84%D9%92%D9%85%D9%8F%D8%AC%D9%92%D8%B1%D9%90%D9%85%D9%8F%D9%88%D9%86%D9%8E%20%D9%85%D9%8E%D8%A7%20%D9%84%D9%8E%D8%A8%D9%90%D8%AB%D9%8F%D9%88%D8%A7%20%D8%BA%D9%8E%D9%8A%D9%92%D8%B1%D9%8E%20%D8%B3%D9%8E%D8%A7%D8%B9%D9%8E%D8%A9%D9%8D" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -643,7 +644,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">seci</strong>
         <span class="guide-ar" lang="ar" dir="rtl">السجع</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">rhymed prose</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">rhymed prose</span>
       <p style="margin:0;font-size:15px">Nesirde fâsılaların son harfte uyumu (mutarraf, mütevâzî, murassa‘).</p>
       
     </article>
@@ -652,7 +653,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">reddü’l-acüz ale’s-sadr</strong>
         <span class="guide-ar" lang="ar" dir="rtl">رد العجز على الصدر</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">epanadiplosis</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">epanadiplosis</span>
       <p style="margin:0;font-size:15px">Beytin ya da cümlenin sonunda baştaki kelimeyi tekrar etmek.</p>
       
     </article>
@@ -661,7 +662,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">kalb (aks)</strong>
         <span class="guide-ar" lang="ar" dir="rtl">القلب</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">palindrome</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">palindrome</span>
       <p style="margin:0;font-size:15px">Tersinden okunduğunda da aynı olan söz.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">كُلٌّ فِي فَلَكٍ (Yâsîn 36/40)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%83%D9%8F%D9%84%D9%8C%D9%91%20%D9%81%D9%90%D9%8A%20%D9%81%D9%8E%D9%84%D9%8E%D9%83%D9%8D" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -670,7 +671,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">tarsî‘</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الترصيع</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">full parallelism</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">full parallelism</span>
       <p style="margin:0;font-size:15px">İki fıkranın kelimelerinin vezin ve kafiyede karşılıklı denk gelmesi.</p>
       
     </article>
@@ -679,7 +680,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">iktibâs ve tazmîn</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الاقتباس والتضمين</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">quotation</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">quotation</span>
       <p style="margin:0;font-size:15px">Söze âyet/hadis ya da başka bir şairin dizesini katmak.</p>
       
     </article>
@@ -688,7 +689,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">lüzûmu mâ lâ yelzem</strong>
         <span class="guide-ar" lang="ar" dir="rtl">لزوم ما لا يلزم</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">unnecessary constraint</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">unnecessary constraint</span>
       <p style="margin:0;font-size:15px">Kafiyede gerekmeyen bir harfi de bağlı kalınan unsur yapmak (Ebü’l-Alâ el-Maarrî’nin Lüzûmiyyât’ı).</p>
       
     </article>
@@ -702,7 +703,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">kelimenin fesâhati</strong>
         <span class="guide-ar" lang="ar" dir="rtl">فصاحة المفرد</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">word-level fasāḥa</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">word-level fasāḥa</span>
       <p style="margin:0;font-size:15px">Kelimenin tenâfür, garâbet ve kıyasa aykırılıktan arınmış olması (Kazvînî).</p>
       
     </article>
@@ -711,7 +712,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">tenâfür-i hurûf</strong>
         <span class="guide-ar" lang="ar" dir="rtl">تنافر الحروف</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">phonetic dissonance</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">phonetic dissonance</span>
       <p style="margin:0;font-size:15px">Harflerin bir araya gelişinin telaffuzu ağırlaştırması.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">الْهُعْخُعُ (en ağır); مُسْتَشْزِرَاتٌ (daha hafif)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%A7%D9%84%D9%92%D9%87%D9%8F%D8%B9%D9%92%D8%AE%D9%8F%D8%B9%D9%8F%20%3B%20%D9%85%D9%8F%D8%B3%D9%92%D8%AA%D9%8E%D8%B4%D9%92%D8%B2%D9%90%D8%B1%D9%8E%D8%A7%D8%AA%D9%8C" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -720,7 +721,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">garâbet</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الغرابة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">obscurity</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">obscurity</span>
       <p style="margin:0;font-size:15px">Anlamı açık olmayan, kullanımda bilinmeyen kelime.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">تَكَأْكَأْتُمْ، افْرَنْقِعُوا</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%AA%D9%8E%D9%83%D9%8E%D8%A3%D9%92%D9%83%D9%8E%D8%A3%D9%92%D8%AA%D9%8F%D9%85%D9%92%D8%8C%20%D8%A7%D9%81%D9%92%D8%B1%D9%8E%D9%86%D9%92%D9%82%D9%90%D8%B9%D9%8F%D9%88%D8%A7" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -729,7 +730,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">muhâlefetü’l-kıyâs</strong>
         <span class="guide-ar" lang="ar" dir="rtl">مخالفة القياس</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">morphological irregularity</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">morphological irregularity</span>
       <p style="margin:0;font-size:15px">Kelimenin sarf kurallarına aykırı olması.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">الْأَجْلَلُ (الْأَجَلُّ yerine)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%A7%D9%84%D9%92%D8%A3%D9%8E%D8%AC%D9%92%D9%84%D9%8E%D9%84%D9%8F" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -738,7 +739,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">kerâhet fi’s-sem‘</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الكراهة في السمع</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">harshness to the ear</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">harshness to the ear</span>
       <p style="margin:0;font-size:15px">Kelimenin kulağa çirkin gelmesi; bazı belâgatçılarda ayrı kusur, Kazvînî’de reddedilir.</p>
       
     </article>
@@ -747,7 +748,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">kelâmın fesâhati</strong>
         <span class="guide-ar" lang="ar" dir="rtl">فصاحة الكلام</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">utterance-level fasāḥa</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">utterance-level fasāḥa</span>
       <p style="margin:0;font-size:15px">Kelimeler fasih olmakla birlikte sözün za‘f-ı te’lîf, tenâfür-i kelimât ve ta‘kîdden arınmış olması.</p>
       
     </article>
@@ -756,7 +757,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">za‘f-ı te’lîf</strong>
         <span class="guide-ar" lang="ar" dir="rtl">ضعف التأليف</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">weak construction</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">weak construction</span>
       <p style="margin:0;font-size:15px">Sözün meşhur nahiv kurallarına aykırı dizilmesi.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">ضَرَبَ غُلَامُهُ زَيْدًا (zamirin lafzen ve rütbeten sonra gelen isme dönmesi)</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D8%B6%D9%8E%D8%B1%D9%8E%D8%A8%D9%8E%20%D8%BA%D9%8F%D9%84%D9%8E%D8%A7%D9%85%D9%8F%D9%87%D9%8F%20%D8%B2%D9%8E%D9%8A%D9%92%D8%AF%D9%8B%D8%A7" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -765,7 +766,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">tenâfür-i kelimât</strong>
         <span class="guide-ar" lang="ar" dir="rtl">تنافر الكلمات</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">dissonance of words</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">dissonance of words</span>
       <p style="margin:0;font-size:15px">Kelimeler tek tek fasih olsa da art arda gelince dile ağır gelmesi.</p>
       <div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">وَلَيْسَ قُرْبَ قَبْرِ حَرْبٍ قَبْرُ</span><a class="guide-mini-link" href="https://tumerkancimen.com/irab-motoru/?q=%D9%88%D9%8E%D9%84%D9%8E%D9%8A%D9%92%D8%B3%D9%8E%20%D9%82%D9%8F%D8%B1%D9%92%D8%A8%D9%8E%20%D9%82%D9%8E%D8%A8%D9%92%D8%B1%D9%90%20%D8%AD%D9%8E%D8%B1%D9%92%D8%A8%D9%8D%20%D9%82%D9%8E%D8%A8%D9%92%D8%B1%D9%8F" target="_blank" rel="noopener">İ'râb Motoru ↗</a></div>
     </article>
@@ -774,7 +775,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ta‘kîd-i lafzî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التعقيد اللفظي</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">verbal complexity</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">verbal complexity</span>
       <p style="margin:0;font-size:15px">Takdim-tehir, fasıla ve benzeri dizim bozuklukları yüzünden anlamın kapanması (Ferezdak’ın meşhur beyti).</p>
       
     </article>
@@ -783,7 +784,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ta‘kîd-i ma‘nevî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التعقيد المعنوي</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">semantic complexity</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">semantic complexity</span>
       <p style="margin:0;font-size:15px">Kastedilen anlama geçişin kapalı olması (uzak lâzımlar, alışılmadık kinâyeler).</p>
       
     </article>
@@ -792,7 +793,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">mütekellimin fesâhati</strong>
         <span class="guide-ar" lang="ar" dir="rtl">فصاحة المتكلم</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">speaker’s fasāḥa</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">speaker’s fasāḥa</span>
       <p style="margin:0;font-size:15px">Maksadı fasih sözle ifade edebilme melekesi.</p>
       
     </article>
@@ -801,7 +802,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">telâüm</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التلاؤم</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">phonetic harmony</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">phonetic harmony</span>
       <p style="margin:0;font-size:15px">Harflerin uyumu; Rummânî’de üç derecesi vardır, tenâfürün karşıtıdır.</p>
       
     </article>
@@ -810,7 +811,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">mahreç</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المخرج</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">place of articulation</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">place of articulation</span>
       <p style="margin:0;font-size:15px">Harfin çıktığı yer; Hafâcî’ye göre mahreçlerin uzaklığı fesâhatin şartıdır.</p>
       
     </article>
@@ -824,7 +825,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">belâgat</strong>
         <span class="guide-ar" lang="ar" dir="rtl">البلاغة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">eloquence / balāgha</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">eloquence / balāgha</span>
       <p style="margin:0;font-size:15px">Fasih sözün muktezâ-yı hâle (durumun gereğine) uygun olması; meânî, beyân ve bedî‘i kapsayan ilim.</p>
       
     </article>
@@ -833,7 +834,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">fesâhat</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الفصاحة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">clarity / purity of diction</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">clarity / purity of diction</span>
       <p style="margin:0;font-size:15px">Sözün ve kelimenin kusurlardan arınmış, açık ve akıcı olması; belâgatın ön şartı.</p>
       
     </article>
@@ -842,7 +843,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">beyân</strong>
         <span class="guide-ar" lang="ar" dir="rtl">البيان</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">clear expression</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">clear expression</span>
       <p style="margin:0;font-size:15px">Câhiz’de her türlü anlatma ve anlaşılma; sonraki sistemde mecâz, teşbih ve kinâyeyi inceleyen ilim.</p>
       
     </article>
@@ -851,7 +852,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">muktezâ-yı hâl</strong>
         <span class="guide-ar" lang="ar" dir="rtl">مقتضى الحال</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">requirement of the situation</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">requirement of the situation</span>
       <p style="margin:0;font-size:15px">Durumun ve muhatabın hâlinin gerektirdiği söyleyiş biçimi; belâgatın ölçütü.</p>
       
     </article>
@@ -860,7 +861,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">makam</strong>
         <span class="guide-ar" lang="ar" dir="rtl">المقام</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">context of situation</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">context of situation</span>
       <p style="margin:0;font-size:15px">Sözün söylendiği durum; “her makamın bir sözü vardır” (لكل مقام مقال).</p>
       
     </article>
@@ -869,7 +870,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">nazm</strong>
         <span class="guide-ar" lang="ar" dir="rtl">النظم</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">syntactic composition</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">syntactic composition</span>
       <p style="margin:0;font-size:15px">Cürcânî’de kelimelerin nahvin anlamlarına göre birbirine bağlanması; sözün üstünlüğünün kaynağı.</p>
       
     </article>
@@ -878,7 +879,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">meâni’n-nahv</strong>
         <span class="guide-ar" lang="ar" dir="rtl">معاني النحو</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">meanings of syntax</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">meanings of syntax</span>
       <p style="margin:0;font-size:15px">Nahiv yapılarının taşıdığı anlam ilişkileri (takdim, hazf, ta‘rîf vb.).</p>
       
     </article>
@@ -887,7 +888,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">lafız ve mana</strong>
         <span class="guide-ar" lang="ar" dir="rtl">اللفظ والمعنى</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">form and meaning</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">form and meaning</span>
       <p style="margin:0;font-size:15px">Sözün üstünlüğünün lafızda mı manada mı olduğu tartışması.</p>
       
     </article>
@@ -896,7 +897,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">i‘câz</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الإعجاز</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">inimitability</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">inimitability</span>
       <p style="margin:0;font-size:15px">Kur’an’ın benzerinin getirilemezliği; belâgat ilminin doğuş sebeplerinden.</p>
       
     </article>
@@ -905,7 +906,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">tehaddî</strong>
         <span class="guide-ar" lang="ar" dir="rtl">التحدّي</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">challenge</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">challenge</span>
       <p style="margin:0;font-size:15px">Kur’an’ın benzerini getirmeye meydan okuması (İsrâ 17/88; Hûd 11/13).</p>
       
     </article>
@@ -914,7 +915,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">sarfe</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الصرفة</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">divine prevention</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">divine prevention</span>
       <p style="margin:0;font-size:15px">Arapların Kur’an’ın benzerini getirmekten Allah tarafından alıkonduğu görüşü (Nazzâm’a nispet edilir; Hafâcî de benimser).</p>
       
     </article>
@@ -923,7 +924,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">şâhid</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الشاهد</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">attestation / proof-text</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">attestation / proof-text</span>
       <p style="margin:0;font-size:15px">Bir kuralı ispat ya da örnek için getirilen âyet, hadis, şiir veya söz.</p>
       
     </article>
@@ -932,7 +933,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">ihticâc dönemi</strong>
         <span class="guide-ar" lang="ar" dir="rtl">عصر الاحتجاج</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">period of linguistic authority</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">period of linguistic authority</span>
       <p style="margin:0;font-size:15px">Sözü dil kuralına delil kabul edilen dönem (genelde II./VIII. yy ortasına kadar).</p>
       
     </article>
@@ -941,7 +942,7 @@ a.guide-card:hover{border-color:#E3A15B}
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">zevk</strong>
         <span class="guide-ar" lang="ar" dir="rtl">الذوق</span>
       </div>
-      <span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">linguistic taste</span>
+      <span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">linguistic taste</span>
       <p style="margin:0;font-size:15px">Fesâhat ve belâgat hükmünde son hakem sayılan sağlam dil sezgisi.</p>
       
     </article>

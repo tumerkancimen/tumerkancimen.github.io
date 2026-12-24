@@ -1,5 +1,5 @@
 {
-  "version": "20261238",
+  "version": "20261240",
   "files": [
     {
       "canonical": "assets/aibic-data.js",
@@ -13,6 +13,13 @@
       "targets": {
         "yds-yokdil-arapca": "js/aibic-ui.js",
         "irab-motoru": "aibic-ui.js"
+      }
+    },
+    {
+      "canonical": "assets/aibic-theme.js",
+      "targets": {
+        "yds-yokdil-arapca": "js/aibic-theme.js",
+        "irab-motoru": "aibic-theme.js"
       }
     },
     {

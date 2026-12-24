@@ -348,7 +348,7 @@
   }
 
   const TRAIL_COLORS = {
-    'muallakat': '#e2be6c',
+    'muallakat': 'var(--map-gold)',
     'icaz-nazm': '#60a5fa',
     'telhis-osmanli': '#52d1a0',
     'fesahat-tenafur': '#2dd4bf',
@@ -362,8 +362,8 @@
     // Trails bar
     $('#trailBar').innerHTML = `<span class="ctrl-label">${esc(t.trailsLbl)}</span>` +
       (DATA.trails || []).map((tr) => {
-        const col = TRAIL_COLORS[tr.id] || '#e2be6c';
-        return `<button type="button" class="m-pill is-trail" data-trail="${tr.id}" aria-pressed="${activeTrailId === tr.id ? 'true' : 'false'}" style="border-color:${col}66">
+        const col = TRAIL_COLORS[tr.id] || 'var(--map-gold)';
+        return `<button type="button" class="m-pill is-trail" data-trail="${tr.id}" aria-pressed="${activeTrailId === tr.id ? 'true' : 'false'}" style="border-color:color-mix(in srgb,${col} 40%,transparent)">
           <span style="width:8px;height:8px;border-radius:50%;background:${col};display:inline-block;flex-shrink:0"></span> ${esc(tr[lang])}
         </button>`;
       }).join('');
@@ -566,8 +566,8 @@
     const selRouteSet = new Set(selFig ? selFig.cities : []);
 
     let out = '<defs>';
-    out += '<radialGradient id="gPoet"><stop offset="0%" stop-color="#E3A15B" stop-opacity="0.85"/><stop offset="100%" stop-color="#E3A15B" stop-opacity="0"/></radialGradient>';
-    out += '<radialGradient id="gScholar"><stop offset="0%" stop-color="#5CC4A1" stop-opacity="0.85"/><stop offset="100%" stop-color="#5CC4A1" stop-opacity="0"/></radialGradient>';
+    out += '<radialGradient id="gPoet"><stop offset="0%" style="stop-color:var(--map-dot-poet)" stop-opacity="0.85"/><stop offset="100%" style="stop-color:var(--map-dot-poet)" stop-opacity="0"/></radialGradient>';
+    out += '<radialGradient id="gScholar"><stop offset="0%" style="stop-color:var(--map-dot-scholar)" stop-opacity="0.85"/><stop offset="100%" style="stop-color:var(--map-dot-scholar)" stop-opacity="0"/></radialGradient>';
     out += '</defs>';
 
     for (let lon = 0; lon <= 70; lon += 10) {
@@ -585,7 +585,7 @@
 
     // Trail chain arcs when a lineage tour is active
     if (activeTrailId && !selFig) {
-      const trCol = TRAIL_COLORS[activeTrailId] || '#72d9a8';
+      const trCol = TRAIL_COLORS[activeTrailId] || 'var(--map-green)';
       for (let i = 0; i < figs.length - 1; i++) {
         const c1 = DATA.cities[figs[i].cities[figs[i].cities.length - 1] || figs[i].cities[0]];
         const c2 = DATA.cities[figs[i + 1].cities[0]];
@@ -620,15 +620,15 @@
       const rCore = count === 0 ? 2.4 : Math.min(10, 3.6 + Math.sqrt(count) * 1.7);
       const rHalo = count === 0 ? 0 : rCore * 2.5;
       const isMostlyScholar = info && info.scholars >= info.poets;
-      const color = isMostlyScholar ? '#5CC4A1' : '#E3A15B';
+      const color = isMostlyScholar ? 'var(--map-dot-scholar)' : 'var(--map-dot-poet)';
       const grad = isMostlyScholar ? 'url(#gScholar)' : 'url(#gPoet)';
 
       out += `<g class="city-node${dim ? ' is-dim' : ''}${isSelected ? ' is-selected' : ''}" data-city="${cid}" tabindex="0" role="button" aria-label="${esc(c[lang])} (${count})">`;
       if (rHalo > 0) out += `<circle class="city-halo" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rHalo.toFixed(1)}" fill="${grad}"/>`;
       if (info && info.poets > 0 && info.scholars > 0) {
-        out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(rCore + 2.1).toFixed(1)}" fill="none" stroke="${isMostlyScholar ? '#E3A15B' : '#5CC4A1'}" stroke-width="1.2" opacity="0.85"/>`;
+        out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(rCore + 2.1).toFixed(1)}" fill="none" style="stroke:${isMostlyScholar ? 'var(--map-dot-poet)' : 'var(--map-dot-scholar)'}" stroke-width="1.2" opacity="0.85"/>`;
       }
-      out += `<circle class="city-core" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rCore.toFixed(1)}" fill="${count ? color : 'rgba(243,233,219,0.2)'}"/>`;
+      out += `<circle class="city-core" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rCore.toFixed(1)}" style="fill:${count ? color : 'var(--map-dot-empty)'}"/>`;
       out += '</g>';
 
       const showDef = isSelected || count >= 2 || (count === 1 && (activeTrailId || filterEra || filterTag || query.trim()));

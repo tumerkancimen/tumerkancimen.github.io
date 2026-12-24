@@ -15,7 +15,8 @@
 <meta name="theme-color" content="#081a13">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="../img/magara.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261239">
+<script src="../assets/aibic-theme.js?v=20261240"></script>
+<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261240">
 <script>(function(){try{var t=localStorage.getItem('aibic-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <!--
   BU SAYFAYI ELLE DÜZENLEME: gönderi listesi, "son gönderi" ve bütün sayaçlar
@@ -39,6 +40,8 @@
     color:#f3d992;font-weight:600;font-size:.9rem;transition:background .18s ease,border-color .18s ease,color .18s ease;
   }
   .ab-cta-ghost:hover{background:rgba(216,177,95,.26);border-color:#f3d992;color:#fff}
+
+  html[data-theme="light"] .ab-cta-ghost,html[data-theme="light"] .ab-cta-ghost:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
 
   .ab-jump a.is-active{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 
@@ -829,7 +832,6 @@
 
 </main>
 
-<script src="../assets/aibic-theme.js?v=20261228"></script>
 <script>
 (function () {
   var list = document.querySelector('[data-ab-list]');
