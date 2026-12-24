@@ -50,15 +50,15 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // 3. Recommended Tools Filter
   var filterBtns = document.querySelectorAll('[data-filter]');
-  var toolCards = document.querySelectorAll('[data-tool-cat]');
-  if (filterBtns.length && toolCards.length) {
+  if (filterBtns.length && document.querySelector('[data-tool-cat]')) {
     filterBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
         var target = btn.getAttribute('data-filter');
         filterBtns.forEach(function (b) {
           b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
         });
-        toolCards.forEach(function (card) {
+        // Kartlar sonradan da eklenebilir (araclar-canli.js), o yüzden her tıklamada okunur.
+        document.querySelectorAll('[data-tool-cat]').forEach(function (card) {
           var match = target === 'all' || card.getAttribute('data-tool-cat') === target;
           card.hidden = !match;
         });
