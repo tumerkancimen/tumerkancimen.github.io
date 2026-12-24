@@ -17,6 +17,7 @@
 <link rel="preload" as="image" href="../img/magara.webp" type="image/webp" fetchpriority="high">
 <script src="../assets/aibic-theme.js?v=20261240"></script>
 <link rel="stylesheet" href="../assets/aibic-tool.css?v=20261240">
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261241">
 <script>(function(){try{var t=localStorage.getItem('aibic-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <!--
   BU SAYFAYI ELLE DÜZENLEME: gönderi listesi, "son gönderi" ve bütün sayaçlar
@@ -27,22 +28,32 @@
 -->
 <style>
   html{scroll-behavior:smooth}
-  .ab-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+  .hero{max-width:1180px;margin:0 auto;padding:clamp(28px,5vw,64px) 16px clamp(20px,3vw,36px)}
+  .hero h1{margin:0;font:600 clamp(2.1rem,5.4vw,3.9rem)/1.06 var(--serif);letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
+  .hero h1 em{font-style:italic;color:var(--gold-bright)}
+  .hero .ar-sub{display:block;width:fit-content;max-width:100%;margin:12px 0 0;font-family:var(--ar);font-size:clamp(1.15rem,2.4vw,1.55rem);line-height:1.8;color:var(--gold)}
+  .hero .hero-eyebrow{display:none}
+  .hero .sub{margin:12px 0 0;max-width:62ch;font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.65;color:var(--ink-soft);text-wrap:pretty}
+  .hero .by{margin:8px 0 0;font-size:.92rem;color:var(--muted)}
+  .ab-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
   .ab-cta-main{
     display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 18px;
-    border-radius:999px;background:var(--hero-gold);border:1px solid var(--hero-gold);
-    color:#07140f;font-weight:700;font-size:.9rem;transition:opacity .18s ease;
+    border-radius:999px;background:var(--accent);border:1px solid var(--accent);
+    color:var(--on-accent);font-weight:700;font-size:.9rem;transition:opacity .18s ease;
   }
   .ab-cta-main:hover{opacity:.92}
   .ab-cta-ghost{
     display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 18px;
-    border-radius:999px;background:rgba(216,177,95,.14);border:1px solid rgba(216,177,95,.48);
-    color:#f3d992;font-weight:600;font-size:.9rem;transition:background .18s ease,border-color .18s ease,color .18s ease;
+    border-radius:999px;background:transparent;border:1px solid var(--border-gold);
+    color:var(--gold-bright);font-weight:600;font-size:.9rem;transition:background .18s ease,border-color .18s ease,color .18s ease;
   }
-  .ab-cta-ghost:hover{background:rgba(216,177,95,.26);border-color:#f3d992;color:#fff}
+  .ab-cta-ghost:hover{background:var(--accent-soft);border-color:var(--accent)}
 
   html[data-theme="light"] .ab-cta-ghost,html[data-theme="light"] .ab-cta-ghost:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
 
+  html body .tool-card .tool-head{max-width:none;margin:0;padding:0;flex-direction:row;align-items:baseline;justify-content:space-between;gap:12px}
+  html[data-theme="light"] .filter-count{color:var(--ink);opacity:1}
+  html[data-theme="light"] [aria-pressed="true"] .filter-count,html[data-theme="light"] .is-active .filter-count{color:inherit;background:rgba(0,0,0,.22)}
   .ab-jump a.is-active{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 
   .ab-sec{padding-top:42px;scroll-margin-top:68px}
@@ -81,7 +92,7 @@
   /* Son gönderi & Gönderi listesi */
   .ab-latest{
     list-style:none;margin:0;padding:4px 20px;
-    border:1px solid var(--border-gold);border-inline-start:4px solid var(--gold);
+    border:1px solid var(--border-gold);
     border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow);
   }
   .ab-latest .ab-post:last-child{border-bottom:0}

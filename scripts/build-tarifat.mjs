@@ -74,7 +74,7 @@ fs.writeFileSync(path.join(OUT, 'index.html'), `<!doctype html>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script src="../assets/aibic-theme.js?v=20261240"></script>
 <link rel="stylesheet" href="../assets/aibic-tool.css?v=20261240">
-<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261240">
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261241">
 <link rel="stylesheet" href="tarifat.css?v=20261240">
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
