@@ -6,9 +6,10 @@ Kullanım (depo kökünden):
     python3 aibic/uret.py --kontrol  # yalnız denetler; güncel değilse 1 ile çıkar
     python3 aibic/uret.py --panelden # panelde yayımlanan yeni gönderileri JSON'a da ekler
 
-Yeni gönderiler sayfaya canli.js ile panelden canlı gelir. --panelden onları
-kalıcı listeye de yazar (arama motorları ve panelin kapalı olduğu anlar için).
-Sayaçları elle değiştirme; betik hesaplar.
+Yeni gönderiler sayfaya canli.js ile, tanıttıkları araçlar araclar.html'e
+assets/araclar-canli.js ile panelden canlı gelir. --panelden onları kalıcı
+listelere de yazar (arama motorları ve panelin kapalı olduğu anlar için).
+Sayaçları elle değiştirme; betik üç dildeki araclar.html'inkini de hesaplar.
 
 Kayıt alanları:
     tarih        "2026-12-13" (zorunlu)
@@ -129,6 +130,56 @@ def arac_sayisi():
     return sayilar[0] if sayilar else 0
 
 
+def arac_sayaclari(metin):
+    """araclar.html'deki süzgeç sayaçlarını ve üstteki toplamı kartlardan hesaplar."""
+    gruplar = re.findall(r'class="tool-card" data-tool-cat="(\w+)"', metin)
+
+    def say(m):
+        n = len(gruplar) if m.group(2) == "all" else gruplar.count(m.group(2))
+        return f"{m.group(1)}{n}{m.group(3)}"
+
+    metin = re.sub(r'(data-filter="(\w+)"[^>]*>[^<]*<span class="filter-count">)\d+(<)', say, metin)
+    return re.sub(r'(class="subpage-meta-chip">)\d+', lambda m: f"{m.group(1)}{len(gruplar)}", metin)
+
+
+def arac_karti(a, dil):
+    ic = a["url"].startswith("https://tumerkancimen.com/")
+    adres = a["url"]
+    if ic:
+        adres = ("" if dil == "tr" else "../") + adres.removeprefix("https://tumerkancimen.com/")
+    ok = {(True, True): "←", (True, False): "→", (False, True): "↖", (False, False): "↗"}[ic, dil == "ar"]
+    hedef = "" if ic else ' target="_blank" rel="noopener noreferrer"'
+    m = {k: html.escape(v, quote=False) for k, v in a[dil].items()}
+    return f'''        <a class="tool-card" data-tool-cat="{a["grup"]}" href="{html.escape(adres)}"{hedef}>
+          <div>
+            <div class="tool-head"><span class="tool-name">{m["ad"]}</span><span class="tool-ext" aria-hidden="true">{ok}</span></div>
+            <p class="tool-desc" style="margin: 8px 0 0">{m["aciklama"]}</p>
+          </div>
+          <div class="tool-foot"><span>{m["yapan"]}</span><span class="tool-cat">{m["etiket"]}</span></div>
+        </a>
+
+'''
+
+
+def araclari_ekle(gelen):
+    """Panelden gelen araç kartlarını üç dildeki araclar.html'e, grubunun başına yazar."""
+    eklenen = 0
+    for yol, dil in zip(ARACLAR, ("tr", "en", "ar")):
+        metin = yol.read_text(encoding="utf-8")
+        for g in reversed(gelen):
+            for a in g.get("araclar", []):
+                yerel = a["url"].removeprefix("https://tumerkancimen.com/")
+                if re.search(rf'href="(?:\.\./)?{re.escape(html.escape(yerel))}"', metin):
+                    continue
+                yer = metin.find(f'        <a class="tool-card" data-tool-cat="{a["grup"]}"')
+                if yer < 0:
+                    hata(f"{yol.name}: '{a['grup']}' grubu yok")
+                metin = metin[:yer] + arac_karti(a, dil) + metin[yer:]
+                eklenen += dil == "tr"
+        yol.write_text(arac_sayaclari(metin), encoding="utf-8")
+    print(f"Araç seçkisine {eklenen} yeni araç eklendi.")
+
+
 def bolge_degistir(metin, ad, icerik):
     desen = re.compile(rf"(<!-- {ad}:BASLA -->).*?(\n[ \t]*<!-- {ad}:BITIR -->)", re.S)
     if not desen.search(metin):
@@ -166,6 +217,7 @@ def panelden_ekle():
         denetle(kayitlar)
         VERI.write_text(json.dumps(kayitlar, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Panelden {len(yeni)} yeni gönderi eklendi.")
+    araclari_ekle(gelen)
 
 
 def uret():
@@ -201,9 +253,17 @@ def uret():
 def main():
     if "--panelden" in sys.argv:
         panelden_ekle()
+    kontrol = "--kontrol" in sys.argv
+    for yol in ARACLAR:
+        once = yol.read_text(encoding="utf-8")
+        sonra = arac_sayaclari(once)
+        if sonra != once:
+            if kontrol:
+                sys.exit(f"{yol.relative_to(KOK)} sayaçları kartlarla uyuşmuyor. Çalıştır: python3 aibic/uret.py")
+            yol.write_text(sonra, encoding="utf-8")
     yeni, sayac = uret()
     eski = SAYFA.read_text(encoding="utf-8")
-    if "--kontrol" in sys.argv:
+    if kontrol:
         if yeni != eski:
             sys.exit("aibic/index.html, gonderiler.json ile uyuşmuyor. "
                      "Çalıştır: python3 aibic/uret.py")

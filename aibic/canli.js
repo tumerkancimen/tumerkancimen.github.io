@@ -160,6 +160,25 @@
     }
   }
 
+  // "Araç Seçkisi" sayısı: araclar.html'deki kartlar + panelden gelip orada henüz olmayanlar.
+  function aracSayisi(gelenler) {
+    var adresler = [];
+    gelenler.forEach(function (g) {
+      (g && Array.isArray(g.araclar) ? g.araclar : []).forEach(function (a) {
+        if (a && a.url && adresler.indexOf(a.url) === -1) adresler.push(a.url);
+      });
+    });
+    if (!adresler.length) return;
+    fetch('../araclar.html').then(function (r) { return r.ok ? r.text() : ''; }).then(function (m) {
+      var sabit = m.split('class="tool-card"').length - 1;
+      if (!sabit) return;
+      var yeni = adresler.filter(function (u) {
+        return m.indexOf('href="' + u.replace('https://tumerkancimen.com/', '') + '"') === -1;
+      }).length;
+      document.querySelectorAll('[data-sayac="araclar"]').forEach(function (e) { e.textContent = sabit + yeni; });
+    }).catch(function () {});
+  }
+
   function getir() {
     if (!KAYNAK || !window.fetch) return;
     var kes = 'AbortController' in window ? new AbortController() : null;
@@ -170,6 +189,7 @@
         if (!d || !Array.isArray(d.gonderiler)) return;
         try { localStorage.setItem(SAKLA, JSON.stringify(d.gonderiler)); } catch (e) {}
         birlestir(d.gonderiler);
+        aracSayisi(d.gonderiler);
       })
       .catch(function () {
         // Panele ulaşılamadı: son alınan liste varsa o, yoksa sayfadaki sabit liste kalır.
