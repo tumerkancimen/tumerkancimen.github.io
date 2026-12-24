@@ -18,8 +18,19 @@
     });
     return p;
   }
+  // İki kelimenin kitaptaki tarifi; kitapta ayrı tarifi olmayan kelime için kayıt 0
+  function tarifler(x) {
+    const d = el('div', 'f-tar');
+    [[x.at, x.a], [x.bt, x.b]].forEach(([t, a], i) => {
+      const s = el('section'), h = el('h3', '', t + ' '), m = x.t[i]; h.append(el('span', '', a, 'ar')); s.append(h);
+      if (m) { s.append(el('blockquote', '', m[0], 'ar'), el('p', '', m[1])); if (m[2]) s.append(el('small', '', 'Aynı kitap, s. ' + m[2])); }
+      else s.append(el('p', 'f-yok', 'Kitap bu kelimeyi ayrıca tarif etmiyor.'));
+      d.append(s);
+    });
+    return d;
+  }
   async function copy(x) {
-    const text = x.a + ' / ' + x.b + '\n' + x.at + ' ile ' + x.bt + '\n\n' + x.tr + '\n\n' + x.q + '\n\nel-Askerî, el-Furûk, s. ' + x.s + '\nhttps://tumerkancimen.com/fark/#' + x.id;
+    const text = x.a + ' / ' + x.b + '\n' + x.at + ' ile ' + x.bt + '\n\n' + [x.at, x.bt].map((t, i) => (x.t[i] ? t + ': ' + x.t[i][0] + '\n' + x.t[i][1] + (x.t[i][2] ? ' (s. ' + x.t[i][2] + ')' : '') + '\n\n' : '')).join('') + 'Fark: ' + x.tr + '\n\nel-Askerî, el-Furûk, s. ' + x.s + '\nhttps://tumerkancimen.com/fark/#' + x.id;
     let ok = true; try { await navigator.clipboard.writeText(text); } catch (e) { ok = false; }
     if (UI) UI.toast(ok ? 'Kopyalandı' : 'Kopyalanamadı', !ok);
   }
@@ -31,7 +42,8 @@
     const foot = el('div', 'f-foot'), ops = el('div'); ops.append(btn('f-btn', 'Kopyala', () => copy(x)), a);
     // Cürcânî'nin aynı kelimeye verdiği tarif
     (T[x.id] || []).forEach((m, i) => { if (!m) return; const t = el('a', 'f-btn', "Ta'rîfât: " + (i ? x.bt : x.at)); t.href = '../tarifat/#m' + m; ops.append(t); }); foot.append(el('span', 'f-src', 'el-Furûk, s. ' + x.s), ops);
-    c.append(el('span', 'f-cat', B[x.k]), bas, el('p', '', x.tr), el('blockquote', '', x.q, 'ar'), tdv(x), foot);
+    const oz = el('p', 'f-ozet'); oz.append(el('b', '', 'Fark:'), ' ' + x.tr);
+    c.append(el('span', 'f-cat', B[x.k]), bas, tarifler(x), oz, tdv(x), foot);
     return c;
   }
   function show(n) {
@@ -89,9 +101,9 @@
     v.append(l, r); v.hidden = false;
   }
   const baglar = fetch('../tarifat/baglar.json?v=2').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
-  Promise.all([fetch('data.json?v=2').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }), baglar]).then(([d, b]) => {
+  Promise.all([fetch('data.json?v=3').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }), baglar]).then(([d, b]) => {
     T = b.fark || {}; V = b.tdv || {}; VA = b.tdvAd || {};
-    B = d.bolumler; D = d.farklar.map((x) => ({ ...x, w: norm([x.a, x.b, x.at, x.bt].join(' ')), h: norm(x.tr + ' ' + x.q) }));
+    B = d.bolumler; D = d.farklar.map((x) => ({ ...x, w: norm([x.a, x.b, x.at, x.bt].join(' ')), h: norm(x.tr + ' ' + x.t.map((m) => (m ? m[0] + ' ' + m[1] : '')).join(' ')) }));
     gunun(); setGrup(''); $('#fq').value = new URLSearchParams(location.search).get('q') || ''; filter(); fromHash();
     $('#fq').addEventListener('input', filter); sel.addEventListener('change', filter);
     document.querySelectorAll('.f-kon [data-g]').forEach((b) => b.addEventListener('click', () => { setGrup(b.dataset.g); filter(); }));
