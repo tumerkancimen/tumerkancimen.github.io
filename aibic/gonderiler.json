@@ -1,5 +1,19 @@
 [
   {
+    "tarih": "2026-12-24",
+    "tur": "Reels",
+    "kategori": "arac",
+    "baslik": "Zotero kütüphanen Claude'la konuşabilse?",
+    "aciklama": "Zotero MCP ile Claude, kütüphanendeki kaynakları arayıp okuyabiliyor. Topluluk yapımı bir sunucu, Zotero'nun resmî ürünü değil. Videoda Zotero ayarı, iki komut ve Claude Desktop'u yeniden başlatma var. Terminal komutları içerir; kaynağını bilmediğin sunucuyu bağlama.",
+    "baglantilar": [
+      {
+        "ad": "Zotero MCP (topluluk yapımı)",
+        "url": "https://github.com/54yyyu/zotero-mcp"
+      }
+    ],
+    "instagram": "https://www.instagram.com/reel/DhUngiiToWY/"
+  },
+  {
     "tarih": "2026-12-23",
     "tur": "Karusel",
     "kategori": "yds",
