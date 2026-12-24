@@ -20,9 +20,9 @@
 <script>(function(){try{var t=localStorage.getItem('aibic-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <!--
   BU SAYFAYI ELLE DÜZENLEME: gönderi listesi, "son gönderi" ve bütün sayaçlar
-  aibic/gonderiler.json'dan üretilir. Yeni gönderi için:
-    1) gonderiler.json dizisinin en üstüne kaydı ekle
-    2) depo kökünde: python3 aibic/uret.py
+  aibic/gonderiler.json'dan üretilir. 24 Aralık 2026'dan sonraki gönderileri
+  canli.js panelden kendisi ekler; elle iş gerekmez. Onları bu dosyaya da
+  kalıcı yazmak için depo kökünde: python3 aibic/uret.py --panelden
   İşaretli bölgelerin (SON / GONDERILER) dışındaki her şey elle düzenlenebilir.
 -->
 <style>
@@ -142,6 +142,11 @@
   }
   .ab-btn-main{background:var(--accent);border:1px solid var(--accent);color:var(--on-accent)}
   .ab-btn-main:hover{opacity:.92}
+  .ab-btn-play{background:var(--accent-soft);border:1px solid var(--accent);color:var(--accent)}
+  .ab-btn-play:hover{background:var(--accent);color:var(--on-accent)}
+  .ab-player{margin-top:14px;width:min(100%,340px);aspect-ratio:9/16;border-radius:var(--radius);overflow:hidden;background:#000}
+  .ab-player-ig{width:min(100%,400px);aspect-ratio:auto;height:min(780px,88vh);background:#fff}
+  .ab-player iframe{display:block;width:100%;height:100%;border:0}
   .ab-btn-ig{border:1px solid var(--line);background:var(--bg);color:var(--ink-soft)}
   .ab-btn-ig:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
 
@@ -365,6 +370,7 @@
         <h3 class="ab-title">Arapça çalışırken ihtiyaç duyduğum araçlar tek adreste</h3>
         <p class="ab-desc">YDS Arapça, İ'râb Motoru, Belâgat Kütüphanesi, Şiir ve Belâgat Haritası ve Lehçe Sözlüğü tumerkancimen.com'da toplandı.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.instagram.com/reel/DhQNhQNoM3r/" data-ig="DhQNhQNoM3r" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-main" href="https://tumerkancimen.com/" target="_blank" rel="noopener noreferrer">tumerkancimen.com ↗</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DhQNhQNoM3r/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
@@ -385,6 +391,7 @@
         <h3 class="ab-title">Şâmile'yi Antigravity'e bağla: 4 adımda MCP</h3>
         <p class="ab-desc">Şâmile'nin resmî ücretsiz MCP adresi (mcp.shamela.ws) Gemini'de değil Antigravity'de çalışıyor. Kurulum, ayar dosyası ve "shamela" bağlantısının kontrolü dört adımda. Alıntıyı yine de kitabın kendisinden doğrula.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.instagram.com/reel/DhM5GFqtJ5t/" data-ig="DhM5GFqtJ5t" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-main" href="https://shamela.ws/mcp-guide/" target="_blank" rel="noopener noreferrer">Şâmile MCP rehberi ↗</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DhM5GFqtJ5t/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
@@ -395,6 +402,7 @@
         <h3 class="ab-title">Mûsâ ve Hızır: Kehf'in en çok soru sorduran kıssası</h3>
         <p class="ab-desc">Hz. Mûsâ iki denizin birleştiği yerde bir kul buldu ve ondan öğrenmek istedi: <span class="ar" lang="ar" dir="rtl">إِنَّكَ لَنْ تَسْتَطِيعَ مَعِيَ صَبْرًا</span>. Üç olayın sırrı tek cümlede açılır.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/nXpXvrdoyQ8" data-yt="nXpXvrdoyQ8" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DhKUTxRNk-O/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -423,6 +431,7 @@
         <h3 class="ab-title">Ashâbü'l-cenne: Kalem sûresindeki bahçe sahipleri</h3>
         <p class="ab-desc">Hasadı sabah erkenden, yoksullar görmeden toplamaya yemin ettiler ve "inşallah" demediler; sabah bahçeyi kapkara buldular: <span class="ar" lang="ar" dir="rtl">فَأَصْبَحَتْ كَالصَّرِيمِ</span>. Kıssa bir umutla kapanır.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/SLKByPMDuqw" data-yt="SLKByPMDuqw" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DhCpW97hyaC/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -442,6 +451,7 @@
         <h3 class="ab-title">Ali b. Sûdûn'dan bir naat</h3>
         <p class="ab-desc">Hezl ve mizahıyla tanınan Ali b. Sûdûn el-Yeşbuğâvî'nin (ö. 868/1463) şakasız on iki beyti: teslimiyet, sabır ve Resûlullah'ın kabrine özlem. Basît vezninde, harekeli Arapçasıyla seslendirildi.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.instagram.com/reel/Dg8BgkksgNW/" data-ig="Dg8BgkksgNW" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Dg8BgkksgNW/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -451,6 +461,7 @@
         <h3 class="ab-title">Arapça araştırma için 5 MCP</h3>
         <p class="ab-desc">Yapay zekâyı kütüphaneye bağla, cevabı ezberinden değil kaynaktan versin: Hizânetü'l-Me'ârif, Aljam3, Tafsir.net, quran.ai ve hadith-mcp. Alıntıyı yine de kitabın kendisinden kontrol et.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/OUr1S07XgRY" data-yt="OUr1S07XgRY" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-main" href="../araclar.html">İslami ilim MCP'leri →</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Dg6319oJ3vt/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
@@ -461,6 +472,7 @@
         <h3 class="ab-title">Gemini'de beceri kur: Gem'lerin yerine gelen özellik</h3>
         <p class="ab-desc">Gem'ler 17 Aralık'ta kalkıyor, yerine beceriler geldi. Gemini'ye bir kez öğrettiğin kalıcı talimatı adım adım kurmak: Customize, Skills, Create, sonra ad, açıklama ve talimat.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/gQclUkmaHdU" data-yt="gQclUkmaHdU" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-main" href="../araclar/gemini-beceriler/">Üç becerinin talimatları →</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Dg4S5Fbhr9c/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
@@ -481,6 +493,7 @@
         <h3 class="ab-title">Ashâb-ı Kehf: mağaradaki gençler</h3>
         <p class="ab-desc">Mağaraya sığınan gençler 309 yıl sonra uyandı; Kur'an ise sayılarını tartışmamamızı ister: <span class="ar" lang="ar" dir="rtl">قُلْ رَبِّي أَعْلَمُ بِعِدَّتِهِمْ</span>. Kehf Cumaları'nın ilk kıssası.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/nDr1I8SkFsk" data-yt="nDr1I8SkFsk" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Dg0A8G1hEtt/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -490,6 +503,7 @@
         <h3 class="ab-title">Regâib Kandili: üç ayların kapısı</h3>
         <p class="ab-desc">"Regâib" ne demek, bu gece neden önemli? Ramazan'a hazırlık için kısa bir hatırlatma ve <span class="ar" lang="ar" dir="rtl">اللَّهُمَّ بَلِّغْنَا رَمَضَانَ</span> duası.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.instagram.com/reel/DgxNzFqxG1K/" data-ig="DgxNzFqxG1K" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgxNzFqxG1K/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -517,6 +531,7 @@
         <h3 class="ab-title">Lâmiyyetü İbni'l-Verdî: mini belgesel</h3>
         <p class="ab-desc">Yüzyıllardır ezberlenen nasihat şiiri: şair kime, neden yazdı, şiir bugüne nasıl ulaştı?</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/B_8zzUX8x7M" data-yt="B_8zzUX8x7M" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DguHKEGhuNq/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -555,6 +570,7 @@
         <h3 class="ab-title">MCP nedir, Claude'a nasıl bağlanır? (Sıfırdan Başla 02)</h3>
         <p class="ab-desc">Örnek olarak Şâmile'yi bağlıyoruz. Bağlayıcı adresi: mcp.shamela.ws. Adresi her zaman servisin kendi sayfasından al.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/SOFkDhzc1Sk" data-yt="SOFkDhzc1Sk" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-main" href="https://shamela.ws/mcp-guide/" target="_blank" rel="noopener noreferrer">Şâmile MCP rehberi ↗</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgnJC-dBwRx/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
@@ -603,6 +619,7 @@
         <h3 class="ab-title">Yâsîn'deki adam kim? Ashâbü'l-karye kıssası</h3>
         <p class="ab-desc">Kıssanın Taberî, Kurtubî ve İbn Kesîr'deki ayrıntılarını derlediğim makalenin tamamı.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.instagram.com/reel/DghMZRuu1HV/" data-ig="DghMZRuu1HV" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-main" href="../yazilar/ashabul-karye.html">Makaleyi oku →</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DghMZRuu1HV/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
@@ -613,6 +630,7 @@
         <h3 class="ab-title">Skill nedir, Claude'a nasıl kurulur?</h3>
         <p class="ab-desc">YDS Arapça Çalışma Asistanı'nı adım adım kuruyoruz. Diğer skill'ler de aynı yolla kurulur.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/ftW4Uoz67GU" data-yt="ftW4Uoz67GU" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-main" href="https://github.com/tumerkancimen/yds-arapca-calisma-asistani" target="_blank" rel="noopener noreferrer">Videodaki skill ↗</a>
           <a class="ab-btn ab-btn-main" href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">Bütün skill'ler ↗</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgfgBr2u3ZF/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
@@ -680,6 +698,7 @@
         <h3 class="ab-title">Kendi ölüm fermanını satın alan vezir</h3>
         <p class="ab-desc">Mu'tasım'ın sarayında bir kıskançlık tuzağı. Kaynak: el-İbşîhî, el-Müstatraf.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.instagram.com/reel/DgVOZpwhr_P/" data-ig="DgVOZpwhr_P" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgVOZpwhr_P/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -699,6 +718,7 @@
         <h3 class="ab-title">Nâbiga ve Nu'mân</h3>
         <p class="ab-desc">Bir şair, tek bir beyitle idam fermanını geri aldırdı.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/_UMoq-mi5eg" data-yt="_UMoq-mi5eg" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgSktf3hJe1/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -718,6 +738,7 @@
         <h3 class="ab-title">Mahmûd Derviş: "Kimlik Kartı"</h3>
         <p class="ab-desc">Şiirin ilk iki bölümü, Derviş'in kendi okuyuşundan.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.youtube.com/shorts/Lqe_GJD6eEc" data-yt="Lqe_GJD6eEc" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/DgQKqcxPQEl/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -747,6 +768,7 @@
         <h3 class="ab-title">Bu hesapta ne var?</h3>
         <p class="ab-desc">YDS Arapça Kütüphanesi, İ'râb Motoru ve Claude skill'lerim: hepsi herkese açık.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.instagram.com/reel/DgFkMVMu7jS/" data-ig="DgFkMVMu7jS" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-main" href="https://tumerkancimen.github.io/yds-yokdil-arapca/" target="_blank" rel="noopener noreferrer">Aibic YDS Arapça ↗</a>
           <a class="ab-btn ab-btn-main" href="https://tumerkancimen.github.io/irab-motoru/" target="_blank" rel="noopener noreferrer">İ'râb Motoru ↗</a>
           <a class="ab-btn ab-btn-main" href="https://github.com/tumerkancimen" target="_blank" rel="noopener noreferrer">Skill'ler ↗</a>
@@ -768,6 +790,7 @@
         <h3 class="ab-title">Sınav sabahı için 5 kısa kural</h3>
         <p class="ab-desc">Akılsız çoğul, harf-i cer, بِسَبَبِ, لَمْ ve لَنْ farkı, كُلَّمَا ve لَوْ … لَـ kalıpları.</p>
         <div class="ab-links">
+          <a class="ab-btn ab-btn-play" href="https://www.instagram.com/reel/Df-BqlQBODZ/" data-ig="Df-BqlQBODZ" target="_blank" rel="noopener noreferrer">Oynat ▶</a>
           <a class="ab-btn ab-btn-ig" href="https://www.instagram.com/reel/Df-BqlQBODZ/" target="_blank" rel="noopener noreferrer">Reels ↗</a>
         </div>
       </li>
@@ -836,7 +859,7 @@
 (function () {
   var list = document.querySelector('[data-ab-list]');
   if (list) {
-    var posts = Array.prototype.slice.call(list.querySelectorAll('.ab-post'));
+    var posts = [];
     var btns = document.querySelectorAll('[data-ab-filter]');
     var search = document.querySelector('[data-ab-search]');
     var empty = document.querySelector('[data-ab-empty]');
@@ -844,7 +867,11 @@
     var fold = function (s) {
       return s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652\u0670]/g, '').replace(/ı/g, 'i');
     };
-    posts.forEach(function (p) { p._text = fold(p.textContent); });
+    var topla = function () {
+      posts = Array.prototype.slice.call(list.querySelectorAll('.ab-post'));
+      posts.forEach(function (p) { p._text = fold(p.textContent); });
+    };
+    topla();
     var apply = function () {
       var q = search ? fold(search.value.trim()) : '';
       var shown = 0;
@@ -863,6 +890,7 @@
       });
     });
     if (search) search.addEventListener('input', apply);
+    document.addEventListener('aibic:liste', function () { topla(); apply(); });
   }
   if ('IntersectionObserver' in window) {
     var links = {};
@@ -889,6 +917,7 @@
   });
 })();
 </script>
+<script src="canli.js?v=20261241" data-kaynak="https://panel.tumerkancimen.com/api/public/gonderiler"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

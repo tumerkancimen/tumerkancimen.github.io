@@ -4,23 +4,27 @@
 Kullanım (depo kökünden):
     python3 aibic/uret.py            # index.html'i yeniden yazar
     python3 aibic/uret.py --kontrol  # yalnız denetler; güncel değilse 1 ile çıkar
+    python3 aibic/uret.py --panelden # panelde yayımlanan yeni gönderileri JSON'a da ekler
 
-Yeni gönderi eklemek: gonderiler.json dizisinin EN ÜSTÜNE bir kayıt ekle,
-sonra bu betiği çalıştır. Sayaçları elle değiştirme; betik hesaplar.
+Yeni gönderiler sayfaya canli.js ile panelden canlı gelir. --panelden onları
+kalıcı listeye de yazar (arama motorları ve panelin kapalı olduğu anlar için).
+Sayaçları elle değiştirme; betik hesaplar.
 
 Kayıt alanları:
     tarih        "2026-12-13" (zorunlu)
-    tur          "Karusel" | "Reels" (zorunlu)
+    tur          "Karusel" | "Reels" | "Görsel" (zorunlu)
     kategori     "arac" | "yds" | "edebiyat" (zorunlu)
     baslik       başlık; Arapça kısım <span class="ar" lang="ar" dir="rtl">…</span> (zorunlu)
     aciklama     bir iki cümle (isteğe bağlı)
     baglantilar  [{"ad": "...", "url": "https://..."}] (isteğe bağlı; site içi bağlantı ../ ile başlar)
     instagram    gönderinin Instagram adresi (zorunlu)
+    youtube      aynı videonun YouTube kimliği (isteğe bağlı; yoksa Instagram oynatıcısı açılır)
 """
 import html
 import json
 import re
 import sys
+import urllib.request
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
@@ -29,7 +33,10 @@ SAYFA = KOK / "aibic" / "index.html"
 ARACLAR = [KOK / "araclar.html", KOK / "en" / "araclar.html", KOK / "ar" / "araclar.html"]
 
 KATEGORILER = {"arac", "yds", "edebiyat"}
-TURLER = {"Karusel", "Reels"}
+TURLER = {"Karusel", "Reels", "Görsel"}
+PANEL = "https://panel.tumerkancimen.com/api/public/gonderiler"
+ARAPCA = re.compile(r"[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufeff]+"
+                    r"(?:\s+[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufeff]+)*")
 AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz",
          "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 
@@ -58,6 +65,8 @@ def denetle(kayitlar):
             hata(f"{yer}: tur {sorted(TURLER)} içinden biri olmalı")
         if not k["instagram"].startswith("https://www.instagram.com/"):
             hata(f"{yer}: instagram adresi https://www.instagram.com/ ile başlamalı")
+        if k.get("youtube") and not re.fullmatch(r"[\w-]{11}", k["youtube"]):
+            hata(f"{yer}: youtube 11 karakterlik video kimliği olmalı")
         for b in k.get("baglantilar", []):
             if not b.get("ad") or not b.get("url"):
                 hata(f"{yer}: her bağlantının 'ad' ve 'url' alanı olmalı")
@@ -76,6 +85,17 @@ def baglanti(url, ad, sinif):
     return f'<a class="ab-btn {sinif}" href="{url}">{ad} →</a>'
 
 
+def oynat(k):
+    yt = k.get("youtube")
+    if yt:
+        adres, veri = f"https://www.youtube.com/shorts/{yt}", f'data-yt="{yt}"'
+    else:
+        kod = re.search(r"/(?:p|reel)/([\w-]+)", k["instagram"]).group(1)
+        adres, veri = html.escape(k["instagram"]), f'data-ig="{kod}"'
+    return (f'<a class="ab-btn ab-btn-play" href="{adres}" {veri} target="_blank" '
+            f'rel="noopener noreferrer">Oynat ▶</a>')
+
+
 def kart(k, yil_goster, girinti):
     p = " " * girinti
     ig_ad = "Reels" if k["tur"] == "Reels" else "Gönderi"
@@ -88,6 +108,8 @@ def kart(k, yil_goster, girinti):
     if k.get("aciklama"):
         satirlar.append(f'{p}  <p class="ab-desc">{k["aciklama"]}</p>')
     satirlar.append(f'{p}  <div class="ab-links">')
+    if k["tur"] == "Reels":
+        satirlar.append(f"{p}    {oynat(k)}")
     for b in k.get("baglantilar", []):
         satirlar.append(f'{p}    {baglanti(b["url"], b["ad"], "ab-btn-main")}')
     satirlar.append(f'{p}    {baglanti(k["instagram"], ig_ad, "ab-btn-ig")}')
@@ -112,6 +134,38 @@ def bolge_degistir(metin, ad, icerik):
     if not desen.search(metin):
         hata(f"index.html'de {ad} işaretleri bulunamadı")
     return desen.sub(lambda m: m.group(1) + "\n" + icerik + m.group(2), metin)
+
+
+def panelden_ekle():
+    """Panelin yayımladığı, listede olmayan gönderileri gonderiler.json'un üstüne ekler."""
+    istek = urllib.request.Request(PANEL, headers={"User-Agent": "aibic-uret"})
+    with urllib.request.urlopen(istek, timeout=20) as yanit:
+        gelen = json.load(yanit)["gonderiler"]
+    kayitlar = json.loads(VERI.read_text(encoding="utf-8"))
+    mevcut = {k["instagram"] for k in kayitlar}
+
+    def metin(s):
+        return ARAPCA.sub(lambda m: f'<span class="ar" lang="ar" dir="rtl">{m.group(0)}</span>',
+                          html.escape(s, quote=False))
+
+    yeni = []
+    for g in gelen:
+        if g["instagram"] in mevcut:
+            continue
+        k = {"tarih": g["tarih"], "tur": g["tur"], "kategori": g["kategori"], "baslik": metin(g["baslik"])}
+        if g.get("aciklama"):
+            k["aciklama"] = metin(g["aciklama"])
+        if g.get("baglantilar"):
+            k["baglantilar"] = g["baglantilar"]
+        k["instagram"] = g["instagram"]
+        if g.get("youtube"):
+            k["youtube"] = g["youtube"]
+        yeni.append(k)
+    if yeni:
+        kayitlar = yeni + kayitlar
+        denetle(kayitlar)
+        VERI.write_text(json.dumps(kayitlar, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Panelden {len(yeni)} yeni gönderi eklendi.")
 
 
 def uret():
@@ -145,6 +199,8 @@ def uret():
 
 
 def main():
+    if "--panelden" in sys.argv:
+        panelden_ekle()
     yeni, sayac = uret()
     eski = SAYFA.read_text(encoding="utf-8")
     if "--kontrol" in sys.argv:
