@@ -233,6 +233,10 @@
 .f-pair{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 10px;margin-left:auto;direction:rtl;font:400 1.5rem/1.7 var(--ar);color:var(--accent)}.f-pair i{font-style:normal;font-size:.8rem;color:var(--muted)}
 .f-card p{margin:0;font-size:.98rem;color:var(--ink-soft)}
 .f-card blockquote{margin:0;padding:7px 12px;border-radius:8px;background:var(--bg);border-inline-start:3px solid var(--accent);font:400 1.12rem/1.9 var(--ar);color:var(--ink);direction:rtl;text-align:right}
+.f-tar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(max-width:1100px){.f-tar{grid-template-columns:minmax(0,1fr)}}
+.f-tar section{display:flex;flex-direction:column;gap:6px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.f-tar h3{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0;font:700 1rem/1.35 var(--serif);color:var(--ink)}.f-tar h3 span{font:400 1.25rem/1.5 var(--ar);color:var(--accent);direction:rtl}
+.f-tar blockquote{padding:0 10px 0 0;border-radius:0;background:none;line-height:1.85}.f-tar small{font-size:.78rem;color:var(--muted)}.f-tar .f-yok{font-style:italic;color:var(--muted)}.f-ozet b{color:var(--ink)}
 .f-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}.f-foot div{display:flex;gap:6px;flex-wrap:wrap}
 .f-src{font-size:.82rem;color:var(--muted)}
 .f-tdv{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;font-size:.86rem;color:var(--muted)}.f-tdv a{display:inline-flex;align-items:center;min-height:32px;color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--border-gold)}@media(pointer:coarse){.f-tdv a{min-height:40px}}
@@ -270,202 +274,202 @@
     <article class="f-card" id="ilim-marifet">
       <span class="f-cat">Bilgi, zan ve unutma</span>
       <div class="f-bas"><h2>ilim <i>ile</i> ma&#39;rifet</h2><div class="f-pair" lang="ar"><span>العلم</span><i aria-hidden="true">❖</i><span>المعرفة</span></div></div>
-      <p>Ma&#39;rifet daha dardır: bir şeyi başkalarından ayırarak, ayrıntısıyla bilmektir. İlim genel de olabilir ayrıntılı da. Bu yüzden عرفت tek nesneyle yetinir, علمت ikinci bir nesne bekler.</p>
-      <blockquote lang="ar">فكل معرفة علم وليس كل علم معرفة</blockquote>
+      <div class="f-tar"><section><h3>ilim <span lang="ar">العلم</span></h3><blockquote lang="ar">والعلم يكون مجملا ومفصلا</blockquote><p>Genel de olabilir ayrıntılı da.</p></section><section><h3>ma&#39;rifet <span lang="ar">المعرفة</span></h3><blockquote lang="ar">المعرفة أخص من العلم لأنها علمت بعين الشيء مفصلا عما سواه</blockquote><p>İlimden daha dardır; bir şeyin kendisini başkalarından ayırarak bilmektir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Ma&#39;rifet daha dardır: bir şeyi başkalarından ayırarak, ayrıntısıyla bilmektir. İlim genel de olabilir ayrıntılı da. Bu yüzden عرفت tek nesneyle yetinir, علمت ikinci bir nesne bekler.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 80-81</span><div><a class="f-btn" href="https://shamela.ws/book/10414/61" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="ilim-yakin">
       <span class="f-cat">Bilgi, zan ve unutma</span>
       <div class="f-bas"><h2>ilim <i>ile</i> yakîn</h2><div class="f-pair" lang="ar"><span>العلم</span><i aria-hidden="true">❖</i><span>اليقين</span></div></div>
-      <p>İlim, bir şeye olduğu hâl üzere güvenle inanmaktır. Yakîn, bilinen şeyle nefsin durulması ve gönlün ferahlamasıdır; karşıtı şektir.</p>
-      <blockquote lang="ar">واليقين هو سكون النفس وثلج الصدر بما علم</blockquote>
+      <div class="f-tar"><section><h3>ilim <span lang="ar">العلم</span></h3><blockquote lang="ar">العلم هو اعتقاد الشيء على ما هو به على سبيل الثقة</blockquote><p>Bir şeye, olduğu hâl üzere güvenle inanmaktır.</p></section><section><h3>yakîn <span lang="ar">اليقين</span></h3><blockquote lang="ar">واليقين هو سكون النفس وثلج الصدر بما علم</blockquote><p>Bilinen şeyle nefsin durulması ve gönlün ferahlamasıdır.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> İlim, bir şeye olduğu hâl üzere güvenle inanmaktır. Yakîn, bilinen şeyle nefsin durulması ve gönlün ferahlamasıdır; karşıtı şektir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 81</span><div><a class="f-btn" href="https://shamela.ws/book/10414/62" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="zan-sek">
       <span class="f-cat">Bilgi, zan ve unutma</span>
       <div class="f-bas"><h2>zan <i>ile</i> şek</h2><div class="f-pair" lang="ar"><span>الظن</span><i aria-hidden="true">❖</i><span>الشك</span></div></div>
-      <p>Şekte iki ihtimal eşittir. Zanda ihtimallerden biri ağır basar.</p>
-      <blockquote lang="ar">الشك استواء طرفي التجويز والظن رجحان أحد طرفي التجويز</blockquote>
+      <div class="f-tar"><section><h3>zan <span lang="ar">الظن</span></h3><blockquote lang="ar">والظن رجحان أحد طرفي التجويز</blockquote><p>İki ihtimalden birinin ağır basmasıdır.</p></section><section><h3>şek <span lang="ar">الشك</span></h3><blockquote lang="ar">الشك استواء طرفي التجويز</blockquote><p>İki ihtimalin eşit olmasıdır.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Şekte iki ihtimal eşittir. Zanda ihtimallerden biri ağır basar.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 98</span><div><a class="f-btn" href="https://shamela.ws/book/10414/79" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="sek-irtiyab">
       <span class="f-cat">Bilgi, zan ve unutma</span>
       <div class="f-bas"><h2>şek <i>ile</i> irtiyâb</h2><div class="f-pair" lang="ar"><span>الشك</span><i aria-hidden="true">❖</i><span>الارتياب</span></div></div>
-      <p>İrtiyâb, töhmetle birlikte olan şektir. Yağmurdan şek edilir ama irtiyâb edilmez; bir kişiden ise irtiyâb edilir.</p>
-      <blockquote lang="ar">وتقول إني مرتاب بفلان إذا شككت في أمره واتهمته</blockquote>
+      <div class="f-tar"><section><h3>şek <span lang="ar">الشك</span></h3><blockquote lang="ar">الشك استواء طرفي التجويز</blockquote><p>İki ihtimalin eşit olmasıdır.</p><small>Aynı kitap, s. 98-99</small></section><section><h3>irtiyâb <span lang="ar">الارتياب</span></h3><blockquote lang="ar">الارتياب شك مع تهمة</blockquote><p>Töhmetle birlikte olan şektir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> İrtiyâb, töhmetle birlikte olan şektir. Yağmurdan şek edilir ama irtiyâb edilmez; bir kişiden ise irtiyâb edilir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 99</span><div><a class="f-btn" href="https://shamela.ws/book/10414/80" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="nisyan-sehv">
       <span class="f-cat">Bilgi, zan ve unutma</span>
       <div class="f-bas"><h2>nisyân <i>ile</i> sehv</h2><div class="f-pair" lang="ar"><span>النسيان</span><i aria-hidden="true">❖</i><span>السهو</span></div></div>
-      <p>Nisyân olmuş, bilinmiş şey hakkındadır: bildiğini unutursun. Sehiv olmamış şey hakkındadır: namazda secdeyi atlamak gibi.</p>
-      <blockquote lang="ar">النسيان إنما يكون عما كان والسهو يكون عما لم يكن</blockquote>
+      <div class="f-tar"><section><h3>nisyân <span lang="ar">النسيان</span></h3><blockquote lang="ar">النسيان إنما يكون عما كان</blockquote><p>Olmuş, bilinen bir şey hakkında olur; insan yalnız hatırladığı şeyi unutur.</p></section><section><h3>sehv <span lang="ar">السهو</span></h3><blockquote lang="ar">والسهو يكون عما لم يكن … لأنه خفاء المعنى بما يمتنع به إدراكه</blockquote><p>Olmamış şey hakkında olur: namazda secdeyi sehvetmek gibi. Anlamın, idraki engelleyecek biçimde gizli kalmasıdır.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Nisyân olmuş, bilinmiş şey hakkındadır: bildiğini unutursun. Sehiv olmamış şey hakkındadır: namazda secdeyi atlamak gibi.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 97</span><div><a class="f-btn" href="https://shamela.ws/book/10414/78" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="tefekkur-tedebbur">
       <span class="f-cat">Delil ve düşünme</span>
       <div class="f-bas"><h2>tefekkür <i>ile</i> tedebbür</h2><div class="f-pair" lang="ar"><span>التفكر</span><i aria-hidden="true">❖</i><span>التدبر</span></div></div>
-      <p>Tefekkürde kalp delillere bakar, tedebbürde işin sonuna.</p>
-      <blockquote lang="ar">التدبر تصرف القلب بالنظر في العواقب والتفكر تصرف القلب بالنظر في الدلائل</blockquote>
+      <div class="f-tar"><section><h3>tefekkür <span lang="ar">التفكر</span></h3><blockquote lang="ar">والتفكر تصرف القلب بالنظر في الدلائل</blockquote><p>Kalbin delillere bakarak işlemesidir.</p></section><section><h3>tedebbür <span lang="ar">التدبر</span></h3><blockquote lang="ar">التدبر تصرف القلب بالنظر في العواقب</blockquote><p>Kalbin işlerin sonuna bakarak işlemesidir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Tefekkürde kalp delillere bakar, tedebbürde işin sonuna.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 75</span><div><a class="f-btn" href="https://shamela.ws/book/10414/56" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="nebe-haber">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>nebe&#39; <i>ile</i> haber</h2><div class="f-pair" lang="ar"><span>النبأ</span><i aria-hidden="true">❖</i><span>الخبر</span></div></div>
-      <p>Nebe&#39;, muhatabın bilmediği şeyi bildirmektir. Haber bildiği şey hakkında da olabilir.</p>
-      <blockquote lang="ar">النبأ لا يكون إلا للإخبار بما لا يعلمه المخبر</blockquote>
+      <div class="f-tar"><section><h3>nebe&#39; <span lang="ar">النبأ</span></h3><blockquote lang="ar">النبأ لا يكون إلا للإخبار بما لا يعلمه المخبر</blockquote><p>Yalnız, haber verilen kişinin bilmediği şeyi bildirmektir.</p></section><section><h3>haber <span lang="ar">الخبر</span></h3><blockquote lang="ar">ويجوز أن يكون الخبر بما يعلمه وبما لا يعلمه</blockquote><p>Kişinin bildiği şey hakkında da bilmediği şey hakkında da olabilir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Nebe&#39;, muhatabın bilmediği şeyi bildirmektir. Haber bildiği şey hakkında da olabilir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 41</span><div><a class="f-btn" href="https://shamela.ws/book/10414/22" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="sual-istifham">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>suâl <i>ile</i> istifhâm</h2><div class="f-pair" lang="ar"><span>السؤال</span><i aria-hidden="true">❖</i><span>الاستفهام</span></div></div>
-      <p>İstifhâm yalnız bilinmeyen ya da şüphe edilen şey için yapılır. Suâl soran, cevabı biliyor da olabilir.</p>
-      <blockquote lang="ar">الاستفهام لا يكون إلا لما يجهله المستفهم أو يشك فيه</blockquote>
+      <div class="f-tar"><section><h3>suâl <span lang="ar">السؤال</span></h3><blockquote lang="ar">والسؤال هو طلب الاخبار بأداته في الافهام</blockquote><p>Soru edatıyla haber istemektir; soran, bildiği şeyi de bilmediği şeyi de sorabilir.</p></section><section><h3>istifhâm <span lang="ar">الاستفهام</span></h3><blockquote lang="ar">الاستفهام لا يكون إلا لما يجهله المستفهم أو يشك فيه وذلك أن المستفهم طالب لأن يفهم</blockquote><p>Yalnız soranın bilmediği ya da kuşku duyduğu şeyde olur; çünkü anlamak istemektedir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> İstifhâm yalnız bilinmeyen ya da şüphe edilen şey için yapılır. Suâl soran, cevabı biliyor da olabilir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 37</span><div><a class="f-btn" href="https://shamela.ws/book/10414/18" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="ihtisar-icaz">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>ihtisâr <i>ile</i> îcâz</h2><div class="f-pair" lang="ar"><span>الاختصار</span><i aria-hidden="true">❖</i><span>الإيجاز</span></div></div>
-      <p>İhtisâr, önceden kurulmuş bir sözün fazlalığını atmaktır. Îcâz, sözü baştan az lafız ve çok anlamla kurmaktır.</p>
-      <blockquote lang="ar">أن يبنى الكلام على قلة اللفظ وكثرة المعاني</blockquote>
+      <div class="f-tar"><section><h3>ihtisâr <span lang="ar">الاختصار</span></h3><blockquote lang="ar">الاختصار هو إلقاؤك فضول الألفاظ من الكلام المؤلف من غير إخلال بمعانيه</blockquote><p>Kurulmuş bir sözden, anlamına zarar vermeden fazla lafızları atmandır.</p></section><section><h3>îcâz <span lang="ar">الإيجاز</span></h3><blockquote lang="ar">والايجاز هو أن يبنى الكلام على قلة اللفظ وكثرة المعاني</blockquote><p>Sözü baştan az lafız ve çok anlam üzerine kurmaktır.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> İhtisâr, önceden kurulmuş bir sözün fazlalığını atmaktır. Îcâz, sözü baştan az lafız ve çok anlamla kurmaktır.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 40</span><div><a class="f-btn" href="https://shamela.ws/book/10414/21" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="itnab-ishab">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>itnâb <i>ile</i> ishâb</h2><div class="f-pair" lang="ar"><span>الإطناب</span><i aria-hidden="true">❖</i><span>الإسهاب</span></div></div>
-      <p>İkisi de sözü uzatmaktır. İtnâb faydayı artırır ve belâgattan sayılır; ishâbda fayda azdır ve kusurdur.</p>
-      <blockquote lang="ar">الإطناب هو بسط الكلام لتكثير الفائدة</blockquote>
+      <div class="f-tar"><section><h3>itnâb <span lang="ar">الإطناب</span></h3><blockquote lang="ar">الإطناب هو بسط الكلام لتكثير الفائدة</blockquote><p>Faydayı çoğaltmak için sözü uzatmaktır; belâgattandır.</p></section><section><h3>ishâb <span lang="ar">الإسهاب</span></h3><blockquote lang="ar">والإسهاب بسطه مع قلة الفائدة</blockquote><p>Fayda az olduğu hâlde sözü uzatmaktır; ifade güçsüzlüğüdür.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> İkisi de sözü uzatmaktır. İtnâb faydayı artırır ve belâgattan sayılır; ishâbda fayda azdır ve kusurdur.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 40</span><div><a class="f-btn" href="https://shamela.ws/book/10414/21" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="tefsir-tevil">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>tefsîr <i>ile</i> te&#39;vîl</h2><div class="f-pair" lang="ar"><span>التفسير</span><i aria-hidden="true">❖</i><span>التأويل</span></div></div>
-      <p>Tefsîr, cümlenin birimlerini tek tek açıklamaktır. Te&#39;vîl sözün anlamını, varılmak isteneni bildirir. el-Askerî burada başka tanımlar da aktarır.</p>
-      <blockquote lang="ar">والتأويل الإخبار بمعنى الكلام</blockquote>
+      <div class="f-tar"><section><h3>tefsîr <span lang="ar">التفسير</span></h3><blockquote lang="ar">التفسير هو الإخبار عن إفراد آحاد الجملة</blockquote><p>Cümlenin parçalarını tek tek açıklamaktır.</p></section><section><h3>te&#39;vîl <span lang="ar">التأويل</span></h3><blockquote lang="ar">التأويل استخراج معنى الكلام لا على ظاهره بل على وجه يحتمل مجازا أو حقيقة</blockquote><p>Sözün anlamını, dış görünüşüne göre değil, mecaz ya da hakikat olabilecek bir yöne göre çıkarmaktır.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Tefsîr, cümlenin birimlerini tek tek açıklamaktır. Te&#39;vîl sözün anlamını, varılmak isteneni bildirir. el-Askerî burada başka tanımlar da aktarır.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 58</span><div><a class="f-btn" href="https://shamela.ws/book/10414/39" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="hata-galat">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>hata <i>ile</i> galat</h2><div class="f-pair" lang="ar"><span>الخطأ</span><i aria-hidden="true">❖</i><span>الغلط</span></div></div>
-      <p>Galat, bir şeyi yerinden başka yere koymaktır; o şey kendi başına doğru olabilir. Hata hiçbir yönden doğru olmaz.</p>
-      <blockquote lang="ar">الغلط هو وضع الشيء في غير موضعه</blockquote>
+      <div class="f-tar"><section><h3>hata <span lang="ar">الخطأ</span></h3><blockquote lang="ar">والخطأ لا يكون صوابا على وجه … الخطأ ما كان الصواب خلافه</blockquote><p>Doğrunun, karşıtı olduğu şeydir; hiçbir yönden doğru olmaz.</p></section><section><h3>galat <span lang="ar">الغلط</span></h3><blockquote lang="ar">الغلط هو وضع الشيء في غير موضعه ويجوز أن يكون صوابا في نفسه</blockquote><p>Bir şeyi yerinden başka yere koymaktır; şey kendi başına doğru olabilir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Galat, bir şeyi yerinden başka yere koymaktır; o şey kendi başına doğru olabilir. Hata hiçbir yönden doğru olmaz.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 55</span><div><a class="f-btn" href="https://shamela.ws/book/10414/36" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="lahn-hata">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>lahn <i>ile</i> hata</h2><div class="f-pair" lang="ar"><span>اللحن</span><i aria-hidden="true">❖</i><span>الخطأ</span></div></div>
-      <p>Lahn yalnız sözde olur ve i&#39;râba aykırılığın adı hâline gelmiştir. Hata hem sözde hem işte olur.</p>
-      <blockquote lang="ar">ولا يقال لحن في فعله كما يقال أخطأ في فعله</blockquote>
+      <div class="f-tar"><section><h3>lahn <span lang="ar">اللحن</span></h3><blockquote lang="ar">اللحن صرفك الكلام عن جهته ثم صار اسما لازما لمخالفة الإعراب</blockquote><p>Sözü yönünden çevirmendir; sonra i&#39;raba aykırılığın adı olmuştur. Yalnız sözde olur.</p></section><section><h3>hata <span lang="ar">الخطأ</span></h3><blockquote lang="ar">والخطأ إصابة خلاف ما يقصد وقد يكون في القول والفعل</blockquote><p>Amaçlananın dışında bir şeye isabet etmektir; sözde de fiilde de olur.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Lahn yalnız sözde olur ve i&#39;râba aykırılığın adı hâline gelmiştir. Hata hem sözde hem işte olur.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 55</span><div><a class="f-btn" href="https://shamela.ws/book/10414/36" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="ikrar-itiraf">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>ikrâr <i>ile</i> i&#39;tirâf</h2><div class="f-pair" lang="ar"><span>الإقرار</span><i aria-hidden="true">❖</i><span>الاعتراف</span></div></div>
-      <p>İ&#39;tirâf, ikrâr ettiği şeyi bilerek ve üstlenerek yapılan ikrârdır. Kişi bilmediği ya da aslı olmayan bir şeyi de ikrâr edebilir.</p>
-      <blockquote lang="ar">فكل اعتراف إقرار وليس كل إقرار اعترافا</blockquote>
+      <div class="f-tar"><section><h3>ikrâr <span lang="ar">الإقرار</span></h3><blockquote lang="ar">الإقرار في ما قاله أبو جعفر الدامغاني حاصله إخبار عن شيء ماض وهو في الشريعة جهة ملزمة للحكم</blockquote><p>Özü, geçmiş bir şeyi haber vermektir; şeriatta hükmü bağlayıcı kılan yoldur (Dâmegânî&#39;den).</p></section><section><h3>i&#39;tirâf <span lang="ar">الاعتراف</span></h3><blockquote lang="ar">إنما الاعتراف هو الإقرار الذي صحبته المعرفة بما أقر به مع الالتزام له</blockquote><p>İkrâr edilen şeyi bilerek ve üstlenerek yapılan ikrârdır.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> İ&#39;tirâf, ikrâr ettiği şeyi bilerek ve üstlenerek yapılan ikrârdır. Kişi bilmediği ya da aslı olmayan bir şeyi de ikrâr edebilir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 48</span><div><a class="f-btn" href="https://shamela.ws/book/10414/29" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="hamd-sukur">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>hamd <i>ile</i> şükür</h2><div class="f-pair" lang="ar"><span>الحمد</span><i aria-hidden="true">❖</i><span>الشكر</span></div></div>
-      <p>Şükür yalnız nimet karşılığındadır. Hamd nimet için de, başka güzellikler için de olur.</p>
-      <blockquote lang="ar">والشكر لا يصح إلا على النعمة</blockquote>
+      <div class="f-tar"><section><h3>hamd <span lang="ar">الحمد</span></h3><blockquote lang="ar">والحمد بالجميل على جهة التعظيم المذكور به أن يحمد على النعمة وغير النعمة</blockquote><p>Güzel olanı, anılanı yücelterek övmektir; nimet için de nimet dışındaki şey için de yapılır.</p></section><section><h3>şükür <span lang="ar">الشكر</span></h3><blockquote lang="ar">الشكر هو الاعتراف بالنعمة على جهة التعظيم للمنعم</blockquote><p>Nimet vereni yücelterek nimeti itiraf etmektir; yalnız nimet karşılığında olur.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Şükür yalnız nimet karşılığındadır. Hamd nimet için de, başka güzellikler için de olur.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 48-49</span><div><a class="f-btn" href="https://shamela.ws/book/10414/30" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="hamd-medih">
       <span class="f-cat">Dil ve söz</span>
       <div class="f-bas"><h2>hamd <i>ile</i> medih</h2><div class="f-pair" lang="ar"><span>الحمد</span><i aria-hidden="true">❖</i><span>المدح</span></div></div>
-      <p>Hamd yalnız iyilik üzerine yapılır. Medih hem fiil hem sıfat üzerinedir: kişi yüzünün güzelliğiyle de övülür.</p>
-      <blockquote lang="ar">الحمد لا يكون إلا على إحسان</blockquote>
+      <div class="f-tar"><section><h3>hamd <span lang="ar">الحمد</span></h3><blockquote lang="ar">الحمد لا يكون إلا على إحسان</blockquote><p>Yalnız yapılan bir iyilik için olur.</p></section><section><h3>medih <span lang="ar">المدح</span></h3><blockquote lang="ar">والمدح يكون بالفعل والصفة وذلك مثل أن يمدح الرجل بإحسانه إلى نفسه وإلى غيره وأن يمدحه بحسن وجهه وطول قامته</blockquote><p>Fiil için de nitelik için de olur: kişiyi iyiliğiyle, yüzünün güzelliğiyle, boyunun uzunluğuyla övmek gibi.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Hamd yalnız iyilik üzerine yapılır. Medih hem fiil hem sıfat üzerinedir: kişi yüzünün güzelliğiyle de övülür.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 50</span><div><a class="f-btn" href="https://shamela.ws/book/10414/31" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="havf-hasyet">
       <span class="f-cat">Karşılık, ceza ve korku</span>
       <div class="f-bas"><h2>havf <i>ile</i> haşyet</h2><div class="f-pair" lang="ar"><span>الخوف</span><i aria-hidden="true">❖</i><span>الخشية</span></div></div>
-      <p>Havf, hoşa gitmeyen şeyin kendisine bağlanır. Haşyet, onu indirene bağlanır. Ra&#39;d 13/21 ikisini yan yana getirir: Rablerinden haşyet, hesabın kötülüğünden havf duyarlar.</p>
-      <blockquote lang="ar">ولا يسمى الخوف من نفس المكروه خشية</blockquote>
+      <div class="f-tar"><section><h3>havf <span lang="ar">الخوف</span></h3><blockquote lang="ar">الخوف يتعلق بالمكروه وبترك المكروه تقول خفت زيدا كما قال تعالى (يخافون ربهم من فوقهم) وتقول خفت المرض</blockquote><p>Hoşlanılmayan şeye yönelir: &quot;hastalıktan korktum&quot; denir. Birinden de korkulur.</p></section><section><h3>haşyet <span lang="ar">الخشية</span></h3><blockquote lang="ar">والخشية تتعلق بمنزل المكروه ولا يسمى الخوف من نفس المكروه خشية</blockquote><p>Hoşlanılmayan şeyi verene yönelir; o şeyin kendisinden korkmaya haşyet denmez.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Havf, hoşa gitmeyen şeyin kendisine bağlanır. Haşyet, onu indirene bağlanır. Ra&#39;d 13/21 ikisini yan yana getirir: Rablerinden haşyet, hesabın kötülüğünden havf duyarlar.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 241</span><div><a class="f-btn" href="https://shamela.ws/book/10414/222" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="havf-rehbet">
       <span class="f-cat">Karşılık, ceza ve korku</span>
       <div class="f-bas"><h2>havf <i>ile</i> rehbet</h2><div class="f-pair" lang="ar"><span>الخوف</span><i aria-hidden="true">❖</i><span>الرهبة</span></div></div>
-      <p>Rehbet, uzun süren ve devam eden korkudur; râhip kelimesi de buna bağlanır.</p>
-      <blockquote lang="ar">الرهبة طول الخوف واستمراره</blockquote>
+      <div class="f-tar"><section><h3>havf <span lang="ar">الخوف</span></h3><blockquote lang="ar">والخوف مع الشك بوقوع الضرر</blockquote><p>Zararın olup olmayacağında kuşku varken duyulur.</p></section><section><h3>rehbet <span lang="ar">الرهبة</span></h3><blockquote lang="ar">الرهبة طول الخوف واستمراره</blockquote><p>Korkunun uzun sürmesi ve devam etmesidir; râhibe bu yüzden böyle denmiştir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Rehbet, uzun süren ve devam eden korkudur; râhip kelimesi de buna bağlanır.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 241</span><div><a class="f-btn" href="https://shamela.ws/book/10414/222" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="hub-vud">
       <span class="f-cat">İrade, sevgi, öfke ve fiil</span>
       <div class="f-bas"><h2>hub <i>ile</i> vüd</h2><div class="f-pair" lang="ar"><span>الحب</span><i aria-hidden="true">❖</i><span>الود</span></div></div>
-      <p>Hub hem tabiatın hem hikmetin gerektirdiği yerde olur, vüd yalnız tabiatın meylidir. &quot;Namazı severim&quot; derken أحب denir, أود denmez.</p>
-      <blockquote lang="ar">والود ميل الطباع فقط</blockquote>
+      <div class="f-tar"><section><h3>hub <span lang="ar">الحب</span></h3><blockquote lang="ar">الحب يكون في ما يوجبه ميل الطباع والحكمة جميعا</blockquote><p>Hem tabiatın eğiliminin hem hikmetin gerektirdiği şeyde olur: &quot;namazı seviyorum&quot; denir.</p></section><section><h3>vüd <span lang="ar">الود</span></h3><blockquote lang="ar">والود ميل الطباع فقط</blockquote><p>Yalnız tabiatın eğilimidir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Hub hem tabiatın hem hikmetin gerektirdiği yerde olur, vüd yalnız tabiatın meylidir. &quot;Namazı severim&quot; derken أحب denir, أود denmez.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 122</span><div><a class="f-btn" href="https://shamela.ws/book/10414/103" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="hased-gibta">
       <span class="f-cat">İrade, sevgi, öfke ve fiil</span>
       <div class="f-bas"><h2>hased <i>ile</i> gıbta</h2><div class="f-pair" lang="ar"><span>الحسد</span><i aria-hidden="true">❖</i><span>الغبطة</span></div></div>
-      <p>Gıbta, başkasındaki hâlin aynısını, onda da kalması şartıyla istemektir. Hased, onda değil sende olmasını istemektir.</p>
-      <blockquote lang="ar">ذم الحسد ولم يذم الغبط</blockquote>
+      <div class="f-tar"><section><h3>hased <span lang="ar">الحسد</span></h3><blockquote lang="ar">والحسد أن تتمنى أن تكون حاله لك دونه</blockquote><p>Onun hâlinin ondan alınıp sana verilmesini istemendir.</p></section><section><h3>gıbta <span lang="ar">الغبطة</span></h3><blockquote lang="ar">الغبط هو أن تتمنى أن يكون مثل حال المغبوط لك من غير أن تريد زوالها عنه</blockquote><p>Gıpta ettiğin kişinin hâlinin, ondan gitmesini istemeden sende de olmasını dilemendir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Gıbta, başkasındaki hâlin aynısını, onda da kalması şartıyla istemektir. Hased, onda değil sende olmasını istemektir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 128</span><div><a class="f-btn" href="https://shamela.ws/book/10414/109" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="nedem-tevbe">
       <span class="f-cat">Din, itaat ve günah</span>
       <div class="f-bas"><h2>nedem <i>ile</i> tevbe</h2><div class="f-pair" lang="ar"><span>الندم</span><i aria-hidden="true">❖</i><span>التوبة</span></div></div>
-      <p>İnsan çirkin saymadığı bir şeye de pişman olabilir. Tevbe ise ancak çirkin olandan yapılır.</p>
-      <blockquote lang="ar">فكل توبة ندم وليس كل ندم توبة</blockquote>
+      <div class="f-tar"><section><h3>nedem <span lang="ar">الندم</span></h3><blockquote lang="ar">قد تندم على الشيء ولا تعتقد قبحه</blockquote><p>Bir şeye, çirkin olduğuna inanmadan da pişman olabilirsin.</p></section><section><h3>tevbe <span lang="ar">التوبة</span></h3><blockquote lang="ar">ولا تكون التوبة من غير قبح</blockquote><p>Yalnız çirkin olan şeyden olur; her tevbe nedemdir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> İnsan çirkin saymadığı bir şeye de pişman olabilir. Tevbe ise ancak çirkin olandan yapılır.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 235</span><div><a class="f-btn" href="https://shamela.ws/book/10414/216" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="teessuf-nedem">
       <span class="f-cat">Din, itaat ve günah</span>
       <div class="f-bas"><h2>te&#39;essüf <i>ile</i> nedem</h2><div class="f-pair" lang="ar"><span>التأسف</span><i aria-hidden="true">❖</i><span>الندم</span></div></div>
-      <p>Te&#39;essüf, elden kaçana duyulur; senin işin de olabilir başkasının da. Nedem yalnız kişinin kendi yaptığı iş hakkındadır.</p>
-      <blockquote lang="ar">التأسف يكون على الفائت من فعلك وفعل غيرك</blockquote>
+      <div class="f-tar"><section><h3>te&#39;essüf <span lang="ar">التأسف</span></h3><blockquote lang="ar">التأسف يكون على الفائت من فعلك وفعل غيرك</blockquote><p>Senin yaptığın ya da başkasının yaptığı, kaçırılmış şey için olur.</p></section><section><h3>nedem <span lang="ar">الندم</span></h3><blockquote lang="ar">والندم جنس من أفعال القلوب لا يتعلق إلا بواقع من فعل النادم دون غيره</blockquote><p>Kalp işlerindendir; yalnız kişinin kendi yaptığı işe yönelir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Te&#39;essüf, elden kaçana duyulur; senin işin de olabilir başkasının da. Nedem yalnız kişinin kendi yaptığı iş hakkındadır.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 235</span><div><a class="f-btn" href="https://shamela.ws/book/10414/216" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="afv-gufran">
       <span class="f-cat">Din, itaat ve günah</span>
       <div class="f-bas"><h2>afv <i>ile</i> gufrân</h2><div class="f-pair" lang="ar"><span>العفو</span><i aria-hidden="true">❖</i><span>الغفران</span></div></div>
-      <p>Gufrân cezayı düşürür ve sevabı gerektirir, bu yüzden Allah için kullanılır. Afv kınamayı düşürür ve insan için de kullanılır.</p>
-      <blockquote lang="ar">والعفو يقتضي إسقاط اللوم والذم ولا يقتضي إيجاب الثواب</blockquote>
+      <div class="f-tar"><section><h3>afv <span lang="ar">العفو</span></h3><blockquote lang="ar">والعفو يقتضي إسقاط اللوم والذم ولا يقتضي إيجاب الثواب</blockquote><p>Kınamanın ve yerginin düşmesini gerektirir, sevap vermeyi gerektirmez; kullar için de kullanılır.</p></section><section><h3>gufrân <span lang="ar">الغفران</span></h3><blockquote lang="ar">الغفران يقتضي إسقاط العقاب وإسقاط العقاب هو إيجاب الثواب</blockquote><p>Cezanın düşmesini gerektirir; bu da sevap vermektir. Yalnız Allah için kullanılır.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Gufrân cezayı düşürür ve sevabı gerektirir, bu yüzden Allah için kullanılır. Afv kınamayı düşürür ve insan için de kullanılır.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 235-236</span><div><a class="f-btn" href="https://shamela.ws/book/10414/216" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="fiil-amel">
       <span class="f-cat">İrade, sevgi, öfke ve fiil</span>
       <div class="f-bas"><h2>fiil <i>ile</i> amel</h2><div class="f-pair" lang="ar"><span>الفعل</span><i aria-hidden="true">❖</i><span>العمل</span></div></div>
-      <p>Amel, bir şeyde iz bırakmaktır: çamurdan çömlek yapmak gibi. Fiil, bir şeyi var etmektir.</p>
-      <blockquote lang="ar">العمل إيجاد الأثر في الشيء</blockquote>
+      <div class="f-tar"><section><h3>fiil <span lang="ar">الفعل</span></h3><blockquote lang="ar">حال كان قبلها مقدورا سواء كان عن سبب أو لا</blockquote><p>Önceden güç yetirilen bir şeyin var edilmesidir; bir sebebe dayansın ya da dayanmasın.</p><small>Aynı kitap, s. 133</small></section><section><h3>amel <span lang="ar">العمل</span></h3><blockquote lang="ar">العمل إيجاد الأثر في الشيء يقال فلان يعمل الطين خزفا</blockquote><p>Bir şeyde iz meydana getirmektir: çamurdan çömlek yapmak gibi.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Amel, bir şeyde iz bırakmaktır: çamurdan çömlek yapmak gibi. Fiil, bir şeyi var etmektir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 134</span><div><a class="f-btn" href="https://shamela.ws/book/10414/115" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="ita-hibe">
       <span class="f-cat">Pay, bağış ve zenginlik</span>
       <div class="f-bas"><h2>i&#39;tâ <i>ile</i> hibe</h2><div class="f-pair" lang="ar"><span>الإعطاء</span><i aria-hidden="true">❖</i><span>الهبة</span></div></div>
-      <p>İ&#39;tâ, bir şeyi alıcıya ulaştırmaktır; geri vermesi için de verilebilir. Hibe mülk edindirmeyi gerektirir.</p>
-      <blockquote lang="ar">والهبة تقتضي التمليك</blockquote>
+      <div class="f-tar"><section><h3>i&#39;tâ <span lang="ar">الإعطاء</span></h3><blockquote lang="ar">الإعطاء هو إيصال الشيء إلى الآخذ له</blockquote><p>Bir şeyi alana ulaştırmaktır; mülk edindirmeyi gerektirmez.</p></section><section><h3>hibe <span lang="ar">الهبة</span></h3><blockquote lang="ar">والهبة تقتضي التمليك فإذا وهبته له فقد ملكته إياه</blockquote><p>Mülk edindirmeyi gerektirir: hibe ettiğin şeyi onun mülkü yaparsın.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> İ&#39;tâ, bir şeyi alıcıya ulaştırmaktır; geri vermesi için de verilebilir. Hibe mülk edindirmeyi gerektirir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 167</span><div><a class="f-btn" href="https://shamela.ws/book/10414/148" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="hibe-hediye">
       <span class="f-cat">Pay, bağış ve zenginlik</span>
       <div class="f-bas"><h2>hibe <i>ile</i> hediye</h2><div class="f-pair" lang="ar"><span>الهبة</span><i aria-hidden="true">❖</i><span>الهدية</span></div></div>
-      <p>Hediye, verilene yakınlaşmak için sunulur. Hibede bu şart yoktur; bu yüzden Allah için &quot;hibe eder&quot; denir, &quot;hediye eder&quot; denmez.</p>
-      <blockquote lang="ar">الهدية ما يتقرب به المهدي إلى المهدى إليه</blockquote>
+      <div class="f-tar"><section><h3>hibe <span lang="ar">الهبة</span></h3><blockquote lang="ar">والهبة عطية منفعة تفضل بها على صاحبك</blockquote><p>Arkadaşına iyilik olarak verdiğin, yararlı bir bağıştır.</p><small>Aynı kitap, s. 168</small></section><section><h3>hediye <span lang="ar">الهدية</span></h3><blockquote lang="ar">الهدية ما يتقرب به المهدي إلى المهدى إليه</blockquote><p>Verenin, verdiği kişiye yakınlaşmak için sunduğu şeydir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Hediye, verilene yakınlaşmak için sunulur. Hibede bu şart yoktur; bu yüzden Allah için &quot;hibe eder&quot; denir, &quot;hediye eder&quot; denmez.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 167-168</span><div><a class="f-btn" href="https://shamela.ws/book/10414/148" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="seha-cud">
       <span class="f-cat">Pay, bağış ve zenginlik</span>
       <div class="f-bas"><h2>sehâ <i>ile</i> cûd</h2><div class="f-pair" lang="ar"><span>السخاء</span><i aria-hidden="true">❖</i><span>الجود</span></div></div>
-      <p>Sehâ, istenince yumuşayıp kolayca vermektir. Cûd, istenmeden çok vermektir.</p>
-      <blockquote lang="ar">والجود كثرة العطاء من غير سؤال</blockquote>
+      <div class="f-tar"><section><h3>sehâ <span lang="ar">السخاء</span></h3><blockquote lang="ar">السخاء هو أن يلين الإنسان عند السؤال ويسهل مهره للطالب</blockquote><p>İnsanın, kendisinden istenince yumuşaması ve isteyene kolaylık göstermesidir.</p></section><section><h3>cûd <span lang="ar">الجود</span></h3><blockquote lang="ar">والجود كثرة العطاء من غير سؤال</blockquote><p>İstenmeden çok vermektir.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Sehâ, istenince yumuşayıp kolayca vermektir. Cûd, istenmeden çok vermektir.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 173</span><div><a class="f-btn" href="https://shamela.ws/book/10414/154" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
     <article class="f-card" id="fakir-miskin">
       <span class="f-cat">Pay, bağış ve zenginlik</span>
       <div class="f-bas"><h2>fakir <i>ile</i> miskin</h2><div class="f-pair" lang="ar"><span>الفقير</span><i aria-hidden="true">❖</i><span>المسكين</span></div></div>
-      <p>Aktarılan görüşe göre fakir istemeyen, miskin isteyendir; miskinin hâli daha zayıftır. el-Askerî karşı delilleri de tartışır.</p>
-      <blockquote lang="ar">الفقير الذي لا يسأل والمسكين الذي يسأل</blockquote>
+      <div class="f-tar"><section><h3>fakir <span lang="ar">الفقير</span></h3><blockquote lang="ar">الفقير الذي لا يسأل</blockquote><p>İstemeyen kişidir.</p></section><section><h3>miskin <span lang="ar">المسكين</span></h3><blockquote lang="ar">والمسكين الذي يسأل … المسكين هو الذي يرق له الإنسان إذا تأمل حاله</blockquote><p>İsteyen kişidir. Hâline bakılınca insanın acıdığı kişi diye de açıklanmıştır.</p></section></div>
+      <p class="f-ozet"><b>Fark:</b> Aktarılan görüşe göre fakir istemeyen, miskin isteyendir; miskinin hâli daha zayıftır. el-Askerî karşı delilleri de tartışır.</p>
       <div class="f-foot"><span class="f-src">el-Furûk, s. 177</span><div><a class="f-btn" href="https://shamela.ws/book/10414/158" target="_blank" rel="noopener">Şâmile ↗</a></div></div>
     </article>
   </div>
   <p class="f-more"><button type="button" class="pill-btn is-accent" id="fm" hidden>Daha fazla göster</button></p>
-  <p class="f-note">Türkçe açıklamalar özetle aktarımdır, birebir tercüme değildir. Arapça cümleler Şâmile'deki metinden harekesiz alındı; açık dizgi hataları eserin Şâmile'deki öteki baskısına bakılarak düzeltildi. Kelâm konularındaki ayrımlar müellifin kendi görüşüdür. el-Askerî'nin ayrımları her metinde aynen geçerli olmayabilir; kendisi de yakın kelimelerin birbirinin yerine kullanıldığını söyler. <a href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener">Merak ettiğin çifti @aibic.tr'ye yaz ↗</a></p>
+  <p class="f-note">Her kartta iki kelimenin tarifi kitaptaki ibaresiyle verilir. Kitap bir kelimeyi o babda tarif etmeyip başka babda tarif ediyorsa oradan alındı ve sayfası yazıldı; “…” atlanan yeri gösterir. Tariflerin Türkçesi ve “Fark” satırı özetle aktarımdır, birebir tercüme değildir. Arapça cümleler Şâmile'deki metinden harekesiz alındı; açık dizgi hataları eserin Şâmile'deki öteki baskısına bakılarak düzeltildi. Kelâm konularındaki ayrımlar müellifin kendi görüşüdür. el-Askerî'nin ayrımları her metinde aynen geçerli olmayabilir; kendisi de yakın kelimelerin birbirinin yerine kullanıldığını söyler. <a href="https://www.instagram.com/aibic.tr/" target="_blank" rel="noopener">Merak ettiğin çifti @aibic.tr'ye yaz ↗</a></p>
   </div>
   <div id="secSina" role="tabpanel" aria-labelledby="tab-sina" hidden>
     <section class="f-quiz" aria-label="Kendini sına"><div class="f-ust"><span class="f-cat">Hangi kelime?</span><span class="f-puan" id="qPuan">0/0</span></div><p id="qText"></p><div class="f-ops" id="qOps"></div><div class="f-cevap" id="qRes" role="status"></div><button type="button" class="pill-btn is-accent" id="qNext">Sonraki soru</button></section>
@@ -478,7 +482,7 @@
 <script src="../assets/aibic-ui.js?v=20261239"></script>
 <script>if(window.AIBIC_UI)AIBIC_UI.initHeaderMenu({current:"fark",base:'..',links:[{"id":"YDS Arapça","label":"YDS Arapça","href":"https://tumerkancimen.com/yds-yokdil-arapca/"},{"id":"İ'râb Motoru","label":"İ'râb Motoru","href":"https://tumerkancimen.com/irab-motoru/"},{"id":"Belâgat","label":"Belâgat","href":"../belagat/"},{"id":"Ta'rîfât","label":"Ta'rîfât","href":"../tarifat/"},{"id":"Lehçe","label":"Lehçe","href":"../lehce/"},{"id":"Harita","label":"Harita","href":"../harita/"},{"id":"Site","label":"Site","href":"../index.html"}]});</script>
 <script>window.FARK_GRUP=[[0,27],[1,2],[5,17,18,20,21,22],[12,14,15,16],[3,11,13],[10,24,25,26],[4,6,7,8,9,19,23,28],[29]]</script>
-<script src="fark.js?v=5"></script>
+<script src="fark.js?v=6"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
