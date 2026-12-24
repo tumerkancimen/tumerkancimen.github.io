@@ -142,7 +142,7 @@ ${TABS.map(([id, l], i) => `  <button type="button" class="tool-tab" role="tab" 
     <div class="footer-right">${LINKS.map(a).join('')}</div>
   </footer>
 </main>
-<script src="../assets/aibic-ui.js?v=20261239"></script>
+<script src="../assets/aibic-ui.js?v=20261242"></script>
 <script>if(window.AIBIC_UI)AIBIC_UI.initHeaderMenu({current:"tarifat",base:'..',links:${JSON.stringify(LINKS.map(([h, t]) => ({ id: t, label: t, href: h })))}});</script>
 <script src="tarifat.js?v=20261227"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

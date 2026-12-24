@@ -360,7 +360,7 @@
                 <span class="bel-group-chev" aria-hidden="true">${chevIco}</span>
                 <span>${esc(niceTitle)}</span>
               </span>
-              <span class="bel-group-cnt">${items.length} kavram</span>
+              <span class="bel-group-cnt">${items.length} ${document.documentElement.lang === 'ar' ? (items.length > 10 ? 'مصطلحًا' : 'مصطلحات') : 'kavram'}</span>
             </summary>
             <div class="bel-group-body">
               <div class="g-grid">
