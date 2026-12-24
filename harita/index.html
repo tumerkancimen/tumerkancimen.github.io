@@ -532,7 +532,7 @@
 </main>
 
 <script src="../assets/aibic-data.js?v=20261230"></script>
-<script src="../assets/aibic-ui.js?v=20261239"></script>
+<script src="../assets/aibic-ui.js?v=20261241"></script>
 <script src="../assets/i18n-core.js?v=20261240"></script>
 <script src="geo.js"></script>
 <script src="data.js?v=20261231B"></script>
@@ -542,9 +542,9 @@
   if(!window.AIBIC_UI) return;
   AIBIC_UI.initHeaderMenu({ current: 'harita', base: '..' });
   var bnav = AIBIC_UI.initBottomNav([
-    { id: 'map', label: 'Harita', icon: 'map' },
-    { id: 'quiz', label: 'Eser Oyunu', icon: 'puzzle' },
-    { id: 'lit', label: 'Tez & Makale', icon: 'file-text' }
+    { id: 'map', label: 'Harita', ar: 'الخريطة', icon: 'map' },
+    { id: 'quiz', label: 'Eser Oyunu', ar: 'لمن الكتاب؟', icon: 'puzzle' },
+    { id: 'lit', label: 'Tez & Makale', ar: 'الدراسات', icon: 'file-text' }
   ], function(id){
     var t = document.querySelector('.mode-tab[data-mode="' + id + '"]');
     if(t) t.click();

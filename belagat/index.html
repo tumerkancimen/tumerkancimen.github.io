@@ -390,7 +390,7 @@
 </main>
 
 <script src="../assets/aibic-data.js?v=20261230"></script>
-<script src="../assets/aibic-ui.js?v=20261239"></script>
+<script src="../assets/aibic-ui.js?v=20261241"></script>
 <script src="../assets/aibic-tts.js?v=20261231"></script>
 <script src="../assets/aibic-sync.js?v=20261240"></script>
 <script src="../assets/i18n-core.js?v=20261240"></script>
@@ -399,15 +399,25 @@
 <script src="yeterlilik.js?v=20261237"></script>
 <script src="app.js?v=20261239"></script>
 <script>
+/* Şâhid beyit kartının Arapça arayüz metinleri */
+(function(){
+  var kart = document.querySelector('.tool-spotlight'); if(!kart) return;
+  var el = [kart.querySelector('.tool-spotlight-label'), kart.querySelector('.tool-spotlight-meta'), kart.querySelector('a.pill-btn')];
+  var tr = el.map(function(e){ return e.textContent; });
+  var ar = ['بيت الشاهد · الاستشهاد', 'المتنبي (ت 354هـ/965م) — مثال على جناس الاشتقاق والمقابلة', 'حلِّله في محرك الإعراب ↗'];
+  function yaz(){ var a = document.documentElement.lang === 'ar'; el.forEach(function(e, i){ e.textContent = a ? ar[i] : tr[i]; });
+    var d = document.getElementById('belagatSpotlightSpeak'); if(d){ var n = d.querySelector('span') || d.lastChild; if(n) n.textContent = a ? 'استمع' : 'Dinle'; } }
+  yaz(); setTimeout(yaz, 0); new MutationObserver(yaz).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+})();
 (function(){
   if(window.AIBIC_UI){
     AIBIC_UI.initHeaderMenu({ current: 'belagat', base: '..' });
     var bnav = AIBIC_UI.initBottomNav([
-      { id: 'sozluk', label: 'Kavramlar', icon: 'book-open' },
-      { id: 'kaynakca', label: 'Kaynakça', icon: 'library' },
-      { id: 'okuma', label: 'Okuma', icon: 'compass' },
-      { id: 'kitaplar', label: 'Kitaplar', icon: 'book-marked' },
-      { id: 'yeterlilik', label: 'Yeterlilik', icon: 'award' }
+      { id: 'sozluk', label: 'Kavramlar', ar: 'المصطلحات', icon: 'book-open' },
+      { id: 'kaynakca', label: 'Kaynakça', ar: 'المراجع', icon: 'library' },
+      { id: 'okuma', label: 'Okuma', ar: 'القراءة', icon: 'compass' },
+      { id: 'kitaplar', label: 'Kitaplar', ar: 'الكتب', icon: 'book-marked' },
+      { id: 'yeterlilik', label: 'Yeterlilik', ar: 'الكفاءة', icon: 'award' }
     ], function(id){
       var t = document.querySelector('.hub-tab[data-tab="' + id + '"]');
       if(t) t.click();

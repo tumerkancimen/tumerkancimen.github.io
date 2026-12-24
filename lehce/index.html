@@ -261,21 +261,21 @@
 </main>
 
 <script src="../assets/aibic-data.js?v=20261230"></script>
-<script src="../assets/aibic-ui.js?v=20261239"></script>
+<script src="../assets/aibic-ui.js?v=20261241"></script>
 <script src="../assets/aibic-tts.js?v=20261231"></script>
 <script src="../assets/aibic-sync.js?v=20261240"></script>
 <script src="../assets/i18n-core.js?v=20261240"></script>
 <script src="data.js?v=20261231B"></script>
 <script src="audio/map.js?v=20261230"></script>
-<script src="app.js?v=20261237"></script>
+<script src="app.js?v=20261241"></script>
 <script>
 (function(){
   if(window.AIBIC_UI){
     AIBIC_UI.initHeaderMenu({ current: 'lehce', base: '..' });
     var bnav = AIBIC_UI.initBottomNav([
-      { id: 'sozluk', label: 'Sözlük', icon: 'book-open' },
-      { id: 'kart', label: 'Kartlar', icon: 'layers' },
-      { id: 'oyun', label: 'Eşleştirme', icon: 'puzzle' }
+      { id: 'sozluk', label: 'Sözlük', ar: 'المعجم', icon: 'book-open' },
+      { id: 'kart', label: 'Kartlar', ar: 'البطاقات', icon: 'layers' },
+      { id: 'oyun', label: 'Eşleştirme', ar: 'المطابقة', icon: 'puzzle' }
     ], function(id){
       var t = document.querySelector('.l-tab[data-ltab="' + id + '"]');
       if(t) t.click();

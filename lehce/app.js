@@ -650,6 +650,7 @@
       I18N.applyDom(pack ? pack.ui : null);
     }
     switchTab(activeTab);
+    renderSpotlight();
   }
 
   if (I18N) {
@@ -662,7 +663,7 @@
     else window.AIBIC_TTS.setProfile('levantine');
     if ($('#ttsVoiceBar')) window.AIBIC_TTS.mountVoiceBar($('#ttsVoiceBar'));
   }
-  (function renderSpotlight(){
+  function renderSpotlight(){
     const box = $('#lehceSpotlight');
     if (!box || !DATA.length) return;
     const dayIdx = Math.floor(Date.now() / 86400000) % DATA.length;
@@ -679,7 +680,8 @@
       '</div>';
     const sp = $('#lehceSpotSpeak');
     if (sp) sp.onclick = () => speakAr(w.ar, sp);
-  })();
+  }
+  renderSpotlight();
   if (window.AIBIC_SYNC && $('#lehceSyncBadge')) {
     const syncCtrl = window.AIBIC_SYNC.mountBadge($('#lehceSyncBadge'), {
       onSync: () => syncEcoLehce().then((r) => { if (r && r.localChanged && activeTab === 'sozluk') renderDict(); return r; })
