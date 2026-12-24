@@ -45,29 +45,29 @@ const G = (gWin.YDS_DATA && gWin.YDS_DATA.G) || [];
 const GUIDE_CSS = `
 .guide-body{color:var(--ink-soft);line-height:1.75;font-size:17px}
 .guide-body h2{font-family:var(--serif);color:var(--ink);font-size:clamp(24px,3vw,32px);margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.guide-body h3{font-family:var(--serif);color:var(--gold-bright,#F2C083);font-size:21px;margin:26px 0 8px}
-.guide-cta{margin:28px 0;padding:22px 24px;border-radius:16px;border:1px solid rgba(227,161,91,.35);background:rgba(227,161,91,.07);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.guide-body h3{font-family:var(--serif);color:var(--gold-bright);font-size:21px;margin:26px 0 8px}
+.guide-cta{margin:28px 0;padding:22px 24px;border-radius:16px;border:1px solid rgba(var(--gold-rgb), .35);background:rgba(var(--gold-rgb), .07);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
 .guide-cta p{margin:4px 0 0;color:var(--ink-soft);font-size:15px}
-.guide-cta-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:#E3A15B;color:#1A1008;font:600 14px/1.2 var(--ui,system-ui,sans-serif);text-decoration:none;white-space:nowrap}
-.guide-cta-btn:hover{background:#F2C083}
+.guide-cta-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:var(--gold);color:var(--on-gold);font:600 14px/1.2 var(--ui,system-ui,sans-serif);text-decoration:none;white-space:nowrap}
+.guide-cta-btn:hover{background:var(--gold-bright)}
 .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 28px}
 @media(max-width:760px){.guide-grid{grid-template-columns:1fr}}
-.guide-card{padding:18px 20px;border-radius:14px;border:1px solid var(--line,rgba(243,233,219,.13));background:var(--paper,#17100B);display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
-a.guide-card:hover{border-color:#E3A15B}
+.guide-card{padding:18px 20px;border-radius:14px;border:1px solid var(--line,rgba(var(--cream-rgb), .13));background:var(--paper);display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
+a.guide-card:hover{border-color:var(--gold)}
 .guide-card-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.guide-ar{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:22px;color:#F2C083;direction:rtl;line-height:1.8}
-.guide-ex{padding:10px 12px;border-radius:10px;border:1px solid rgba(243,233,219,.12);background:rgba(227,161,91,.06);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.guide-mini-link{display:inline-flex;align-items:center;padding:4px 10px;border-radius:7px;border:1px solid rgba(227,161,91,.35);color:#F2C083;font:600 12px/1.2 var(--ui,system-ui,sans-serif);text-decoration:none;white-space:nowrap}
-.guide-mini-link:hover{background:rgba(227,161,91,.16)}
-.guide-tbl-wrap{overflow-x:auto;margin:14px 0 28px;border:1px solid var(--line,rgba(243,233,219,.13));border-radius:14px;background:var(--paper,#17100B)}
+.guide-ar{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:22px;color:var(--gold-bright);direction:rtl;line-height:1.8}
+.guide-ex{padding:10px 12px;border-radius:10px;border:1px solid rgba(var(--cream-rgb), .12);background:rgba(var(--gold-rgb), .06);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.guide-mini-link{display:inline-flex;align-items:center;padding:4px 10px;border-radius:7px;border:1px solid rgba(var(--gold-rgb), .35);color:var(--gold-bright);font:600 12px/1.2 var(--ui,system-ui,sans-serif);text-decoration:none;white-space:nowrap}
+.guide-mini-link:hover{background:rgba(var(--gold-rgb), .16)}
+.guide-tbl-wrap{overflow-x:auto;margin:14px 0 28px;border:1px solid var(--line,rgba(var(--cream-rgb), .13));border-radius:14px;background:var(--paper)}
 .guide-tbl{width:100%;border-collapse:collapse;font-size:15px}
-.guide-tbl th,.guide-tbl td{padding:10px 12px;border-bottom:1px solid rgba(243,233,219,.09);text-align:left;vertical-align:middle}
-.guide-tbl th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#F2C083;background:rgba(227,161,91,.06)}
+.guide-tbl th,.guide-tbl td{padding:10px 12px;border-bottom:1px solid rgba(var(--cream-rgb), .09);text-align:left;vertical-align:middle}
+.guide-tbl th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-bright);background:rgba(var(--gold-rgb), .06)}
 .guide-tbl tr:last-child td{border-bottom:0}
 .guide-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 28px}
-.guide-toc a{padding:6px 12px;border-radius:999px;border:1px solid rgba(243,233,219,.16);color:var(--ink-soft);text-decoration:none;font-size:13px}
-.guide-toc a:hover{border-color:#E3A15B;color:#F2C083}
-.guide-faq details{border:1px solid rgba(243,233,219,.13);border-radius:12px;background:var(--paper,#17100B);margin-bottom:10px;padding:12px 16px}
+.guide-toc a{padding:6px 12px;border-radius:999px;border:1px solid rgba(var(--cream-rgb), .16);color:var(--ink-soft);text-decoration:none;font-size:13px}
+.guide-toc a:hover{border-color:var(--gold);color:var(--gold-bright)}
+.guide-faq details{border:1px solid rgba(var(--cream-rgb), .13);border-radius:12px;background:var(--paper);margin-bottom:10px;padding:12px 16px}
 .guide-faq summary{cursor:pointer;font-weight:600;color:var(--ink)}
 .guide-faq p{margin:8px 0 0;color:var(--ink-soft);font-size:15px}
 .guide-tip{padding:10px 13px;border-radius:10px;border:1px solid rgba(127,203,149,.28);background:rgba(127,203,149,.07);font-size:14px;color:var(--ink-soft)}
@@ -91,7 +91,8 @@ function pageShell({ slug, title, desc, eyebrow, h1, lead, jsonLd, bodyHtml, bac
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0C0906">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261236">
+<script src="../assets/aibic-theme.js?v=20261240"></script>
+<link rel="stylesheet" href="../assets/style.css?v=20261240">
 <link rel="stylesheet" href="../assets/amiri.css?v=20261217">
 <style>${GUIDE_CSS}</style>
 <script type="application/ld+json">
@@ -112,7 +113,7 @@ ${JSON.stringify(jsonLd, null, 2)}
     </div>
     <p class="eyebrow">${esc(eyebrow)}</p>
     <h1 class="display" style="margin:0 0 14px;font-size:clamp(28px,3.8vw,46px);line-height:1.15">${esc(h1)}</h1>
-    <p style="margin:0;max-width:700px;font-size:17px;line-height:1.65;color:rgba(243,233,219,.88)">${esc(lead)}</p>
+    <p style="margin:0;max-width:700px;font-size:17px;line-height:1.65;color:rgba(var(--cream-rgb), .88)">${esc(lead)}</p>
   </div>
 </header>
 
@@ -185,7 +186,7 @@ const belSections = belCats.map((cat, i) => {
         <strong style="font-family:var(--serif);font-size:20px;color:var(--ink)">${esc(x.tr)}</strong>
         <span class="guide-ar" lang="ar" dir="rtl">${esc(x.ar)}</span>
       </div>
-      ${x.en ? `<span style="font-size:13px;color:var(--ink-muted,rgba(248,242,232,.72));font-style:italic">${esc(x.en)}</span>` : ''}
+      ${x.en ? `<span style="font-size:13px;color:var(--ink-muted,rgba(var(--ink-rgb), .72));font-style:italic">${esc(x.en)}</span>` : ''}
       <p style="margin:0;font-size:15px">${esc(x.desc)}</p>
       ${x.ex ? `<div class="guide-ex"><span class="guide-ar" style="font-size:19px" lang="ar" dir="rtl">${esc(x.ex)}</span>${iu ? `<a class="guide-mini-link" href="${esc(iu)}" target="_blank" rel="noopener">İ'râb Motoru ↗</a>` : ''}</div>` : ''}
     </article>`;
@@ -363,7 +364,7 @@ const gHtml = pageShell({
     </div>
     <a class="guide-cta-btn" href="https://tumerkancimen.com/yds-yokdil-arapca/#dilbilgisi">Dil Bilgisi Modülünü Aç →</a>
   </div>
-  ${G.map((g, i) => `<section id="g-${i + 1}" style="margin-bottom:28px;padding:20px 22px;border-radius:14px;border:1px solid var(--line,rgba(243,233,219,.13));background:var(--paper,#17100B)">
+  ${G.map((g, i) => `<section id="g-${i + 1}" style="margin-bottom:28px;padding:20px 22px;border-radius:14px;border:1px solid var(--line,rgba(var(--cream-rgb), .13));background:var(--paper)">
     <div class="guide-card-head">
       <h2 style="margin:0;border:0;padding:0;font-size:22px">${i + 1}. ${esc(g.tr)}</h2>
       <span class="guide-ar" lang="ar" dir="rtl">${esc(g.t)}</span>
@@ -487,37 +488,37 @@ const idxHtml = pageShell({
   },
   bodyHtml: `  <div class="guide-grid" style="margin-top:8px">
     <a class="guide-card" href="belagat-sanatlari.html">
-      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Meânî · Beyân · Bedî‘</span>
+      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-bright)">Meânî · Beyân · Bedî‘</span>
       <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">Arapça Belâgat Sanatları Rehberi</strong>
       <p style="margin:0;font-size:15px">Teşbîh, istiâre, kinâye, mecâz-ı mürsel, tıbâk, cinâs, fesâhat ve diğer temel kavramların örnekli özeti.</p>
       <span class="guide-mini-link" style="width:fit-content;margin-top:4px">Rehberi aç →</span>
     </a>
     <a class="guide-card" href="yds-arapca-edatlar-baglaclar.html">
-      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Gerçek Sınav Frekansları</span>
+      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-bright)">Gerçek Sınav Frekansları</span>
       <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">YDS / YÖKDİL Edatlar, Bağlaçlar ve Fiiller</strong>
       <p style="margin:0;font-size:15px">En sık çıkan 35 harf-i cerli fiil, 35 edat/harf-i cer ve 30 bağlacın sıklık sıralamalı tablosu.</p>
       <span class="guide-mini-link" style="width:fit-content;margin-top:4px">Rehberi aç →</span>
     </a>
     <a class="guide-card" href="yds-arapca-dilbilgisi-ozeti.html">
-      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Nahiv &amp; Sarf</span>
+      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-bright)">Nahiv &amp; Sarf</span>
       <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">YDS / YÖKDİL 17 Dil Bilgisi Konusu Özeti</strong>
       <p style="margin:0;font-size:15px">İnne ve kâne kardeşlerinden sayılara, şart üslubundan meçhul çatıya 17 çekirdek gramer konusu ve ipuçları.</p>
       <span class="guide-mini-link" style="width:fit-content;margin-top:4px">Rehberi aç →</span>
     </a>
     <a class="guide-card" href="ucretsiz-yds-arapca-deneme.html">
-      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Deneme</span>
+      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-bright)">Deneme</span>
       <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">Ücretsiz YDS Arapça Deneme</strong>
       <p style="margin:0;font-size:15px">80 soruluk süreli deneme, açıklamalı soru bankası ve denemeden yararlanma yolu.</p>
       <span class="guide-mini-link" style="width:fit-content;margin-top:4px">Rehberi aç →</span>
     </a>
     <a class="guide-card" href="arapca-irab-nasil-yapilir.html">
-      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Nahiv</span>
+      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-bright)">Nahiv</span>
       <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">Arapça İ'râb Nasıl Yapılır?</strong>
       <p style="margin:0;font-size:15px">Dört adımda yöntem, i'râb alametleri tablosu ve çözülmüş üç cümle.</p>
       <span class="guide-mini-link" style="width:fit-content;margin-top:4px">Rehberi aç →</span>
     </a>
-    <div class="guide-card" style="border-color:rgba(227,161,91,.28);background:rgba(227,161,91,.06)">
-      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#F2C083">Etkileşimli Ekosistem</span>
+    <div class="guide-card" style="border-color:rgba(var(--gold-rgb), .28);background:rgba(var(--gold-rgb), .06)">
+      <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-bright)">Etkileşimli Ekosistem</span>
       <strong style="font-family:var(--serif);font-size:24px;color:var(--ink)">8 Aibic Web Aracı</strong>
       <p style="margin:0;font-size:15px">Rehberlerdeki her Arapça örneği tek tıkla İ'râb Motoru'nda çözümleyin veya ilgili çalışma aracına geçin.</p>
       <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px">

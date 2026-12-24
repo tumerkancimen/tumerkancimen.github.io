@@ -14,8 +14,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#090604">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261239">
-<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261237">
+<script src="../assets/aibic-theme.js?v=20261240"></script>
+<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261240">
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261240">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,7 +50,6 @@
   ]
 }
 </script>
-<script>(function(){try{document.documentElement.dataset.theme='dark';}catch(e){}})();</script>
 <style>
   /* Dictionary grid */
   .w-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:24px}
@@ -120,6 +120,7 @@
     font-weight:700;font-size:.86rem;font-variant-numeric:tabular-nums;
     transition:transform .2s ease,color .2s ease,border-color .2s ease;
   }
+  html[data-theme="light"] .fc-timer-pill.is-low{color:var(--bad) !important}
   .fc-timer-pill.is-low{color:#ef4444;border-color:rgba(239,68,68,.55);background:rgba(239,68,68,.12);animation:aibicPulse .55s ease-in-out infinite}
 
   .fc-stage{perspective:1200px;margin:0 auto}
@@ -261,10 +262,9 @@
 
 <script src="../assets/aibic-data.js?v=20261230"></script>
 <script src="../assets/aibic-ui.js?v=20261239"></script>
-<script src="../assets/aibic-theme.js?v=20261228"></script>
 <script src="../assets/aibic-tts.js?v=20261231"></script>
-<script src="../assets/aibic-sync.js?v=20261237"></script>
-<script src="../assets/i18n-core.js?v=20261229"></script>
+<script src="../assets/aibic-sync.js?v=20261240"></script>
+<script src="../assets/i18n-core.js?v=20261240"></script>
 <script src="data.js?v=20261231B"></script>
 <script src="audio/map.js?v=20261230"></script>
 <script src="app.js?v=20261237"></script>

@@ -27,12 +27,12 @@ function page({ slug, title, desc, name, sub, h1, lead, css, tabs = '', body, sc
 <meta name="theme-color" content="#090604">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261239">
-<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261237">
+<script src="../assets/aibic-theme.js?v=20261240"></script>
+<link rel="stylesheet" href="../assets/aibic-tool.css?v=20261240">
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261240">
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 </script>
-<script>document.documentElement.dataset.theme='dark'</script>
 <style>${css}</style>
 </head>
 <body>
@@ -40,7 +40,7 @@ ${JSON.stringify(ld, null, 2)}
 <header>
   <div class="brandbar"><div class="in">
     <a class="brand" href="./"><img class="brandlogo" src="../img/aibic-logo.png" alt="Aibic" width="42" height="42"><span><b>${esc(name)}</b><small>${esc(sub)}</small></span></a>
-    <nav class="eco-links" aria-label="Aibic araçları">${links.map(([h, t]) => `<a href="${abs(h)}">${esc(t)}</a>`).join('')}</nav>
+    <nav class="eco-links" aria-label="Aibic araçları"><button type="button" id="themeBtn" class="theme-btn" aria-label="Aydınlık moda geç" title="Aydınlık moda geç"></button>${links.map(([h, t]) => `<a href="${abs(h)}">${esc(t)}</a>`).join('')}</nav>
   </div></div>
   <div class="tool-head"><h1>${esc(h1)}</h1><p>${esc(lead)}</p></div>
 </header>
