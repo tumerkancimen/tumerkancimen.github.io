@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>İ'râb avı: Arapça i'râb oyunu</title>
+<meta name="description" content="Oynayarak i'râb: inen cümlede işaretli kelimenin görevini, cümle kuma değmeden seç. 30 cümle, 56 soru; üyeliksiz ve ücretsiz.">
+<meta property="og:title" content="İ'râb avı: Arapça i'râb oyunu">
+<meta property="og:description" content="Oynayarak i'râb: inen cümlede işaretli kelimenin görevini, cümle kuma değmeden seç. 30 cümle, 56 soru; üyeliksiz ve ücretsiz.">
+<meta property="og:image" content="https://tumerkancimen.com/img/col.jpg">
+<meta property="og:url" content="https://tumerkancimen.com/irab-avi/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C0906">
+<link rel="canonical" href="https://tumerkancimen.com/irab-avi/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/amiri.css">
+<style>
+@font-face{font-family:'Hanken Grotesk';font-weight:100 900;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F}
+@font-face{font-family:'Hanken Grotesk';font-weight:100 900;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF}
+@font-face{font-family:'EB Garamond';font-weight:400 800;font-display:swap;src:url(../assets/fonts/eb-garamond-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F}
+@font-face{font-family:'EB Garamond';font-weight:400 800;font-display:swap;src:url(../assets/fonts/eb-garamond-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF}
+:root{color-scheme:dark;--ink:#F8F2E8;--soft:rgba(248,242,232,.8);--amber:#E3A15B;--lit:#F2C083;--ok:#7FCB95;--bad:#F08A7E;--ground:#17100B;--line:rgba(243,233,219,.2)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#0C0906;color:var(--ink);font:16px/1.5 'Hanken Grotesk',system-ui,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:3px solid var(--lit);outline-offset:2px}
+h1,h2{font-family:'EB Garamond',Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+[lang=ar]{font-family:Amiri,'Noto Naskh Arabic',serif}
+[hidden]{display:none!important}
+#oyun{height:100dvh;display:flex;flex-direction:column}
+#gok{position:relative;flex:1;overflow:hidden;background:linear-gradient(#0b0a14,#2a1a1c 55%,#6b3a22 88%,#a35d2c)}
+#manzara{position:absolute;inset:0;width:100%;height:100%}
+#ust{position:absolute;z-index:3;inset:0 0 auto;max-width:760px;margin:auto;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-variant-numeric:tabular-nums}
+#ust b{font-size:26px;line-height:1}
+#tuyler{display:flex;gap:2px}#tuyler svg{width:18px;height:30px;transition:.4s}#tuyler .yok{opacity:.2;transform:translateY(8px) rotate(30deg)}
+#cumle{position:absolute;z-index:2;inset:0 0 auto;margin:auto;max-width:760px;padding:0 18px;text-align:center;direction:rtl;font-size:clamp(32px,9.5vw,54px);line-height:1.75;text-shadow:0 2px 14px #000;will-change:transform}
+#cumle span{display:inline-block;vertical-align:baseline;padding:0 .14em}
+#cumle .av{color:#1A1008;background:var(--lit);border-radius:12px;text-shadow:none;font-weight:700;padding-top:.2em;line-height:1.7}
+#cumle .av.tamam{background:var(--ok)}#cumle .av.kacti{background:var(--bad)}
+#sahin{position:absolute;z-index:4;width:120px;left:0;top:0;opacity:0;pointer-events:none}
+#sure{position:absolute;z-index:3;left:0;bottom:0;height:4px;width:100%;background:var(--lit);transform-origin:left}
+#alt{background:var(--ground);padding:14px 16px max(16px,env(safe-area-inset-bottom));min-height:236px}
+#alt>div{max-width:728px;margin:auto}
+#siklar{display:grid;gap:9px}
+#siklar button{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:4px 18px;border:1px solid var(--line);border-radius:14px;background:#241910;font-weight:600;font-size:17px;text-align:start}
+#siklar button span{font-size:22px;color:var(--lit);font-weight:400}
+@media(hover:hover){#siklar button:enabled:hover{background:#33241a;border-color:var(--amber)}}
+#siklar .dogru{background:#1d4a2c;border-color:var(--ok);opacity:1}#siklar .yanlis{background:#5a231c;border-color:var(--bad)}
+#siklar button:disabled{cursor:default}
+#bilgi{display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:48px;margin-top:10px!important}
+#bilgi p{margin:0;font-size:15px}#bilgi [lang=ar]{font-size:22px;color:var(--lit)}
+.ana{min-height:48px;padding:0 24px;border:0;border-radius:14px;background:var(--amber);color:#1A1008;font-weight:700;white-space:nowrap;flex:none}
+.yan{min-height:48px;padding:0 18px;border:1px solid var(--line);border-radius:14px;background:rgba(23,16,11,.75);font-weight:600}
+.perde{position:absolute;z-index:5;inset:0;overflow-y:auto;padding:max(9vh,28px) 22px 24px}
+.perde>div{max-width:520px;margin:auto}
+.perde h1{font-size:clamp(48px,14vw,72px)}.perde h2{font-size:40px}
+.perde p{color:var(--soft);margin:12px 0 20px;text-shadow:0 1px 8px #000;max-width:40ch}
+#son,#liste{background:rgba(12,9,6,.93)}
+fieldset{border:0;padding:0;margin:0 0 14px;display:flex;gap:8px}legend{padding:0 0 6px;font-weight:600}
+fieldset label{flex:1;cursor:pointer}fieldset input{position:absolute;opacity:0}
+fieldset span{display:grid;place-items:center;min-height:48px;border:1px solid var(--line);border-radius:14px;background:rgba(23,16,11,.7);font-weight:600}
+fieldset input:checked+span{border-color:var(--lit);background:#4a3018}fieldset input:focus-visible+span{outline:3px solid var(--lit);outline-offset:2px}
+.sira{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+ul{list-style:none;margin:0;padding:0}li{padding:12px 0;border-top:1px solid var(--line)}
+li>[lang=ar]{display:block;direction:rtl;font-size:26px;line-height:1.7}li mark{background:none;color:var(--lit)}
+li small{display:block;font-size:14px;color:var(--soft)}
+.not{font-size:14px!important}.not a{color:var(--lit);display:inline-block;padding:8px 0}
+@media(max-height:640px){#siklar button{min-height:46px}#alt{min-height:200px;padding-top:10px}#siklar{gap:6px}}
+@media(min-width:760px){#siklar{grid-template-columns:repeat(3,1fr)}#siklar button{flex-direction:column;justify-content:center;min-height:92px}#alt{min-height:190px}}
+</style></head><body>
+<main id="oyun">
+<section id="gok" aria-label="Oyun alanı">
+<svg id="manzara" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g id="yildiz" fill="#F8F2E8"></g>
+<path transform="translate(-66 226)" d="M548 84a34 34 0 1 0 22 58a28 28 0 1 1-22-58z" fill="#F2C083"/>
+<path d="M0 470l60-8 24-76 40-14 16 34 38 6 22 52 70 12 60-20 22-66 52-10 18 30 44 8 26 56 88 6 40-34 22-70 60-12 34 60 64 20v156H0z" fill="#4a2719"/>
+<path d="M60 462l24-76 40-14-12 68-16 18zM330 456l22-66 52-10-18 60-20 18zM620 446l22-70 60-12-20 72-26 16z" fill="#6e3c22"/>
+<path d="M0 530c140-60 260-46 400-14s280 20 400-30v114H0z" fill="#2c1a10"/>
+<path d="M0 566c200-44 330-6 470 0s240-22 330-40v74H0z" fill="#17100B"/>
+<path d="M0 566c200-44 330-6 470 0s240-22 330-40" fill="none" stroke="#E3A15B" stroke-opacity=".55" stroke-width="2"/>
+</svg>
+<div id="ust" hidden><div><b id="puan">0</b> <span id="seri"></span></div><div id="kac"></div><div id="tuyler" role="img"></div></div>
+<div id="cumle" lang="ar"></div>
+<svg id="sahin" viewBox="0 0 120 90" aria-hidden="true">
+<path d="M58 40C46 14 26 4 2 6c10 6 14 10 16 15-6-1-10 0-14 2 9 3 14 7 17 12-5 0-8 1-11 4 14 2 26 8 40 16z" fill="#8a5a34"/>
+<path d="M62 40C76 16 96 8 118 14c-10 4-14 8-16 13 6 0 9 1 12 4-9 2-14 5-17 10 4 1 7 2 9 5-14 0-24 4-36 10z" fill="#a8713f"/>
+<path d="M50 50c-8 10-16 20-28 28l16-3-4 11c14-7 24-17 32-28z" fill="#6b4226"/>
+<path d="M44 52c8-14 20-22 34-22 9 0 15 5 15 11 0 9-13 20-30 22-9 1-17-3-19-11z" fill="#F2E2C6"/>
+<path d="M66 33c6-7 20-8 27 0 3 3 4 7 2 11-6-4-18-3-29-11z" fill="#5a3620"/>
+<path d="M94 38c6 0 9 4 7 10-2-3-5-4-9-4z" fill="#E3A15B"/><circle cx="87" cy="38" r="2.4" fill="#120b06"/>
+<path d="M54 53l4 3M61 50l4 3M56 59l4 2M66 56l4 2" stroke="#8a5a34" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M64 62l4 12m-4-1l4 1 4-3M74 60l5 11m-4 0l4 0 4-3" stroke="#E3A15B" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
+<div id="sure" hidden></div>
+<div class="perde" id="bas"><div><h1>İ'râb avı</h1>
+<p>Cümle kuma değmeden işaretli kelimenin görevini seç. Doğru bilirsen şahin kelimeyi kapar, bilemezsen bir tüy düşer.</p>
+<fieldset><legend>Hız</legend>
+<label><input type="radio" name="hiz" id="h1" value="20"><span>Sakin</span></label><label><input type="radio" name="hiz" id="h2" value="12" checked><span>Normal</span></label><label><input type="radio" name="hiz" id="h3" value="7"><span>Hızlı</span></label></fieldset>
+<div class="sira"><button class="ana" id="basla">Ava çık</button><button class="yan" id="listeAc">Cümleler ve cevaplar</button></div>
+<p class="not" id="rekor"></p><p class="not"><a href="../">Tümerkan Çimen</a> · <a href="https://tumerkancimen.com/irab-motoru/">İ'râb Motoru</a></p></div></div>
+<div class="perde" id="son" hidden><div><h2 id="sonBas"></h2><p id="sonYazi"></p><div class="sira" style="margin:0 0 20px"><button class="ana" id="yine">Yeni av</button><button class="yan" id="kacan">Kaçanları avla</button><button class="yan" id="eve">Başa dön</button></div><ul id="kacanlar"></ul></div></div>
+<div class="perde" id="liste" hidden><div><h2>Cümleler ve cevaplar</h2><p>Oyundaki bütün cümleler ve işaretli kelimelerin i'râbı.</p><button class="yan" id="listeKapa">Geri</button><ul id="tum" style="margin-top:18px"></ul></div></div>
+</section>
+<section id="alt" hidden><div id="siklar"></div><div id="bilgi" aria-live="polite"><p id="aciklama"></p><button class="ana" id="devam" hidden>Devam</button></div></section>
+</main>
+<script>
+{
+// Kaynak: irab-motoru/test/altin-set.json · [no, cümle, konu, [[kelime sırası, hal, doğru, yanlış, yanlış]]]
+const VERI=[
+[1, "ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ", "fiil cümlesi", [[1, "merfû", "fail", "mubteda", "mbih"], [3, "mecrûr", "cer", "izafe", "sifat"]]],
+[2, "قَرَأَ الْوَلَدُ الْكِتَابَ", "mef'ûlün bih", [[1, "merfû", "fail", "mubteda", "naib"], [2, "mansûb", "mbih", "fail", "temyiz"]]],
+[3, "الْعِلْمُ نُورٌ", "isim cümlesi", [[0, "merfû", "mubteda", "fail", "haber"], [1, "merfû", "haber", "sifat", "fail"]]],
+[4, "إِنَّ الْعِلْمَ نُورٌ", "inne", [[1, "mansûb", "isminne", "mbih", "mubteda"], [2, "merfû", "haberinne", "fail", "sifat"]]],
+[5, "كَانَ الْجَوُّ بَارِدًا", "kâne", [[1, "merfû", "ismkane", "haberkane", "naib"], [2, "mansûb", "haberkane", "mbih", "temyiz"]]],
+[6, "كُتِبَ الدَّرْسُ", "nâibü'l-fâil", [[1, "merfû", "naib", "fail", "mbih"]]],
+[7, "جَاءَ الرَّجُلُ رَاكِبًا", "hâl", [[1, "merfû", "fail", "mubteda", "naib"], [2, "mansûb", "hal", "sifat", "mbih"]]],
+[8, "اِشْتَرَيْتُ عِشْرِينَ كِتَابًا", "temyîz", [[1, "mansûb", "mbih", "hal", "fih"], [2, "mansûb", "temyiz", "mbih", "sifat"]]],
+[9, "وَقَفْتُ احْتِرَامًا لِلْمُعَلِّمِ", "mef'ûlün leh", [[1, "mansûb", "leh", "mbih", "temyiz"], [2, "mecrûr", "cer", "izafe", "sifat"]]],
+[10, "ضَرَبْتُ اللِّصَّ ضَرْبًا شَدِيدًا", "mef'ûlün mutlak", [[1, "mansûb", "mbih", "fail", "naib"], [2, "mansûb", "mutlak", "mbih", "leh"], [3, "mansûb", "sifat", "temyiz", "mbih"]]],
+[11, "سَافَرْتُ يَوْمَ الْجُمُعَةِ", "mef'ûlün fîh", [[1, "mansûb", "fih", "mbih", "hal"], [2, "mecrûr", "izafe", "cer", "sifat"]]],
+[12, "بَابُ الْمَسْجِدِ مَفْتُوحٌ", "izâfet", [[0, "merfû", "mubteda", "fail", "haber"], [1, "mecrûr", "izafe", "sifat", "cer"], [2, "merfû", "haber", "sifat", "fail"]]],
+[13, "جَاءَ الطَّالِبَانِ", "müsennâ", [[1, "merfû", "fail", "mubteda", "mbih"]]],
+[14, "رَأَيْتُ الْمُسْلِمِينَ فِي الْمَسْجِدِ", "cem'-i müzekker sâlim", [[1, "mansûb", "mbih", "fail", "cer"], [3, "mecrûr", "cer", "izafe", "sifat"]]],
+[15, "رَأَيْتُ الطَّالِبَاتِ", "cem'-i müennes sâlim", [[1, "mansûb", "mbih", "fail", "cer"]]],
+[16, "جَاءَ أَخُوكَ", "beş isim", [[1, "merfû", "fail", "mubteda", "mbih"]]],
+[17, "مَرَرْتُ بِأَحْمَدَ", "gayr-i munsarif", [[1, "mecrûr", "cer", "izafe", "fail"]]],
+[18, "لَمْ يَكْتُبِ الطَّالِبُ الدَّرْسَ", "cezm", [[1, "meczûm", "mcz", "mns", "mrf"], [2, "merfû", "fail", "naib", "mubteda"], [3, "mansûb", "mbih", "fail", "naib"]]],
+[19, "لَنْ يَنْجَحَ الْكَسُولُ", "nasb", [[1, "mansûb", "mns", "mcz", "mrf"], [2, "merfû", "fail", "sifat", "mbih"]]],
+[20, "لَا رَجُلَ فِي الدَّارِ", "nefy-i cins", [[1, "feth üzere mebnî, nasb mahallinde", "ismla", "mbih", "fail"], [3, "mecrûr", "cer", "izafe", "sifat"]]],
+[21, "حَضَرَ الطُّلَّابُ إِلَّا زَيْدًا", "istisnâ", [[1, "merfû", "fail", "mubteda", "mbih"], [3, "mansûb", "mustesna", "mbih", "hal"]]],
+[22, "يَا طَالِبَ الْعِلْمِ", "nidâ", [[1, "mansûb", "munada", "fail", "mubteda"], [2, "mecrûr", "izafe", "sifat", "cer"]]],
+[23, "ظَنَنْتُ زَيْدًا كَرِيمًا", "iki mef'ûl", [[1, "mansûb", "mbih1", "mbih2", "fail"], [2, "mansûb", "mbih2", "mbih1", "sifat"]]],
+[24, "جَاءَ زَيْدٌ وَعَمْرٌو", "atıf", [[1, "merfû", "fail", "mubteda", "haber"], [2, "merfû", "matuf", "haber", "tekid"]]],
+[25, "أَكَلْتُ السَّمَكَةَ رَأْسَهَا", "bedel", [[1, "mansûb", "mbih", "fail", "izafe"], [2, "mansûb", "bedel", "hal", "sifat"]]],
+[26, "جَاءَ الْمُدِيرُ نَفْسُهُ", "te'kîd", [[1, "merfû", "fail", "mubteda", "mbih"], [2, "merfû", "tekid", "sifat", "mbih"]]],
+[27, "إِنْ تَدْرُسْ تَنْجَحْ", "şart", [[1, "meczûm", "sart", "cevap", "mns"], [2, "meczûm", "cevap", "sart", "mns"]]],
+[28, "لَيْسَ الْكَذِبُ مُفِيدًا", "leyse", [[1, "merfû", "ismleyse", "fail", "haberleyse"], [2, "mansûb", "haberleyse", "hal", "mbih"]]],
+[29, "مَا أَجْمَلَ السَّمَاءَ", "taaccüb", [[2, "mansûb", "mbih", "fail", "izafe"]]],
+[30, "نِعْمَ الرَّجُلُ زَيْدٌ", "medih", [[1, "merfû", "fail", "mubteda", "naib"]]]
+];
+const ROL={fail:["Fâil","فاعل"],mbih:["Mef'ûlün bih","مفعول به"],mbih1:["Birinci mef'ûl","مفعول به أول"],mbih2:["İkinci mef'ûl","مفعول به ثانٍ"],mubteda:["Mübtedâ","مبتدأ"],haber:["Haber","خبر"],
+isminne:["İnne'nin ismi","اسم إنّ"],haberinne:["İnne'nin haberi","خبر إنّ"],ismkane:["Kâne'nin ismi","اسم كان"],haberkane:["Kâne'nin haberi","خبر كان"],
+ismleyse:["Leyse'nin ismi","اسم ليس"],haberleyse:["Leyse'nin haberi","خبر ليس"],naib:["Nâibü'l-fâil","نائب فاعل"],hal:["Hâl","حال"],temyiz:["Temyîz","تمييز"],
+leh:["Mef'ûlün leh","مفعول لأجله"],mutlak:["Mef'ûlün mutlak","مفعول مطلق"],fih:["Mef'ûlün fîh (zarf)","مفعول فيه"],sifat:["Sıfat","نعت"],izafe:["Muzâfun ileyh","مضاف إليه"],
+cer:["Harf-i cerle mecrûr","اسم مجرور"],ismla:["Lâ'nın ismi","اسم لا"],mustesna:["Müstesnâ","مستثنى"],munada:["Münâdâ","منادى"],matuf:["Ma'tûf","معطوف"],bedel:["Bedel","بدل"],tekid:["Te'kîd","توكيد"],
+sart:["Şart fiili","فعل الشرط"],cevap:["Şartın cevabı","جواب الشرط"],mcz:["Meczûm muzâri","مضارع مجزوم"],mns:["Mansûb muzâri","مضارع منصوب"],mrf:["Merfû muzâri","مضارع مرفوع"]};
+const TUR=10,HAK=3,$=i=>document.getElementById(i);
+const sade=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const sorular=VERI.flatMap(([no,m,konu,w])=>w.map(([i,hal,...r])=>({no,k:m.split(' '),konu,i,hal,r})));
+const karis=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let deste=[],n=0,puan=0,seri=0,enSeri=0,hak=HAK,kacan=[],q,gecen=0,son=0,acik=false,sure=12,rekor=0,sira;
+try{rekor=+localStorage.getItem('irab-avi-rekor')||0}catch{}
+const rekorYaz=()=>$('rekor').textContent=rekor?`En iyi puanın: ${rekor}`:'';
+const cevap=s=>`${ROL[s.r[0]][0]}${s.hal&&!/^(m(cz|ns|rf)|cer)$/.test(s.r[0])?', '+s.hal:''}`;
+const satir=(k,ss)=>`<li><span lang="ar">${k.map((x,i)=>ss.some(s=>s.i==i)?`<mark>${x}</mark>`:x).join(' ')}</span>${ss.map(s=>`<small><b lang="ar" style="font-size:19px">${k[s.i]}</b> ${cevap(s)}</small>`).join('')}</li>`;
+$('tum').innerHTML=VERI.map(v=>satir(v[1].split(' '),sorular.filter(s=>s.no==v[0]))).join('');
+$('yildiz').innerHTML=Array.from({length:70},(_,i)=>`<circle cx="${i*173%800}" cy="${i*97%370}" r="${.6+i%4*.4}" opacity="${.3+i%5*.14}"/>`).join('');
+const ustYaz=()=>{$('puan').textContent=puan;$('seri').textContent=seri>1?`seri ${seri}`:'';$('kac').textContent=`${Math.min(n+1,deste.length)}/${deste.length}`;
+ $('tuyler').setAttribute('aria-label',`${hak} tüy kaldı`);
+ $('tuyler').innerHTML=Array.from({length:HAK},(_,i)=>`<svg viewBox="0 0 18 30" class="${i<hak?'':'yok'}"><path d="M9 1c7 6 8 15 1 22L9 29l-1-6C1 16 2 7 9 1z" fill="#F2C083"/><path d="M9 5v23M9 12l4-3M9 17l5-3M9 14l-4-3M9 19l-5-3" stroke="#6b4226" fill="none"/></svg>`).join('')};
+const goster=id=>{for(const x of['bas','son','liste'])$(x).hidden=x!=id;const o=!id;$('ust').hidden=$('alt').hidden=!o;$('cumle').hidden=!o;$('sure').hidden=!(o&&sade)};
+const basla=liste=>{sure=+document.querySelector('[name=hiz]:checked').value;
+ if(liste)deste=karis(liste);else{const g=new Set;deste=karis(sorular).filter(s=>!g.has(s.no)&&g.add(s.no)).slice(0,TUR)}
+ n=puan=seri=enSeri=0;hak=HAK;kacan=[];goster();soru()};
+const soru=()=>{q=deste[n];ustYaz();$('aciklama').textContent='';$('devam').hidden=true;
+ $('cumle').innerHTML=q.k.map((x,i)=>`<span${i==q.i?' class="av"':''}>${x}</span>`).join(' ');
+ $('siklar').innerHTML=karis(q.r).map(r=>`<button data-r="${r}">${ROL[r][0]}<span lang="ar">${ROL[r][1]}</span></button>`).join('');
+ gecen=0;son=performance.now();acik=true;ciz();requestAnimationFrame(kare)};
+const ciz=()=>{const o=gecen/sure,yol=$('gok').clientHeight*.93-$('cumle').offsetHeight-56;
+ $('cumle').style.transform=`translateY(${56+(sade?.35:o)*Math.max(yol,0)}px)`;$('sure').style.transform=`scaleX(${1-o})`};
+const kare=t=>{if(!acik)return;gecen=Math.min(sure,gecen+Math.min(t-son,100)/1000);son=t;ciz();gecen>=sure?bitir():requestAnimationFrame(kare)};
+const bitir=r=>{if(!acik)return;acik=false;const dogru=r==q.r[0],av=document.querySelector('.av');
+ for(const b of $('siklar').children){b.disabled=true;if(b.dataset.r==q.r[0])b.className='dogru';else if(b.dataset.r==r)b.className='yanlis'}
+ $('aciklama').innerHTML=`${dogru?'Yakaladın.':r?'Kaçırdın.':'Kuma düştü.'} <span lang="ar">${q.k[q.i]}</span> ${cevap(q)}`;
+ if(dogru){seri++;enSeri=Math.max(enSeri,seri);puan+=100+Math.round(50*(1-gecen/sure))+Math.min(seri-1,5)*20;av.classList.add('tamam');ustYaz();ucur(av);sira=setTimeout(ileri,1900)}
+ else{seri=0;hak--;kacan.push(q);av.classList.add('kacti');ustYaz();$('devam').hidden=false;$('devam').focus({preventScroll:true})}};
+const ucur=av=>{if(sade)return;const g=$('gok').getBoundingClientRect(),a=av.getBoundingClientRect(),x=a.left-g.left+a.width/2-66,y=a.top-g.top-62;
+ $('sahin').animate([{transform:'translate(-140px,-60px) rotate(24deg)',opacity:1},{transform:`translate(${x}px,${y}px) rotate(8deg)`,opacity:1,offset:.42,easing:'ease-in'},{transform:`translate(${g.width+60}px,-140px) rotate(-26deg)`,opacity:1}],{duration:1500,easing:'ease-out'});
+ av.animate([{transform:'none'},{transform:'none',offset:.42,easing:'ease-in'},{transform:`translate(${g.width+60-x}px,${-140-y}px) rotate(-10deg)`}],{duration:1500,fill:'forwards'})};
+const ileri=()=>{if(++n>=deste.length||hak<=0)return kapa();soru()};
+const kapa=()=>{const d=n-kacan.length,yeni=puan>rekor;if(yeni){rekor=puan;try{localStorage.setItem('irab-avi-rekor',puan)}catch{}}rekorYaz();
+ $('sonBas').textContent=kacan.length?`${d} kelime yakaladın`:'Hiçbiri kaçamadı';
+ $('sonYazi').textContent=`${puan} puan, en uzun seri ${enSeri}.${yeni?' Yeni rekor.':''}${hak<=0?' Tüylerin bitti.':''}${kacan.length?' Kaçanlara bir daha bak:':''}`;
+ $('kacan').hidden=!kacan.length;$('kacanlar').innerHTML=kacan.map(s=>satir(s.k,[s])).join('');goster('son')};
+$('siklar').onclick=e=>{const b=e.target.closest('button');if(b)bitir(b.dataset.r)};
+$('devam').onclick=ileri;$('basla').onclick=$('yine').onclick=()=>basla();$('kacan').onclick=()=>basla(kacan);
+$('eve').onclick=$('listeKapa').onclick=()=>goster('bas');$('listeAc').onclick=()=>goster('liste');
+addEventListener('keydown',e=>{if(acik&&'123'.includes(e.key))$('siklar').children[e.key-1]?.click()});
+document.addEventListener('visibilitychange',()=>son=performance.now());
+rekorYaz();goster('bas');
+}
+</script></body></html>
