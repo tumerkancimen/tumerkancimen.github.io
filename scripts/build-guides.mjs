@@ -140,6 +140,7 @@ ${bodyHtml}
 </main>
 <script src="../assets/site.js?v=20261211" defer></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script async src="/assets/sayac.js"></script>
 </body>
 </html>
 `;
