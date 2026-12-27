@@ -1233,13 +1233,13 @@ mcz:["Meczûm muzâri","مضارع مجزوم"],mns:["Mansûb muzâri","مضار
 const TUR=10,HAK=3,$=i=>document.getElementById(i);
 const sade=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const karis=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-// Müzik: ses/kervan.mp3, iki ucunda yarım saniyelik pay olan dikişsiz döngü. Efektler gerçek arp, santur ve gitar notaları (La).
-const Ses=(()=>{const PAY=.5,BOY=32.36288,AD=['dogru','yanlis','sayi','basla','son','kervan'],buf={};let c,ana,cal,ister=false;
+// Müzik: ses/gece.mp3, iki ucunda yarım saniyelik pay olan dikişsiz döngü. Efektler gerçek arp, santur ve gitar notaları (La).
+const Ses=(()=>{const PAY=.5,BOY=48.73263,AD=['dogru','yanlis','sayi','basla','son','gece'],buf={};let c,ana,cal,ister=false;
  const ac=()=>{if(!c){const A=window.AudioContext||window.webkitAudioContext;if(!A)return false;c=new A;ana=c.createDynamicsCompressor();ana.threshold.value=-10;ana.connect(c.destination);
-   for(const ad of AD)fetch(`ses/${ad}.mp3`).then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(x=>new Promise((o,h)=>c.decodeAudioData(x,o,h))).then(x=>{buf[ad]=x;if(ad=='kervan'&&ister)baslat()}).catch(()=>{})}
+   for(const ad of AD)fetch(`ses/${ad}.mp3`).then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(x=>new Promise((o,h)=>c.decodeAudioData(x,o,h))).then(x=>{buf[ad]=x;if(ad=='gece'&&ister)baslat()}).catch(()=>{})}
   if(c.state!='running')c.resume();return true};
  const vur=(ad,g=.8)=>()=>{if($('efekt').getAttribute('aria-pressed')!='true'||!ac()||!buf[ad])return;const b=c.createBufferSource(),a=c.createGain();b.buffer=buf[ad];a.gain.value=g;b.connect(a).connect(ana);b.start()};
- const baslat=()=>{if(cal||!buf.kervan)return;const b=c.createBufferSource(),g=c.createGain();b.buffer=buf.kervan;b.loop=true;b.loopStart=PAY;b.loopEnd=PAY+BOY;g.gain.setValueAtTime(0,c.currentTime);g.gain.linearRampToValueAtTime(.42,c.currentTime+1.2);b.connect(g).connect(ana);b.start(0,PAY);cal=[b,g]};
+ const baslat=()=>{if(cal||!buf.gece)return;const b=c.createBufferSource(),g=c.createGain();b.buffer=buf.gece;b.loop=true;b.loopStart=PAY;b.loopEnd=PAY+BOY;g.gain.setValueAtTime(0,c.currentTime);g.gain.linearRampToValueAtTime(.34,c.currentTime+1.2);b.connect(g).connect(ana);b.start(0,PAY);cal=[b,g]};
  return{ac,fonAc(){if($('muzik').getAttribute('aria-pressed')!='true'||!ac())return;ister=true;baslat()},
   fonKapa(){ister=false;if(!cal)return;const [b,g]=cal;cal=null;g.gain.cancelScheduledValues(c.currentTime);g.gain.setValueAtTime(g.gain.value,c.currentTime);g.gain.linearRampToValueAtTime(0,c.currentTime+.5);b.stop(c.currentTime+.6)},
   uyu(d){if(c)d?c.suspend():c.resume()},sayi:vur('sayi',.6),basla:vur('basla',.7),dogru:vur('dogru'),yanlis:vur('yanlis',.75),son:vur('son',.75),
