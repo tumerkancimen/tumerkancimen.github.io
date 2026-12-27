@@ -1,0 +1,35 @@
+{
+ "name": "Binbir Kelime: Arapça kelime avı",
+ "short_name": "Binbir Kelime",
+ "description": "YDS ve YÖKDİL için Arapça kelime avı: kelime, edat, harf-i cer ve i'râb. 1.052 soru, üç seviye, kendi defterin; üyeliksiz ve ücretsiz.",
+ "lang": "tr",
+ "id": "/binbir-kelime/",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#120b07",
+ "theme_color": "#120b07",
+ "categories": [
+  "education",
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "simge-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "simge-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "simge-maske-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Binbir Kelime: Arapça kelime avı</title>
+<meta name="description" content="YDS ve YÖKDİL için Arapça kelime avı: kelime, edat, harf-i cer ve i'râb. 1.052 soru, üç seviye, kendi defterin; üyeliksiz ve ücretsiz.">
+<meta property="og:title" content="Binbir Kelime: Arapça kelime avı">
+<meta property="og:description" content="YDS ve YÖKDİL için Arapça kelime avı: kelime, edat, harf-i cer ve i'râb. 1.052 soru, üç seviye, kendi defterin; üyeliksiz ve ücretsiz.">
+<meta property="og:image" content="https://tumerkancimen.com/binbir-kelime/kapak.jpg">
+<meta property="og:url" content="https://tumerkancimen.com/binbir-kelime/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120b07">
+<link rel="canonical" href="https://tumerkancimen.com/binbir-kelime/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="simge-192.png" type="image/png">
+<link rel="apple-touch-icon" href="simge-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Binbir Kelime">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:'Hanken Grotesk';font-weight:100 900;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F}
+@font-face{font-family:'Hanken Grotesk';font-weight:100 900;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF}
+@font-face{font-family:'EB Garamond';font-weight:400 800;font-display:swap;src:url(../assets/fonts/eb-garamond-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F}
+@font-face{font-family:'EB Garamond';font-weight:400 800;font-display:swap;src:url(../assets/fonts/eb-garamond-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF}
+@font-face{font-family:'Amiri';font-weight:400;font-display:swap;src:url(../assets/fonts/amiri-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Amiri';font-weight:700;font-display:swap;src:url(../assets/fonts/amiri-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+:root{color-scheme:dark;--ink:#F8F2E8;--soft:rgba(248,242,232,.82);--amber:#E3A15B;--lit:#F2C083;--ok:#7FCB95;--bad:#F08A7E;--ground:#120b07;--line:rgba(243,233,219,.18)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.5 'Hanken Grotesk',system-ui,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--lit);outline-offset:2px}
+h1,h2{font-family:'EB Garamond',Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+[lang=ar]{font-family:Amiri,'Noto Naskh Arabic',serif}
+[hidden]{display:none!important}
+#oyun{position:relative;height:100dvh;display:flex;flex-direction:column}
+#gok{position:relative;flex:1;overflow:hidden}
+#sahne{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--dar,76%) 100%;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+#gok.giris #sahne{height:calc(100% - 200px)}
+#gok::after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(8,7,12,.62),rgba(8,7,12,.12) 42%,rgba(8,7,12,0) 74%,var(--ground))}
+#ust{position:absolute;z-index:3;inset:0 0 auto;max-width:760px;margin:auto;padding:10px 16px;display:grid;grid-template-columns:1fr 56px 1fr;align-items:center;font-weight:600;font-variant-numeric:tabular-nums}
+#ust b{font-size:26px;line-height:1}#seri{color:var(--lit);font-size:13px;line-height:1;white-space:nowrap}#sol,#altsat{display:flex;align-items:center;gap:6px}#altsat{margin-top:5px;height:21px}#ev{margin-left:-6px;flex:none}
+#tuyler{display:flex;gap:3px}#tuyler svg{width:13px;height:21px;transition:.4s}#tuyler .yok{opacity:.22;transform:translateY(5px) rotate(30deg)}
+#kalan{position:relative;display:grid;place-items:center;width:56px;height:56px;font-size:22px;font-weight:700;background:rgba(12,9,6,.55);border-radius:50%}
+#kalan svg{position:absolute;inset:0;transform:rotate(-90deg)}#kalan.az{color:var(--bad)}#kalan.az circle+circle{stroke:var(--bad)}
+#logo{position:absolute;z-index:7;top:14px;left:max(18px,calc(50% - 364px));display:flex;align-items:center;gap:9px;min-height:46px;color:var(--ink);text-decoration:none;filter:drop-shadow(0 1px 6px rgba(0,0,0,.7))}#logo img{display:block}#logo span{font:600 24px/1 'EB Garamond',Georgia,serif;letter-spacing:.02em;padding-bottom:3px}#logo:focus-visible{outline:3px solid var(--lit);outline-offset:3px;border-radius:6px}
+#sesler{position:absolute;z-index:7;top:16px;right:max(12px,calc(50% - 368px));display:flex;gap:4px}
+#sesler button,#ev{display:grid;place-items:center;width:44px;height:44px;border:0;background:none;padding:0}
+#sesler button::before,#ev::before{content:'';grid-area:1/1;width:36px;height:36px;border-radius:50%;background:rgba(12,9,6,.55);border:1px solid var(--line)}
+#sesler svg,#ev svg{grid-area:1/1;width:18px;height:18px;z-index:1;fill:none;stroke:var(--lit);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#sesler .cizgi{display:none}#sesler [aria-pressed=false] svg{stroke:rgba(248,242,232,.6)}#sesler [aria-pressed=false] .cizgi{display:inline}#sesler [aria-pressed=false] .dalga{display:none}
+#cumle{position:absolute;z-index:2;inset:0 0 auto;margin:auto;max-width:760px;padding:0 16px;text-align:center;direction:rtl;font-size:clamp(32px,9.4vw,56px);line-height:1.75;text-shadow:0 1px 3px #000,0 2px 18px #000,0 0 40px rgba(0,0,0,.8);will-change:transform}
+#cumle span{display:inline-block;padding:0 .14em}#cumle.tek{font-size:clamp(46px,14vw,76px);line-height:1.5}#cumle .av{min-width:1.7em}#cumle.tek .av{padding-top:.34em}
+#cumle small{display:block;direction:ltr;font:600 18px/1.4 'Hanken Grotesk',sans-serif;margin-top:8px}
+#cumle .av{color:#1A1008;background:linear-gradient(#F8D3A2,#EDB273);border-radius:12px;text-shadow:none;font-weight:700;padding-top:.2em;line-height:1.7;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+#cumle .av.tamam{background:#8ED6A2}#cumle .av.kacti{background:var(--bad)}
+#sahin{position:absolute;z-index:4;width:190px;left:0;top:0;opacity:0;pointer-events:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+#arti{position:absolute;z-index:4;left:0;top:0;opacity:0;font-weight:700;font-size:22px;color:#8ED6A2;text-shadow:0 1px 6px #000;pointer-events:none}
+#say{position:absolute;z-index:4;inset:0;display:grid;place-items:center;font:600 clamp(130px,42vw,200px)/1 'EB Garamond',Georgia,serif;color:var(--lit);text-shadow:0 4px 40px #000;pointer-events:none}
+#alt{position:relative;background:var(--ground);padding:0 16px max(16px,env(safe-area-inset-bottom));min-height:286px}
+#alt>div{max-width:728px;margin:auto}
+#yol{display:flex;gap:5px;padding:4px 0 12px}#yol i{flex:1;height:4px;border-radius:2px;background:rgba(243,233,219,.18)}#yol .d{background:var(--ok)}#yol .y{background:var(--bad)}#yol .s{background:var(--lit)}
+#siklar{display:grid;gap:9px}
+#siklar.iki{grid-template-columns:1fr 1fr}#siklar.iki button{justify-content:center;min-height:74px;font:400 26px/1.5 Amiri,serif;padding:4px 8px;text-align:center}
+#siklar button{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:4px 18px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(#261a11,#1d130c);font-weight:600;font-size:17px;text-align:start;transition:border-color .15s,background .15s}
+#siklar button span{font-size:22px;color:var(--lit);font-weight:400}
+@media(hover:hover){#siklar button:enabled:hover{background:#33241a;border-color:var(--amber)}}
+#siklar .dogru{background:#1d4a2c;border-color:var(--ok)}#siklar .yanlis{background:#5a231c;border-color:var(--bad)}
+#siklar button:disabled{cursor:default}#siklar button:disabled:not([class]){opacity:.5}
+#bilgi{display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:48px;margin-top:10px!important}
+#bilgi p{margin:0;font-size:15px}#bilgi [lang=ar]{font-size:22px;color:var(--lit)}
+.ana{min-height:50px;padding:0 26px;border:0;border-radius:14px;background:linear-gradient(#EDB273,#DD9650);color:#1A1008;font-weight:700;white-space:nowrap;flex:none}
+@media(hover:hover){.ana:hover{background:var(--lit)}}
+.yan{min-height:50px;padding:0 18px;border:1px solid var(--line);border-radius:14px;background:rgba(23,16,11,.75);font-weight:600}
+.perde{position:absolute;z-index:5;inset:0;overflow-y:auto;padding:22px}
+#bas{gap:16px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding-top:max(11vh,84px);padding-bottom:max(26px,env(safe-area-inset-bottom))}
+#bas>*{width:100%;max-width:400px}
+#bas h1{font-size:clamp(46px,14.2vw,84px);white-space:nowrap;text-shadow:0 2px 30px #000}
+#bas .ar{margin-top:6px;font-size:32px;line-height:1.5;color:var(--lit);text-shadow:0 1px 14px #000}
+#bas p{margin:6px auto 0;max-width:30ch;text-shadow:0 1px 10px #000}
+#bas .ana{width:100%;min-height:60px;font-size:20px;box-shadow:0 10px 34px rgba(0,0,0,.5)}
+#bas .not{font-size:14px;color:var(--soft);min-height:21px;margin-top:12px}
+fieldset{border:0;padding:4px;margin:0 0 12px;display:flex;gap:4px;border-radius:16px;background:rgba(12,9,6,.72);box-shadow:inset 0 0 0 1px var(--line)}
+legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+fieldset label{flex:1;cursor:pointer;position:relative}fieldset input{position:absolute;opacity:0;inset:0}
+fieldset span{display:grid;place-items:center;align-content:center;min-height:46px;padding:5px 4px;border-radius:12px;font-weight:600;line-height:1.3;font-size:15px}fieldset small{font-weight:400;font-size:13px;color:var(--soft)}
+.tur{display:grid;grid-template-columns:1fr 1fr}.tur span{height:100%}
+fieldset input:checked+span{background:#4d3219;box-shadow:inset 0 0 0 1px var(--amber)}fieldset input:focus-visible+span{outline:3px solid var(--lit);outline-offset:2px}
+.yol2{display:flex;flex-wrap:wrap;justify-content:center;gap:0 16px;font-size:14px}.yol2 a{color:var(--lit);padding:10px 0;text-underline-offset:4px;text-decoration-color:rgba(242,192,131,.45)}#bas .not:empty{display:none}
+#dur{background:rgba(12,8,5,.88);display:grid;place-items:center;text-align:center;z-index:8}#dur p{color:var(--soft);margin:8px 0 22px}#dur .sira{justify-content:center;margin:0}
+#son .yol2{justify-content:flex-start;margin-top:18px}
+#serit{display:block;width:100%;margin-top:12px;padding:10px 14px 12px;border:1px solid var(--line);border-radius:16px;background:rgba(12,9,6,.62);text-align:start}
+#serit>span{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:15px}#serit>span span:last-child{color:var(--lit);white-space:nowrap}#serit>span span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cubuk{display:block;height:6px;border-radius:3px;background:rgba(243,233,219,.18);overflow:hidden}.cubuk i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#DD9650,#F2C083)}#serit .cubuk{margin-top:9px}
+#defter{background:#120b07;z-index:8;padding:22px 20px 40px}#defter>div{max-width:560px;margin:auto}
+#defter header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}#defter h2{font-size:38px}#defter h3{margin:28px 0 10px;font-size:17px}
+#defter label.ad{display:block;font-weight:600;font-size:15px}#defter input[type=text]{display:block;width:100%;height:50px;margin-top:6px;padding:0 14px;font:inherit;font-weight:400;color:inherit;border:1px solid var(--line);border-radius:14px;background:#1d130c}#defter input:focus-visible{outline:3px solid var(--lit);outline-offset:1px}
+.uc{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px;margin:22px 0 12px}.uc b{display:block;font:600 40px/1 'EB Garamond',Georgia,serif;color:var(--lit);font-variant-numeric:lining-nums}.uc b small{font-size:20px;color:var(--soft)}.uc span{font-size:14px;color:var(--soft)}
+#hafta{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:13px;color:var(--soft)}#hafta i{display:grid;place-items:center;height:40px;margin-bottom:4px;border-radius:12px;border:1px solid var(--line);font-style:normal;font-weight:600;color:var(--ink)}#hafta .tam{background:#4d3219;border-color:var(--amber);color:var(--lit)}
+.basari{display:grid;grid-template-columns:minmax(0,9.5em) 1fr 3em;gap:12px;align-items:center;padding:5px 0;font-size:15px}.basari em{font-style:normal;text-align:end;font-variant-numeric:tabular-nums}
+#defter .sira{margin:14px 0 4px}#defter .bos{color:var(--soft);margin:0}#defter .kucuk{font-size:14px;color:var(--soft);margin:8px 0 0}#sifir{border:0;background:none;color:var(--bad);padding:12px 0;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+#son{background:rgba(12,8,5,.86);padding-top:max(11vh,84px)}#son>div{max-width:520px;margin:auto}
+#son h2{font-size:clamp(36px,10vw,48px)}
+#sonPuan{font:600 clamp(76px,22vw,104px)/1 'EB Garamond',Georgia,serif;color:var(--lit);font-variant-numeric:lining-nums;margin:14px 0 2px}
+#sonYazi{color:var(--soft);margin:0 0 4px}#sonGece{color:var(--lit);font-weight:600;margin:0 0 22px}
+.sira{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+h3{font-size:16px;margin:0 0 6px}ul{list-style:none;margin:0;padding:0}li{padding:12px 0;border-top:1px solid var(--line)}
+li>[lang=ar]{display:block;direction:rtl;font-size:26px;line-height:1.7}li mark{background:none;color:var(--lit)}
+li small{display:block;font-size:15px;color:var(--soft)}
+@media(max-height:660px){#siklar button{min-height:46px}#alt{min-height:248px}#siklar{gap:6px}#siklar.iki button{min-height:62px}#bas{padding-top:66px}#bas .ar{font-size:24px}#bas h1{font-size:50px}#bas .ar{font-size:26px}}
+@media(min-width:760px){#siklar{grid-template-columns:repeat(3,1fr)}#siklar.iki{grid-template-columns:repeat(4,1fr)}#siklar button{flex-direction:column;justify-content:center;min-height:96px}#alt{min-height:200px}#sahne{object-position:50% var(--dik,70%)}#bas{padding-top:11vh}}
+</style></head><body>
+<main id="oyun">
+<section id="gok" class="giris" aria-label="Oyun alanı">
+<img id="sahne" src="img/minare.webp" alt="">
+<a id="logo" href="https://tumerkancimen.com/aibic/" aria-label="aibic"><img src="img/aibic-emblem.svg" alt="" width="33" height="42"><span>aibic</span></a>
+<div id="sesler"><button id="muzik" hidden aria-label="Müzik" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path class="cizgi" d="M4 3l17 18"/></svg></button>
+<button id="efekt" aria-label="Ses efektleri" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="dalga" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/><path class="cizgi" d="M17 9.5l5 5m0-5l-5 5"/></svg></button></div>
+<div id="ust" hidden><div id="sol"><button id="ev" aria-label="Durdur, ana menü"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5M10 20v-6h4v6"/></svg></button><div><b id="puan">0</b><div id="altsat"><div id="tuyler" role="img"></div><span id="seri"></span></div></div></div>
+<div id="kalan" role="timer"><svg viewBox="0 0 56 56" fill="none" stroke-width="4" aria-hidden="true"><circle cx="28" cy="28" r="25" stroke="rgba(248,242,232,.18)"/><circle id="halka" cx="28" cy="28" r="25" stroke="#F2C083" stroke-linecap="round" pathLength="100" stroke-dasharray="100"/></svg><span id="sn"></span></div><div></div></div>
+<div id="say" aria-live="assertive" hidden></div>
+<div id="cumle" lang="ar"></div>
+<svg id="sahin" viewBox="0 0 190 120" aria-hidden="true"><g fill="#1b100a" stroke="#E3A15B" stroke-width="1.4" stroke-linejoin="round">
+<path d="M92 62C78 34 48 14 4 10c9 5 15 9 19 14-7-1-12 0-16 2 9 3 16 7 21 12-6 0-10 1-14 4 10 1 18 4 24 9-5 1-9 3-12 6 20-2 42 3 62 14z"/>
+<path d="M98 62c12-30 40-48 86-54-9 6-14 10-18 16 7-2 12-1 16 1-9 3-16 8-20 13 6-1 10 0 14 3-10 2-18 5-24 10 5 0 9 2 12 5-22-1-44 5-62 16z"/>
+<path d="M95 44c7 0 11 5 11 11l-1 27c-1 8-4 14-6 20l9 12c-9-3-18-3-27 0l9-12c-3-6-6-13-6-20l-1-27c0-6 5-11 12-11z"/></g>
+<path d="M91 47l4 8 4-8c-2-2-6-2-8 0z" fill="#F2C083"/><path d="M90 66l5 4 5-4M90 74l5 4 5-4M91 82l4 4 4-4" stroke="#E3A15B" stroke-width="1.3" fill="none" opacity=".7"/></svg>
+<div id="arti" aria-hidden="true"></div>
+<div class="perde" id="bas"><div><h1>Binbir Kelime</h1><div class="ar" lang="ar" dir="rtl">أَلْفُ كَلِمَةٍ وَكَلِمَة</div><p id="tanitim">Arapça kelime avı: kelimeyi, edatı ve i'râbı süre dolmadan yakala.</p>
+<button id="serit" hidden aria-label="Defterimi aç"><span><span id="serAd"></span><span id="serSayi"></span></span><span class="cubuk"><i id="serBar"></i></span></button></div>
+<div><fieldset class="tur"><legend>Ne avlayalım?</legend>
+<label><input type="radio" name="tur" id="t1" value="cer"><span>Fiil + harf-i cer<small>Hangi harfle gelir?</small></span></label><label><input type="radio" name="tur" id="t2" value="bos"><span>Boşluğu doldur<small>Hangi edat gelir?</small></span></label><label><input type="radio" name="tur" id="t3" value="edat"><span>Edat manası<small>Bağlaçlar dahil</small></span></label><label><input type="radio" name="tur" id="t4" value="kel"><span>Kelime manası<small>YDS metinlerinden</small></span></label><label><input type="radio" name="tur" id="t6" value="irab"><span>İ'râb<small>Cümledeki görevi</small></span></label><label><input type="radio" name="tur" id="t5" value="hepsi" checked><span>Karışık av<small>Hepsinden sorar</small></span></label></fieldset>
+<fieldset><legend>Seviye</legend>
+<label><input type="radio" name="sv" id="v1" value="1"><span>Kolay</span></label><label><input type="radio" name="sv" id="v2" value="2" checked><span>Orta</span></label><label><input type="radio" name="sv" id="v3" value="3"><span>Zor</span></label></fieldset>
+<button class="ana" id="basla">Oyuna başla</button><p class="not" id="rekor"></p><nav class="yol2"><a href="https://tumerkancimen.com/yds-yokdil-arapca/">YDS çalışma kütüphanesi</a><a href="https://tumerkancimen.com/">tumerkancimen.com</a></nav></div></div>
+<div class="perde" id="son" hidden><div><h2 id="sonBas"></h2><div id="sonPuan"></div><p id="sonYazi"></p><p id="sonGece" hidden></p><div class="sira"><button class="ana" id="yine">Yeniden oyna</button><button class="yan" id="kacan">Kaçanları tekrar et</button><button class="yan" id="eve">Ana menü</button><button class="yan" id="defAc">Defterim</button></div><h3 id="kacBas">Kaçanlar</h3><ul id="kacanlar"></ul><nav class="yol2"><a href="https://tumerkancimen.com/yds-yokdil-arapca/">YDS kütüphanesinde çalış</a><a href="https://tumerkancimen.com/">tumerkancimen.com</a></nav></div></div>
+<div class="perde" id="defter" hidden><div><header><h2>Defterim</h2><button class="yan" id="defKapa">Kapat</button></header>
+<label class="ad" for="ad">Adın<input type="text" id="ad" maxlength="24" autocomplete="given-name" placeholder="Seni nasıl karşılayalım?"></label>
+<div class="uc"><div><b id="dYak"></b><span>yakalanan soru</span></div><div><b id="dSeri"></b><span>gün üst üste</span></div><div><b id="dGece"></b><span>tamamlanan gece</span></div></div><span class="cubuk"><i id="dBar"></i></span>
+<h3>Son yedi gün</h3><div id="hafta"></div><p class="kucuk">Her gece hedef 10 soru.</p>
+<h3>Türlere göre başarın</h3><div id="basari"></div>
+<h3 id="kacH">Kaçanlar defteri</h3><p class="bos" id="kacYok">Kaçırdığın soru yok. Yanlış bildiklerin burada birikir; ertesi gün, 3 gün ve 1 hafta sonra yeniden sorulur.</p><div class="sira"><button class="ana" id="calis"></button></div><ul id="kacList"></ul>
+<div id="yukle" hidden><h3>Telefonuna yükle</h3><p class="bos" id="yukYol"></p><div class="sira"><button class="yan" id="yukBtn" hidden>Uygulamayı yükle</button></div></div>
+<p class="kucuk" style="margin-top:28px">Bu bilgiler yalnız bu cihazda durur. Tarayıcı verisini silersen defterin de silinir.</p><button id="sifir">Defterimi sıfırla</button></div></div>
+<div class="perde" id="dur" role="dialog" aria-labelledby="durBas" hidden><div><h2 id="durBas">Mola</h2><p>Ana menüye dönersen bu tur yarım kalır.</p><div class="sira"><button class="ana" id="surdur">Devam et</button><button class="yan" id="menu">Ana menü</button></div></div></div>
+</section>
+<section id="alt" hidden><div id="yol" role="img"></div><div id="siklar"></div><div id="bilgi" aria-live="polite"><p id="aciklama"></p><button class="ana" id="devam" hidden>Devam</button></div></section>
+</main>
+<script>
+{
+// Kaynak: yds-yokdil-arapca/js/data (KD, KW, V: 2018-2025 YDS sıklık verisi). Boşluk cümleleri bu oyun için yazıldı.
+// [seviye, fiil, harf-i cer, mana, uygun yanlış harfler]
+const CER=[
+[1,"أدى","إلى","-e yol açmak",["على","من","في","عن","مع"]],
+[1,"تمكن","من","-i başarmak, -ebilmek",["إلى","على","في","عن","بـ","لـ","مع"]],
+[1,"عانى","من","-den muzdarip olmak",["إلى","على","في","عن","بـ","لـ","مع"]],
+[1,"أشار","إلى","-e işaret etmek",["من","في","عن","مع"]],
+[1,"قام","بـ","-i yapmak, gerçekleştirmek",["إلى","من","عن","مع"]],
+[1,"وصل","إلى","-e ulaşmak",["على","عن","بـ","مع"]],
+[1,"أثر","على","-i etkilemek",["إلى","من","عن","لـ","مع"]],
+[1,"ساعد","على","-e yardım etmek",["إلى","من","عن","بـ","مع"]],
+[1,"اعتمد","على","-e dayanmak",["إلى","من","عن","بـ","لـ","مع"]],
+[1,"احتوى","على","-i içermek",["إلى","من","في","عن","لـ","مع"]],
+[1,"احتاج","إلى","-e ihtiyaç duymak",["على","من","في","عن","بـ","مع"]],
+[1,"عاد","إلى","-e dönmek; -e dayanmak",["على","عن","مع"]],
+[1,"أطلق","على","-e ad vermek",["إلى","عن","بـ","مع"]],
+[1,"ساهم","في","-e katkıda bulunmak",["إلى","على","من","عن","لـ"]],
+[1,"توصل","إلى","-e ulaşmak",["على","من","في","عن","بـ"]],
+[1,"اهتم","بـ","-e ilgi göstermek",["إلى","على","من","عن","مع"]],
+[1,"عمل","على","-e çalışmak, -i sağlamaya uğraşmak",["إلى","من","عن"]],
+[1,"ساعد","في","-de yardımcı olmak",["إلى","من","عن","بـ","مع"]],
+[1,"شعر","بـ","-i hissetmek",["إلى","على","من","عن","لـ"]],
+[1,"نتج","عن","-den kaynaklanmak",["إلى","على","في","بـ","لـ","مع"]],
+[1,"استفاد","من","-den yararlanmak",["إلى","على","في","عن","بـ","لـ","مع"]],
+[1,"ارتبط","بـ","-e bağlı olmak",["إلى","على","من","عن","لـ"]],
+[1,"تسبب","في","-e sebep olmak",["إلى","على","من","عن","لـ","مع"]],
+[1,"حصل","على","-i elde etmek",["إلى","عن","بـ","مع"]],
+[1,"رجع","إلى","-e dönmek; -e dayanmak",["على","عن","بـ","مع"]],
+[1,"اختلف","عن","-den farklı olmak",["إلى","على","بـ","لـ"]],
+[1,"دل","على","-e delalet etmek",["من","في","عن","لـ","مع"]],
+[1,"حافظ","على","-i korumak",["إلى","من","عن","بـ","لـ","مع"]],
+[1,"قلل","من","-i azaltmak",["إلى","على","عن","بـ","لـ","مع"]],
+[1,"حرص","على","-e özen göstermek",["إلى","من","عن","بـ","لـ","مع"]],
+[1,"تميز","بـ","ile öne çıkmak, ayırt edilmek",["إلى","على","لـ","مع"]],
+[2,"أثر","في","-i etkilemek",["إلى","من","عن","لـ","مع"]],
+[2,"عبر","عن","-i ifade etmek",["إلى","على","من","لـ","مع"]],
+[2,"بدأ","في","-e başlamak",["إلى","على","عن","لـ"]],
+[2,"تأثر","بـ","-den etkilenmek",["إلى","على","عن","لـ","مع"]],
+[2,"أضر","بـ","-e zarar vermek",["إلى","على","من","عن","لـ","مع"]],
+[2,"نظر","إلى","-e bakmak",["على","من","عن","مع"]],
+[2,"استند","إلى","-e dayanmak",["من","في","عن","بـ","مع"]],
+[2,"تمتع","بـ","-e sahip olmak",["إلى","على","من","عن","لـ","مع"]],
+[2,"انتمى","إلى","-e ait olmak",["على","من","في","عن","بـ","مع"]],
+[2,"ركز","على","-e odaklanmak",["إلى","من","عن","بـ","لـ","مع"]],
+[2,"كمن","في","-de yatmak, gizli olmak",["إلى","على","من","عن","بـ","مع"]],
+[2,"تألف","من","-den oluşmak",["إلى","على","في","عن","بـ","لـ","مع"]],
+[2,"انتقل","إلى","-e geçmek, taşınmak",["على","عن","بـ","مع"]],
+[2,"تحول","إلى","-e dönüşmek",["على","في","بـ","مع"]],
+[2,"شارك","في","-e katılmak",["إلى","على","من","عن","لـ"]],
+[2,"تكون","من","-den oluşmak",["إلى","على","عن","بـ","لـ","مع"]],
+[2,"ابتعد","عن","-den uzaklaşmak",["إلى","على","في","بـ","لـ","مع"]],
+[2,"اقتصر","على","-le sınırlı kalmak",["إلى","من","عن","بـ","لـ","مع"]],
+[2,"تحدث","عن","-den bahsetmek",["على","من","لـ"]],
+[2,"هدف","إلى","-i amaçlamak",["على","من","في","عن","بـ","مع"]],
+[2,"رغب","في","-i istemek",["على","من","بـ","لـ","مع"]],
+[2,"امتاز","بـ","ile temayüz etmek",["إلى","على","لـ","مع"]],
+[2,"سعى","إلى","-e çabalamak",["على","من","عن","بـ","مع"]],
+[2,"سمح","لـ","-e izin vermek",["إلى","على","من","في","عن","مع"]],
+[2,"لجأ","إلى","-e başvurmak",["على","من","عن","بـ","مع"]],
+[2,"انقسم","إلى","-e ayrılmak",["من","عن","بـ","مع"]],
+[2,"نجح","في","-de başarılı olmak",["إلى","على","من","عن","لـ"]],
+[2,"وقع","في","-de bulunmak; -e düşmek",["إلى","عن","لـ","مع"]],
+[2,"اتسم","بـ","ile nitelenmek",["إلى","على","من","عن","لـ","مع"]],
+[2,"تعرض","لـ","-e maruz kalmak",["على","من","في","عن","بـ","مع"]],
+[2,"انحدر","من","-in soyundan gelmek",["على","في","بـ","لـ","مع"]],
+[3,"فكر","في","-i düşünmek",["إلى","على","من","عن","لـ"]],
+[3,"سمح","بـ","-e izin vermek",["إلى","على","من","في","عن","مع"]],
+[3,"حظي","بـ","-e nail olmak",["إلى","على","عن","مع"]],
+[3,"تعامل","مع","ile başa çıkmak, muamele etmek",["إلى","على","من","عن","لـ"]],
+[3,"كشف","عن","-i ortaya çıkarmak",["إلى","من","بـ","مع"]],
+[3,"تعلق","بـ","ile ilgili olmak",["إلى","من","عن","لـ","مع"]],
+[3,"قضى","على","-i yok etmek",["إلى","من","عن","لـ","مع"]],
+[3,"أضاف","إلى","-e eklemek",["من","في","عن","بـ","مع"]],
+[3,"استمر","في","-e devam etmek",["إلى","من","عن","لـ"]],
+[3,"سيطر","على","-i kontrol altına almak",["إلى","من","عن","بـ","لـ","مع"]],
+[3,"تخلص","من","-den kurtulmak",["على","في","عن","بـ","لـ","مع"]],
+[3,"بحث","عن","-i aramak, araştırmak",["إلى","على","من","بـ","لـ"]],
+[3,"افتقر","إلى","-den yoksun olmak",["على","من","في","عن","بـ","مع"]],
+[3,"مال","إلى","-e meyletmek",["من","في","عن","بـ"]],
+[3,"أسهم","في","-e katkıda bulunmak",["إلى","على","من","عن","لـ"]],
+[3,"تعرف","على","-i tanımak",["من","في","عن","لـ","مع"]],
+[3,"تفوق","على","-e üstün gelmek",["إلى","من","عن","لـ","مع"]],
+[3,"أقبل","على","-e yönelmek, rağbet etmek",["من","عن","بـ","لـ","مع"]],
+[3,"خفف","من","-i hafifletmek",["إلى","على","بـ","لـ","مع"]],
+[3,"نجم","عن","-den kaynaklanmak",["إلى","على","في","بـ","لـ","مع"]],
+[3,"دعا","إلى","-e çağırmak",["من","في","عن","بـ","مع"]],
+[3,"تطرق","إلى","-e değinmek",["على","من","عن","بـ","مع"]],
+[3,"تناسب","مع","ile orantılı/uyumlu olmak",["إلى","على","من","في","عن","بـ","لـ"]],
+[3,"شجع","على","-e teşvik etmek",["إلى","من","عن","بـ","لـ","مع"]],
+[3,"أكد","على","-i vurgulamak",["إلى","من","عن","مع"]],
+[3,"خاف","من","-den korkmak",["إلى","في","عن","بـ","مع"]],
+[3,"استغنى","عن","-den vazgeçmek, -e ihtiyaç duymamak",["إلى","على","من","في","لـ","مع"]],
+[3,"اشتهر","بـ","ile ünlü olmak",["إلى","على","من","عن","لـ","مع"]],
+[3,"آمن","بـ","-e inanmak",["إلى","على","من","عن","مع"]],
+[3,"تكيف","مع","-e uyum sağlamak",["إلى","على","من","عن","لـ"]],
+[3,"اتفق","مع","ile aynı fikirde olmak",["إلى","من","عن","بـ","لـ"]]
+];
+// [seviye, edat, mana, anlam öbekleri]; aynı öbekten yanlış şık çıkmaz
+const EDAT=[
+[1,"لِأَنَّ","çünkü",["sebep"]],
+[1,"لٰكِنَّ","fakat, ama",["karsit"]],
+[1,"أَوْ","veya, ya da",["secim"]],
+[1,"ثُمَّ","sonra, ardından",["sonra"]],
+[1,"بَعْدَ","sonra",["sonra"]],
+[1,"قَبْلَ","önce",["once"]],
+[1,"بَيْنَ","arasında",["ara"]],
+[1,"مَعَ","ile, beraber",["vasita"]],
+[1,"مِثْلَ","gibi",["benzer"]],
+[1,"عِنْدَمَا","-dığı zaman",["zaman"]],
+[1,"إِذَا","eğer, -dığında",["sart","zaman"]],
+[1,"لِمَاذَا","niçin?",["soru1"]],
+[1,"كَيْفَ","nasıl?",["soru2"]],
+[1,"مَتَى","ne zaman?",["soru3"]],
+[1,"أَيْنَ","nerede?",["soru4"]],
+[1,"كَمْ","kaç?, ne kadar?",["soru5"]],
+[1,"تَحْتَ","altında",["alt"]],
+[1,"فَوْقَ","üstünde",["ust"]],
+[1,"أَمَامَ","önünde",["on"]],
+[1,"هُنَاكَ","orada; vardır",["orada"]],
+[1,"هُنَا","burada",["burada"]],
+[1,"بِدُونِ","-sız, olmaksızın",["siz"]],
+[1,"لَنْ","-meyecek",["gelecek"]],
+[1,"لَمْ","-medi",["gecmis"]],
+[1,"سَوْفَ","-ecek",["gelecek"]],
+[1,"لِذٰلِكَ","bu yüzden",["sonuc"]],
+[2,"مُنْذُ","-den beri",["beri"]],
+[2,"حَتَّى","-e kadar; hatta",["kadar"]],
+[2,"بَلْ","bilakis, hatta",["karsit","kadar"]],
+[2,"كَمَا","-dığı gibi; ayrıca",["benzer","ek"]],
+[2,"رَغْمَ","-e rağmen",["ragmen","karsit"]],
+[2,"بِسَبَبِ","yüzünden, sebebiyle",["yuzden"]],
+[2,"بِفَضْلِ","sayesinde",["yuzden","vasita"]],
+[2,"خِلَالَ","süresince, boyunca",["sure"]],
+[2,"أَثْنَاءَ","esnasında",["sure"]],
+[2,"طِوَالَ","boyunca",["sure"]],
+[2,"حَوْلَ","etrafında; hakkında",["etraf"]],
+[2,"حَوَالَيْ","yaklaşık",["yaklasik"]],
+[2,"بَيْنَمَا","-iken; oysa",["zaman","karsit"]],
+[2,"لِكَيْ","-mek için",["amac"]],
+[2,"مِنْ أَجْلِ","için, uğruna",["amac"]],
+[2,"كُلَّمَا","her ne zaman ... -dıkça",["zaman"]],
+[2,"بِحَسَبِ","-e göre",["gore"]],
+[2,"عَنْ طَرِيقِ","yoluyla",["vasita"]],
+[2,"مِنْ خِلَالِ","aracılığıyla",["vasita"]],
+[2,"عَبْرَ","aracılığıyla; boyunca",["vasita","sure"]],
+[2,"سِوَى","-den başka",["istisna"]],
+[2,"إِلَّا","-den başka, ancak",["istisna","karsit"]],
+[2,"ضِدَّ","karşı",["karsi","karsit"]],
+[2,"خَارِجَ","dışında",["dis","istisna"]],
+[2,"دَاخِلَ","içinde",["ic"]],
+[2,"لَوْ","eğer (gerçekleşmemiş)",["sart"]],
+[2,"لَيْتَ","keşke",["keske"]],
+[2,"لَعَلَّ","belki, umulur ki",["belki","keske"]],
+[2,"كَأَنَّ","sanki",["sanki","benzer"]],
+[2,"أَيْضًا","ayrıca, de/da",["ek"]],
+[2,"كَذٰلِكَ","ayrıca; aynı şekilde",["ek","benzer"]],
+[2,"بِالْإِضَافَةِ إِلَى","-e ek olarak",["ek"]],
+[2,"بَعْدَ أَنْ","-dıktan sonra",["sonra","zaman"]],
+[2,"قَبْلَ أَنْ","-meden önce",["once"]],
+[2,"لَا بُدَّ","mutlaka, kaçınılmaz",["mutlaka"]],
+[2,"مَهْمَا","ne olursa olsun",["neolursa"]],
+[3,"إِلَّا أَنَّ","ancak, şu var ki",["karsit","istisna"]],
+[3,"مَعَ أَنَّ","-diği hâlde",["ragmen","karsit"]],
+[3,"بَيْدَ أَنَّ","ne var ki, ancak",["karsit"]],
+[3,"فِي حِينِ","-iken, oysa",["karsit","zaman"]],
+[3,"مَعَ ذٰلِكَ","buna rağmen, yine de",["ragmen","karsit"]],
+[3,"بِالتَّالِي","dolayısıyla",["sonuc"]],
+[3,"مِنْ ثَمَّ","bu nedenle",["sonuc"]],
+[3,"وَفْقًا لِـ","-e göre, uyarınca",["gore"]],
+[3,"نَظَرًا لِـ","-den dolayı",["yuzden","gore"]],
+[3,"فَضْلًا عَنْ","-in yanı sıra",["ek"]],
+[3,"عَلَاوَةً عَلَى ذٰلِكَ","buna ek olarak",["ek"]],
+[3,"لَا سِيَّمَا","özellikle",["ozellikle"]],
+[3,"بِحَيْثُ","öyle ki",["oyleki","sonuc"]],
+[3,"بِمَا أَنَّ","-dığına göre, madem",["sebep","gore"]],
+[3,"مَا دَامَ","-dığı sürece",["sure","zaman"]],
+[3,"مَا لَمْ","-madıkça",["madikca"]],
+[3,"لِئَلَّا","-memek için",["memek","amac"]],
+[3,"لَوْلَا","olmasaydı",["olmasa","sart"]],
+[3,"مُنْذُ أَنْ","-dığından beri",["beri"]],
+[3,"طَالَمَا","-dığı sürece",["sure","zaman"]],
+[3,"نَاهِيكَ عَنْ","şöyle dursun",["dursun"]],
+[3,"شَرِيطَةَ أَنْ","şartıyla",["sart"]],
+[3,"رَيْثَمَا","-ıncaya kadar",["kadar","zaman"]],
+[3,"مِنْ جَرَّاءِ","yüzünden (olumsuz)",["yuzden"]],
+[3,"خِلَافًا لِـ","-in aksine",["aksine","karsit"]],
+[3,"عِوَضًا عَنْ","-in yerine",["yerine"]],
+[3,"أَيْنَمَا","her nerede",["nerede"]],
+[3,"سَوَاءٌ ... أَوْ","ister ... ister",["ister","secim"]],
+[3,"إِمَّا ... أَوْ","ya ... ya da",["secim","ister"]]
+];
+// [seviye, kelime, mana, tür: i isim, s sıfat, z zarf, f fiil]
+const KEL=[
+[1,"اللغة","dil","i"],
+[1,"بعض","bazı, bir kısmı","i"],
+[1,"آخر","diğer, başka","s"],
+[1,"العالم","dünya, âlem","i"],
+[1,"كثير","çok, birçok","s"],
+[1,"الإنسان","insan","i"],
+[1,"كل","her, bütün","i"],
+[1,"الحياة","hayat, yaşam","i"],
+[1,"العمل","iş, çalışma; eser","i"],
+[1,"الماء","su","i"],
+[1,"كبير","büyük","s"],
+[1,"العلم","ilim, bilim","i"],
+[1,"الدراسة","araştırma, çalışma, inceleme","i"],
+[1,"أول","ilk, birinci","s"],
+[1,"الدولة","devlet; ülke","i"],
+[1,"التاريخ","tarih","i"],
+[1,"النوع","tür, çeşit","i"],
+[1,"اليوم","gün","i"],
+[1,"الجسم","vücut, cisim","i"],
+[1,"البلد","ülke, memleket","i"],
+[1,"المجتمع","toplum","i"],
+[1,"السبب","sebep","i"],
+[1,"مختلف","farklı, çeşitli","s"],
+[1,"العلماء","bilginler, bilim insanları","i"],
+[1,"المرض","hastalık","i"],
+[1,"السنة","yıl","i"],
+[1,"جديد","yeni","s"],
+[1,"الناس","insanlar","i"],
+[1,"الأمر","iş, mesele; emir","i"],
+[1,"الحال","durum, hal","i"],
+[1,"حديث","modern, yeni; söz, hadis","s"],
+[1,"المادة","madde, malzeme","i"],
+[1,"العدد","sayı","i"],
+[1,"الأساس","temel, esas","s"],
+[1,"جميع","bütün, tüm","i"],
+[1,"عديد","birçok, çok sayıda","s"],
+[1,"العصر","çağ, asır; ikindi","i"],
+[1,"أحد","biri, bir tanesi","i"],
+[1,"الوقت","vakit, zaman","i"],
+[1,"الشيء","şey","i"],
+[1,"المكان","yer, mekân","i"],
+[1,"معظم","çoğu, büyük kısmı","i"],
+[1,"التأثير","etki","i"],
+[1,"الباحث","araştırmacı","i"],
+[1,"الشكل","şekil, biçim","i"],
+[1,"مهم","önemli","s"],
+[1,"الطعام","yemek, gıda","i"],
+[1,"العمر","yaş, ömür","i"],
+[1,"عدم","yokluk, -memek (olumsuz mastar)","i"],
+[1,"الصحة","sağlık; doğruluk","i"],
+[1,"قديم","eski","s"],
+[1,"الدور","rol","i"],
+[1,"أيضا","ayrıca, de/da","z"],
+[1,"الشخص","kişi, şahıs","i"],
+[1,"عالمي","küresel, dünya çapında","s"],
+[1,"المعلومات","bilgiler","i"],
+[1,"واحد","bir, tek","i"],
+[1,"الأهمية","önem","i"],
+[1,"العبارة","ifade, ibare","i"],
+[1,"موجود","mevcut, var olan","s"],
+[1,"ثان","ikinci","s"],
+[1,"الوسيلة","araç, vasıta","i"],
+[1,"الفكر","düşünce, fikir","i"],
+[1,"الزيادة","artış, fazlalık","i"],
+[1,"عدة","birkaç, birçok","i"],
+[1,"الشعور","duygu, his","i"],
+[1,"الصورة","resim; biçim, surette","i"],
+[1,"التقدم","ilerleme, gelişme","i"],
+[1,"إنساني","insani","s"],
+[1,"صغير","küçük","s"],
+[1,"التالي","sonraki, aşağıdaki","s"],
+[1,"عال","yüksek","s"],
+[1,"صحيح","doğru, sahih","s"],
+[1,"الطفل","çocuk","i"],
+[1,"المدينة","şehir","i"],
+[1,"الاستخدام","kullanım, kullanma","i"],
+[1,"المجال","alan, saha","i"],
+[1,"الكتاب","kitap","i"],
+[1,"الأرض","yer, toprak; Dünya","i"],
+[1,"النظام","sistem, düzen","i"],
+[1,"التطور","gelişme, evrim","i"],
+[1,"المشكلة","sorun, problem","i"],
+[1,"الفترة","dönem, süre","i"],
+[1,"الحضارة","medeniyet, uygarlık","i"],
+[1,"البيئة","çevre","i"],
+[1,"القرن","yüzyıl, asır","i"],
+[1,"الكلمة","kelime, söz","i"],
+[1,"علمي","bilimsel","s"],
+[1,"البحث","araştırma","i"],
+[1,"العرب","Araplar","i"],
+[1,"المنطقة","bölge","i"],
+[1,"الغذاء","gıda, besin","s"],
+[1,"اجتماعي","sosyal, toplumsal","s"],
+[1,"أهم","en önemli","s"],
+[1,"الفرد","birey, fert","i"],
+[1,"الكائن","varlık, canlı","i"],
+[1,"الألف","bin","i"],
+[1,"الجهاز","cihaz; sistem","i"],
+[1,"الأمة","ümmet, millet","i"],
+[1,"الوجود","varlık, mevcudiyet","i"],
+[1,"طويل","uzun","s"],
+[1,"المستوى","seviye, düzey","i"],
+[1,"المعرفة","bilgi, marifet","i"],
+[1,"الحركة","hareket","i"],
+[1,"العلاقة","ilişki","i"],
+[1,"القراءة","okuma","i"],
+[1,"أخير","son","s"],
+[1,"الطبيب","doktor, hekim","i"],
+[1,"جدا","çok","z"],
+[1,"فقط","sadece","z"],
+[1,"الطريق","yol; yöntem","i"],
+[1,"أكبر","daha büyük, en büyük","s"],
+[1,"التغير","değişim, değişme","i"],
+[1,"التعلم","öğrenme","i"],
+[1,"القيمة","değer","i"],
+[1,"الحفاظ","koruma","i"],
+[1,"الاهتمام","ilgi, önem verme","i"],
+[1,"الانتشار","yayılma","i"],
+[1,"الجزء","parça, kısım","i"],
+[1,"فكري","düşünsel, fikrî","s"],
+[1,"المرة","kez, defa","i"],
+[1,"العامل","faktör, etken; işçi","i"],
+[2,"كاف","yeterli","s"],
+[2,"جيد","iyi","s"],
+[2,"المؤسسة","kurum","i"],
+[2,"إسلامي","İslami","s"],
+[2,"العملية","işlem, süreç; ameliyat","i"],
+[2,"الحيوان","hayvan","i"],
+[2,"الأدب","edebiyat","i"],
+[2,"المجموعة","grup, topluluk","i"],
+[2,"الإنتاج","üretim","i"],
+[2,"المرأة","kadın","i"],
+[2,"المرحلة","aşama, evre","i"],
+[2,"الفن","sanat","i"],
+[2,"طبيعي","doğal","s"],
+[2,"جوي","havaya ait, atmosferik","s"],
+[2,"التعليم","eğitim, öğretim","i"],
+[2,"العضو","üye; organ","i"],
+[2,"القدرة","yetenek, güç","i"],
+[2,"الكمية","miktar","i"],
+[2,"الدرجة","derece","i"],
+[2,"اقتصادي","ekonomik","s"],
+[2,"الصناعة","sanayi; yapım","i"],
+[2,"الوضع","durum; koyma","i"],
+[2,"الدماغ","beyin","i"],
+[2,"الطبيعة","doğa, tabiat","i"],
+[2,"الشعب","halk","i"],
+[2,"البداية","başlangıç","i"],
+[2,"تاريخي","tarihî","s"],
+[2,"النقل","taşıma, aktarma","i"],
+[2,"النسبة","oran","i"],
+[2,"الظروف","şartlar, koşullar","i"],
+[2,"الكون","evren","i"],
+[2,"السكان","nüfus, sakinler","i"],
+[2,"التطوير","geliştirme","i"],
+[2,"الشاعر","şair","i"],
+[2,"الفهم","anlama, kavrayış","i"],
+[2,"المليون","milyon","i"],
+[2,"الواقع","gerçek, vakıa","i"],
+[2,"السطح","yüzey","i"],
+[2,"الشرب","içme","i"],
+[2,"الحصول","elde etme","i"],
+[2,"التعبير","ifade etme, anlatım","i"],
+[2,"المستقبل","gelecek","i"],
+[2,"النشاط","faaliyet, etkinlik","i"],
+[2,"شديد","şiddetli, yoğun","s"],
+[2,"النظر","bakış, görüş","i"],
+[2,"الممارسة","uygulama, pratik","i"],
+[2,"متنوع","çeşitli","s"],
+[2,"حي","canlı; mahalle","s"],
+[2,"الشمس","güneş","i"],
+[2,"الاسم","isim, ad","i"],
+[2,"الأثر","iz, eser; etki","i"],
+[2,"الطاقة","enerji","i"],
+[2,"المصدر","kaynak","i"],
+[2,"البحر","deniz","i"],
+[2,"التجربة","deney, tecrübe","i"],
+[2,"صحي","sağlıklı, sağlıkla ilgili","s"],
+[2,"الإصابة","yakalanma, yaralanma","i"],
+[2,"الآلة","alet, makine","i"],
+[2,"العلاج","tedavi","i"],
+[2,"الأحداث","olaylar","i"],
+[2,"الحرب","savaş","i"],
+[2,"سياسي","siyasi","s"],
+[2,"الابن","oğul, çocuk","i"],
+[2,"الخط","çizgi, hat","i"],
+[2,"الرجل","adam, erkek","i"],
+[2,"الثقافة","kültür","i"],
+[2,"غني","zengin","s"],
+[2,"الخطر","tehlike, risk","i"],
+[2,"الظاهرة","olgu, fenomen","i"],
+[2,"أحيانا","bazen","z"],
+[2,"الحقيقة","gerçek, hakikat","i"],
+[2,"الحل","çözüm","i"],
+[2,"التكنولوجيا","teknoloji","i"],
+[2,"المدى","kapsam, ölçü, menzil","i"],
+[2,"حقيقي","gerçek","s"],
+[2,"الفائدة","fayda","i"],
+[2,"السرطان","kanser","i"],
+[2,"الهدف","amaç, hedef","i"],
+[2,"البناء","inşa, yapı","i"],
+[2,"النهاية","son, nihayet","i"],
+[2,"بعيد","uzak","s"],
+[2,"العنصر","unsur, öğe","i"],
+[2,"النبات","bitki","i"],
+[2,"الغاية","amaç","i"],
+[2,"القلب","kalp","i"],
+[2,"الحاجة","ihtiyaç","i"],
+[2,"الإبداع","yaratıcılık","i"],
+[2,"دقيق","hassas, ince","s"],
+[2,"الحد","sınır, had","i"],
+[2,"العاصمة","başkent","i"],
+[2,"مناسب","uygun","s"],
+[2,"الناحية","yön, taraf","i"],
+[2,"القول","söz, söyleme","i"],
+[2,"صعب","zor","s"],
+[2,"الكاتب","yazar","i"],
+[2,"سلبي","olumsuz","s"],
+[2,"معروف","bilinen, tanınan","s"],
+[2,"أقل","daha az, en az","s"],
+[2,"الاعتماد","dayanma, güvenme","i"],
+[2,"الإعادة","yeniden yapma, iade","i"],
+[2,"الرواية","roman; rivayet","i"],
+[2,"الخلية","hücre","i"],
+[2,"الترجمة","çeviri","i"],
+[2,"ثقافي","kültürel","s"],
+[2,"عثماني","Osmanlı","s"],
+[2,"الشعر","şiir","i"],
+[2,"المحيط","okyanus; çevre","i"],
+[2,"الدواء","ilaç","i"],
+[2,"الأسلوب","üslup, yöntem","i"],
+[2,"العين","göz; kaynak","i"],
+[2,"الموضوع","konu","i"],
+[2,"البيت","ev","i"],
+[2,"البشر","insanlar, beşer","i"],
+[2,"التواصل","iletişim","i"],
+[2,"المسلم","Müslüman","i"],
+[2,"التغيير","değiştirme, değişiklik","i"],
+[2,"المفهوم","kavram","i"],
+[2,"التحقيق","gerçekleştirme; soruşturma","i"],
+[2,"الاكتشاف","keşif","i"],
+[2,"الحرارة","sıcaklık, ısı","i"],
+[2,"نفسي","psikolojik, ruhsal","s"],
+[2,"الجانب","yan, taraf, yön","i"],
+[2,"الرئيس","başkan","i"],
+[2,"الخصائص","özellikler","i"],
+[2,"الظهور","ortaya çıkış, görünme","i"],
+[2,"أنحاء","taraflar, bölgeler","i"],
+[2,"الزمن","zaman","i"],
+[2,"البرنامج","program","i"],
+[2,"المعالجة","tedavi; işleme, ele alma","i"],
+[2,"واسع","geniş","s"],
+[2,"المهارة","beceri","i"],
+[2,"الضرورة","gereklilik, zaruret","i"],
+[2,"القيام","kalkma","i"],
+[2,"التنمية","kalkınma, geliştirme","i"],
+[2,"الأصل","köken, asıl","i"],
+[2,"طبي","tıbbi","s"],
+[2,"التحديد","belirleme","i"],
+[2,"التقليل","azaltma","i"],
+[2,"السوق","pazar, piyasa","i"],
+[2,"الكرة","top; küre","i"],
+[2,"معين","belirli","s"],
+[2,"التربية","eğitim, terbiye, yetiştirme","i"],
+[2,"قوي","güçlü","s"],
+[2,"الحق","hak","i"],
+[2,"سابق","önceki","s"],
+[2,"ممكن","mümkün","s"],
+[2,"المنزل","ev","i"],
+[2,"قريب","yakın","s"],
+[2,"معاصر","çağdaş","s"],
+[2,"المزيد","daha fazlası","i"],
+[2,"الألم","acı, ağrı","i"],
+[2,"الشك","şüphe","i"],
+[2,"الحدوث","meydana gelme","i"],
+[2,"مبكر","erken","s"],
+[2,"جميل","güzel","s"],
+[2,"المقارنة","karşılaştırma","i"],
+[2,"الدين","din","i"],
+[2,"المظهر","görünüm","i"],
+[2,"خارجي","dış, harici","s"],
+[2,"رياضي","sportif; matematiksel","s"],
+[2,"أدبي","edebî","s"],
+[2,"اللون","renk","i"],
+[2,"الماضي","geçmiş","s"],
+[2,"الرأي","görüş, fikir","i"],
+[2,"القوة","güç, kuvvet","i"],
+[2,"السرعة","hız","i"],
+[2,"المسرح","tiyatro","i"],
+[2,"بيئي","çevresel","s"],
+[2,"جغرافي","coğrafi","s"],
+[2,"بحري","denizel","s"],
+[2,"الغاز","gaz","i"],
+[2,"الشركة","şirket","i"],
+[2,"تركي","Türk","s"],
+[2,"الرؤية","görme; görüş, vizyon","i"],
+[2,"الجيل","nesil, kuşak","i"],
+[2,"متعدد","çok sayıda, çok yönlü","s"],
+[2,"الارتفاع","yükselme, yükseklik","i"],
+[2,"الخبير","uzman","i"],
+[2,"فني","sanatsal; teknik","s"],
+[2,"التعرض","maruz kalma","i"],
+[2,"التراث","miras, kültürel miras","i"],
+[2,"الرياضة","spor","i"],
+[2,"خطير","tehlikeli, ciddi","s"],
+[2,"ضروري","gerekli, zorunlu","s"],
+[2,"الضرر","zarar","i"],
+[2,"الإنترنت","internet","i"],
+[2,"أفضل","daha iyi, en iyi","s"],
+[2,"الاتصال","iletişim, bağlantı","i"],
+[2,"القضية","mesele; dava","i"],
+[2,"اليد","el","i"],
+[2,"النتيجة","sonuç","i"],
+[2,"عصبي","sinirsel","s"],
+[2,"الأهل","aile, ehil","i"],
+[2,"النمو","büyüme","i"],
+[2,"القلق","kaygı, endişe","i"],
+[2,"قصير","kısa","s"],
+[2,"الاختراع","icat","i"],
+[2,"قادر","muktedir, yapabilen","s"],
+[2,"الوصف","betimleme, tasvir","i"],
+[2,"واضح","açık, belirgin","s"],
+[2,"الدليل","delil, kanıt; rehber","i"],
+[2,"الوجه","yüz; yön","i"],
+[2,"القضاء","yok etme; yargı","i"],
+[2,"تماما","tamamen","z"],
+[2,"الازدياد","artış","i"],
+[2,"متزايد","artan","s"],
+[2,"أبرز","en belirgin, en önde gelen","s"],
+[2,"الجفاف","kuraklık; susuzluk","i"],
+[2,"التغذية","beslenme","i"],
+[2,"المعنى","anlam","i"],
+[2,"بسيط","basit","s"],
+[2,"التعامل","muamele, başa çıkma","i"],
+[2,"ثابت","sabit","s"],
+[2,"البقاء","kalma, hayatta kalma","i"],
+[2,"الاستعمال","kullanma","i"],
+[2,"رائع","harika","s"],
+[2,"الحكم","hüküm; yönetim","i"],
+[2,"الشباب","gençler, gençlik","i"],
+[2,"شائع","yaygın","s"],
+[2,"كامل","tam, bütün","s"],
+[2,"محتمل","muhtemel","s"],
+[1,"كان – يكون","olmak (kâne)","f"],
+[1,"أمكن – يمكن","mümkün olmak","f"],
+[1,"أدى – يؤدي","yol açmak; yerine getirmek","f"],
+[1,"اعتبر – يعتبر","saymak, kabul etmek","f"],
+[1,"عد – يعد","saymak","f"],
+[1,"وجب – يجب","gerekmek","f"],
+[1,"تم – يتم","tamamlanmak","f"],
+[1,"تناول – يتناول","ele almak, işlemek; yemek","f"],
+[1,"ظهر – يظهر","ortaya çıkmak, görünmek","f"],
+[1,"قام – يقوم","kalkmak","f"],
+[1,"عرف – يعرف","bilmek, tanımak","f"],
+[1,"حدث – يحدث","meydana gelmek, olmak","f"],
+[1,"وجد – يوجد","bulmak","f"],
+[1,"عاش – يعيش","yaşamak","f"],
+[1,"قال – يقول","demek, söylemek","f"],
+[1,"استطاع – يستطيع","-ebilmek, gücü yetmek","f"],
+[1,"استخدم – يستخدم","kullanmak","f"],
+[1,"ساعد – يساعد","yardım etmek","f"],
+[1,"جعل – يجعل","kılmak, -e dönüştürmek","f"],
+[1,"عنى – يعني","anlamına gelmek, kastetmek","f"],
+[1,"تميز – يتميز","ayırt edilmek, öne çıkmak","f"],
+[1,"رأى – يرى","görmek; düşünmek","f"],
+[1,"أصبح – يصبح","olmak, hâline gelmek","f"],
+[1,"عانى – يعاني","muzdarip olmak, çekmek","f"],
+[1,"وصل – يصل","ulaşmak, varmak","f"],
+[1,"زاد – يزيد","artmak, artırmak","f"],
+[1,"أثر – يؤثر","etkilemek","f"],
+[1,"تمكن – يتمكن","başarmak, -ebilmek","f"],
+[1,"بدا – يبدو","görünmek, gibi gelmek","f"],
+[1,"عاد – يعود","dönmek","f"],
+[1,"أخذ – يأخذ","almak","f"],
+[1,"احتاج – يحتاج","ihtiyaç duymak","f"],
+[1,"شكل – يشكل","oluşturmak","f"],
+[1,"اهتم – يهتم","ilgilenmek, önem vermek","f"],
+[1,"حاول – يحاول","denemek, uğraşmak","f"],
+[1,"أكد – يؤكد","vurgulamak, teyit etmek","f"],
+[1,"دل – يدل","delalet etmek, göstermek","f"],
+[1,"عمل – يعمل","çalışmak, yapmak","f"],
+[1,"سبب – يسبب","sebep olmak, yol açmak","f"],
+[1,"بدأ – يبدأ","başlamak","f"],
+[1,"اعتمد – يعتمد","dayanmak, güvenmek","f"],
+[1,"أشار – يشير","işaret etmek, belirtmek","f"],
+[1,"احتوى – يحتوي","içermek","f"],
+[1,"بلغ – يبلغ","ulaşmak, varmak","f"],
+[1,"حمل – يحمل","taşımak","f"],
+[1,"ساهم – يساهم","katkıda bulunmak","f"],
+[1,"استنتج – يستنتج","sonuç çıkarmak","f"],
+[1,"شهد – يشهد","tanık olmak, sahne olmak","f"],
+[1,"شمل – يشمل","kapsamak, içine almak","f"],
+[1,"لعب – يلعب","oynamak","f"],
+[1,"بقي – يبقى","kalmak","f"],
+[1,"جاء – يجيء","gelmek","f"],
+[1,"انتشر – ينتشر","yayılmak","f"],
+[1,"كشف – يكشف","ortaya çıkarmak","f"],
+[1,"أطلق – يطلق","salıvermek, başlatmak","f"],
+[1,"ازداد – يزداد","artmak, çoğalmak","f"],
+[1,"اختلف – يختلف","farklı olmak; anlaşmazlığa düşmek","f"],
+[1,"شعر – يشعر","hissetmek","f"],
+[1,"ارتبط – يرتبط","bağlı olmak","f"],
+[1,"منع – يمنع","engellemek","f"],
+[1,"اعتقد – يعتقد","inanmak, sanmak","f"],
+[1,"مثل – يمثل","temsil etmek","f"],
+[1,"ذكر – يذكر","anmak, belirtmek","f"],
+[1,"وقع – يقع","düşmek; bulunmak","f"],
+[1,"أفاد – يفيد","fayda sağlamak; bildirmek","f"],
+[1,"فعل – يفعل","yapmak, etmek","f"],
+[1,"أعطى – يعطي","vermek","f"],
+[1,"أجرى – يجري","yapmak","f"],
+[1,"سمى – يسمي","adlandırmak","f"],
+[2,"نشأ – ينشأ","doğmak, ortaya çıkmak, yetişmek","f"],
+[2,"ترك – يترك","bırakmak","f"],
+[2,"دخل – يدخل","girmek","f"],
+[2,"تجاوز – يتجاوز","aşmak, geçmek","f"],
+[2,"انتقل – ينتقل","geçmek, taşınmak","f"],
+[2,"سعى – يسعى","çabalamak, gayret etmek","f"],
+[2,"قدم – يقدم","sunmak, takdim etmek","f"],
+[2,"تطلب – يتطلب","gerektirmek","f"],
+[2,"جمع – يجمع","toplamak, bir araya getirmek","f"],
+[2,"حصل – يحصل","elde etmek; meydana gelmek","f"],
+[2,"ارتفع – يرتفع","yükselmek","f"],
+[2,"واجه – يواجه","karşılaşmak, yüzleşmek","f"],
+[2,"ضم – يضم","içermek, bünyesinde barındırmak","f"],
+[2,"فهم – يفهم","anlamak","f"],
+[2,"تطور – يتطور","gelişmek","f"],
+[2,"تغير – يتغير","değişmek","f"],
+[2,"رجع – يرجع","dönmek","f"],
+[2,"اشتهر – يشتهر","ünlü olmak","f"],
+[2,"دعا – يدعو","çağırmak, davet etmek","f"],
+[2,"هدف – يهدف","amaçlamak","f"],
+[2,"بين – يبين","açıklamak, göstermek","f"],
+[2,"تضمن – يتضمن","içermek, kapsamak","f"],
+[2,"وفر – يوفر","sağlamak, temin etmek","f"],
+[2,"استمر – يستمر","devam etmek","f"],
+[2,"صار – يصير","olmak, hâline gelmek","f"],
+[2,"حقق – يحقق","gerçekleştirmek, elde etmek","f"],
+[2,"انبغى – ينبغي","gerekmek","f"],
+[2,"سمح – يسمح","izin vermek","f"],
+[2,"أتاح – يتيح","imkân tanımak, sağlamak","f"],
+[2,"سبق – يسبق","önce gelmek","f"],
+[2,"اتبع – يتبع","izlemek, uymak","f"],
+[2,"لقي – يلقى","karşılaşmak, görmek","f"],
+[2,"استفاد – يستفيد","yararlanmak","f"],
+[2,"توصل – يتوصل","ulaşmak, varmak","f"],
+[2,"تحول – يتحول","dönüşmek","f"],
+[2,"نتج – ينتج","ortaya çıkmak","f"],
+[2,"أصاب – يصيب","isabet etmek","f"],
+[2,"ولد – يولد","doğmak","f"],
+[2,"تعرض – يتعرض","maruz kalmak","f"],
+[2,"تكون – يتكون","oluşmak","f"],
+[2,"هدد – يهدد","tehdit etmek","f"],
+[2,"منح – يمنح","vermek, bahşetmek","f"],
+[2,"عبر – يعبر","ifade etmek","f"],
+[2,"أثار – يثير","uyandırmak, harekete geçirmek","f"],
+[2,"دفع – يدفع","itmek, sevk etmek; ödemek","f"],
+[2,"وضع – يضع","koymak","f"],
+[2,"ظل – يظل","-meye devam etmek, kalmak","f"],
+[2,"استند – يستند","dayanmak","f"],
+[2,"عكس – يعكس","yansıtmak","f"],
+[2,"تعلم – يتعلم","öğrenmek","f"],
+[2,"أتى – يأتي","gelmek","f"],
+[2,"قلل – يقلل","azaltmak","f"],
+[2,"تمتع – يتمتع","sahip olmak, yararlanmak","f"],
+[2,"دار – يدور","dönmek","f"],
+[2,"صنع – يصنع","yapmak, üretmek","f"],
+[2,"امتاز – يمتاز","temayüz etmek, öne çıkmak","f"],
+[2,"قضى – يقضي","geçirmek","f"],
+[2,"تأثر – يتأثر","etkilenmek","f"],
+[2,"تحدث – يتحدث","konuşmak, bahsetmek","f"],
+[2,"أكل – يأكل","yemek","f"],
+[2,"قرأ – يقرأ","okumak","f"],
+[2,"ميز – يميز","ayırt etmek","f"],
+[2,"كسب – يكسب","kazanmak","f"],
+[2,"حافظ – يحافظ","korumak","f"],
+[2,"نما – ينمو","büyümek, gelişmek","f"],
+[2,"تعلق – يتعلق","ilgili olmak","f"],
+[2,"تجنب – يتجنب","kaçınmak","f"],
+[2,"قصد – يقصد","kastetmek, amaçlamak","f"],
+[2,"كمن – يكمن","gizli olmak, yatmak","f"],
+[2,"حظي – يحظى","nail olmak, elde etmek","f"],
+[2,"اتفق – يتفق","anlaşmak, uyuşmak","f"],
+[2,"انتمى – ينتمي","ait olmak, mensup olmak","f"],
+[2,"انتهى – ينتهي","sona ermek","f"],
+[2,"امتد – يمتد","uzanmak","f"],
+[2,"مارس – يمارس","uygulamak, yapmak","f"],
+[2,"فاق – يفوق","aşmak, geçmek","f"],
+[2,"استعمل – يستعمل","kullanmak","f"],
+[2,"شبه – يشبه","benzemek","f"],
+[2,"رصد – يرصد","gözlemlemek, tespit etmek","f"],
+[2,"تألف – يتألف","oluşmak","f"],
+[2,"نصح – ينصح","tavsiye etmek","f"],
+[2,"امتلك – يمتلك","sahip olmak","f"],
+[2,"خرج – يخرج","çıkmak","f"],
+[2,"فقد – يفقد","kaybetmek","f"],
+[2,"نقل – ينقل","taşımak, aktarmak","f"],
+[2,"انقسم – ينقسم","bölünmek","f"],
+[2,"احتل – يحتل","işgal etmek","f"],
+[2,"أضاف – يضيف","eklemek","f"],
+[2,"نظر – ينظر","bakmak","f"],
+[2,"لاحظ – يلاحظ","fark etmek, gözlemlemek","f"],
+[2,"لجأ – يلجأ","başvurmak, sığınmak","f"],
+[2,"أضر – يضر","zarar vermek","f"],
+[2,"اقتصر – يقتصر","sınırlı kalmak","f"],
+[2,"توقع – يتوقع","beklemek, öngörmek","f"],
+[2,"فكر – يفكر","düşünmek","f"],
+[2,"فضل – يفضل","tercih etmek","f"],
+[2,"صعب – يصعب","zor olmak","f"],
+[2,"كاد – يكاد","neredeyse ...mek","f"],
+[2,"نجح – ينجح","başarmak","f"],
+[2,"أدرك – يدرك","idrak etmek, kavramak","f"],
+[2,"غلب – يغلب","galip gelmek, baskın olmak","f"],
+[2,"حرص – يحرص","özen göstermek","f"],
+[2,"أراد – يريد","istemek","f"],
+[2,"اكتشف – يكتشف","keşfetmek","f"],
+[2,"نجم – ينجم","kaynaklanmak","f"],
+[2,"انعكس – ينعكس","yansımak","f"],
+[2,"حمى – يحمي","korumak","f"],
+[2,"درس – يدرس","incelemek, okumak","f"],
+[2,"شارك – يشارك","katılmak","f"],
+[2,"أسهم – يسهم","katkıda bulunmak","f"],
+[2,"افتقر – يفتقر","yoksun olmak","f"],
+[2,"كفى – يكفي","yetmek","f"],
+[2,"تراجع – يتراجع","gerilemek, geri çekilmek","f"],
+[2,"نظم – ينظم","düzenlemek","f"],
+[2,"روى – يروي","anlatmak, rivayet etmek; sulamak","f"],
+[2,"اتسم – يتسم","nitelenmek","f"],
+[2,"آمن – يؤمن","inanmak","f"],
+[2,"صدر – يصدر","çıkmak, yayımlanmak","f"],
+[2,"انخفض – ينخفض","düşmek, azalmak","f"],
+[2,"ركز – يركز","odaklanmak, yoğunlaşmak","f"],
+[2,"سهل – يسهل","kolaylaştırmak","f"],
+[2,"تعامل – يتعامل","muamele etmek, başa çıkmak","f"],
+[2,"ذهب – يذهب","gitmek","f"],
+[2,"توقف – يتوقف","durmak","f"],
+[2,"رغب – يرغب","istemek, arzu etmek","f"],
+[2,"ساد – يسود","hâkim olmak, yaygın olmak","f"],
+[2,"عرض – يعرض","sunmak, sergilemek","f"],
+[2,"عالج – يعالج","tedavi etmek; ele almak","f"],
+[2,"خفف – يخفف","hafifletmek, azaltmak","f"],
+[2,"أعاد – يعيد","yeniden yapmak, iade etmek","f"],
+[2,"عزز – يعزز","güçlendirmek","f"],
+[2,"قدر – يقدر","takdir etmek, tahmin etmek","f"],
+[2,"تحمل – يتحمل","katlanmak, üstlenmek","f"],
+[2,"ابتعد – يبتعد","uzaklaşmak","f"],
+[2,"تحسن – يتحسن","iyileşmek","f"],
+[2,"مال – يميل","meyletmek, eğilim göstermek","f"],
+[2,"وصف – يصف","betimlemek, nitelemek","f"],
+[2,"أسس – يؤسس","kurmak","f"],
+[2,"تطرق – يتطرق","değinmek","f"],
+[2,"ناسب – يناسب","uygun olmak","f"],
+[2,"بحث – يبحث","araştırmak, aramak","f"],
+[2,"حدد – يحدد","belirlemek","f"],
+[2,"أحاط – يحيط","kuşatmak","f"],
+[2,"أقبل – يقبل","yönelmek, rağbet etmek","f"],
+[3,"ازدهار","gelişme, refah","i"],
+[2,"تفاقم","kötüleşme, büyüme (sorun)","i"],
+[3,"تراكم","birikme","i"],
+[2,"ركود","durgunluk","i"],
+[3,"انتشار","yayılma","i"],
+[2,"ملحوظ","kayda değer","s"],
+[3,"حاسم","belirleyici, kesin","s"],
+[2,"جوهريّ","temel, esaslı","s"],
+[3,"مستدام","sürdürülebilir","s"],
+[2,"موارد","kaynaklar","i"],
+[3,"ظاهرة","olgu, fenomen","i"],
+[2,"عيّنة","örneklem","i"],
+[3,"إحصائيّات","istatistikler","i"],
+[2,"تبنّى","benimsemek","f"],
+[3,"استيعاب","kavrama; kapsama","i"],
+[2,"حيويّ","hayati","s"],
+[3,"مزمن","kronik","s"],
+[2,"وقاية","korunma","i"],
+[3,"مناخ","iklim","i"],
+[2,"تلوّث","kirlilik","i"],
+[3,"انقراض","nesli tükenme","i"],
+[2,"حضارة","medeniyet","i"],
+[3,"آثار","eserler; kalıntılar; etkiler","i"],
+[2,"مخطوطة","yazma eser","i"],
+[3,"هجرة","göç","i"],
+[2,"التَّضَخُّم","enflasyon","i"],
+[3,"الاسْتِثْمَار","yatırım","i"],
+[2,"البَطَالَة","işsizlik","i"],
+[3,"العَجْزُ المَالِيّ","mali açık, bütçe açığı","i"],
+[2,"المِيزَانِيَّة","bütçe","i"],
+[3,"الصَّادِرَاتُ وَالوَارِدَات","ihracat ve ithalat","i"],
+[2,"التِّجَارَة","ticaret","i"],
+[3,"القَرْض","kredi, borç","i"],
+[2,"الاحْتِكَار","tekel, monopol","i"],
+[3,"مُعَاهَدَة","antlaşma, sözleşme","i"],
+[2,"السِّيَادَة","egemenlik","i"],
+[3,"الدِّبْلُومَاسِيَّة","diplomasi","i"],
+[2,"العُقُوبَات","yaptırımlar, cezalar","i"],
+[3,"الوَسَاطَة","arabuluculuk","i"],
+[2,"التَّحَالُف","ittifak, koalisyon","i"],
+[3,"اللَّاجِئ","mülteci, sığınmacı","i"],
+[2,"مُفَاوَضَات","müzakereler, görüşmeler","i"],
+[3,"أَزْمَة","kriz, bunalım","i"],
+[2,"الاحْتِبَاسُ الحَرَارِيّ","küresel ısınma, sera etkisi","i"],
+[3,"التَّصَحُّر","çölleşme","i"],
+[2,"انْبِعَاثَات","emisyonlar, gaz salınımları","i"],
+[3,"إِعَادَةُ التَّدْوِير","geri dönüşüm","i"],
+[2,"النُّفَايَات","atıklar, çöpler","i"],
+[3,"الطَّاقَةُ المُتَجَدِّدَة","yenilenebilir enerji","i"],
+[2,"التَّنَوُّعُ البَيُولُوجِيّ","biyoçeşitlilik","i"],
+[3,"كَارِثَة","felaket, afet","i"],
+[2,"وَبَاء","salgın, epidemi","i"],
+[3,"لِقَاح","aşı","i"],
+[2,"المَنَاعَة","bağışıklık","i"],
+[3,"العَدْوَى","bulaşma, enfeksiyon","i"],
+[2,"التَّشْخِيص","teşhis, tanı","i"],
+[3,"أَعْرَاض","belirtiler, semptomlar","i"],
+[2,"الجَائِحَة","pandemi, küresel salgın","i"],
+[3,"الأَرَق","uykusuzluk","i"],
+[2,"الذَّكَاءُ الاصْطِنَاعِيّ","yapay zekâ","i"],
+[3,"الأَمْنُ السِّيبَرَانِيّ","siber güvenlik","i"],
+[2,"البَيَانَات","veriler","i"],
+[3,"التَّحَوُّلُ الرَّقْمِيّ","dijital dönüşüm","i"],
+[2,"الابْتِكَار","inovasyon, yenilik","i"],
+[3,"الخَوَارِزْمِيَّات","algoritmalar","i"],
+[2,"المُخْتَبَر","laboratuvar","i"],
+[3,"الفَرَضِيَّة","hipotez, varsayım","i"],
+[2,"الدُّسْتُور","anayasa","i"],
+[3,"التَّشْرِيع","yasama, mevzuat","i"],
+[2,"القَانُون","kanun, hukuk","i"],
+[3,"المُخَالَفَة","ihlal, aykırılık","i"],
+[2,"النَّزَاهَة","dürüstlük, doğruluk","i"],
+[3,"المُسَاءَلَة","hesap verebilirlik, sorgulama","i"],
+[2,"الاسْتِئْنَاف","temyiz, istinaf; yeniden başlatma","i"],
+[3,"المَنْهَج","müfredat, yöntem, metot","i"],
+[2,"الأُمِّيَّة","okuryazar olmama, ümmilik","i"],
+[3,"المِنْحَة","burs, hibe","i"],
+[2,"المَرْجِع","kaynak, referans","i"],
+[3,"الأُطْرُوحَة","tez","i"],
+[2,"التَّقْيِيم","değerlendirme","i"],
+[3,"الكَفَاءَة","yetkinlik, yeterlilik, verimlilik","i"],
+[2,"الهُوِيَّة","kimlik","i"],
+[3,"العَوْلَمَة","küreselleşme","i"],
+[2,"التَّضَامُن","dayanışma","i"],
+[3,"التَّسَامُح","hoşgörü, tolerans","i"],
+[2,"التَّطَرُّف","aşırıcılık, radikalizm","i"],
+[3,"التَّهْمِيش","dışlama, ötekileştirme","i"],
+[2,"المُوَاطَنَة","vatandaşlık, yurttaşlık","i"],
+[3,"الفَجْوَة","uçurum, boşluk, açık","i"],
+[2,"الوَعْي","bilinç, farkındalık","i"],
+[3,"التَّحَدِّي","zorluk, meydan okuma","i"],
+[2,"البِنْيَةُ التَّحْتِيَّة","altyapı","i"],
+[3,"الشَّفَافِيَّة","şeffaflık","i"],
+[2,"المُرُونَة","esneklik, dayanıklılık","i"],
+[3,"الاسْتِقْرَار","istikrar, denge","i"]
+];
+// [seviye, cümle, doğru, yanlışlar, Türkçesi]
+const BOS=[
+[1,"سَافَرْتُ ___ أَنْقَرَةَ بِالْقِطَارِ.","إِلَى",["عَنْ","عَلَى","مَعَ"],"Trenle Ankara'ya gittim."],
+[1,"وَضَعْتُ الْكِتَابَ ___ الطَّاوِلَةِ.","عَلَى",["إِلَى","عَنْ","مَعَ"],"Kitabı masanın üstüne koydum."],
+[1,"يَدْرُسُ أَخِي ___ الْجَامِعَةِ.","فِي",["إِلَى","عَنْ","عَلَى"],"Kardeşim üniversitede okuyor."],
+[1,"خَرَجَ الْمُوَظَّفُ ___ مَكْتَبِهِ مُبَكِّرًا.","مِنْ",["عَلَى","مُنْذُ","حَتَّى"],"Memur ofisinden erken çıktı."],
+[1,"نَجَحَ خَالِدٌ ___ اجْتِهَادِهِ.","بِفَضْلِ",["لِأَنَّ","لٰكِنَّ","كَيْ"],"Halid çalışkanlığı sayesinde başardı."],
+[1,"كَانَ الطَّرِيقُ مُزْدَحِمًا، ___ تَأَخَّرْتُ.","لِذٰلِكَ",["لِأَنَّ","لٰكِنَّ","كَيْ"],"Yol kalabalıktı, bu yüzden geciktim."],
+[1,"الشَّقَّةُ صَغِيرَةٌ ___ الْإِيجَارَ مُرْتَفِعٌ.","لٰكِنَّ",["لِذٰلِكَ","كَيْ","قَبْلَ"],"Daire küçük ama kira yüksek."],
+[1,"ذَهَبْتُ إِلَى الْمَكْتَبَةِ ___ أَسْتَعِيرَ كِتَابًا.","لِكَيْ",["لِأَنَّ","عِنْدَمَا","لٰكِنَّ"],"Kitap ödünç almak için kütüphaneye gittim."],
+[1,"غَسَلْتُ يَدَيَّ ___ الْأَكْلِ.","قَبْلَ",["لِأَنَّ","لٰكِنَّ","إِذَا"],"Yemekten önce ellerimi yıkadım."],
+[1,"___ وَصَلَ الضَّيْفُ رَحَّبْنَا بِهِ.","عِنْدَمَا",["لِأَنَّ","لٰكِنَّ","لِكَيْ"],"Misafir varınca onu karşıladık."],
+[1,"شَرِبْتُ الْقَهْوَةَ ___ سُكَّرٍ.","بِدُونِ",["لٰكِنَّ","لِأَنَّ","حَيْثُ"],"Kahveyi şekersiz içtim."],
+[1,"هَلْ تُرِيدُ شَايًا ___ قَهْوَةً؟","أَوْ",["لٰكِنَّ","لِأَنَّ","كَيْ"],"Çay ya da kahve ister misin?"],
+[1,"أَعِيشُ فِي إِسْطَنْبُولَ ___ عَشْرِ سَنَوَاتٍ.","مُنْذُ",["إِلَى","عَنْ","عَلَى"],"On yıldır İstanbul'da yaşıyorum."],
+[1,"جَلَسَ الطِّفْلُ ___ أُمِّهِ وَأَبِيهِ.","بَيْنَ",["خِلَالَ","مُنْذُ","عَنْ"],"Çocuk annesiyle babasının arasına oturdu."],
+[1,"الْكَاتِبَةُ ___ فَازَتْ بِالْجَائِزَةِ سُورِيَّةٌ.","الَّتِي",["الَّذِي","الَّذِينَ","اللَّذَانِ"],"Ödülü kazanan kadın yazar Suriyeli."],
+[1,"___ الْجَوُّ بَارِدًا الْيَوْمَ.","لَيْسَ",["لَمْ","لَنْ","لَا"],"Bugün hava soğuk değil."],
+[2,"___ صُعُوبَةِ الِامْتِحَانِ نَجَحَ الْجَمِيعُ.","رَغْمَ",["لِأَنَّ","لٰكِنَّ","بَيْنَمَا"],"Sınavın zorluğuna rağmen herkes geçti."],
+[2,"يَنَامُ الْأَطْفَالُ ___ يَعْمَلُ الْأَبُ.","بَيْنَمَا",["لِأَنَّ","لَنْ","رَغْمَ"],"Baba çalışırken çocuklar uyuyor."],
+[2,"___ قَرَأْتُ ازْدَدْتُ عِلْمًا.","كُلَّمَا",["لِأَنَّ","لٰكِنَّ","لَوْلَا"],"Okudukça ilmim arttı."],
+[2,"___ الْمَطَرُ لَخَرَجْنَا.","لَوْلَا",["كُلَّمَا","لِأَنَّ","عِنْدَمَا"],"Yağmur olmasaydı çıkardık."],
+[2,"لَنْ تَنْجَحَ ___ تَجْتَهِدْ.","مَا لَمْ",["لِأَنَّ","لِكَيْ","بَعْدَ أَنْ"],"Çalışmadıkça başaramazsın."],
+[2,"انْخَفَضَتِ الْأَسْعَارُ ___ زِيَادَةِ الْإِنْتَاجِ.","نَتِيجَةَ",["لِأَنَّ","حَيْثُ","لٰكِنَّ"],"Üretim artışı sonucunda fiyatlar düştü."],
+[2,"حَضَرَ جَمِيعُ الطُّلَّابِ ___ طَالِبًا وَاحِدًا.","إِلَّا",["سِوَى","غَيْرَ","بَلْ"],"Bir öğrenci dışında bütün öğrenciler geldi."],
+[2,"يَعْتَمِدُ الِاقْتِصَادُ ___ السِّيَاحَةِ.","عَلَى",["إِلَى","عَنْ","مَعَ"],"Ekonomi turizme dayanıyor."],
+[2,"تَخْتَلِفُ هٰذِهِ اللَّهْجَةُ ___ الْفُصْحَى.","عَنِ",["عَلَى","إِلَى","حَتَّى"],"Bu lehçe fasih Arapçadan farklıdır."],
+[2,"يُعَانِي كَثِيرٌ مِنَ النَّاسِ ___ ضَغْطِ الْعَمَلِ.","مِنْ",["إِلَى","عَلَى","عَنْ"],"Birçok insan iş baskısından muzdarip."],
+[2,"الْعُلَمَاءُ ___ شَارَكُوا فِي الْمُؤْتَمَرِ مَشْهُورُونَ.","الَّذِينَ",["الَّذِي","الَّتِي","اللَّاتِي"],"Kongreye katılan âlimler ünlüdür."],
+[2,"___ أَذْهَبَ إِلَى السُّوقِ غَدًا.","لَنْ",["لَمْ","سَوْفَ","لَا"],"Yarın pazara gitmeyeceğim."],
+[2,"___ يَصِلِ الْقِطَارُ بَعْدُ.","لَمْ",["لَنْ","سَوْفَ","لَيْسَ"],"Tren henüz varmadı."],
+[2,"يُتْقِنُ الْعَرَبِيَّةَ ___ التُّرْكِيَّةِ.","إِلَى جَانِبِ",["لٰكِنَّ","لِأَنَّ","بَلْ"],"Türkçenin yanında Arapçayı da iyi bilir."],
+[2,"تُنْشَرُ الْأَخْبَارُ ___ الْإِنْتَرْنِتِ.","عَبْرَ",["مُنْذُ","بَيْنَمَا","لِأَنَّ"],"Haberler internet aracılığıyla yayılıyor."],
+[2,"___ التَّقْرِيرِ، ارْتَفَعَ عَدَدُ السُّكَّانِ.","بِحَسَبِ",["لِأَنَّ","كَيْ","بَيْنَمَا"],"Rapora göre nüfus arttı."],
+[2,"انْتَظَرْتُ صَدِيقِي ___ جَاءَ.","حَتَّى",["لِأَنَّ","رَغْمَ","كَيْ"],"Arkadaşımı gelinceye kadar bekledim."],
+[3,"زِيَادَةُ السُّكَّانِ سَرِيعَةٌ، ___ الْمَوَارِدَ مَحْدُودَةٌ.","إِلَّا أَنَّ",["لِذٰلِكَ","بَلْ","كَيْ"],"Nüfus artışı hızlı, ancak kaynaklar sınırlı."],
+[3,"زَادَتِ الصَّادِرَاتُ ___ انْخَفَضَتِ الْوَارِدَاتُ.","فِي حِينِ",["لِأَنَّ","رَغْمَ","بِفَضْلِ"],"İthalat düşerken ihracat arttı."],
+[3,"قَلَّتِ الْأَمْطَارُ، ___ تَرَاجَعَ الْمَحْصُولُ.","وَبِالتَّالِي",["لِأَنَّ","رَغْمَ","لِكَيْ"],"Yağışlar azaldı, dolayısıyla ürün geriledi."],
+[3,"أَسْرَعْتُ ___ يَفُوتَنِي الْقِطَارُ.","لِئَلَّا",["لِأَنَّ","عِنْدَمَا","رَغْمَ"],"Treni kaçırmamak için acele ettim."],
+[3,"مَا إِنْ أُعْلِنَ الْقَرَارُ ___ تَرَاجَعَتِ الْأَسْهُمُ.","حَتَّى",["لِأَنَّ","لٰكِنَّ","كَيْ"],"Karar açıklanır açıklanmaz hisseler geriledi."],
+[3,"تُقْبَلُ الْمُشَارَكَةُ ___ يَلْتَزِمَ الْمُتَقَدِّمُ بِالْمَوَاعِيدِ.","شَرِيطَةَ أَنْ",["لِأَنَّ","عِنْدَمَا","إِذَا"],"Başvuranın sürelere uyması şartıyla katılım kabul edilir."],
+[3,"___ لِلتَّقَارِيرِ الْأَوَّلِيَّةِ، لَمْ تُسَجَّلْ خَسَائِرُ.","خِلَافًا",["عِوَضًا","فَضْلًا","عَلَاوَةً"],"İlk raporların aksine kayıp kaydedilmedi."],
+[3,"يُعَانِي الْإِقْلِيمُ مِنْ شُحِّ الْمِيَاهِ، ___ ارْتِفَاعِ الْحَرَارَةِ.","نَاهِيكَ عَنِ",["لِأَنَّ","لٰكِنَّ","كَيْ"],"Bölge su kıtlığı çekiyor, sıcaklık artışı da cabası."],
+[3,"___ تَتَوَافَرُ الْإِرَادَةُ يُمْكِنُ تَحْقِيقُ الْإِصْلَاحِ.","طَالَمَا",["لِأَنَّ","لٰكِنَّ","لَوْلَا"],"İrade var oldukça ıslahat gerçekleştirilebilir."],
+[3,"___ يَنْتَشِرِ الْجَهْلُ تَتَرَاجَعْ فُرَصُ التَّنْمِيَةِ.","أَيْنَمَا",["لِأَنَّ","عِنْدَمَا","بَيْنَمَا"],"Cehalet nerede yayılırsa kalkınma fırsatları geriler."],
+[3,"تَضَرَّرَتِ الْمَحَاصِيلُ ___ مَوْجَةِ الصَّقِيعِ.","مِنْ جَرَّاءِ",["لِأَنَّ","حَيْثُ","لٰكِنَّ"],"Don dalgası yüzünden ürünler zarar gördü."],
+[3,"تَأَخَّرَ الْقِطَارُ؛ ___ كَانَتِ السِّكَّةُ مُغْلَقَةً.","إِذْ",["لِأَنَّ","كَيْ","رَغْمَ"],"Tren gecikti, çünkü hat kapalıydı."],
+[3,"لَا يَتَنَاسَبُ الرَّاتِبُ ___ حَجْمِ الْعَمَلِ.","مَعَ",["إِلَى","عَنْ","عَلَى"],"Maaş işin hacmiyle orantılı değil."],
+[3,"___ أَخِي فَيُحِبُّ الرِّيَاضَةَ.","أَمَّا",["لٰكِنَّ","إِنَّ","لِأَنَّ"],"Kardeşime gelince, o sporu sever."]
+];
+// Manası birbirine çok yakın kelimeler aynı soruda şık olmaz
+const YAKIN=["yıl çağ asır yüzyıl dönem süre vakit zaman gün aşama evre","ülke memleket devlet bölge yer mekân alan saha yöre ümmet millet halk toplum","insan insanlar kişi şahıs birey fert beşer adam oğul çocuk nüfus sakinler","araştırma inceleme çalışma iş faaliyet etkinlik deney","araç vasıta alet makine cihaz","bilgi bilgiler ilim bilim marifet öğrenme eğitim öğretim terbiye veriler","artış fazlalık büyüme gelişme ilerleme geliştirme kalkınma evrim refah artan yükselme yükselmek artmak artırmak çoğalmak gelişmek büyümek büyümesi yayılmak","değişim değişme değiştirme değişiklik dönüşüm değişmek dönüşmek","sorun problem mesele kriz bunalım dava","duygu his acı ağrı kaygı endişe","düşünce fikir görüş vizyon kavram anlam bilinç farkındalık kavrama anlama kavrayış","sebep faktör etken köken kaynak","etki iz sonuç eserler","kelime söz ifade ibare anlatım dil üslup","hastalık salgın pandemi epidemi kanser bulaşma enfeksiyon","tedavi ilaç korunma koruma aşı","durum hal şart şartlar koşullar","yol yöntem metot yön taraf üslup müfredat","güç kuvvet yetenek beceri enerji yetkinlik yeterlilik","unsur öğe parça kısım madde malzeme","varlık canlı yaşam hayat hayvan bitki mevcudiyet","temel esas önemli gerekli zorunlu esaslı belirleyici hayati zaruret gereklilik","farklı çeşitli diğer başka çok birçok sayıda","yaygın bilinen tanınan","açık belirgin kesin doğru gerçek","büyük geniş yüksek güçlü şiddetli yoğun","küçük az kısa","yeni modern çağdaş","tam bütün tüm bütün çoğu","iletişim bağlantı ilişki","çevre doğa tabiat evren dünya yer iklim","hak kanun hukuk anayasa yasama mevzuat hüküm yönetim yargı","tehlike risk zarar tehlikeli","son nihayet sonraki","amaç hedef","keşif icat inovasyon yenilik yaratıcılık","olmak kılmak hâline gelmek kalmak","mümkün ebilmek yetmek yeterli muktedir muhtemel başarmak","ulaşmak varmak gelmek dönmek","sebep yol açmak kaynaklanmak","saymak kabul sanmak inanmak düşünmek görmek","meydana ortaya çıkmak bulunmak doğmak görünmek var","göstermek açıklamak işaret belirtmek vurgulamak delalet anmak demek söylemek konuşmak anlatmak anlamına kastetmek ifade","yapmak gerçekleştirmek kullanmak uygulamak üretmek çalışmak oluşturmak uğraşmak","içermek kapsamak toplamak bir araya oluşmak","elde kazanmak almak sahip","vermek sunmak sağlamak imkân bahşetmek","denemek çabalamak gayret","bırakmak kaybetmek","istemek tercih","bilmek anlamak kavramak idrak öğrenmek okumak incelemek araştırmak","ilgilenmek önem","öne ayırt ünlü nitelenmek temayüz","düşmek azalmak azaltmak hafifletmek gerilemek","aşmak geçmek geçirmek taşınmak","karşılaşmak yüzleşmek maruz tanık","kuraklık çölleşme","ihlal suç","ittifak koalisyon antlaşma sözleşme müzakereler görüşmeler arabuluculuk","dayanma güvenme dayanmak güvenmek","sanayi üretim ticaret pazar piyasa ekonomik","kültür medeniyet uygarlık miras kültürel","edebiyat şiir roman edebî","oran miktar sayı derece seviye düzey ölçü","belirleme değerlendirme","yoksun ihtiyaç gerekmek gerektirmek","geniş yaygın"].map(x=>new Set(x.split(' ')));
+// [seviye, cümle, kelime sırası, hâl, doğru, yanlış, yanlış] · ilk 30 cümle: irab-motoru/test/altin-set.json
+const IRAB=[
+[1,"ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ",1,"merfû","fail","mubteda","mbih"],
+[1,"ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ",3,"mecrûr","cer","izafe","sifat"],
+[1,"قَرَأَ الْوَلَدُ الْكِتَابَ",1,"merfû","fail","mubteda","naib"],
+[1,"قَرَأَ الْوَلَدُ الْكِتَابَ",2,"mansûb","mbih","fail","temyiz"],
+[1,"الْعِلْمُ نُورٌ",0,"merfû","mubteda","fail","haber"],
+[1,"الْعِلْمُ نُورٌ",1,"merfû","haber","sifat","fail"],
+[2,"إِنَّ الْعِلْمَ نُورٌ",1,"mansûb","isminne","mbih","mubteda"],
+[2,"إِنَّ الْعِلْمَ نُورٌ",2,"merfû","haberinne","fail","sifat"],
+[2,"كَانَ الْجَوُّ بَارِدًا",1,"merfû","ismkane","haberkane","naib"],
+[2,"كَانَ الْجَوُّ بَارِدًا",2,"mansûb","haberkane","mbih","temyiz"],
+[1,"كُتِبَ الدَّرْسُ",1,"merfû","naib","fail","mbih"],
+[2,"جَاءَ الرَّجُلُ رَاكِبًا",1,"merfû","fail","mubteda","naib"],
+[2,"جَاءَ الرَّجُلُ رَاكِبًا",2,"mansûb","hal","sifat","mbih"],
+[3,"اِشْتَرَيْتُ عِشْرِينَ كِتَابًا",1,"mansûb","mbih","hal","fih"],
+[3,"اِشْتَرَيْتُ عِشْرِينَ كِتَابًا",2,"mansûb","temyiz","mbih","sifat"],
+[3,"وَقَفْتُ احْتِرَامًا لِلْمُعَلِّمِ",1,"mansûb","leh","mbih","temyiz"],
+[3,"وَقَفْتُ احْتِرَامًا لِلْمُعَلِّمِ",2,"mecrûr","cer","izafe","sifat"],
+[2,"ضَرَبْتُ اللِّصَّ ضَرْبًا شَدِيدًا",1,"mansûb","mbih","fail","naib"],
+[2,"ضَرَبْتُ اللِّصَّ ضَرْبًا شَدِيدًا",2,"mansûb","mutlak","mbih","leh"],
+[2,"ضَرَبْتُ اللِّصَّ ضَرْبًا شَدِيدًا",3,"mansûb","sifat","temyiz","mbih"],
+[2,"سَافَرْتُ يَوْمَ الْجُمُعَةِ",1,"mansûb","fih","mbih","hal"],
+[2,"سَافَرْتُ يَوْمَ الْجُمُعَةِ",2,"mecrûr","izafe","cer","sifat"],
+[1,"بَابُ الْمَسْجِدِ مَفْتُوحٌ",0,"merfû","mubteda","fail","haber"],
+[1,"بَابُ الْمَسْجِدِ مَفْتُوحٌ",1,"mecrûr","izafe","sifat","cer"],
+[1,"بَابُ الْمَسْجِدِ مَفْتُوحٌ",2,"merfû","haber","sifat","fail"],
+[2,"جَاءَ الطَّالِبَانِ",1,"merfû","fail","mubteda","mbih"],
+[2,"رَأَيْتُ الْمُسْلِمِينَ فِي الْمَسْجِدِ",1,"mansûb","mbih","fail","cer"],
+[2,"رَأَيْتُ الْمُسْلِمِينَ فِي الْمَسْجِدِ",3,"mecrûr","cer","izafe","sifat"],
+[2,"رَأَيْتُ الطَّالِبَاتِ",1,"mansûb","mbih","fail","cer"],
+[2,"جَاءَ أَخُوكَ",1,"merfû","fail","mubteda","mbih"],
+[3,"مَرَرْتُ بِأَحْمَدَ",1,"mecrûr","cer","izafe","fail"],
+[2,"لَمْ يَكْتُبِ الطَّالِبُ الدَّرْسَ",1,"meczûm","mcz","mns","mrf"],
+[2,"لَمْ يَكْتُبِ الطَّالِبُ الدَّرْسَ",2,"merfû","fail","naib","mubteda"],
+[2,"لَمْ يَكْتُبِ الطَّالِبُ الدَّرْسَ",3,"mansûb","mbih","fail","naib"],
+[2,"لَنْ يَنْجَحَ الْكَسُولُ",1,"mansûb","mns","mcz","mrf"],
+[2,"لَنْ يَنْجَحَ الْكَسُولُ",2,"merfû","fail","sifat","mbih"],
+[3,"لَا رَجُلَ فِي الدَّارِ",1,"feth üzere mebnî, nasb mahallinde","ismla","mbih","fail"],
+[3,"لَا رَجُلَ فِي الدَّارِ",3,"mecrûr","cer","izafe","sifat"],
+[3,"حَضَرَ الطُّلَّابُ إِلَّا زَيْدًا",1,"merfû","fail","mubteda","mbih"],
+[3,"حَضَرَ الطُّلَّابُ إِلَّا زَيْدًا",3,"mansûb","mustesna","mbih","hal"],
+[3,"يَا طَالِبَ الْعِلْمِ",1,"mansûb","munada","fail","mubteda"],
+[3,"يَا طَالِبَ الْعِلْمِ",2,"mecrûr","izafe","sifat","cer"],
+[3,"ظَنَنْتُ زَيْدًا كَرِيمًا",1,"mansûb","mbih1","mbih2","fail"],
+[3,"ظَنَنْتُ زَيْدًا كَرِيمًا",2,"mansûb","mbih2","mbih1","sifat"],
+[2,"جَاءَ زَيْدٌ وَعَمْرٌو",1,"merfû","fail","mubteda","haber"],
+[2,"جَاءَ زَيْدٌ وَعَمْرٌو",2,"merfû","matuf","haber","tekid"],
+[3,"أَكَلْتُ السَّمَكَةَ رَأْسَهَا",1,"mansûb","mbih","fail","izafe"],
+[3,"أَكَلْتُ السَّمَكَةَ رَأْسَهَا",2,"mansûb","bedel","hal","sifat"],
+[2,"جَاءَ الْمُدِيرُ نَفْسُهُ",1,"merfû","fail","mubteda","mbih"],
+[2,"جَاءَ الْمُدِيرُ نَفْسُهُ",2,"merfû","tekid","sifat","mbih"],
+[3,"إِنْ تَدْرُسْ تَنْجَحْ",1,"meczûm","sart","cevap","mns"],
+[3,"إِنْ تَدْرُسْ تَنْجَحْ",2,"meczûm","cevap","sart","mns"],
+[2,"لَيْسَ الْكَذِبُ مُفِيدًا",1,"merfû","ismleyse","fail","haberleyse"],
+[2,"لَيْسَ الْكَذِبُ مُفِيدًا",2,"mansûb","haberleyse","hal","mbih"],
+[3,"مَا أَجْمَلَ السَّمَاءَ",2,"mansûb","mbih","fail","izafe"],
+[3,"نِعْمَ الرَّجُلُ زَيْدٌ",1,"merfû","fail","mubteda","naib"],
+[1,"يَشْرَبُ الطِّفْلُ الْحَلِيبَ",1,"merfû","fail","mubteda","mbih"],
+[1,"يَشْرَبُ الطِّفْلُ الْحَلِيبَ",2,"mansûb","mbih","fail","sifat"],
+[1,"الْبَيْتُ كَبِيرٌ",0,"merfû","mubteda","fail","haber"],
+[1,"الْبَيْتُ كَبِيرٌ",1,"merfû","haber","sifat","fail"],
+[1,"فَتَحَتِ الْمُعَلِّمَةُ الْبَابَ",1,"merfû","fail","mubteda","naib"],
+[1,"فَتَحَتِ الْمُعَلِّمَةُ الْبَابَ",2,"mansûb","mbih","fail","temyiz"],
+[1,"جَلَسَ الضَّيْفُ عَلَى الْكُرْسِيِّ",1,"merfû","fail","mbih","mubteda"],
+[1,"جَلَسَ الضَّيْفُ عَلَى الْكُرْسِيِّ",3,"mecrûr","cer","izafe","sifat"],
+[1,"السَّمَاءُ صَافِيَةٌ",0,"merfû","mubteda","fail","haber"],
+[1,"السَّمَاءُ صَافِيَةٌ",1,"merfû","haber","sifat","naib"],
+[1,"كِتَابُ الطَّالِبِ جَدِيدٌ",0,"merfû","mubteda","fail","haber"],
+[1,"كِتَابُ الطَّالِبِ جَدِيدٌ",1,"mecrûr","izafe","sifat","cer"],
+[1,"كِتَابُ الطَّالِبِ جَدِيدٌ",2,"merfû","haber","sifat","fail"],
+[1,"قَرَأْتُ كِتَابًا مُفِيدًا",1,"mansûb","mbih","fail","temyiz"],
+[1,"قَرَأْتُ كِتَابًا مُفِيدًا",2,"mansûb","sifat","mbih","temyiz"],
+[1,"يَعْمَلُ الْمُهَنْدِسُ فِي الشَّرِكَةِ",1,"merfû","fail","mubteda","mbih"],
+[1,"يَعْمَلُ الْمُهَنْدِسُ فِي الشَّرِكَةِ",3,"mecrûr","cer","izafe","sifat"],
+[1,"زَارَ الطُّلَّابُ الْمُتْحَفَ",1,"merfû","fail","mubteda","naib"],
+[1,"زَارَ الطُّلَّابُ الْمُتْحَفَ",2,"mansûb","mbih","fail","sifat"],
+[2,"هٰذَا كِتَابٌ",0,"sükûn üzere mebnî, ref mahallinde","mubteda","fail","haber"],
+[2,"هٰذَا كِتَابٌ",1,"merfû","haber","sifat","fail"],
+[1,"كَتَبَ الْمُعَلِّمُ الدَّرْسَ عَلَى السَّبُّورَةِ",1,"merfû","fail","naib","mubteda"],
+[1,"كَتَبَ الْمُعَلِّمُ الدَّرْسَ عَلَى السَّبُّورَةِ",2,"mansûb","mbih","fail","sifat"],
+[1,"كَتَبَ الْمُعَلِّمُ الدَّرْسَ عَلَى السَّبُّورَةِ",4,"mecrûr","cer","izafe","sifat"],
+[2,"فِي الْبَيْتِ رَجُلٌ",1,"mecrûr","cer","izafe","sifat"],
+[2,"فِي الْبَيْتِ رَجُلٌ",2,"merfû","mubteda","haber","naib"],
+[2,"صَارَ الْمَاءُ ثَلْجًا",1,"merfû","issara","hasara","naib"],
+[2,"صَارَ الْمَاءُ ثَلْجًا",2,"mansûb","hasara","mbih","sifat"],
+[2,"أَصْبَحَ الْجَوُّ لَطِيفًا",1,"merfû","isasbaha","hasasbaha","naib"],
+[2,"أَصْبَحَ الْجَوُّ لَطِيفًا",2,"mansûb","hasasbaha","mbih","temyiz"],
+[2,"لَعَلَّ الْفَرَجَ قَرِيبٌ",1,"mansûb","islealle","mbih","mubteda"],
+[2,"لَعَلَّ الْفَرَجَ قَرِيبٌ",2,"merfû","haslealle","fail","sifat"],
+[2,"لَيْتَ الشَّبَابَ يَعُودُ",1,"mansûb","isleyte","mbih","mubteda"],
+[2,"كَأَنَّ الْعِلْمَ نُورٌ",1,"mansûb","iskeenne","mbih","mubteda"],
+[2,"كَأَنَّ الْعِلْمَ نُورٌ",2,"merfû","haskeenne","fail","sifat"],
+[1,"فُتِحَ الْبَابُ",1,"merfû","naib","fail","mbih"],
+[1,"سُرِقَتِ السَّيَّارَةُ",1,"merfû","naib","fail","mbih"],
+[2,"يُكْرَمُ الضَّيْفُ",1,"merfû","naib","fail","mubteda"],
+[2,"عَادَ الْجُنُودُ مُنْتَصِرِينَ",1,"merfû","fail","mubteda","naib"],
+[2,"عَادَ الْجُنُودُ مُنْتَصِرِينَ",2,"mansûb","hal","sifat","mbih"],
+[2,"شَرِبْتُ الْمَاءَ بَارِدًا",1,"mansûb","mbih","fail","fih"],
+[2,"شَرِبْتُ الْمَاءَ بَارِدًا",2,"mansûb","hal","sifat","temyiz"],
+[3,"اِزْدَادَ الطَّالِبُ عِلْمًا",1,"merfû","fail","naib","mubteda"],
+[3,"اِزْدَادَ الطَّالِبُ عِلْمًا",2,"mansûb","temyiz","hal","sifat"],
+[3,"اِشْتَرَيْتُ رِطْلًا عَسَلًا",1,"mansûb","mbih","fih","hal"],
+[3,"اِشْتَرَيْتُ رِطْلًا عَسَلًا",2,"mansûb","temyiz","hal","sifat"],
+[3,"طَابَ الْمَكَانُ هَوَاءً",1,"merfû","fail","naib","mubteda"],
+[3,"طَابَ الْمَكَانُ هَوَاءً",2,"mansûb","temyiz","mbih","sifat"],
+[3,"قُمْتُ إِجْلَالًا لِأَبِي",1,"mansûb","leh","mbih","temyiz"],
+[2,"فَرِحَ الْفَائِزُ فَرَحًا عَظِيمًا",1,"merfû","fail","mubteda","naib"],
+[2,"فَرِحَ الْفَائِزُ فَرَحًا عَظِيمًا",2,"mansûb","mutlak","mbih","temyiz"],
+[2,"فَرِحَ الْفَائِزُ فَرَحًا عَظِيمًا",3,"mansûb","sifat","temyiz","mbih"],
+[2,"نَامَ الطِّفْلُ نَوْمًا",1,"merfû","fail","mubteda","mbih"],
+[2,"نَامَ الطِّفْلُ نَوْمًا",2,"mansûb","mutlak","mbih","temyiz"],
+[2,"وَصَلْتُ صَبَاحَ السَّبْتِ",1,"mansûb","fih","mbih","hal"],
+[2,"وَصَلْتُ صَبَاحَ السَّبْتِ",2,"mecrûr","izafe","cer","sifat"],
+[2,"جَلَسَ الْقِطُّ تَحْتَ الشَّجَرَةِ",1,"merfû","fail","mubteda","mbih"],
+[2,"جَلَسَ الْقِطُّ تَحْتَ الشَّجَرَةِ",2,"mansûb","fih","mbih","hal"],
+[2,"جَلَسَ الْقِطُّ تَحْتَ الشَّجَرَةِ",3,"mecrûr","izafe","cer","sifat"],
+[3,"سِرْتُ وَالنَّهْرَ",1,"mansûb","meah","mbih","matuf"],
+[3,"اِسْتَيْقَظْتُ وَطُلُوعَ الشَّمْسِ",1,"mansûb","meah","mbih","matuf"],
+[3,"اِسْتَيْقَظْتُ وَطُلُوعَ الشَّمْسِ",2,"mecrûr","izafe","sifat","cer"],
+[3,"نَجَحَ الطُّلَّابُ إِلَّا وَاحِدًا",1,"merfû","fail","mubteda","mbih"],
+[3,"نَجَحَ الطُّلَّابُ إِلَّا وَاحِدًا",3,"mansûb","mustesna","mbih","hal"],
+[3,"مَا جَاءَ إِلَّا زَيْدٌ",3,"merfû","fail","mbih","naib"],
+[3,"يَا أَبَا خَالِدٍ",1,"mansûb","munada","fail","mubteda"],
+[3,"يَا أَبَا خَالِدٍ",2,"mecrûr","izafe","sifat","cer"],
+[3,"يَا رَجُلُ",1,"damm üzere mebnî, nasb mahallinde","munada","fail","mubteda"],
+[2,"جَاءَ الطُّلَّابُ كُلُّهُمْ",1,"merfû","fail","mubteda","mbih"],
+[2,"جَاءَ الطُّلَّابُ كُلُّهُمْ",2,"merfû","tekid","mbih","haber"],
+[3,"حَضَرَ الْأُسْتَاذُ خَالِدٌ",1,"merfû","fail","mubteda","naib"],
+[3,"حَضَرَ الْأُسْتَاذُ خَالِدٌ",2,"merfû","bedel","haber","mbih"],
+[3,"قَرَأْتُ الْكِتَابَ نِصْفَهُ",1,"mansûb","mbih","fail","fih"],
+[3,"قَرَأْتُ الْكِتَابَ نِصْفَهُ",2,"mansûb","bedel","hal","sifat"],
+[2,"اِشْتَرَيْتُ قَلَمًا وَدَفْتَرًا",1,"mansûb","mbih","fail","temyiz"],
+[2,"اِشْتَرَيْتُ قَلَمًا وَدَفْتَرًا",2,"mansûb","matuf","sifat","temyiz"],
+[2,"رَأَيْتُ الْقَمَرَ ثُمَّ النُّجُومَ",1,"mansûb","mbih","fail","fih"],
+[2,"رَأَيْتُ الْقَمَرَ ثُمَّ النُّجُومَ",3,"mansûb","matuf","sifat","hal"],
+[3,"لَا طَالِبَ غَائِبٌ",1,"feth üzere mebnî, nasb mahallinde","ismla","mbih","fail"],
+[3,"لَا طَالِبَ غَائِبٌ",2,"merfû","haberla","fail","naib"],
+[2,"لَا تُهْمِلِ الدَّرْسَ",1,"meczûm","mcz","mns","mrf"],
+[2,"لَا تُهْمِلِ الدَّرْسَ",2,"mansûb","mbih","fail","naib"],
+[3,"لِيَكْتُبِ الطَّالِبُ الْوَاجِبَ",0,"meczûm","mcz","mns","mrf"],
+[3,"لِيَكْتُبِ الطَّالِبُ الْوَاجِبَ",1,"merfû","fail","naib","mubteda"],
+[3,"لِيَكْتُبِ الطَّالِبُ الْوَاجِبَ",2,"mansûb","mbih","fail","sifat"],
+[2,"أُرِيدُ أَنْ أَتَعَلَّمَ الْعَرَبِيَّةَ",2,"mansûb","mns","mcz","mrf"],
+[2,"أُرِيدُ أَنْ أَتَعَلَّمَ الْعَرَبِيَّةَ",3,"mansûb","mbih","fail","sifat"],
+[3,"جِئْتُ لِأَزُورَ الْمَرِيضَ",1,"mansûb","mns","mcz","mrf"],
+[3,"جِئْتُ لِأَزُورَ الْمَرِيضَ",2,"mansûb","mbih","fail","hal"],
+[3,"مَنْ يَزْرَعْ يَحْصُدْ",1,"meczûm","sart","cevap","mns"],
+[3,"مَنْ يَزْرَعْ يَحْصُدْ",2,"meczûm","cevap","sart","mns"],
+[3,"بِئْسَ الْخُلُقُ الْكَذِبُ",1,"merfû","fail","mubteda","naib"],
+[3,"مَا أَحْسَنَ الرَّبِيعَ",2,"mansûb","mbih","fail","izafe"],
+[2,"أَعْطَيْتُ الْفَقِيرَ دِرْهَمًا",1,"mansûb","mbih1","mbih2","fail"],
+[2,"أَعْطَيْتُ الْفَقِيرَ دِرْهَمًا",2,"mansûb","mbih2","mbih1","sifat"],
+[3,"حَسِبْتُ السَّرَابَ مَاءً",1,"mansûb","mbih1","mbih2","fail"],
+[3,"حَسِبْتُ السَّرَابَ مَاءً",2,"mansûb","mbih2","mbih1","sifat"],
+[1,"جَاءَ الرَّجُلُ الْكَرِيمُ",1,"merfû","fail","mubteda","naib"],
+[1,"جَاءَ الرَّجُلُ الْكَرِيمُ",2,"merfû","sifat","haber","mbih"],
+[2,"سَلَّمْتُ عَلَى صَدِيقٍ قَدِيمٍ",2,"mecrûr","cer","izafe","sifat"],
+[2,"سَلَّمْتُ عَلَى صَدِيقٍ قَدِيمٍ",3,"mecrûr","sifat","izafe","cer"],
+[3,"لِلْمَسْجِدِ مِئْذَنَتَانِ",0,"mecrûr","cer","izafe","sifat"],
+[3,"لِلْمَسْجِدِ مِئْذَنَتَانِ",1,"merfû","mubteda","haber","naib"],
+[2,"كَانَ الْمُعَلِّمُونَ حَاضِرِينَ",1,"merfû","ismkane","haberkane","naib"],
+[2,"كَانَ الْمُعَلِّمُونَ حَاضِرِينَ",2,"mansûb","haberkane","mbih","temyiz"],
+[2,"إِنَّ الْمُجْتَهِدِينَ فَائِزُونَ",1,"mansûb","isminne","mbih","mubteda"],
+[2,"إِنَّ الْمُجْتَهِدِينَ فَائِزُونَ",2,"merfû","haberinne","fail","sifat"],
+[3,"مَا زَالَ الْمَطَرُ نَازِلًا",2,"merfû","iszale","haszale","naib"],
+[3,"مَا زَالَ الْمَطَرُ نَازِلًا",3,"mansûb","haszale","mbih","temyiz"],
+[3,"ذُو الْعِلْمِ مُحْتَرَمٌ",0,"merfû","mubteda","fail","haber"],
+[3,"ذُو الْعِلْمِ مُحْتَرَمٌ",1,"mecrûr","izafe","sifat","cer"],
+[3,"ذُو الْعِلْمِ مُحْتَرَمٌ",2,"merfû","haber","sifat","naib"],
+[2,"اِحْتَرِمْ أَبَاكَ",1,"mansûb","mbih","fail","izafe"],
+[2,"سَلِّمْ عَلَى أَخِيكَ",2,"mecrûr","cer","izafe","sifat"]
+];
+const ROL={fail:["Fâil","فاعل"],mbih:["Mef'ûlün bih","مفعول به"],mbih1:["Birinci mef'ûl","مفعول به أول"],mbih2:["İkinci mef'ûl","مفعول به ثانٍ"],mubteda:["Mübtedâ","مبتدأ"],haber:["Haber","خبر"],
+isminne:["İnne'nin ismi","اسم إنّ"],haberinne:["İnne'nin haberi","خبر إنّ"],ismkane:["Kâne'nin ismi","اسم كان"],haberkane:["Kâne'nin haberi","خبر كان"],
+ismleyse:["Leyse'nin ismi","اسم ليس"],haberleyse:["Leyse'nin haberi","خبر ليس"],naib:["Nâibü'l-fâil","نائب فاعل"],hal:["Hâl","حال"],temyiz:["Temyîz","تمييز"],
+leh:["Mef'ûlün leh","مفعول لأجله"],mutlak:["Mef'ûlün mutlak","مفعول مطلق"],fih:["Mef'ûlün fîh (zarf)","مفعول فيه"],sifat:["Sıfat","نعت"],izafe:["Muzâfun ileyh","مضاف إليه"],
+cer:["Harf-i cerle mecrûr","اسم مجرور"],ismla:["Lâ'nın ismi","اسم لا"],mustesna:["Müstesnâ","مستثنى"],munada:["Münâdâ","منادى"],matuf:["Ma'tûf","معطوف"],bedel:["Bedel","بدل"],tekid:["Te'kîd","توكيد"],
+sart:["Şart fiili","فعل الشرط"],cevap:["Şartın cevabı","جواب الشرط"],issara:["Sâra'nın ismi","اسم صار"],hasara:["Sâra'nın haberi","خبر صار"],isasbaha:["Asbaha'nın ismi","اسم أصبح"],hasasbaha:["Asbaha'nın haberi","خبر أصبح"],iszale:["Mâ zâle'nin ismi","اسم ما زال"],haszale:["Mâ zâle'nin haberi","خبر ما زال"],
+islealle:["Lealle'nin ismi","اسم لعلّ"],haslealle:["Lealle'nin haberi","خبر لعلّ"],isleyte:["Leyte'nin ismi","اسم ليت"],iskeenne:["Keenne'nin ismi","اسم كأنّ"],haskeenne:["Keenne'nin haberi","خبر كأنّ"],haberla:["Lâ'nın haberi","خبر لا"],meah:["Mef'ûlün maah","مفعول معه"],
+mcz:["Meczûm muzâri","مضارع مجزوم"],mns:["Mansûb muzâri","مضارع منصوب"],mrf:["Merfû muzâri","مضارع مرفوع"]};
+const TUR=10,HAK=3,$=i=>document.getElementById(i);
+const sade=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const karis=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+// Sesler dosyasız, tarayıcıda üretilir: tel titreşimi modeliyle ud, yumuşak def ve yankı
+const Ses=(()=>{let c,ana,kuru,yanki,fon,gur,saat;const tel={};
+ const D=146.83,hz=k=>D*2**(k/12),EZGI=[[7,,,5,4,,,,],[5,,4,1,0,,,,],[0,,4,5,7,,,,],[8,,7,5,7,,,,],[12,,,10,8,,7,,],[10,,8,7,5,,,,],[7,,5,4,1,,4,,],[0,,,,-5,,,,]];
+ const ac=()=>{if(!c){const A=window.AudioContext||window.webkitAudioContext;if(!A)return false;c=new A;const sr=c.sampleRate;
+  ana=c.createDynamicsCompressor();ana.threshold.value=-14;ana.connect(c.destination);kuru=c.createGain();kuru.connect(ana);
+  yanki=c.createConvolver();const u=c.createBuffer(2,sr*2.2,sr);for(let k=0;k<2;k++){const d=u.getChannelData(k);let z=0;for(let i=0;i<d.length;i++){z+=.35*((Math.random()*2-1)-z);d[i]=z*(1-i/d.length)**3}}yanki.buffer=u;
+  const yg=c.createGain();yg.gain.value=.5;kuru.connect(yanki).connect(yg).connect(ana);fon=c.createGain();fon.gain.value=.55;fon.connect(kuru);
+  gur=c.createBuffer(1,sr,sr);const d=gur.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
+  if(c.state!='running')c.resume();return true};
+ // Karplus-Strong tel sentezi; ondalıklı gecikme akordu tutturur
+ const nota=k=>{if(tel[k])return tel[k];const sr=c.sampleRate,per=sr/hz(k)-.5,N=per|0,f=per-N,L=sr*2.4|0,b=c.createBuffer(1,L,sr),y=b.getChannelData(0);let z=0;const x=[];
+  for(let i=0;i<N;i++){z+=.42*((Math.random()*2-1)-z);x[i]=z}const p=N*.17|0,o=x.reduce((a,v)=>a+v,0)/N;for(let i=0;i<N;i++)y[i]=x[i]-(x[(i-p+N)%N]);
+  const g=.996**(hz(k)>200?1.4:1);for(let i=N+2;i<L;i++)y[i]=g*((1-f)*.5*(y[i-N]+y[i-N-1])+f*.5*(y[i-N-1]+y[i-N-2]));
+  let m=0;for(const v of y)m=Math.max(m,Math.abs(v));for(let i=0;i<L;i++)y[i]*=.8/m*Math.min(1,i/60)*Math.min(1,(L-i)/2000);return tel[k]=b};
+ const ud=(t,k,g=.4,yer=kuru,s=2.4)=>{const b=c.createBufferSource(),l=c.createBiquadFilter(),a=c.createGain();b.buffer=nota(k);l.type='lowpass';l.frequency.value=3200;a.gain.setValueAtTime(g,t);if(s<2.4)a.gain.setTargetAtTime(.0001,t+s*.4,s*.25);b.connect(l).connect(a).connect(yer);b.start(t);b.stop(t+s)};
+ const ton=(t,f1,f2,s,g,yer=kuru)=>{const o=c.createOscillator(),a=c.createGain();o.frequency.setValueAtTime(f1,t);o.frequency.exponentialRampToValueAtTime(f2,t+s*.5);a.gain.setValueAtTime(.0001,t);a.gain.exponentialRampToValueAtTime(g,t+.008);a.gain.exponentialRampToValueAtTime(.0001,t+s);o.connect(a).connect(yer);o.start(t);o.stop(t+s)};
+ const tek=(t,g,yer)=>{const b=c.createBufferSource(),f=c.createBiquadFilter(),a=c.createGain();b.buffer=gur;f.type='bandpass';f.frequency.value=1700;f.Q.value=.8;a.gain.setValueAtTime(g,t);a.gain.exponentialRampToValueAtTime(.0001,t+.09);b.connect(f).connect(a).connect(yer);b.start(t,Math.random()*.8);b.stop(t+.1)};
+ const dizi=()=>{while(saat.t<c.currentTime+.6){const i=saat.i++,o=EZGI[(i>>3)%8],k=o[i%8],t=saat.t+Math.random()*.012;
+  if(k!=null)ud(t,k,i%8?.36:.46,fon);if(i%8==0)ud(t,(i>>3)%8==7?-12:[-12,-12,-12,-7,-12,-7,-5,-12][(i>>3)%8],.3,fon);
+  if(i%8==0)ton(t,98,62,.4,.26,fon);if(i%8==4||i%8==6)tek(t,.05,fon);saat.t+=.31}};
+ const e=f=>()=>{if($('efekt').getAttribute('aria-pressed')=='true'&&ac())f(c.currentTime+.01)};
+ return{ac,fonAc(){this.fonKapa();if($('muzik').getAttribute('aria-pressed')!='true'||!ac())return;fon.gain.cancelScheduledValues(c.currentTime);fon.gain.setValueAtTime(.55,c.currentTime);saat={i:0,t:c.currentTime+.1};saat.id=setInterval(()=>c.state=='running'&&dizi(),200);dizi()},
+  fonKapa(){if(!saat)return;clearInterval(saat.id);saat=null;fon.gain.setTargetAtTime(0,c.currentTime,.12);const eski=fon;fon=c.createGain();fon.connect(kuru);setTimeout(()=>eski.disconnect(),900)},
+  uyu(d){if(c)d?c.suspend():c.resume()},
+  sayi:e(t=>ud(t,7,.45,kuru,1)),basla:e(t=>{ud(t,0,.4);ud(t+.03,12,.4)}),tik:e(t=>ton(t,880,820,.09,.1)),
+  dogru:e(t=>{ud(t,12,.42);ud(t+.11,19,.42);ton(t+.13,hz(31),hz(31),.9,.05);ton(t+.2,hz(36),hz(36),1.1,.035)}),
+  yanlis:e(t=>{ud(t,-7,.42,kuru,1);ud(t+.15,-11,.42,kuru,1.3)}),
+  son:e(t=>[0,4,7,12].forEach((k,i)=>ud(t+i*.14,k,.4)))}})();
+let deste=[],n=0,puan=0,seri=0,enSeri=0,hak=HAK,kacan=[],q,gecen=0,son=0,acik=false,sure=14,rekor=0,sira,sv=2,tur='hepsi',iz=[];const SURE=[0,14,10,7];
+let donus='bas';const rekorOku=()=>{tur=document.querySelector('[name=tur]:checked').value;rekor=0;try{rekor=+(localStorage.getItem('binbir-rekor-'+tur)||tur=='irab'&&localStorage.getItem('irab-avi-rekor'))||0}catch{}};
+const rekorYaz=()=>$('rekor').textContent=rekor?`Bu türde en iyi puanın ${rekor}`:'';
+const SORU={cer:'Hangi harf-i cerle kullanılır?',edat:'Bu edat ne demek?',kel:'Bu kelime ne demek?',bos:'Boşluğa hangisi gelir?',irab:'İşaretli kelimenin görevi ne?'};
+const kok=t=>t.toLocaleLowerCase('tr').split(/[^a-zçğıöşüâîû]+/).filter(x=>x.length>1);
+const yakinMi=(a,b)=>{const x=kok(a),y=kok(b);return x.some(k=>k.length>2&&y.includes(k))||YAKIN.some(g=>x.some(k=>g.has(k))&&y.some(k=>g.has(k)))};
+const uyar=x=>sv==3?x[0]>1:x[0]<=sv;
+const URET={
+ cer:x=>({k:`<span>${x[1]}</span> <span class="av">؟</span>`,not:x[3],d:x[2],o:karis(x[4]).slice(0,3),ar:1,tam:`${x[1]} ${x[2]}`,ac:x[3]}),
+ bos:x=>({k:x[1].split(' ').map(w=>w=='___'?'<span class="av">؟</span>':`<span>${w}</span>`).join(' '),uzun:1,not:SORU.bos,d:x[2],o:x[3],ar:1,tam:x[1].replace('___',`<mark>${x[2]}</mark>`),ac:x[4]}),
+ edat:x=>{const o=[];for(const y of karis(EDAT))if(o.length<2&&y[2]!=x[2]&&![x,...o].some(z=>z[3].some(g=>y[3].includes(g))))o.push(y);return{k:`<span class="av">${x[1]}</span>`,not:SORU.edat,d:x[2],o:o.map(y=>y[2]),tam:x[1],ac:x[2]}},
+ kel:x=>{const o=[];for(const y of karis(KEL.filter(y=>y[3]==x[3]&&Math.abs(y[0]-x[0])<2)))if(o.length<2&&![x,...o].some(z=>yakinMi(z[2],y[2])))o.push(y);return{k:`<span class="av">${x[1]}</span>`,not:SORU.kel,d:x[2],o:o.map(y=>y[2]),tam:x[1],ac:x[2]}}};
+URET.irab=([,m,i,hal,...rr])=>{const k=m.split(' '),et={};for(const x of rr)et[ROL[x][0]]=ROL[x][1];const ek=hal&&!/^(m(cz|ns|rf)|cer)$/.test(rr[0])?', '+hal:'';
+ return{k:k.map((w,j)=>`<span${j==i?' class="av"':''}>${w}</span>`).join(' '),uzun:1,not:SORU.irab,d:ROL[rr[0]][0],o:rr.slice(1).map(x=>ROL[x][0]),et,kim:m,tam:k.map((w,j)=>j==i?`<mark>${w}</mark>`:w).join(' '),kisa:k[i],ac:ROL[rr[0]][0]+ek}};
+const KAYNAK={cer:CER,edat:EDAT,kel:KEL,bos:BOS,irab:IRAB},SAN={cer:1,edat:1,kel:1,bos:1.6,irab:1.4};
+// ---- Defter: kişisel ilerleme, yalnız bu cihazda
+const ADI={cer:'Fiil + harf-i cer',bos:'Boşluğu doldur',edat:'Edat manası',kel:'Kelime manası',irab:"İ'râb"},HEDEF=10,ARA=[0,1,3,7];
+const kimlik=(t,x)=>t+'|'+(t=='cer'?x[1]+' '+x[2]:t=='irab'?x[1]+'|'+x[2]:x[1]);
+const BUL=new Map(Object.entries(KAYNAK).flatMap(([t,l])=>l.map(x=>[kimlik(t,x),[t,x]])));
+const gunNo=(d=new Date)=>Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);
+const YENI=()=>({v:1,ad:'',gun:{},tur:{},bil:{},kac:{}});let def=YENI();
+try{const x=JSON.parse(localStorage.getItem('binbir-defter'));if(x?.v==1)def={...YENI(),...x}}catch{}
+const defYaz=()=>{try{localStorage.setItem('binbir-defter',JSON.stringify(def))}catch{}};
+// kac[id]=[basamak, yeniden sorulacağı gün]; bil[id]=1 yakalandı
+const isle=(q,dogru)=>{const g=gunNo(),k=def.kac[q.id];def.gun[g]=(def.gun[g]||0)+1;const u=def.tur[q.t]||=[0,0];u[dogru?0:1]++;
+ if(!dogru){def.kac[q.id]=[1,g+ARA[1]];delete def.bil[q.id]}else if(!k)def.bil[q.id]=1;else if(g>=k[1]){if(k[0]>=3){delete def.kac[q.id];def.bil[q.id]=1}else def.kac[q.id]=[k[0]+1,g+ARA[k[0]+1]]}defYaz()};
+const kacanlar=()=>Object.entries(def.kac).filter(([id])=>BUL.has(id)).sort((a,b)=>a[1][1]-b[1][1]),vakti=()=>kacanlar().filter(([,k])=>k[1]<=gunNo());
+const yakalanan=()=>Object.keys(def.bil).filter(id=>BUL.has(id)).length,geceler=()=>Object.values(def.gun).filter(x=>x>=HEDEF).length;
+const gunSeri=()=>{let g=gunNo(),n=0;if(!def.gun[g])g--;while(def.gun[g]){n++;g--}return n};
+const yap=id=>{const [t,x]=BUL.get(id);return{id,t,...URET[t](x)}};
+// Önce vakti gelen kaçanlar, sonra hiç görülmemişler, en son bilinenler
+const cek=(t,a,g=new Set)=>{const v=vakti().map(([id])=>id).filter(id=>BUL.get(id)[0]==t).slice(0,Math.ceil(a*.4)),l=karis(KAYNAK[t].filter(uyar)).map(x=>[kimlik(t,x),x]).filter(([id])=>!v.includes(id)&&!def.kac[id]);
+ const s=[...v.map(id=>[id,BUL.get(id)[1]]),...l.filter(([id])=>!def.bil[id]),...l.filter(([id])=>def.bil[id]),...karis(KAYNAK[t].filter(uyar)).map(x=>[kimlik(t,x),x]).filter(([id])=>def.kac[id]&&!v.includes(id))];
+ return s.filter(([,x])=>t!='irab'||!g.has(x[1])&&g.add(x[1])).slice(0,a).map(([id])=>yap(id))};
+// Karışık av: her türden iki soru; en zayıf tür, en güçlüden bir soru alır
+const karisik=()=>{const p={irab:2,cer:2,edat:2,kel:2,bos:2},o=Object.keys(p).filter(t=>def.tur[t]&&def.tur[t][0]+def.tur[t][1]>=10).map(t=>[def.tur[t][0]/(def.tur[t][0]+def.tur[t][1]),t]).sort((a,b)=>a[0]-b[0]);
+ if(o.length>1&&o.at(-1)[0]-o[0][0]>.1){p[o[0][1]]++;p[o.at(-1)[1]]--}return karis(Object.entries(p).flatMap(([t,a])=>cek(t,a)))};
+const satir=s=>`<li><span lang="ar">${s.tam}</span><small>${s.ac}</small></li>`;
+const ustYaz=()=>{$('puan').textContent=puan;$('seri').textContent=seri>1?`seri ${seri}`:'';$('yol').setAttribute('aria-label',`Soru ${Math.min(n+1,deste.length)}/${deste.length}`);$('yol').innerHTML=deste.map((_,i)=>`<i class="${iz[i]||(i==n?'s':'')}"></i>`).join('');
+ $('tuyler').setAttribute('aria-label',`${hak} tüy kaldı`);
+ $('tuyler').innerHTML=Array.from({length:HAK},(_,i)=>`<svg viewBox="0 0 18 30" class="${i<hak?'':'yok'}"><path d="M9 1c7 6 8 15 1 22L9 29l-1-6C1 16 2 7 9 1z" fill="#F2C083"/><path d="M9 5v23M9 12l4-3M9 17l5-3M9 14l-4-3M9 19l-5-3" stroke="#6b4226" fill="none"/></svg>`).join('')};
+const seritYaz=()=>{const t=Object.keys(def.gun).length>0,b=def.gun[gunNo()]||0;$('tanitim').hidden=t;$('serit').hidden=!t;$('serAd').textContent=def.ad?`Hoş geldin ${def.ad}`:'Defterim';const v=vakti().length;$('serSayi').textContent=b<HEDEF?`Bu gece ${b}/${HEDEF}`:v?`${v} kaçan bekliyor`:'Bu gece tamam';$('serBar').style.width=Math.min(100,yakalanan()/10.01)+'%'};
+const defterYaz=()=>{const g=gunNo(),y=yakalanan(),k=kacanlar(),v=vakti().length;$('ad').value=def.ad;$('dYak').innerHTML=`${y}<small> / 1001</small>`;$('dSeri').textContent=gunSeri();$('dGece').textContent=geceler();$('dBar').style.width=Math.min(100,y/10.01)+'%';
+ $('hafta').innerHTML=[6,5,4,3,2,1,0].map(i=>{const n=def.gun[g-i]||0,d=new Date((g-i)*864e5);return`<div><i class="${n>=HEDEF?'tam':''}">${n||''}</i>${i?d.toLocaleDateString('tr',{weekday:'short',timeZone:'UTC'}):'Bugün'}</div>`}).join('');
+ $('basari').innerHTML=Object.entries(ADI).map(([t,a])=>{const [d,h]=def.tur[t]||[0,0],p=d+h?Math.round(100*d/(d+h)):null;return`<div class="basari"><span>${a}</span><span class="cubuk"><i style="width:${p||0}%"></i></span><em>${p==null?'–':'%'+p}</em></div>`}).join('');
+ $('kacH').textContent=k.length?`Kaçanlar defteri (${k.length})`:'Kaçanlar defteri';$('kacYok').hidden=!!k.length;$('calis').hidden=!k.length;$('calis').textContent=v?`Vakti gelen ${v} soruyu çalış`:'Kaçanları şimdi çalış';
+ $('kacList').innerHTML=k.slice(0,40).map(([id,[,z]])=>{const q=yap(id),n=z-g;return`<li><span lang="ar">${q.tam}</span><small>${q.ac} · ${n<=0?'bugün sorulacak':n==1?'yarın sorulacak':n+' gün sonra sorulacak'}</small></li>`}).join('')};
+const goster=id=>{if(id=='bas')seritYaz();for(const x of['bas','son','dur','defter'])$(x).hidden=x!=id;const o=!id;$('ust').hidden=$('alt').hidden=!o;$('sesler').hidden=id=='son';$('logo').hidden=o;$('gok').classList.toggle('giris',id=='bas');$('cumle').hidden=!o;if(!o)Ses.fonKapa()};
+const basla=liste=>{sv=+document.querySelector('[name=sv]:checked').value;sure=SURE[sv];iz=[];rekorOku();
+ deste=liste?karis(liste):tur=='hepsi'?karisik():cek(tur,TUR);
+ n=puan=seri=enSeri=0;hak=HAK;kacan=[];q=null;$('cumle').innerHTML=$('siklar').innerHTML=$('aciklama').textContent='';$('devam').hidden=true;asama='say';$('alt').inert=false;goster();ustYaz();$('sn').textContent=sure;$('halka').style.strokeDashoffset=0;$('kalan').className='';
+ Ses.ac();const say=k=>{$('say').hidden=!k;$('say').textContent=k||'';if(!k){Ses.basla();Ses.fonAc();return soru()}Ses.sayi();if(!sade)$('say').animate([{transform:'scale(1.35)',opacity:0},{transform:'none',opacity:1,offset:.25},{transform:'scale(.9)',opacity:.5}],700);sira=setTimeout(say,750,k-1)};sayBas=()=>say(3);say(3)};
+let sonSn,asama='',sayBas;const soru=()=>{asama='soru';q=deste[n];sure=SURE[sv]*SAN[q.t];sonSn=Math.ceil(sure);ustYaz();$('aciklama').textContent='';$('devam').hidden=true;
+ $('cumle').className=q.uzun?'':'tek';$('cumle').innerHTML=q.k+`<small lang="tr">${q.t=='cer'?`“${q.not}”`:q.not}</small>`;
+ $('siklar').className=q.ar?'iki':'';$('siklar').innerHTML=karis([q.d,...q.o]).map(o=>`<button data-r="${o}"${q.ar?' lang="ar"':''}>${o}${q.et?`<span lang="ar">${q.et[o]}</span>`:''}</button>`).join('');
+ gecen=0;son=performance.now();acik=true;ciz();requestAnimationFrame(kare)};
+const ciz=()=>{const o=gecen/sure,kal=Math.ceil(sure-gecen);if(kal!=sonSn){sonSn=kal;if(kal<=3&&kal>0)Ses.tik()}$('sn').textContent=kal;$('halka').style.strokeDashoffset=100*o;$('kalan').className=kal<=3?'az':'';const yol=$('gok').clientHeight*.97-$('cumle').offsetHeight-76;
+ $('cumle').style.transform=`translateY(${76+(sade?.35:o)*Math.max(yol,0)}px)`};
+const kare=t=>{if(!acik)return;gecen=Math.min(sure,gecen+Math.min(t-son,100)/1000);son=t;ciz();gecen>=sure?bitir():requestAnimationFrame(kare)};
+const bitir=r=>{if(!acik)return;acik=false;asama='cevap';const dogru=r==q.d;isle(q,dogru);const av=document.querySelector('.av'),once=puan;iz[n]=dogru?'d':'y';
+ for(const b of $('siklar').children){b.disabled=true;if(b.dataset.r==q.d)b.className='dogru';else if(b.dataset.r==r)b.className='yanlis'}
+ if(q.ar)av.textContent=q.d;$('aciklama').innerHTML=`${dogru?'Yakaladın.':r?'Kaçırdın.':'Süre doldu.'} ${q.t=='bos'?'':`<span lang="ar">${q.kisa||q.tam}</span> `}${q.ac}`;
+ dogru?Ses.dogru():Ses.yanlis();if(dogru){seri++;enSeri=Math.max(enSeri,seri);puan+=100+Math.round(50*(1-gecen/sure))+Math.min(seri-1,5)*20;av.classList.add('tamam');ustYaz();ucur(av,puan-once);sira=setTimeout(ileri,1900)}
+ else{seri=0;hak--;kacan.push(q);av.classList.add('kacti');ustYaz();$('devam').hidden=false;$('devam').focus({preventScroll:true})}};
+const ucur=(av,p)=>{if(sade)return;const g=$('gok').getBoundingClientRect(),a=av.getBoundingClientRect(),x=a.left-g.left+a.width/2-95,y=a.top-g.top-88;$('arti').textContent='+'+p;$('arti').animate([{transform:`translate(${x+70}px,${y+178}px)`,opacity:0},{opacity:1,offset:.2},{transform:`translate(${x+70}px,${y+160}px)`,opacity:0}],{duration:1500,delay:450});
+ $('sahin').animate([{transform:'translate(-200px,-90px) rotate(38deg) scale(.7)',opacity:1},{transform:`translate(${x}px,${y}px) rotate(10deg)`,opacity:1,offset:.42,easing:'ease-in'},{transform:`translate(${g.width+60}px,-180px) rotate(-24deg) scale(.8)`,opacity:1}],{duration:1500,easing:'ease-out'});
+ av.animate([{transform:'none'},{transform:'none',offset:.42,easing:'ease-in'},{transform:`translate(${g.width+60-x}px,${-180-y}px) rotate(-10deg) scale(.8)`}],{duration:1500,fill:'forwards'})};
+const ileri=()=>{if(++n>=deste.length||hak<=0)return kapa();soru()};
+const kapa=()=>{Ses.son();{const b=def.gun[gunNo()]||0,g=geceler();$('sonGece').hidden=false;$('sonGece').textContent=b>=HEDEF?`Bu gece tamam: ${g}. gecen. ${yakalanan()} / 1001 yakaladın.`:`Bu gece ${b}/${HEDEF}. Tamamlamak için ${HEDEF-b} soru daha.`}const d=n-kacan.length,yeni=puan>rekor;if(yeni){rekor=puan;try{localStorage.setItem('binbir-rekor-'+tur,puan)}catch{}}rekorYaz();
+ $('sonBas').textContent=!kacan.length?'Hiçbiri kaçamadı':d>=n*.7?'İyi av':'Av sürüyor';
+ $('sonPuan').textContent=puan;$('sonYazi').textContent=`${yeni?'Yeni rekor. ':''}${n} sorudan ${d} doğru, en uzun seri ${enSeri}.${hak<=0?' Tüylerin bitti.':''}`;$('kacBas').hidden=!kacan.length;
+ $('kacan').hidden=!kacan.length;$('kacanlar').innerHTML=kacan.map(satir).join('');goster('son')};
+$('siklar').onclick=e=>{const b=e.target.closest('button');if(b)bitir(b.dataset.r)};
+$('devam').onclick=ileri;$('basla').onclick=$('yine').onclick=()=>basla();$('kacan').onclick=()=>basla(kacan);
+$('eve').onclick=()=>goster('bas');
+const defAc=n=>()=>{donus=n;defterYaz();$('defter').scrollTop=0;$('defter').hidden=false;$('defKapa').focus({preventScroll:true})};
+$('serit').onclick=defAc('bas');$('defAc').onclick=defAc('son');$('defKapa').onclick=()=>goster(donus);
+$('ad').oninput=e=>{def.ad=e.target.value.trim();defYaz()};
+$('calis').onclick=()=>{const v=vakti();basla((v.length?v:kacanlar()).slice(0,TUR).map(([id])=>yap(id)))};
+let sifirla=0;$('sifir').onclick=e=>{if(!sifirla){sifirla=1;e.target.textContent='Emin misin? Hepsi silinir, silmek için bir daha bas';setTimeout(()=>{sifirla=0;e.target.textContent='Defterimi sıfırla'},5000);return}sifirla=0;def=YENI();defYaz();e.target.textContent='Defterimi sıfırla';defterYaz()};
+// Uygulama olarak yükleme yalnız sitede çalışır
+if(/(^|\.)tumerkancimen\.com$|^localhost$/.test(location.hostname)){
+ if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+ const kurulu=matchMedia('(display-mode:standalone)').matches||navigator.standalone,ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;let istek;
+ if(!kurulu){if(ios){$('yukle').hidden=false;$('yukYol').textContent="Safari'de Paylaş düğmesine bas, Ana Ekrana Ekle'yi seç. Oyun kendi simgesiyle açılır, internetsiz de çalışır."}
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();istek=e;$('yukle').hidden=$('yukBtn').hidden=false;$('yukYol').textContent='Oyun kendi simgesiyle açılır, internetsiz de çalışır.'});
+ $('yukBtn').onclick=async()=>{if(!istek)return;istek.prompt();await istek.userChoice;istek=null;$('yukle').hidden=true}}}
+$('ev').onclick=()=>{if(!$('dur').hidden)return;clearTimeout(sira);acik=false;Ses.fonKapa();$('alt').inert=true;$('dur').hidden=false;$('surdur').focus({preventScroll:true})};
+const durKapa=()=>{$('dur').hidden=true;$('alt').inert=false};
+$('surdur').onclick=()=>{durKapa();if(asama=='say')return sayBas();Ses.fonAc();if(asama=='soru'){acik=true;son=performance.now();requestAnimationFrame(kare)}else if($('devam').hidden)ileri()};
+$('menu').onclick=()=>{durKapa();$('say').hidden=true;asama='';goster('bas')};
+addEventListener('keydown',e=>{if(acik&&'1234'.includes(e.key))$('siklar').children[e.key-1]?.click()});
+document.addEventListener('visibilitychange',()=>{son=performance.now();Ses.uyu(document.hidden)});
+const acikMi=id=>$(id).getAttribute('aria-pressed')=='true',yaz=(id,v)=>{$(id).setAttribute('aria-pressed',v);try{localStorage.setItem('binbir-'+id,+v)}catch{}};
+for(const id of['muzik','efekt']){try{const x=id=='efekt'&&localStorage.getItem('binbir-'+id);if(x)yaz(id,x=='1')}catch{}}
+$('muzik').onclick=()=>{const v=!acikMi('muzik');yaz('muzik',v);v?(!$('ust').hidden&&$('say').hidden&&$('dur').hidden&&Ses.fonAc()):Ses.fonKapa()};
+$('efekt').onclick=()=>{const v=!acikMi('efekt');yaz('efekt',v);if(v)Ses.tik()};
+// Her türün sahnesi: [dosya, dar ekranda yatay konum, geniş ekranda dikey konum]
+const SAHNE={hepsi:['minare','76%','70%'],irab:['cadir','67%','80%'],cer:['kervan','56%','62%'],bos:['kalem','52%','60%'],edat:['petra','56%','60%'],kel:['kumul','30%','75%']};
+for(const [d] of Object.values(SAHNE))new Image().src=`img/${d}.webp`;
+const sahne=()=>{const [d,x,y]=SAHNE[tur],e=$('sahne'),yol=`img/${d}.webp`;if(e.getAttribute('src')!=yol){e.src=yol;if(!sade)e.animate([{opacity:.15},{opacity:1}],{duration:500,easing:'ease-out'})}e.style.setProperty('--dar',x);e.style.setProperty('--dik',y)};
+if(location.hash=='#irab')$('t6').checked=true;
+for(const x of document.querySelectorAll('[name=tur]'))x.onchange=()=>{rekorOku();rekorYaz();sahne()};
+rekorOku();rekorYaz();sahne();goster('bas');
+}
+</script></body></html>
