@@ -1326,7 +1326,7 @@ $('ad').oninput=e=>{def.ad=e.target.value.trim();defYaz()};
 $('calis').onclick=()=>{const v=vakti();basla((v.length?v:kacanlar()).slice(0,TUR).map(([id])=>yap(id)))};
 let sifirla=0;$('sifir').onclick=e=>{if(!sifirla){sifirla=1;e.target.textContent='Emin misin? Hepsi silinir, silmek için bir daha bas';setTimeout(()=>{sifirla=0;e.target.textContent='Defterimi sıfırla'},5000);return}sifirla=0;def=YENI();defYaz();e.target.textContent='Defterimi sıfırla';defterYaz()};
 // Telefona yükleme: iPhone'da Ana Ekrana Ekle, Android'de APK ya da tarayıcıdan yükleme
-const APK='',UYG=!!window.Capacitor;
+const APK='https://github.com/tumerkancimen/yds-yokdil-arapca/releases/download/binbir-kelime/binbir-kelime.apk',UYG=!!window.Capacitor;
 if(!UYG&&/(^|\.)tumerkancimen\.com$|^localhost$/.test(location.hostname)&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 {const kurulu=UYG||matchMedia('(display-mode:standalone)').matches||navigator.standalone;let istek;$('yukAc').hidden=kurulu;
  $('yukSira').className=/Android/.test(navigator.userAgent)?'and':'';if(APK){$('apk').href=APK;$('apk').hidden=$('apkYol').hidden=false}
