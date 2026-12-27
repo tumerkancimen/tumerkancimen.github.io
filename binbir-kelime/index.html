@@ -1401,5 +1401,7 @@ try{if(localStorage.getItem('binbir-suresiz')=='1')$('z0').checked=true}catch{}
 for(const x of[$('z0'),$('z1')])x.onchange=()=>{rekorOku();rekorYaz();try{localStorage.setItem('binbir-suresiz',+rahat)}catch{}};
 rekorOku();rekorYaz();sahne();goster('bas');
 window.BINBIR_HAZIR=1; // Android uygulaması indirdiği yeni oyunun açıldığını bundan anlar
+// Ziyaret sayacı: yalnız sitede; APK'da, yerelde ve özel sürümde yüklenmez.
+if(!UYG&&/(^|\.)tumerkancimen\.com$/.test(location.hostname)){const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://tumerkancimen.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.body.append(s)}
 }
 </script></body></html>
