@@ -24,5 +24,7 @@ jobs:
         run: node scripts/check-site.mjs
       - name: Aruz aracı bilinen beyitlerle sınama
         run: node scripts/test-aruz.mjs
+      - name: Binbir Kelime sürüm bilgisi
+        run: node scripts/binbir-surum.mjs --kontrol
       - name: aibic gönderi listesi eşleşmesi
         run: python3 aibic/uret.py --kontrol
