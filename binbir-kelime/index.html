@@ -1371,5 +1371,7 @@ const sahne=()=>{const [d,x,y]=SAHNE[tur],e=$('sahne'),yol=`img/${d}.webp`;if(e.
 if(location.hash=='#irab')$('t6').checked=true;
 for(const x of document.querySelectorAll('[name=tur]'))x.onchange=()=>{rekorOku();rekorYaz();sahne()};
 rekorOku();rekorYaz();sahne();goster('bas');
+// Ziyaret sayacı: yalnız sitede; APK'da, yerelde ve özel sürümde yüklenmez.
+if(!UYG&&/(^|\.)tumerkancimen\.com$/.test(location.hostname)){const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://tumerkancimen.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.body.append(s)}
 }
 </script></body></html>
