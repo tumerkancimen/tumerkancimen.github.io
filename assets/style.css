@@ -2629,6 +2629,8 @@ html[dir="rtl"] .email-strip {
 }
 .works-fx .scene-works .work-desc { display: none; }
 .works-fx .scene-works .work-row {
+  grid-template-columns: 38px minmax(0, 1fr) 20px;
+  gap: 14px;
   padding: 8px 14px;
   opacity: 0.86;
   transition: opacity 0.4s var(--ease), background 0.4s var(--ease), box-shadow 0.4s var(--ease);

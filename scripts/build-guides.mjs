@@ -98,7 +98,7 @@ function pageShell({ slug, title, desc, eyebrow, h1, lead, jsonLd, bodyHtml, bac
 <meta name="theme-color" content="#0C0906">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script src="../assets/aibic-theme.js?v=20261240"></script>
-<link rel="stylesheet" href="../assets/style.css?v=20261240">
+<link rel="stylesheet" href="../assets/style.css?v=20261241">
 <link rel="stylesheet" href="../assets/amiri.css?v=20261217">
 <style>${GUIDE_CSS}</style>
 <script type="application/ld+json">
