@@ -1362,7 +1362,8 @@ const yuksel=(av,p)=>{if(sade)return yildizEkle();const g=$('gok').getBoundingCl
  av.animate([{transform:'none',filter:'brightness(1)'},{transform:'scale(1.12)',filter:'brightness(1.25)',offset:.25},{transform:'scale(.5)',filter:'brightness(1.7)',offset:.5},{transform:`translate(${u*g.width-x}px,${v*g.height-y-a.height/2}px) scale(.03)`,filter:'brightness(2.4)'}],{duration:950,easing:'ease-in',fill:'forwards'}).finished.then(yildizEkle,()=>{})};
 // Doğru cevaptan sonra ekrana dokunmak ya da Enter/Boşluk beklemeyi atlar; ilk 350 ms sayılmaz ki çift dokunuş soru kaçırmasın
 const atla=()=>{if(asama!='cevap'||$('ust').hidden||!$('devam').hidden||!$('dur').hidden||performance.now()-cevapAn<350)return false;clearTimeout(sira);ileri();return true};
-document.addEventListener('click',e=>{if(!e.target.closest('a,button:enabled'))atla()});
+// Dinleyici belgede değil #oyun'da: iPhone Safari boş alana dokunmayı ancak böyle tıklama sayar
+$('oyun').addEventListener('click',e=>{if(!e.target.closest('a,button:enabled'))atla()});
 const ileri=()=>{kutKapa();$('arti').getAnimations().forEach(x=>x.cancel());if(++n>=deste.length||hak<=0)return kapa();soru()};
 const kapa=()=>{Ses.son();{const b=def.gun[gunNo()]||0,g=geceler();$('sonGece').hidden=false;$('sonGece').textContent=b>=HEDEF?`Bu gece tamam: ${g}. gecen. ${yakalanan()} / 1001 yakaladın.`:`Bu gece ${b}/${HEDEF}. Tamamlamak için ${HEDEF-b} soru daha.`}const d=n-kacan.length,yeni=!ozel&&puan>rekor;if(yeni){rekor=puan;try{localStorage.setItem(rekorAd(),puan)}catch{}}rekorYaz();
  $('sonBas').textContent=!kacan.length?'Hiçbiri kaçamadı':d>=n*.7?'İyi av':'Av sürüyor';

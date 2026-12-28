@@ -366,7 +366,7 @@
               <div class="g-grid">
                 ${items.map(({ x, loc }) => `<article class="g-card">
                   <div class="g-card-top">
-                    <h3 class="g-term-tr">${esc(loc.term)}</h3>
+                    <h3 class="g-term-tr" aria-level="2">${esc(loc.term)}</h3>
                     <span class="g-term-ar" lang="ar" dir="rtl">${esc(x.ar)}</span>
                   </div>
                   ${lang !== 'en' && x.en ? `<span class="g-term-en">${esc(x.en)}</span>` : ''}
