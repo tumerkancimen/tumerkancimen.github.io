@@ -1086,7 +1086,7 @@ button:focus-visible {
   font-size: 13.5px;
   color: var(--ink-soft);
   cursor: pointer;
-  transition: all 0.25s var(--ease);
+  transition: color 0.25s var(--ease), background-color 0.25s var(--ease), border-color 0.25s var(--ease);
 }
 
 .filter-btn:hover {
@@ -1698,7 +1698,7 @@ button:focus-visible {
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.22s var(--ease);
+  transition: color 0.22s var(--ease), background-color 0.22s var(--ease), border-color 0.22s var(--ease);
 }
 
 .tab:hover {
@@ -1706,7 +1706,7 @@ button:focus-visible {
   color: var(--ink);
 }
 
-.tab[aria-selected="true"] {
+.tab[aria-pressed="true"] {
   border-color: var(--gold);
   background: var(--gold);
   color: var(--bg);
@@ -2541,7 +2541,7 @@ html[dir="rtl"] .email-strip {
   height: 7px;
   border-radius: 50%;
   border: 1px solid var(--ink-muted);
-  transition: all 0.3s var(--ease);
+  transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
 }
 .scroll-rail a:hover,
 .scroll-rail a.is-on { color: var(--ink-soft); }
@@ -2939,3 +2939,22 @@ h1 em, h2 em, h3 em,
   outline-offset: 2px;
 }
 main:focus { outline: none; }
+
+/* ---- Dokunma ve erişim (2026-12-28): basınca anında tepki, parmağa göre hedef, Arapça başlıkta harekeye yer ---- */
+html body :is(button, summary, select, label, a[class*="btn"], .work-row, .tool-card) { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+html body :is(button:not(:disabled), a[class*="btn"], .back-pill):active { scale: 0.98; filter: brightness(1.12); }
+html body summary:active { filter: brightness(1.12); }
+.filter-btn[aria-pressed="true"] .filter-count { opacity: 1; }
+html[lang="ar"] :is(.tool-name, .update-title, .work-title) { line-height: 1.55; }
+@media (pointer: coarse) {
+  html body :is(.theme-btn, .theme-btn-mobile, .nav-toggle) { width: 44px; height: 44px; }
+  html body :is(.nav-brand, .guide-cta-btn, .guide-faq summary) { min-height: 44px; }
+  html body .guide-faq summary { padding-block: 9px; }
+  html body :is(.aibic-lp-btn, .btn-ghost) { min-height: 40px; }
+  html body a.guide-mini-link { min-height: 36px; padding-inline: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { html body :is(button, a[class*="btn"], .back-pill):active { scale: none; } }
+/* Dar telefonda makale sayfası yana kaymasın */
+html body .article-layout > * { min-width: 0; }
+html body .cite-head { flex-wrap: wrap; }
+html body .cite-text { overflow-wrap: anywhere; }

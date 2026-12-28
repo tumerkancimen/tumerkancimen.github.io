@@ -65,7 +65,7 @@
     quizTitle: 'Kavram Testi',
     nextQ: 'Sonraki →',
     seeResult: 'Sonucu gör',
-    glossarySearchPh: 'Terim, Arapça veya tanım ara...',
+    glossarySearchPh: 'Terim, Arapça veya tanım ara…',
     listen: 'Dinle', irabShort: "İ'râb ↗", irabTitle: "İ'râb Motoru'nda çözümle", listenEx: 'Şâhidi dinle', glossEmpty: 'Aramanızla eşleşen kavram bulunamadı.', expandAll: 'Tümünü aç', collapseAll: 'Tümünü kapat',
     startQuiz: 'Kavram Testi',
     startCards: 'Çalışma Kartları',
@@ -121,7 +121,7 @@
     booksTitle: 'Temel Kitaplar Rehberi',
     booksSub: 'Belâgat, lügat, şiir/nesir klasikleri ve Arap romanı',
     allSections: 'Tüm Bölümler',
-    booksSearchPh: 'Kitap, yazar veya Arapça ad ara...',
+    booksSearchPh: 'Kitap, yazar veya Arapça ad ara…',
     openAccess: 'Açık Erişim ↗',
     searchShamela: 'Şâmile’de ara ↗',
     kind_makale: 'makale',
@@ -366,7 +366,7 @@
               <div class="g-grid">
                 ${items.map(({ x, loc }) => `<article class="g-card">
                   <div class="g-card-top">
-                    <h3 class="g-term-tr">${esc(loc.term)}</h3>
+                    <h3 class="g-term-tr" aria-level="2">${esc(loc.term)}</h3>
                     <span class="g-term-ar" lang="ar" dir="rtl">${esc(x.ar)}</span>
                   </div>
                   ${lang !== 'en' && x.en ? `<span class="g-term-en">${esc(x.en)}</span>` : ''}

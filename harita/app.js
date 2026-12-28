@@ -32,7 +32,7 @@
       poetOne: 'Şair', scholarOne: 'Belâgat & Dil Âlimi',
       trailsLbl: 'Silsile Turları:', tagsLbl: 'Alt Alan:', clearTrail: 'Silsileyi kapat',
       routeLeg: '┅ Rota / Silsile',
-      searchPh: 'Şair, âlim, şehir veya eser ara...',
+      searchPh: 'Şair, âlim, şehir veya eser ara…',
       play: 'Asırları Oynat', pause: 'Duraklat', allEras: 'Tüm Dönemler',
       until: 'M. 500 — ',
       listTitle: 'Şahsiyetler', showAll: '← Tüm liste',
@@ -59,7 +59,7 @@
       quizRight: 'Doğru!', quizWrong: 'Yanlış — Doğru cevap:', quizNext: 'Sonraki soru →', quizFinish: 'Sonucu gör',
       quizDoneTitle: 'Tur Tamamlandı!', quizShare: 'Skoru paylaş', quizCopied: 'Skor panoya kopyalandı!',
       quizAgain: 'Yeni serbest tur', quizSeeMap: 'Haritada gör →',
-      litSearchPh: 'Tez, makale veya âlim adıyla ara...', litAll: 'Tümü', litTez: 'Tez', litMakale: 'Makale', litKitap: 'Kitap',
+      litSearchPh: 'Tez, makale veya âlim adıyla ara…', litAll: 'Tümü', litTez: 'Tez', litMakale: 'Makale', litKitap: 'Kitap',
       litOpen: 'Çalışmayı aç ↗', litEmpty: 'Eşleşen çalışma bulunamadı.',
       sheetDown: 'Aşağı indir', sheetUp: 'Yukarı çek', sheetToggle: 'Paneli aç veya kapat', srcUnit: 'kaynak'
     },
@@ -116,7 +116,7 @@
       poetOne: 'Poet', scholarOne: 'Rhetorician / Linguist',
       trailsLbl: 'Lineage Tours:', tagsLbl: 'Field:', clearTrail: 'Exit lineage',
       routeLeg: '┅ Route / Lineage',
-      searchPh: 'Search poet, scholar, city, or work...',
+      searchPh: 'Search poet, scholar, city, or work…',
       play: 'Play Centuries', pause: 'Pause', allEras: 'All Eras',
       until: '500 CE — ',
       listTitle: 'Figures', showAll: '← All figures',
@@ -143,7 +143,7 @@
       quizRight: 'Correct!', quizWrong: 'Incorrect — Answer:', quizNext: 'Next question →', quizFinish: 'See score',
       quizDoneTitle: 'Round Complete!', quizShare: 'Share score', quizCopied: 'Score copied!',
       quizAgain: 'Play another round', quizSeeMap: 'View on map →',
-      litSearchPh: 'Search thesis, article, or scholar...', litAll: 'All', litTez: 'Thesis', litMakale: 'Article', litKitap: 'Book',
+      litSearchPh: 'Search thesis, article, or scholar…', litAll: 'All', litTez: 'Thesis', litMakale: 'Article', litKitap: 'Book',
       litOpen: 'Open study ↗', litEmpty: 'No matching studies found.',
       sheetDown: 'Pull down', sheetUp: 'Pull up', sheetToggle: 'Open or close the panel', srcUnit: 'sources'
     }
@@ -703,17 +703,38 @@
       if (hint) hint.textContent = sidePanel.classList.contains('is-sheet-open') ? UI[lang].sheetDown : UI[lang].sheetUp;
     };
     syncHint();
-    bar.onclick = () => {
-      sidePanel.classList.toggle('is-sheet-open');
-      syncHint();
+    const setOpen = (on) => { sidePanel.classList.toggle('is-sheet-open', on); syncHint(); };
+    bar.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); bar.click(); } };
+    /* Panel parmağı izler; bırakınca hızına ve yerine göre açılır ya da kapanır */
+    let s = null, moved = false;
+    bar.onpointerdown = (e) => {
+      moved = false;
+      if (e.button) return;
+      s = { id: e.pointerId, y: e.clientY, h: sidePanel.offsetHeight, ly: e.clientY, lt: e.timeStamp, v: 0 };
+      bar.setPointerCapture(e.pointerId);
     };
-    let startY = 0;
-    bar.ontouchstart = (e) => { startY = e.touches[0].clientY; };
-    bar.ontouchend = (e) => {
-      const dy = e.changedTouches[0].clientY - startY;
-      if (dy < -24) sidePanel.classList.add('is-sheet-open');
-      else if (dy > 24) sidePanel.classList.remove('is-sheet-open');
-      syncHint();
+    bar.onpointermove = (e) => {
+      if (!s || e.pointerId !== s.id) return;
+      if (!moved && Math.abs(e.clientY - s.y) < 6) return;
+      moved = true;
+      const dt = e.timeStamp - s.lt;
+      if (dt > 0) { s.v = 0.6 * (e.clientY - s.ly) / dt + 0.4 * s.v; s.ly = e.clientY; s.lt = e.timeStamp; }
+      sidePanel.style.transition = 'none';
+      sidePanel.style.height = Math.max(64, Math.min(innerHeight * 0.66, s.h + s.y - e.clientY)) + 'px';
+    };
+    bar.onpointerup = bar.onpointercancel = (e) => {
+      if (!s || e.pointerId !== s.id) return;
+      const v = e.timeStamp - s.lt > 80 ? 0 : s.v, h = sidePanel.offsetHeight - v * 180;
+      s = null;
+      if (!moved) return;
+      sidePanel.style.transition = '';
+      sidePanel.offsetHeight; /* geçiş bırakılan yerden başlasın */
+      sidePanel.style.height = '';
+      setOpen(h > innerHeight * 0.32);
+    };
+    bar.onclick = () => {
+      if (moved) { moved = false; return; }
+      setOpen(!sidePanel.classList.contains('is-sheet-open'));
     };
   }
 
@@ -1153,21 +1174,82 @@
   $('#zoomReset').onclick = () => { vb = { ...BASE }; selectedFigureId = null; selectedCity = null; activeTrailId = null; renderAll(); };
 
   const vp = $('#mapViewport');
-  let drag = null;
+  /* Sürükleme parmağı bire bir izler, bırakınca hızıyla süzülür; iki parmakla yakınlaşır. Şehrin yakınına dokunmak da yeter. */
+  const parmak = new Map();
+  let drag = null, glide = 0;
+  const olcek = () => { const m = $('#mapSvg').getScreenCTM(); return m && m.a ? 1 / m.a : vb.w / vp.clientWidth; };
+  const kaydir = (x, y) => {
+    vb.x = Math.max(0, Math.min(GEO.w - vb.w, x));
+    vb.y = Math.max(0, Math.min(GEO.h - vb.h, y));
+    updateViewBox();
+  };
+  const orta = () => { const [a, b] = [...parmak.values()]; return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, d: Math.hypot(a.x - b.x, a.y - b.y) || 1 }; };
+  const basla = (p, moved) => { drag = { x: p.x, y: p.y, vx: vb.x, vy: vb.y, k: olcek(), moved, lx: p.x, ly: p.y, lt: performance.now(), sx: 0, sy: 0 }; };
   vp.addEventListener('pointerdown', (e) => {
-    if (e.target.closest('.city-node') || e.target.closest('button')) return;
-    drag = { x: e.clientX, y: e.clientY, vx: vb.x, vy: vb.y };
-    vp.classList.add('is-panning');
-    vp.setPointerCapture(e.pointerId);
+    if (e.button || e.target.closest('button,a') || parmak.size > 1) return;
+    cancelAnimationFrame(glide);
+    parmak.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (parmak.size === 2) {
+      const o = orta(), m = $('#mapSvg').getScreenCTM().inverse();
+      drag = { pinch: true, d: o.d, w: vb.w, gx: m.a * o.x + m.e, gy: m.d * o.y + m.f, moved: true };
+      parmak.forEach((_, id) => { try { vp.setPointerCapture(id); } catch (err) { /* parmak kalkmış */ } });
+    } else basla({ x: e.clientX, y: e.clientY }, false);
   });
   vp.addEventListener('pointermove', (e) => {
-    if (!drag) return;
-    const rect = vp.getBoundingClientRect();
-    vb.x = Math.max(0, Math.min(GEO.w - vb.w, drag.vx - (e.clientX - drag.x) * (vb.w / rect.width)));
-    vb.y = Math.max(0, Math.min(GEO.h - vb.h, drag.vy - (e.clientY - drag.y) * (vb.h / rect.height)));
-    updateViewBox();
+    if (!parmak.has(e.pointerId) || !drag) return;
+    parmak.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (drag.pinch) {
+      const o = orta();
+      vb.w = Math.max(220, Math.min(GEO.w, drag.w * drag.d / o.d));
+      vb.h = vb.w * (GEO.h / GEO.w);
+      updateViewBox();
+      const m = $('#mapSvg').getScreenCTM().inverse(); /* tutulan nokta parmakların altında kalsın */
+      kaydir(vb.x + drag.gx - (m.a * o.x + m.e), vb.y + drag.gy - (m.d * o.y + m.f));
+      return;
+    }
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!drag.moved) {
+      if (Math.hypot(dx, dy) < 8) return;
+      drag.moved = true;
+      drag.x = e.clientX; drag.y = e.clientY; drag.lx = e.clientX; drag.ly = e.clientY; drag.lt = performance.now();
+      vp.setPointerCapture(e.pointerId);
+      vp.classList.add('is-panning');
+      return;
+    }
+    const n = performance.now(), dt = n - drag.lt;
+    if (dt > 0) {
+      drag.sx = 0.6 * (e.clientX - drag.lx) / dt + 0.4 * drag.sx; drag.sy = 0.6 * (e.clientY - drag.ly) / dt + 0.4 * drag.sy;
+      drag.lx = e.clientX; drag.ly = e.clientY; drag.lt = n;
+    }
+    kaydir(drag.vx - dx * drag.k, drag.vy - dy * drag.k);
   });
-  vp.addEventListener('pointerup', () => { drag = null; vp.classList.remove('is-panning'); });
+  const birak = (e) => {
+    if (!parmak.delete(e.pointerId) || !drag) return;
+    if (parmak.size === 1) { basla([...parmak.values()][0], true); return; }
+    const d = drag; drag = null;
+    vp.classList.remove('is-panning');
+    if (e.type === 'pointercancel') return;
+    if (!d.moved) {
+      if (e.target.closest('.city-node')) return;
+      let yakin = null, en = 24;
+      vp.querySelectorAll('.city-node').forEach((g) => {
+        const r = g.getBoundingClientRect(), u = Math.hypot(r.x + r.width / 2 - e.clientX, r.y + r.height / 2 - e.clientY);
+        if (u < en) { en = u; yakin = g; }
+      });
+      if (yakin) yakin.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+      return;
+    }
+    if (d.pinch || performance.now() - d.lt > 80 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let { sx, sy } = d, t0 = performance.now();
+    const adim = (n) => {
+      const dt = Math.min(n - t0, 40); t0 = n;
+      if (dt > 0) { kaydir(vb.x - sx * dt * d.k, vb.y - sy * dt * d.k); const f = Math.pow(0.996, dt); sx *= f; sy *= f; }
+      if (Math.hypot(sx, sy) > 0.02) glide = requestAnimationFrame(adim);
+    };
+    glide = requestAnimationFrame(adim);
+  };
+  vp.addEventListener('pointerup', birak);
+  vp.addEventListener('pointercancel', birak);
   vp.addEventListener('wheel', (e) => {
     if (!e.ctrlKey && !e.metaKey) return;
     e.preventDefault();

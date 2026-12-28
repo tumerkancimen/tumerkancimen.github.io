@@ -38,7 +38,7 @@
     cat_ifade: 'Günlük İfadeler',
     cat_fiil: 'Fiiller',
     cat_duygu: 'İnsan, Duygu & Genel',
-    searchPh: 'Arapça veya anlam ara...',
+    searchPh: 'Arapça veya anlam ara…',
     wordsUnit: 'kelime',
     listen: 'Dinle',
     copy: 'Kopyala',
@@ -486,15 +486,9 @@
       if (box) box.classList.toggle('is-flipped', fcFlipped);
       if (fcFlipped) stopFcTimer(); else startFcTimer();
     };
+    window.AIBIC_UI.swipe($('#fcBox'), () => nextFcCard(false), () => { playSfx('ok'); nextFcCard(true); });
     $('#fcBox').onclick = flip;
     $('#fcBox').onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };
-    let fcTouchX = 0;
-    $('#fcBox').ontouchstart = (e) => { fcTouchX = e.touches[0].clientX; };
-    $('#fcBox').ontouchend = (e) => {
-      const dx = e.changedTouches[0].clientX - fcTouchX;
-      if (dx < -55) nextFcCard(false);
-      else if (dx > 55) { playSfx('ok'); nextFcCard(true); }
-    };
     $('#fcSpk').onclick = () => speakAr(w.ar, $('#fcSpk'));
     $('#fcKnow').onclick = () => { playSfx('ok'); nextFcCard(true); };
     $('#fcNext').onclick = () => nextFcCard(false);
