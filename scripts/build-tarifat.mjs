@@ -72,9 +72,9 @@ fs.writeFileSync(path.join(OUT, 'index.html'), `<!doctype html>
 <meta name="theme-color" content="#090604">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<script src="../assets/aibic-theme.js?v=20261240"></script>
+<script src="../assets/aibic-theme.js?v=20261250"></script>
 <link rel="stylesheet" href="../assets/aibic-tool.css?v=20261240">
-<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261241">
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261250">
 <link rel="stylesheet" href="tarifat.css?v=20261240">
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
@@ -142,7 +142,7 @@ ${TABS.map(([id, l], i) => `  <button type="button" class="tool-tab" role="tab" 
     <div class="footer-right">${LINKS.map(a).join('')}</div>
   </footer>
 </main>
-<script src="../assets/aibic-ui.js?v=20261242"></script>
+<script src="../assets/aibic-ui.js?v=20261250"></script>
 <script>if(window.AIBIC_UI)AIBIC_UI.initHeaderMenu({current:"tarifat",base:'..',links:${JSON.stringify(LINKS.map(([h, t]) => ({ id: t, label: t, href: h })))}});</script>
 <script src="tarifat.js?v=20261227"></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

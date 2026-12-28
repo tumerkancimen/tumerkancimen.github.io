@@ -21,6 +21,7 @@
 .film-bar{position:absolute;z-index:6;left:0;right:0;bottom:clamp(18px,3vh,32px);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 max(5vw,20px);font:500 13px/1 "Hanken Grotesk",system-ui,sans-serif;color:rgba(243,233,219,.72)}
 .film-bar a{display:inline-flex;align-items:center;min-height:38px;color:#F3E9DB;text-decoration:none;border:1px solid rgba(227,161,91,.48);background:rgba(12,9,6,.56);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:6px 14px;font-weight:600}
 .film-bar a:hover,.film-bar a:focus-visible{color:#0C0906;background:#E3A15B;border-color:#E3A15B;outline:none}
+.film-bar a:focus-visible{outline:2px solid #F8F2E8;outline-offset:2px}
 .film-count b{color:#E3A15B;font-weight:500}
 .film-cue{position:absolute;z-index:6;left:50%;bottom:16px;transform:translateX(-50%);font:500 12px "Hanken Grotesk",system-ui,sans-serif;color:rgba(248,242,232,.72);transition:opacity .4s;pointer-events:none}
 @media(max-width:760px){.film-cue{display:none}.film-copy{padding-bottom:84px}.film-p{font-size:17px}}

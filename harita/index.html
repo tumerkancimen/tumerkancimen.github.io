@@ -14,9 +14,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#090604">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<script src="../assets/aibic-theme.js?v=20261240"></script>
+<script src="../assets/aibic-theme.js?v=20261250"></script>
 <link rel="stylesheet" href="../assets/aibic-tool.css?v=20261240">
-<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261241">
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261250">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -189,6 +189,7 @@
     backdrop-filter:blur(8px);color:var(--map-ink);cursor:pointer;
     display:grid;place-items:center;font-size:1rem;
   }
+  @media (pointer:coarse){.map-tool-btn{width:44px;height:44px}}
   .map-tool-btn:hover{border-color:var(--map-gold);color:var(--map-gold)}
 
   .map-legend{
@@ -256,7 +257,7 @@
       max-height:68vh;
       overflow:hidden;
       box-shadow:0 -8px 26px rgba(0,0,0,.22);
-      transition:height .24s var(--ease);
+      transition:height .28s cubic-bezier(.32,.72,0,1);
     }
     .side-panel.is-sheet-open{
       height:64vh;
@@ -475,7 +476,7 @@
     <section class="map-workspace">
       <div class="map-card" id="mapCard">
         <div class="map-viewport" id="mapViewport">
-          <svg class="map-svg" id="mapSvg" viewBox="0 0 1040 504" role="img" aria-label="Arap Şiiri ve Belâgat Coğrafyası Haritası"></svg>
+          <svg class="map-svg" id="mapSvg" viewBox="0 0 1040 504" role="group" aria-label="Arap Şiiri ve Belâgat Coğrafyası Haritası"></svg>
 
           <div class="map-tools-float">
             <button type="button" class="map-tool-btn" id="zoomIn" title="Yakınlaştır" aria-label="Yakınlaştır">+</button>
@@ -532,11 +533,11 @@
 </main>
 
 <script src="../assets/aibic-data.js?v=20261230"></script>
-<script src="../assets/aibic-ui.js?v=20261242"></script>
+<script src="../assets/aibic-ui.js?v=20261250"></script>
 <script src="../assets/i18n-core.js?v=20261240"></script>
 <script src="geo.js"></script>
 <script src="data.js?v=20261231B"></script>
-<script src="app.js?v=20261231C"></script>
+<script src="app.js?v=20261250C"></script>
 <script>
 (function(){
   if(!window.AIBIC_UI) return;

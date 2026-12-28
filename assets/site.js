@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function () {
   if (tabs.length && panels.length) {
     var activateTab = function (lang) {
       tabs.forEach(function (b) {
-        b.setAttribute('aria-selected', b.dataset.l === lang ? 'true' : 'false');
+        b.setAttribute('aria-pressed', b.dataset.l === lang ? 'true' : 'false');
       });
       panels.forEach(function (d) {
         d.hidden = d.dataset.p !== lang;

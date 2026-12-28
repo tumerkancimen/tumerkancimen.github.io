@@ -27,9 +27,9 @@ function page({ slug, title, desc, name, sub, h1, lead, css, tabs = '', body, sc
 <meta name="theme-color" content="#090604">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<script src="../assets/aibic-theme.js?v=20261240"></script>
+<script src="../assets/aibic-theme.js?v=20261250"></script>
 <link rel="stylesheet" href="../assets/aibic-tool.css?v=20261240">
-<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261241">
+<link rel="stylesheet" href="../assets/tc-walnut.css?v=20261250">
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 </script>
@@ -52,7 +52,7 @@ ${body}
     <div class="footer-right">${links.map(([h, t]) => `<a href="${abs(h)}">${esc(t)}</a>`).join('')}</div>
   </footer>
 </main>
-<script src="../assets/aibic-ui.js?v=20261242"></script>
+<script src="../assets/aibic-ui.js?v=20261250"></script>
 <script>if(window.AIBIC_UI)AIBIC_UI.initHeaderMenu({current:${JSON.stringify(slug)},base:'..',links:${JSON.stringify(links.map(([h, t]) => ({ id: t, label: t, href: abs(h) })))}});</script>
 ${scripts}
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

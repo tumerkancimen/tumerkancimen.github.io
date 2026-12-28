@@ -97,8 +97,8 @@ function pageShell({ slug, title, desc, eyebrow, h1, lead, jsonLd, bodyHtml, bac
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0C0906">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<script src="../assets/aibic-theme.js?v=20261240"></script>
-<link rel="stylesheet" href="../assets/style.css?v=20261241">
+<script src="../assets/aibic-theme.js?v=20261250"></script>
+<link rel="stylesheet" href="../assets/style.css?v=20261250">
 <link rel="stylesheet" href="../assets/amiri.css?v=20261217">
 <style>${GUIDE_CSS}</style>
 <script type="application/ld+json">
@@ -138,7 +138,7 @@ ${bodyHtml}
     </div>
   </footer>
 </main>
-<script src="../assets/site.js?v=20261211" defer></script>
+<script src="../assets/site.js?v=20261250" defer></script>
 <script data-goatcounter="https://tumerkancimen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script async src="/assets/sayac.js"></script>
 </body>
